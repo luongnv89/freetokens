@@ -1,0 +1,13 @@
+# Verified 2026-11-28 against https://rakazo.com/black-friday/ ("Black Friday 30% off your first year On any yearly plan. Use this code at checkout." / "BLACKFRIDAY30" / "Ends November 30, 2026" / Standard "$12/mo" → "$8.40/mo")
+title: Rakazo yearly plans — Black Friday
+provider: Rakazo
+category: ai_tool_api
+discount: 30% off your first year on any yearly plan
+regular_price: $12/month (Standard)
+deal_price: $8.40/month (Standard, first year)
+promo_code: BLACKFRIDAY30
+occasion: black_friday
+expiry_date: 2026-11-30
+source_url: https://rakazo.com/black-friday/
+verified_date: 2026-11-28
+description: AI assistant bots (inbox manager, sales outbound, bug triage and more) that work on your accounts. New yearly subscriptions only; renews at the usual price.

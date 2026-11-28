@@ -1,0 +1,12 @@
+# Verified 2026-11-28 against https://refinar.ai/en/pricing ("Black Friday: 50% off for 12 months, until Dec 2" / "For your first 12 months, then $25 a month. New customers, no code needed." / "$25 / month" → "$12.50 / month")
+title: Refinar Refine plan — Black Friday
+provider: Refinar
+category: coding_agent
+discount: 50% off for 12 months
+regular_price: $25/month
+deal_price: $12.50/month (first 12 months)
+occasion: black_friday
+expiry_date: 2026-12-02
+source_url: https://refinar.ai/en/pricing
+verified_date: 2026-11-28
+description: AI tool that makes changes to an existing app whose code stays in GitHub. New customers, no code needed. Applies to the base 250-credit pack.
