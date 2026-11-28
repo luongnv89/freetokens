@@ -1,0 +1,12 @@
+# Verified 2026-11-28 against https://localcmd.app ("Black Friday: a pack of 10 computers is $3.20 for the first month (then $8 a month) or $16.80 for the first year (then $67.20 a year)." / "For new subscriptions until December 1, 23:59 UTC.")
+title: Local Commander 10-computer pack — Black Friday
+provider: Local Commander
+category: ai_tool_api
+discount: 10-computer pack at $3.20 first month or $16.80 first year
+regular_price: $8/month or $67.20/year
+deal_price: $16.80 first year
+occasion: black_friday
+expiry_date: 2026-12-01
+source_url: https://localcmd.app
+verified_date: 2026-11-28
+description: Connects AI apps (ChatGPT, Claude, Cursor, Codex, Gemini CLI) to your own computers over remote MCP so they can run jobs there. New subscriptions only; ends December 1, 23:59 UTC.
