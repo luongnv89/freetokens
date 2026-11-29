@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T18:13:12Z",
-  "count": 358,
+  "generated_at": "2026-11-29T02:08:54Z",
+  "count": 359,
   "active_count": 293,
-  "expired_count": 65,
+  "expired_count": 66,
   "offers": [
     {
       "slug": "deepinfra-nvidia-inception-nemotron",
@@ -964,7 +964,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "regolo-core-models-free-trial",
@@ -5435,6 +5435,21 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "openai-data-sharing-complimentary-daily-tokens",
+      "title": "OpenAI API Data Sharing — Complimentary Daily Tokens",
+      "provider": "OpenAI",
+      "category": "api_provider",
+      "amount": "Up to 250K tokens/day (Build orgs) or 1M (Launch/Grow orgs) on large models like gpt-5.5 and gpt-5.2, plus 2.5M or 10M on mini models, for eligible orgs that opt in to share API traffic with OpenAI; refreshes 00:00 UTC; excludes fine-tuned models, fine-tuning, evals and tool use",
+      "expiry_date": null,
+      "source_url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+      "verified_date": "2026-11-29",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -5460,21 +5475,6 @@
       "verified_date": "2026-11-27",
       "description": "Usage tracker for Claude, Codex, Cursor and other AI tools. Owners of either app (including past buyers) post on X with #CUStatsBlackFriday and email a purchase screenshot; one code per person, sent within 48 h, to redeem within 7 days. CUStats is made by Luong Nguyen, who runs freetokens.",
       "featured": true
-    },
-    {
-      "kind": "deal",
-      "slug": "gpu-mart-gpu-servers",
-      "title": "GPU Mart GPU servers — Black Friday",
-      "provider": "GPU Mart",
-      "category": "agent_compute",
-      "discount": "Up to 60% off selected GPU VPS and dedicated servers",
-      "regular_price": "$29.00/mo (GPU VPS-2GB)",
-      "deal_price": "$11.60/mo (GPU VPS-2GB, 2 years)",
-      "occasion": "black_friday",
-      "start_date": "2026-11-15",
-      "expiry_date": "2026-11-28",
-      "source_url": "https://www.gpu-mart.com/black-friday-gpu-hosting",
-      "verified_date": "2026-11-27"
     },
     {
       "kind": "deal",

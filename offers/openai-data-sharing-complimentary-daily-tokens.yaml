@@ -1,0 +1,13 @@
+# Hunted 2026-11-29 by offer-hunter; verified against https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai
+# ("Eligible Build organizations receive up to 250,000 tokens for the first group and 2.5 million for the second.")
+# Lead: https://x.com/sairahul1/status/2070075232216592599
+title: OpenAI API Data Sharing — Complimentary Daily Tokens
+provider: OpenAI
+category: api_provider
+amount: Up to 250K tokens/day (Build orgs) or 1M (Launch/Grow orgs) on large models like gpt-5.5 and gpt-5.2, plus 2.5M or 10M on mini models, for eligible orgs that opt in to share API traffic with OpenAI; refreshes 00:00 UTC; excludes fine-tuned models, fine-tuning, evals and tool use
+expiry_date: null
+source_url: https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai
+verified_date: 2026-11-29
+verification: social_proof
+review_status: under-review
+signup: required
