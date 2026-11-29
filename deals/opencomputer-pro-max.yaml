@@ -1,0 +1,12 @@
+# Verified 2026-11-29 against https://opencomputer.dev/blog/black-friday-2026/ ("From now until the end of Cyber Monday, a new Pro or Max subscription costs half the usual price and includes twice the usual work minutes." / "Pro $20 a month, 2,000 work minutes $10 a month, 4,000 work minutes" / "Claim by November 30, 2026, 11:59 pm Pacific (December 1, 07:59 UTC).")
+title: OpenComputer Pro and Max — Cyber Monday
+provider: OpenComputer
+category: coding_agent
+discount: Half price on a new Pro or Max subscription, with twice the work minutes
+regular_price: $20 a month (Pro)
+deal_price: $10 a month (Pro)
+occasion: cyber_monday
+expiry_date: 2026-11-30
+source_url: https://opencomputer.dev/blog/black-friday-2026/
+verified_date: 2026-11-29
+description: Cloud coding agent that runs Claude Code or Codex on a cloud machine from Slack, the web app or the API and opens pull requests. New Pro or Max subscriptions only.

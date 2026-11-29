@@ -1,0 +1,13 @@
+# Verified 2026-11-29 against https://supayatta.com/ ("Black Friday · $9.99 , was $19.99 · code YATTABF · until Dec 7")
+title: SupaYatta — Black Friday
+provider: SupaYatta
+category: coding_agent
+discount: 50% off
+regular_price: $19.99
+deal_price: $9.99
+promo_code: YATTABF
+occasion: black_friday
+expiry_date: 2026-12-07
+source_url: https://supayatta.com/
+verified_date: 2026-11-29
+description: Mac notch app that alerts you when a Claude Code, Codex or Cowork session finishes or needs input.
