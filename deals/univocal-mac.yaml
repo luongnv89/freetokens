@@ -1,0 +1,14 @@
+# Verified 2026-11-29 against https://univocalapp.com/purchase/ ("Black Friday November 20–30: $15 with BF2026." / "applied at checkout until November 30, then $39")
+title: Univocal — Black Friday
+provider: Univocal
+category: ai_tool_api
+discount: $15 instead of $39
+regular_price: $39 one-time
+deal_price: $15 one-time
+promo_code: BF2026
+occasion: black_friday
+start_date: 2026-11-20
+expiry_date: 2026-11-30
+source_url: https://univocalapp.com/purchase/
+verified_date: 2026-11-29
+description: One-time-purchase Mac app for offline dictation and read-aloud.

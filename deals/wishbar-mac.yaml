@@ -1,0 +1,13 @@
+# Verified 2026-11-29 against https://wishbar.app/black-friday ("Black Friday and Cyber Monday sale Wishbar, 50% off. Ends soon" / "Solo · 1 Mac $39 $19 one-time"). The page names no end date, so the window end is used.
+title: Wishbar — Black Friday
+provider: Wishbar
+category: ai_tool_api
+discount: 50% off
+regular_price: $39 one-time (Solo, 1 Mac)
+deal_price: $19 one-time (Solo, 1 Mac)
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://wishbar.app/black-friday
+verified_date: 2026-11-29
+description: Mac menu bar app that builds live widgets from plain-language requests using your own AI account.

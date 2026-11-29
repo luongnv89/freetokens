@@ -1,9 +1,24 @@
 {
-  "generated_at": "2026-11-29T02:08:54Z",
+  "generated_at": "2026-11-29T02:32:03Z",
   "count": 359,
   "active_count": 293,
   "expired_count": 66,
   "offers": [
+    {
+      "slug": "openai-data-sharing-complimentary-daily-tokens",
+      "title": "OpenAI API Data Sharing — Complimentary Daily Tokens",
+      "provider": "OpenAI",
+      "category": "api_provider",
+      "amount": "Up to 250K tokens/day (Build orgs) or 1M (Launch/Grow orgs) on large models like gpt-5.5 and gpt-5.2, plus 2.5M or 10M on mini models, for eligible orgs that opt in to share API traffic with OpenAI; refreshes 00:00 UTC; excludes fine-tuned models, fine-tuning, evals and tool use",
+      "expiry_date": null,
+      "source_url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+      "verified_date": "2026-11-29",
+      "added_date": "2026-11-29",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "deepinfra-nvidia-inception-nemotron",
       "title": "DeepInfra x NVIDIA Inception — 10B Free Nemotron Tokens",
@@ -5435,21 +5450,6 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
-    },
-    {
-      "slug": "openai-data-sharing-complimentary-daily-tokens",
-      "title": "OpenAI API Data Sharing — Complimentary Daily Tokens",
-      "provider": "OpenAI",
-      "category": "api_provider",
-      "amount": "Up to 250K tokens/day (Build orgs) or 1M (Launch/Grow orgs) on large models like gpt-5.5 and gpt-5.2, plus 2.5M or 10M on mini models, for eligible orgs that opt in to share API traffic with OpenAI; refreshes 00:00 UTC; excludes fine-tuned models, fine-tuning, evals and tool use",
-      "expiry_date": null,
-      "source_url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
-      "verified_date": "2026-11-29",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
     }
   ],
   "always_free": [
@@ -5595,6 +5595,36 @@
     },
     {
       "kind": "deal",
+      "slug": "note1-paid-plans",
+      "title": "note1 paid plans — Black Friday",
+      "provider": "note1",
+      "category": "ai_tool_api",
+      "discount": "60% off your first payment on any plan",
+      "regular_price": "$12/seat/month billed annually (Pro)",
+      "promo_code": "BLACKFRIDAY",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://note1.ai",
+      "verified_date": "2026-11-29",
+      "description": "AI note taker and meeting assistant that produces transcripts, summaries and action items."
+    },
+    {
+      "kind": "deal",
+      "slug": "opencomputer-pro-max",
+      "title": "OpenComputer Pro and Max — Cyber Monday",
+      "provider": "OpenComputer",
+      "category": "coding_agent",
+      "discount": "Half price on a new Pro or Max subscription, with twice the work minutes",
+      "regular_price": "$20 a month (Pro)",
+      "deal_price": "$10 a month (Pro)",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://opencomputer.dev/blog/black-friday-2026/",
+      "verified_date": "2026-11-29",
+      "description": "Cloud coding agent that runs Claude Code or Codex on a cloud machine from Slack, the web app or the API and opens pull requests. New Pro or Max subscriptions only."
+    },
+    {
+      "kind": "deal",
       "slug": "pocket-ai-pro-lifetime",
       "title": "Pocket AI Pro Lifetime — Black Friday",
       "provider": "Pocket AI",
@@ -5672,6 +5702,21 @@
     },
     {
       "kind": "deal",
+      "slug": "skillry-pro",
+      "title": "Skillry Pro — Black Friday",
+      "provider": "Skillry",
+      "category": "ai_tool_api",
+      "discount": "50% off Skillry Pro (first month or year)",
+      "regular_price": "$19.90/month or $158/year",
+      "deal_price": "$9.99/month or $79/year",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://skillry.dev/pricing",
+      "verified_date": "2026-11-29",
+      "description": "Catalog of agent skills for Claude Code, Codex, Cursor and other agents, installed through MCP, the CLI or the web. Black Friday prices cover the first month or year; renewals bill at the standard price."
+    },
+    {
+      "kind": "deal",
       "slug": "sonarworks-soundid-voiceai",
       "title": "SoundID VoiceAI perpetual license — Black Friday",
       "provider": "Sonarworks",
@@ -5719,6 +5764,23 @@
     },
     {
       "kind": "deal",
+      "slug": "univocal-mac",
+      "title": "Univocal — Black Friday",
+      "provider": "Univocal",
+      "category": "ai_tool_api",
+      "discount": "$15 instead of $39",
+      "regular_price": "$39 one-time",
+      "deal_price": "$15 one-time",
+      "promo_code": "BF2026",
+      "occasion": "black_friday",
+      "start_date": "2026-11-20",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://univocalapp.com/purchase/",
+      "verified_date": "2026-11-29",
+      "description": "One-time-purchase Mac app for offline dictation and read-aloud."
+    },
+    {
+      "kind": "deal",
       "slug": "vinaa-lifetime-licence",
       "title": "Vinaa lifetime licence — Black Friday",
       "provider": "Vinaa",
@@ -5737,14 +5799,15 @@
       "title": "Voibe plans — Black Friday",
       "provider": "Voibe",
       "category": "ai_tool_api",
-      "discount": "25% off every plan (first 100 buyers)",
-      "regular_price": "$99/year per seat (Dictation)",
-      "deal_price": "$74.25/year per seat (Dictation)",
-      "promo_code": "BFCM26",
+      "discount": "Up to 50% off every plan; lifetime half price (first 100 buyers)",
+      "regular_price": "$199 one-time (Dictation lifetime)",
+      "deal_price": "$99.50 one-time (Dictation lifetime)",
+      "promo_code": "BFCM26LTD",
       "occasion": "black_friday",
       "expiry_date": "2026-11-30",
       "source_url": "https://www.getvoibe.com/pricing",
-      "verified_date": "2026-11-28"
+      "verified_date": "2026-11-29",
+      "description": "AI dictation and meeting notes for Mac and Windows. The code BFCM26LTD covers the lifetime plans; monthly and annual plans use BFCM26. Limited to the first 100 buyers."
     },
     {
       "kind": "deal",
@@ -5757,6 +5820,22 @@
       "expiry_date": "2026-11-30",
       "source_url": "https://youmind.com/updates/youmind-black-friday-50-off-max-opus-5-5-videos-skills-in-your-language",
       "verified_date": "2026-11-27"
+    },
+    {
+      "kind": "deal",
+      "slug": "ai4chat-lifetime",
+      "title": "AI4Chat lifetime plans — Black Friday",
+      "provider": "AI4Chat",
+      "category": "ai_subscription",
+      "discount": "Extra 10% off every lifetime plan",
+      "regular_price": "$49 lifetime (Plan 1)",
+      "deal_price": "$44.10 lifetime (Plan 1)",
+      "promo_code": "CHAT10BF",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://ai4chat.co/lifetime-deal",
+      "verified_date": "2026-11-29",
+      "description": "Multi-model AI workspace for chat, code and images, sold as a one-time lifetime plan with monthly credits."
     },
     {
       "kind": "deal",
@@ -6037,6 +6116,22 @@
     },
     {
       "kind": "deal",
+      "slug": "parlo-mac",
+      "title": "Parlo for Mac — Black Friday",
+      "provider": "Parlo",
+      "category": "ai_tool_api",
+      "discount": "Lifetime for $59 instead of $80; monthly 50% off for 3 months",
+      "regular_price": "$80 lifetime",
+      "deal_price": "$59 lifetime",
+      "occasion": "black_friday",
+      "start_date": "2026-11-20",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://parlohub.com/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "Mac app for on-device dictation, meeting notes without a bot and voice commands. The monthly plan is $4/month for the first 3 months, then $8/month. The lifetime plan retires when the sale ends."
+    },
+    {
+      "kind": "deal",
       "slug": "pdf-pals-licenses",
       "title": "PDF Pals licenses — Black Friday",
       "provider": "PDF Pals",
@@ -6082,6 +6177,21 @@
       "expiry_date": "2026-12-01",
       "source_url": "https://www.raycast.com/blog/black-friday-2026",
       "verified_date": "2026-11-28"
+    },
+    {
+      "kind": "deal",
+      "slug": "rightblogger-annual-plans",
+      "title": "RightBlogger annual plans — Black Friday",
+      "provider": "RightBlogger",
+      "category": "ai_tool_api",
+      "discount": "50% off any annual plan, kept at every renewal",
+      "regular_price": "$49/month (Solo)",
+      "deal_price": "$24.50/month billed yearly (Solo)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://rightblogger.com/pricing",
+      "verified_date": "2026-11-29",
+      "description": "AI blog writing and automation platform. Join an annual plan before 1 Dec, 11:59 PM CT to keep 50% off every year you renew."
     },
     {
       "kind": "deal",
@@ -6133,6 +6243,21 @@
     },
     {
       "kind": "deal",
+      "slug": "tidyware-mac-apps",
+      "title": "Tidyware Mac apps (LocalVoice, NotePorter) — Black Friday",
+      "provider": "Tidyware",
+      "category": "ai_tool_api",
+      "discount": "30% off every app",
+      "regular_price": "$19 one-time (LocalVoice)",
+      "promo_code": "BF2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://tidyware.app/localvoice/",
+      "verified_date": "2026-11-29",
+      "description": "Mac apps including LocalVoice (on-device transcription and read-aloud) and NotePorter (lets Claude and Cursor search and edit Apple Notes). The code is applied automatically at checkout."
+    },
+    {
+      "kind": "deal",
       "slug": "transync-ai-premium",
       "title": "Transync AI Personal Premium — Black Friday",
       "provider": "Transync AI",
@@ -6146,6 +6271,36 @@
       "source_url": "https://transyncai.com/black-friday/",
       "verified_date": "2026-11-28",
       "description": "Real-time AI speech translation for meetings. New annual subscriptions only (renewals excluded), one per account; the 100-hour card is $49.99 instead of $69.99. Not available in the China region."
+    },
+    {
+      "kind": "deal",
+      "slug": "writecream-growth-pro",
+      "title": "Writecream Growth and Pro — Black Friday",
+      "provider": "Writecream",
+      "category": "ai_tool_api",
+      "discount": "10% off for as long as you keep your plan",
+      "regular_price": "$49/month per website (Growth)",
+      "deal_price": "$44.10/month per website (Growth)",
+      "promo_code": "WRITE10",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://www.writecream.com",
+      "verified_date": "2026-11-29",
+      "description": "AI marketing agent suite that writes blog posts, cold emails and social posts. Pro is $89.10 instead of $99 a month per website."
+    },
+    {
+      "kind": "deal",
+      "slug": "zebracat-yearly-plans",
+      "title": "Zebracat yearly plans — Black Friday",
+      "provider": "Zebracat",
+      "category": "ai_tool_api",
+      "discount": "Up to 65% off yearly plans",
+      "occasion": "black_friday",
+      "start_date": "2026-11-19",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://www.zebracat.ai/pricing",
+      "verified_date": "2026-11-29",
+      "description": "AI video generator that turns text, scripts and blog posts into short videos. Cat Mode 50% off, Super Cat 55% off, Unlimited Cat 65% off, yearly plans only."
     },
     {
       "kind": "deal",
@@ -6421,6 +6576,21 @@
     },
     {
       "kind": "deal",
+      "slug": "hackutilities-license",
+      "title": "HackUtilities license — Black Friday",
+      "provider": "HackUtilities",
+      "category": "coding_agent",
+      "discount": "35% off every HackUtilities license",
+      "promo_code": "BFCM2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://hackutilities.com/",
+      "verified_date": "2026-11-29",
+      "description": "One-time-purchase desktop app that puts AI coding agents, dev servers, terminals and developer tools in one window."
+    },
+    {
+      "kind": "deal",
       "slug": "invideo-ai-plans",
       "title": "InVideo AI plans — Black Friday",
       "provider": "InVideo",
@@ -6463,6 +6633,22 @@
     },
     {
       "kind": "deal",
+      "slug": "magicpost-plans",
+      "title": "MagicPost plans — Black Friday and Cyber Monday",
+      "provider": "MagicPost",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off for life (yearly), 30% off for life (monthly)",
+      "regular_price": "€708/year (Creator)",
+      "deal_price": "€276/year (Creator)",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page shows countdowns only and no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://magicpost.in/",
+      "verified_date": "2026-11-29",
+      "description": "AI tool for writing, scheduling and analyzing LinkedIn posts."
+    },
+    {
+      "kind": "deal",
       "slug": "meetingdebrief-licenses",
       "title": "MeetingDebrief licenses — Black Friday",
       "provider": "MeetingDebrief",
@@ -6475,6 +6661,36 @@
       "source_url": "https://meetingdebrief.com/pricing",
       "verified_date": "2026-11-28",
       "description": "One-time-purchase app for local meeting recording, AI transcripts and summaries on Mac and Windows, licensed per device."
+    },
+    {
+      "kind": "deal",
+      "slug": "neuronwriter-yearly-plans",
+      "title": "NeuronWriter yearly plans — Black Friday",
+      "provider": "NeuronWriter",
+      "category": "ai_tool_api",
+      "discount": "50% off yearly plans",
+      "deal_price": "$138/year (Bronze)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://neuronwriter.com/",
+      "verified_date": "2026-11-29",
+      "description": "AI content-writing and SEO optimization workspace."
+    },
+    {
+      "kind": "deal",
+      "slug": "pageai-pro-studio",
+      "title": "PageAI plans — Black Friday",
+      "provider": "PageAI",
+      "category": "coding_agent",
+      "discount": "37% off",
+      "promo_code": "BF26",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://pageai.pro/pricing",
+      "verified_date": "2026-11-29",
+      "description": "AI website builder that plans, designs and codes a website from a short description of a business."
     },
     {
       "kind": "deal",
@@ -6515,6 +6731,22 @@
       "source_url": "https://submagic.co/pricing",
       "verified_date": "2026-11-28",
       "description": "AI captions and short-form video editing. 35% off Starter, 50% off Pro, 60% off Business on yearly billing; price locked while you stay subscribed. Prices vary by region."
+    },
+    {
+      "kind": "deal",
+      "slug": "wishbar-mac",
+      "title": "Wishbar — Black Friday",
+      "provider": "Wishbar",
+      "category": "ai_tool_api",
+      "discount": "50% off",
+      "regular_price": "$39 one-time (Solo, 1 Mac)",
+      "deal_price": "$19 one-time (Solo, 1 Mac)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://wishbar.app/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "Mac menu bar app that builds live widgets from plain-language requests using your own AI account."
     },
     {
       "kind": "deal",
@@ -6713,6 +6945,22 @@
     },
     {
       "kind": "deal",
+      "slug": "supayatta-mac",
+      "title": "SupaYatta — Black Friday",
+      "provider": "SupaYatta",
+      "category": "coding_agent",
+      "discount": "50% off",
+      "regular_price": "$19.99",
+      "deal_price": "$9.99",
+      "promo_code": "YATTABF",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-07",
+      "source_url": "https://supayatta.com/",
+      "verified_date": "2026-11-29",
+      "description": "Mac notch app that alerts you when a Claude Code, Codex or Cowork session finishes or needs input."
+    },
+    {
+      "kind": "deal",
       "slug": "synthesia-yearly-plans",
       "title": "Synthesia yearly plans — Black Friday",
       "provider": "Synthesia",
@@ -6725,6 +6973,21 @@
       "source_url": "https://www.synthesia.io/pricing",
       "verified_date": "2026-11-27",
       "description": "For new customers and users upgrading from the starter tier, not current paid subscribers."
+    },
+    {
+      "kind": "deal",
+      "slug": "translatewp-orbital",
+      "title": "TranslateWP Orbital — Black Friday",
+      "provider": "TranslateWP",
+      "category": "ai_tool_api",
+      "discount": "Half price, $59 a year locked in at renewal",
+      "regular_price": "$119/year",
+      "deal_price": "$59/year",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-07",
+      "source_url": "https://translatewp.ai/black-friday/",
+      "verified_date": "2026-11-29",
+      "description": "AI translation plugin for WordPress from the Code Snippets team. Lifetime is $249 instead of $499."
     },
     {
       "kind": "deal",
@@ -6853,6 +7116,20 @@
       "source_url": "https://docs.github.com/copilot/concepts/models/copilot-fusion",
       "verified_date": "2026-11-27",
       "description": "For users on paid Copilot plans (Pro, Pro+, Max). Each model is billed at its standard rate before the discount; Pro gets Fusion Standard only."
+    },
+    {
+      "kind": "deal",
+      "slug": "voxwrite-lifetime-saas",
+      "title": "VoxWrite lifetime and subscription — Black Friday",
+      "provider": "VoxWrite",
+      "category": "ai_tool_api",
+      "discount": "30% off the lifetime plan, or 30% off 4 months of the subscription",
+      "promo_code": "BF2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://voxwrite.app/",
+      "verified_date": "2026-11-29",
+      "description": "Chrome and Edge extension that turns speech into polished emails, notes and translations with AI. BF2026 covers the lifetime plan; use BF2026SAAS for the subscription."
     }
   ]
 }
