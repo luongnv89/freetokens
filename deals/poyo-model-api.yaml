@@ -1,0 +1,13 @@
+# Verified 2026-11-29 against https://poyo.ai/black-friday ("Up to 67% off regular prices" / "Every drop ends on Nov 30 at 23:59 UTC, the end of Cyber Monday." / "2026Black Friday to Cyber Monday · Nov 10 – Nov 30" / Nano Banana 2 4K "$0.020$0.060")
+title: PoYo model API — Black Friday
+provider: PoYo
+category: ai_tool_api
+discount: Up to 67% off regular prices on selected models
+regular_price: $0.060/image (Nano Banana 2 4K)
+deal_price: $0.020/image (Nano Banana 2 4K)
+occasion: black_friday
+start_date: 2026-11-10
+expiry_date: 2026-11-30
+source_url: https://poyo.ai/black-friday
+verified_date: 2026-11-29
+description: One API for 100+ image, video and text models, paid with credits. Sale prices apply to selected Nano Banana and Wan models; the Nano Banana ones use model IDs ending in -bf.
