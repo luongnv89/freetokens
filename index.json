@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:12:31Z",
+  "generated_at": "2026-11-29T18:13:14Z",
   "count": 359,
   "active_count": 293,
   "expired_count": 66,
@@ -5688,6 +5688,22 @@
     },
     {
       "kind": "deal",
+      "slug": "noota-pro-business",
+      "title": "Noota Pro and Business — Black Friday",
+      "provider": "Noota",
+      "category": "ai_tool_api",
+      "discount": "40% off Pro and Business for 12 months",
+      "regular_price": "€228/year (Pro)",
+      "deal_price": "€136.80 first year (Pro)",
+      "promo_code": "NOOTAFRIDAY2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://www.noota.io/lp/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "EU-hosted AI meeting notetaker that records without a bot joining the call, with an email agent, dictation and CRM sync. Monthly or annual billing."
+    },
+    {
+      "kind": "deal",
       "slug": "note1-paid-plans",
       "title": "note1 paid plans — Black Friday",
       "provider": "note1",
@@ -5765,6 +5781,22 @@
     },
     {
       "kind": "deal",
+      "slug": "poyo-model-api",
+      "title": "PoYo model API — Black Friday",
+      "provider": "PoYo",
+      "category": "ai_tool_api",
+      "discount": "Up to 67% off regular prices on selected models",
+      "regular_price": "$0.060/image (Nano Banana 2 4K)",
+      "deal_price": "$0.020/image (Nano Banana 2 4K)",
+      "occasion": "black_friday",
+      "start_date": "2026-11-10",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://poyo.ai/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "One API for 100+ image, video and text models, paid with credits. Sale prices apply to selected Nano Banana and Wan models; the Nano Banana ones use model IDs ending in -bf."
+    },
+    {
+      "kind": "deal",
       "slug": "rakazo-yearly-plans",
       "title": "Rakazo yearly plans — Black Friday",
       "provider": "Rakazo",
@@ -5778,6 +5810,21 @@
       "source_url": "https://rakazo.com/black-friday/",
       "verified_date": "2026-11-28",
       "description": "AI assistant bots (inbox manager, sales outbound, bug triage and more) that work on your accounts. New yearly subscriptions only; renews at the usual price."
+    },
+    {
+      "kind": "deal",
+      "slug": "refine-mac",
+      "title": "Refine for Mac — Black Friday",
+      "provider": "Refine",
+      "category": "ai_tool_api",
+      "discount": "35% off, paid once",
+      "regular_price": "$38 (1 Mac)",
+      "deal_price": "$24.70 (1 Mac)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://refine.sh/writing-apps-black-friday",
+      "verified_date": "2026-11-29",
+      "description": "Offline AI grammar and writing checker for Mac with a one-time licence. Mac only."
     },
     {
       "kind": "deal",
@@ -5854,6 +5901,21 @@
       "source_url": "https://thenewblack.ai/pricing",
       "verified_date": "2026-11-28",
       "description": "AI fashion design tool. Add BLACKFRIDAY at checkout; monthly plans renew at the regular price after the first month."
+    },
+    {
+      "kind": "deal",
+      "slug": "trinka-annual-plans",
+      "title": "Trinka annual plans — Black Friday",
+      "provider": "Trinka AI",
+      "category": "ai_tool_api",
+      "discount": "40% off annual plans",
+      "regular_price": "US $80/year (Premium)",
+      "deal_price": "US $48/year (Premium)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://www.trinka.ai/blog/trinka-black-friday-sale-2026-for-grammar-checker/",
+      "verified_date": "2026-11-29",
+      "description": "AI grammar checker and writing assistant for academic and technical writing. Covers Premium and the Confidential Data Plan; applied automatically at checkout."
     },
     {
       "kind": "deal",
@@ -5993,6 +6055,20 @@
     },
     {
       "kind": "deal",
+      "slug": "callout-license",
+      "title": "Callout licence — Black Friday",
+      "provider": "Callout",
+      "category": "coding_agent",
+      "discount": "60% off",
+      "promo_code": "BUGOFF60",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://saycallout.com/",
+      "verified_date": "2026-11-29",
+      "description": "Voice bug reporter for Mac and Windows. Press a key, describe the bug out loud, and Callout sends it to Claude Code to fix. One-time licence."
+    },
+    {
+      "kind": "deal",
       "slug": "carry-lifetime",
       "title": "Carry lifetime license — Black Friday",
       "provider": "Carry",
@@ -6101,6 +6177,21 @@
     },
     {
       "kind": "deal",
+      "slug": "fastmoro-ai-plans",
+      "title": "FastMoro AI plans and credit packs — Black Friday",
+      "provider": "FastMoro AI",
+      "category": "ai_tool_api",
+      "discount": "30% off every plan and credit pack",
+      "regular_price": "$166.80/year (Pro)",
+      "deal_price": "$116.76 first year (Pro)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://fastmoroai.com/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "AI studio that turns text or images into videos and images using third-party models. Applied automatically at Stripe checkout."
+    },
+    {
+      "kind": "deal",
       "slug": "fixa-yearly-plans",
       "title": "Fixa yearly plans — Black Friday",
       "provider": "Fixa",
@@ -6143,6 +6234,21 @@
       "expiry_date": "2026-12-01",
       "source_url": "https://fluentmac.app/",
       "verified_date": "2026-11-28"
+    },
+    {
+      "kind": "deal",
+      "slug": "ghost-for-mac-license",
+      "title": "Ghost for Mac licence — Black Friday",
+      "provider": "Ghost",
+      "category": "ai_tool_api",
+      "discount": "Licence $99 once instead of $249",
+      "regular_price": "$249 once",
+      "deal_price": "$99 once",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://ghostformac.com/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "Mac AI agent that learns from your messages, mail and files and carries out tasks for you. The licence also needs a paid AI plan (from $19 a month), which is not discounted. In beta; payments are final."
     },
     {
       "kind": "deal",
@@ -6221,6 +6327,23 @@
       "source_url": "https://makeitsay.com/pricing",
       "verified_date": "2026-11-28",
       "description": "AI that edits text inside images in the same font. Codes BF2026 (packs) and BF2026YEAR (yearly) are applied at checkout; yearly renews at the regular rate."
+    },
+    {
+      "kind": "deal",
+      "slug": "morse-pro-max",
+      "title": "Morse Pro and Max — Black Friday",
+      "provider": "Morse",
+      "category": "ai_subscription",
+      "discount": "40% off your first payment on Pro or Max",
+      "regular_price": "$180/year (Pro)",
+      "deal_price": "$108 first year (Pro)",
+      "promo_code": "BLACKFRIDAY",
+      "occasion": "black_friday",
+      "start_date": "2026-11-24",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://trymorse.ai/blog/ai-black-friday-deals-2026",
+      "verified_date": "2026-11-29",
+      "description": "Privacy-focused AI chat app with GPT, Claude, Gemini and DeepSeek models, keeping encrypted chats on your device. New subscriptions only, monthly or yearly."
     },
     {
       "kind": "deal",
@@ -6358,6 +6481,22 @@
       "source_url": "https://sleek.design/",
       "verified_date": "2026-11-28",
       "description": "AI designer for iOS and Android app screens, with export to Figma or code. Starter yearly is also cut, from $240 to $125."
+    },
+    {
+      "kind": "deal",
+      "slug": "soundora-plans",
+      "title": "Soundora plans — Black Friday",
+      "provider": "Soundora",
+      "category": "ai_tool_api",
+      "discount": "30% off the first year or first month; 20% off top-up packs",
+      "regular_price": "$119.88/year (Starter)",
+      "deal_price": "$83.92 first year (Starter)",
+      "occasion": "black_friday",
+      "start_date": "2026-11-20",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://soundora.net/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "AI music and song generator with audio tools such as a vocal remover and stem splitter. Applied automatically at checkout."
     },
     {
       "kind": "deal",
@@ -6570,6 +6709,20 @@
       "source_url": "https://www.meshy.ai/pricing",
       "verified_date": "2026-11-27",
       "description": "3D generative AI. No promo code needed. The exact discount depends on plan and region (Pro 40%, Premium 50%, Ultra 20% as shown)."
+    },
+    {
+      "kind": "deal",
+      "slug": "musicmake-ai-memberships",
+      "title": "MusicMake.ai memberships — Black Friday",
+      "provider": "Music Make AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 53% off annual membership; 10% off monthly",
+      "occasion": "black_friday",
+      "start_date": "2026-11-24",
+      "expiry_date": "2026-12-02",
+      "source_url": "https://musicmake.ai/black-friday",
+      "verified_date": "2026-11-29",
+      "description": "AI music generator for tracks you can use commercially, with song cover, extend, mashup and vocal remover tools."
     },
     {
       "kind": "deal",
@@ -7080,6 +7233,22 @@
       "source_url": "https://sintra.ai/pricing",
       "verified_date": "2026-11-28",
       "description": "AI helpers for small businesses. 70% off yearly, 60% off quarterly, 50% off monthly. Ends 6 Dec 2026, 23:59 ET."
+    },
+    {
+      "kind": "deal",
+      "slug": "transcribex-pro",
+      "title": "TranscribeX Pro — Black Friday",
+      "provider": "TranscribeX",
+      "category": "ai_tool_api",
+      "discount": "30% off Pro",
+      "regular_price": "$39 once",
+      "deal_price": "$27.30 once",
+      "promo_code": "BLACKFRIDAY2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-06",
+      "source_url": "https://www.transcribex.io/",
+      "verified_date": "2026-11-29",
+      "description": "Mac app that transcribes meetings, dictation and audio files locally on your computer. Pro is a one-time purchase."
     },
     {
       "kind": "deal",

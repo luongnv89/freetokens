@@ -1,0 +1,12 @@
+# Verified 2026-11-29 against https://refine.sh/writing-apps-black-friday ("Refine's 2026 sale is 35% off through Nov 30, 2026, paid once." / "Year 1 is $24.70 for one Mac and $44.20 for 3 Macs." / "After the sale, year 1 is $38 or $68, then $0.")
+title: Refine for Mac — Black Friday
+provider: Refine
+category: ai_tool_api
+discount: 35% off, paid once
+regular_price: $38 (1 Mac)
+deal_price: $24.70 (1 Mac)
+occasion: black_friday
+expiry_date: 2026-11-30
+source_url: https://refine.sh/writing-apps-black-friday
+verified_date: 2026-11-29
+description: Offline AI grammar and writing checker for Mac with a one-time licence. Mac only.
