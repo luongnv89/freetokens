@@ -1,0 +1,24 @@
+{
+  "summary": "OpenAI gives daily complimentary tokens to some organizations on API traffic they share with OpenAI. If an org qualifies, the offer shows on its data sharing settings page, and the tokens apply automatically to shared traffic on the listed models. Only Org Owners can turn sharing on or off. Orgs with Zero Data Retention cannot opt in. Build organizations get up to 250,000 tokens/day for the first model group and 2.5 million for the second. Launch and Grow organizations get 1 million and 10 million. Limits are shared across the models in each group. A request that would go over the daily limit is billed at normal rates. Tokens refresh daily at 00:00 UTC. Fine-tuned models, fine-tuning training, evals and tool use are not included. OpenAI will give 30 days notice before ending the program.",
+  "claim_steps": [
+    "As an Org Owner, open the organization's data sharing settings page on the OpenAI API Platform",
+    "Check that the complimentary daily tokens offer is shown (if not, the org is not eligible at this time)",
+    "Turn on sharing of API inputs and outputs for the organization or for selected projects",
+    "Use the listed models on shared projects; complimentary tokens apply automatically and refresh daily at 00:00 UTC"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai",
+      "title": "Sharing feedback, evaluation and fine-tuning data, and API inputs and outputs with OpenAI | OpenAI Help Center",
+      "text": "Some organizations may qualify for daily complimentary tokens on traffic shared with OpenAI. Eligible Build organizations receive up to 250,000 tokens for the first group and 2.5 million for the second. Eligible Launch and Grow organizations receive up to 1 million tokens for the first group and 10 million for the second. As of March 6, 2025, tokens refresh daily at 00:00 UTC time. OpenAI will give 30 days notice before terminating this program."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/sairahul1/status/2070075232216592599",
+      "author": "Rahul",
+      "text": "Stop Paying for AI: 100+ Premium Models You Can Use for Free. OpenAI Data Sharing Program: \"250K tokens/day for GPT-5.5 and GPT-5.2.\" Requires opting in to data sharing.",
+      "handle": "@sairahul1"
+    }
+  ]
+}

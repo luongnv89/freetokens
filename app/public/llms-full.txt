@@ -2,11 +2,21 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-11-28T18:13:12Z — 106 of 293 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-11-29T02:08:54Z — 105 of 293 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### OpenAI API Data Sharing — Complimentary Daily Tokens
+- Provider: OpenAI
+- Category: api_provider
+- Amount: Up to 250K tokens/day (Build orgs) or 1M (Launch/Grow orgs) on large models like gpt-5.5 and gpt-5.2, plus 2.5M or 10M on mini models, for eligible orgs that opt in to share API traffic with OpenAI; refreshes 00:00 UTC; excludes fine-tuned models, fine-tuning, evals and tool use
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-11-29 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai
+- Page: https://freetokens.custats.info/offers/openai-data-sharing-complimentary-daily-tokens.html
+- Summary: OpenAI gives daily complimentary tokens to some organizations on API traffic they share with OpenAI. If an org qualifies, the offer shows on its data sharing settings page, and the tokens apply automatically to shared traffic on the listed models. Only Org Owners can turn sharing on or off. Orgs with Zero Data Retention cannot opt in. Build organizations get up to 250,000 tokens/day for the first model group and 2.5 million for the second. Launch and Grow organizations get 1 million and 10 million. Limits are shared across the models in each group. A request that would go over the daily limit is billed at normal rates. Tokens refresh daily at 00:00 UTC. Fine-tuned models, fine-tuning training, evals and tool use are not included. OpenAI will give 30 days notice before ending the program.
+- Claim steps: As an Org Owner, open the organization's data sharing settings page on the OpenAI API Platform | Check that the complimentary daily tokens offer is shown (if not, the org is not eligible at this time) | Turn on sharing of API inputs and outputs for the organization or for selected projects | Use the listed models on shared projects; complimentary tokens apply automatically and refresh daily at 00:00 UTC
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -995,16 +1005,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/nvidia-build-kimi-k3-1-pro-free.html
 - Summary: NVIDIA's API catalog at build.nvidia.com lists Kimi K3.1 Pro (added 11/04/2026) among its free inference endpoints. NVIDIA says Developer Program membership enables NVIDIA-hosted NIM APIs for development and testing, with free access for unlimited prototyping. The trial service is governed by the NVIDIA API Trial Terms of Service; the model is governed by the NVIDIA Open Model Agreement and the Kimi K3.1 Pro License.
 - Claim steps: Join the NVIDIA Developer Program | Open the Kimi K3.1 Pro page on build.nvidia.com | Use the hosted free inference endpoint for prototyping
-### Nscale Serverless Inference — $5 Free Credit
-- Provider: Nscale
-- Category: api_provider
-- Amount: $5 free credit for every new account to explore serverless inference models
-- Status: active — enrollment deadline: 2026-11-28
-- Last checked: 2026-11-28 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.nscale.com/blog/introducing-nscale-serverless-inference-scalable-ai-without-infrastructure-hassles
-- Page: https://freetokens.custats.info/offers/nscale-serverless-5-free-credit.html
-- Summary: Nscale Serverless Inference gives every new account $5 of free credit to explore its models. When ready to scale, users add a payment card to purchase additional credit. The docs quickstart separately notes early users may be eligible for free credits and to check for promotional offers.
-- Claim steps: Sign up for an Nscale account | Claim your free credit and create your API key | Add a payment card later to purchase additional credit
 ### Novita AI for Startups
 - Provider: Novita
 - Category: startup_program
@@ -1025,16 +1025,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/notion-for-startups.html
 - Summary: Free subscription time, not cash or a $12,000 credit balance. Eligible partner-affiliated startups may get six months of Business including monthly AI credits; eligible non-partner startups three months. SMBs/service businesses, companies under ten employees or insufficiently verified applicants may receive one month. Requires new/non-paying Notion customer, fewer than 100 employees, company website, work-domain email, valid Notion domain and no prior Notion promotions. Three/six-month offers target scalable tech products/services. Six months requires partner code. One redemption; offers do not stack. No public campaign end date established; legal page was JS-only so separate issuance-expiry terms were not fully verified. No application or benefit delivery tested.
 - Claim steps: Confirm new/non-paying Notion status, fewer than 100 employees, and no previous Notion promotions. | Prepare a public company website, company-domain email and valid Notion workspace/domain. | If partner-affiliated, request the partner code; this is needed for consideration for the six-month offer. | Apply via https://www.notion.com/startups-apply and sign in; Notion determines eligibility and the 1/3/6-month benefit. | If approved, confirm the Business plan (with its monthly AI credits) was applied; review billing and expiry before the free period ends.
-### Notion for Education — Free Education Plan
-- Provider: Notion
-- Category: student
-- Amount: Free Education Plan for students/teachers via school email: included pages & blocks, file uploads, 30-day version history
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-11-28 — review_status=unverified · verification=social_proof · signup=required
-- Source: https://www.notion.com/help/notion-for-education
-- Page: https://freetokens.custats.info/offers/notion-education-plus.html
-- Summary: Notion gives eligible college/university students and teachers a free individual Education plan for a one-member workspace, with included pages & blocks, file uploads, 30-day version history and up to 100 guests. Eligibility requires an active WHED-recognized higher-education institution email as the account's main email; K–12 is not eligible. Each school email can claim the Education Plan once, for one workspace. Upgrading that workspace to Plus, Business or Enterprise permanently ends its Education eligibility. You must re-verify your status with your school email once a year; if you can no longer verify a valid education email, the workspace and content move to the Free plan. Claim the plan on web or desktop, not mobile.
-- Claim steps: Use your active WHED-recognized college/university email as the main email on your Notion account, and keep only one workspace member for the individual Education plan. K–12 is not eligible. | On web or desktop (not mobile), go to Settings → Upgrade plan → Get free Education plan. Each school email may claim once, for one workspace. | If your school is recognized, the upgrade applies automatically. If you meet the requirements but the option is missing, use the support contact linked in Notion's education help page. | Re-verify your education status with your school email once a year to keep the Education plan. If verification fails, the workspace moves to the Free plan. | Do not upgrade your Education workspace to Plus, Business or Enterprise expecting to return later: a paid-plan upgrade permanently ends that workspace's Education eligibility.
 
 ## Community offers (not verified by freetokens)
 
@@ -1050,7 +1040,6 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html.
 
 - [CUStats Mac + CUStats Go — Black Friday](https://freetokens.custats.info/deals/custats-black-friday-2026.html): CUStats — kind=deal · featured=true · discount: Buy one CUStats app, get an App Store code for the other · occasion=black_friday · category=ai_tool_api · ends 2026-11-30 · last_checked=2026-11-27 · source: https://custats.info/black-friday
-- [GPU Mart GPU servers — Black Friday](https://freetokens.custats.info/deals/gpu-mart-gpu-servers.html): GPU Mart — kind=deal · discount: Up to 60% off selected GPU VPS and dedicated servers · price: $11.60/mo (GPU VPS-2GB, 2 years) (regular $29.00/mo (GPU VPS-2GB)) · occasion=black_friday · category=agent_compute · ends 2026-11-28 · last_checked=2026-11-27 · source: https://www.gpu-mart.com/black-friday-gpu-hosting
 - [1DevTool Pro — Black Friday](https://freetokens.custats.info/deals/1devtool-pro.html): 1DevTool — kind=deal · discount: 50% off 1DevTool Pro · price: $14.50 one-time (regular $29 one-time) · code: BFDEALS50 · occasion=black_friday · category=coding_agent · ends 2026-11-29 · last_checked=2026-11-27 · source: https://1devtool.com/pricing
 - [ProWritingAid Premium and Premium Pro — Black Friday](https://freetokens.custats.info/deals/prowritingaid-premium.html): ProWritingAid — kind=deal · discount: 50% off Premium and Premium Pro yearly and lifetime plans · occasion=black_friday · category=ai_tool_api · ends 2026-11-29 · last_checked=2026-11-28 · source: https://prowritingaid.com/pricing
 - [AI Toolbox Lifetime and All Access — Black Friday](https://freetokens.custats.info/deals/ai-toolbox-lifetime.html): AI Toolbox — kind=deal · discount: 60% off Lifetime and All Access · price: $39.60 one-time (ChatGPT Lifetime) (regular $99 one-time (ChatGPT Lifetime)) · code: BF2026 · occasion=black_friday · category=ai_tool_api · ends 2026-11-30 · last_checked=2026-11-28 · source: https://ai-toolbox.co/pricing
