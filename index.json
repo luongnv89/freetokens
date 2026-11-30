@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:37:20Z",
+  "generated_at": "2026-11-30T02:47:25Z",
   "count": 361,
   "active_count": 292,
   "expired_count": 69,
@@ -5744,6 +5744,21 @@
     },
     {
       "kind": "deal",
+      "slug": "mubert-render-annual",
+      "title": "Mubert Render annual plans — Cyber Monday",
+      "provider": "Mubert",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off annual plans for your first year",
+      "regular_price": "$14/month (Creator)",
+      "deal_price": "$98 for the first year (Creator)",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://mubert.com/render/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI music generator for creators, with royalty-cleared tracks. Ends 30 Nov 2026, 23:59 PST."
+    },
+    {
+      "kind": "deal",
       "slug": "neuroflash-yearly-monthly-plans",
       "title": "neuroflash plans — Black Friday",
       "provider": "neuroflash",
@@ -7185,22 +7200,6 @@
     },
     {
       "kind": "deal",
-      "slug": "mubert-render-annual",
-      "title": "Mubert Render annual plans — Cyber Monday",
-      "provider": "Mubert",
-      "category": "ai_tool_api",
-      "discount": "Up to 50% off annual plans for your first year",
-      "regular_price": "$14/month (Creator)",
-      "deal_price": "$98 for the first year (Creator)",
-      "occasion": "cyber_monday",
-      "expiry_date": "2026-12-03",
-      "expiry_note": "The page names no end date; the Cyber Monday window end (3 Dec) is used.",
-      "source_url": "https://mubert.com/render/pricing",
-      "verified_date": "2026-11-30",
-      "description": "AI music generator for creators, with royalty-cleared tracks."
-    },
-    {
-      "kind": "deal",
       "slug": "neuronwriter-yearly-plans",
       "title": "NeuronWriter yearly plans — Black Friday",
       "provider": "NeuronWriter",
@@ -7283,20 +7282,6 @@
       "source_url": "https://submagic.co/pricing",
       "verified_date": "2026-11-28",
       "description": "AI captions and short-form video editing. 35% off Starter, 50% off Pro, 60% off Business on yearly billing; price locked while you stay subscribed. Prices vary by region."
-    },
-    {
-      "kind": "deal",
-      "slug": "topaz-labs-plans",
-      "title": "Topaz Labs plans — Black Friday",
-      "provider": "Topaz Labs",
-      "category": "ai_tool_api",
-      "discount": "Save up to 50%",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-03",
-      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
-      "source_url": "https://www.topazlabs.com/",
-      "verified_date": "2026-11-30",
-      "description": "AI photo and video enhancement: upscaling, sharpening, denoising and restoration."
     },
     {
       "kind": "deal",
