@@ -1,0 +1,12 @@
+# Verified 2026-11-30 against https://layerwise.app/pricing ("Black Friday 20% off any plan for 12 months, monthly or annual" / code BLACKFRIDAY2026). The page names no end date, so the window end is used.
+title: Layerwise Pro and Business — Black Friday
+provider: Layerwise
+category: coding_agent
+discount: 20% off any plan for 12 months, monthly or annual
+regular_price: $15 per month (Pro)
+promo_code: BLACKFRIDAY2026
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://layerwise.app/pricing
+verified_date: 2026-11-30
