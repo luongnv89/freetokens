@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:29:43Z",
+  "generated_at": "2026-11-30T02:37:20Z",
   "count": 361,
   "active_count": 292,
   "expired_count": 69,
@@ -5730,6 +5730,20 @@
     },
     {
       "kind": "deal",
+      "slug": "meetgeek-pro-business",
+      "title": "MeetGeek paid plans — Black Friday",
+      "provider": "MeetGeek",
+      "category": "ai_tool_api",
+      "discount": "30% off new monthly and annual subscriptions",
+      "promo_code": "BLACKFRIDAY2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://meetgeek.ai/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI meeting assistant that records, transcribes and summarises calls. Ends 30 Nov 2026, 23:59 PST."
+    },
+    {
+      "kind": "deal",
       "slug": "neuroflash-yearly-monthly-plans",
       "title": "neuroflash plans — Black Friday",
       "provider": "neuroflash",
@@ -6679,6 +6693,19 @@
     },
     {
       "kind": "deal",
+      "slug": "suno-annual-plans",
+      "title": "Suno annual plans — Black Friday",
+      "provider": "Suno",
+      "category": "ai_tool_api",
+      "discount": "Extra 30% off annual plans",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://suno.com/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI music and song generator. The sale ends 1 Dec 2026, 02:00 UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "tidyware-mac-apps",
       "title": "Tidyware Mac apps (LocalVoice, NotePorter) — Black Friday",
       "provider": "Tidyware",
@@ -7143,21 +7170,6 @@
     },
     {
       "kind": "deal",
-      "slug": "meetgeek-pro-business",
-      "title": "MeetGeek paid plans — Black Friday",
-      "provider": "MeetGeek",
-      "category": "ai_tool_api",
-      "discount": "30% off new monthly and annual subscriptions",
-      "promo_code": "BLACKFRIDAY2026",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-03",
-      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
-      "source_url": "https://meetgeek.ai/pricing",
-      "verified_date": "2026-11-30",
-      "description": "AI meeting assistant that records, transcribes and summarises calls."
-    },
-    {
-      "kind": "deal",
       "slug": "meetingdebrief-licenses",
       "title": "MeetingDebrief licenses — Black Friday",
       "provider": "MeetingDebrief",
@@ -7271,20 +7283,6 @@
       "source_url": "https://submagic.co/pricing",
       "verified_date": "2026-11-28",
       "description": "AI captions and short-form video editing. 35% off Starter, 50% off Pro, 60% off Business on yearly billing; price locked while you stay subscribed. Prices vary by region."
-    },
-    {
-      "kind": "deal",
-      "slug": "suno-annual-plans",
-      "title": "Suno annual plans — Black Friday",
-      "provider": "Suno",
-      "category": "ai_tool_api",
-      "discount": "Extra 30% off annual plans",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-03",
-      "expiry_note": "The page names no end date (countdown only); the Black Friday window end (3 Dec) is used.",
-      "source_url": "https://suno.com/pricing",
-      "verified_date": "2026-11-30",
-      "description": "AI music and song generator."
     },
     {
       "kind": "deal",
