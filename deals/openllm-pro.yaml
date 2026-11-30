@@ -1,0 +1,12 @@
+# Verified 2026-11-30 against https://openllm.sh/pricing ("$15 a month for the first 2 months, then $30. Cancel anytime. Offer ends Fri 4 Dec, 23:59 UTC.")
+title: OpenLLM Pro — limited-time price
+provider: OpenLLM
+category: ai_tool_api
+discount: $15 a month for the first 2 months
+regular_price: $30/month
+deal_price: $15/month for the first 2 months
+occasion: other
+expiry_date: 2026-12-04
+source_url: https://openllm.sh/pricing
+verified_date: 2026-11-30
+description: Hosted LLM inference with monthly token allowances. Pro removes the monthly token cap. Ends 4 Dec, 23:59 UTC.

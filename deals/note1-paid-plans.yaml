@@ -1,12 +1,12 @@
-# Verified 2026-11-29 against https://note1.ai ("Black Friday: 60% off your first payment on any plan with code BLACKFRIDAY . Ends Monday, November 30." / Pro "$12 /seat/month billed annually")
-title: note1 paid plans — Black Friday
+# Verified 2026-11-30 against https://note1.ai ("Cyber Monday: 60% off your first payment on any plan with code CYBERMONDAY . Ends Tuesday, December 1." / Pro "$12 /seat/month billed annually"). Extended from the Black Friday code BLACKFRIDAY (ended 30 Nov).
+title: note1 paid plans — Cyber Monday
 provider: note1
 category: ai_tool_api
 discount: 60% off your first payment on any plan
 regular_price: $12/seat/month billed annually (Pro)
-promo_code: BLACKFRIDAY
-occasion: black_friday
-expiry_date: 2026-11-30
+promo_code: CYBERMONDAY
+occasion: cyber_monday
+expiry_date: 2026-12-01
 source_url: https://note1.ai
-verified_date: 2026-11-29
+verified_date: 2026-11-30
 description: AI note taker and meeting assistant that produces transcripts, summaries and action items.

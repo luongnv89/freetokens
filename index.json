@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-11-30T02:07:25Z",
+  "generated_at": "2026-11-30T02:29:43Z",
   "count": 361,
   "active_count": 292,
   "expired_count": 69,
   "offers": [
+    {
+      "slug": "ccode-free-plan",
+      "title": "CCode Free Plan — $10/Month Credits",
+      "provider": "CCode",
+      "category": "coding",
+      "amount": "$10 of credits a month in the CCode terminal coding agent on 7 open models (GLM 5.4, GLM 5.3, Kimi K3.1 Pro, Qwen 4 Max, Qwen 3.8 Max, DeepSeek V4.1 Flash, GLM 5.3 Flash), refilling $2 every 5 hours and $5 every week; connect GitHub, no card, one CCode account per GitHub account",
+      "expiry_date": null,
+      "source_url": "https://ccode.si/docs/plans/free-plan",
+      "verified_date": "2026-11-30",
+      "added_date": "2026-11-30",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "openhands-cloud-oss-credit-program",
+      "title": "OpenHands Cloud OSS Credit Program — $100 to $500 Cloud Credits for Maintainers",
+      "provider": "OpenHands",
+      "category": "oss_program",
+      "amount": "$100 to $500 in OpenHands Cloud credits per maintainer (sized at review), with refills typically $100 to $300 scaled by usage; for maintainers with write access to a public GitHub repo with 100+ stars and 20+ merged PRs in the last 90 days, who personally authored 5+ merged PRs in that period",
+      "expiry_date": null,
+      "source_url": "https://www.openhands.dev/blog/openhands-cloud-oss-credit-program-supporting-open-source-maintainers",
+      "verified_date": "2026-11-30",
+      "added_date": "2026-11-30",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "openai-data-sharing-complimentary-daily-tokens",
       "title": "OpenAI API Data Sharing — Complimentary Daily Tokens",
@@ -5450,36 +5480,6 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
-    },
-    {
-      "slug": "ccode-free-plan",
-      "title": "CCode Free Plan — $10/Month Credits",
-      "provider": "CCode",
-      "category": "coding",
-      "amount": "$10 of credits a month in the CCode terminal coding agent on 7 open models (GLM 5.4, GLM 5.3, Kimi K3.1 Pro, Qwen 4 Max, Qwen 3.8 Max, DeepSeek V4.1 Flash, GLM 5.3 Flash), refilling $2 every 5 hours and $5 every week; connect GitHub, no card, one CCode account per GitHub account",
-      "expiry_date": null,
-      "source_url": "https://ccode.si/docs/plans/free-plan",
-      "verified_date": "2026-11-30",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "openhands-cloud-oss-credit-program",
-      "title": "OpenHands Cloud OSS Credit Program — $100 to $500 Cloud Credits for Maintainers",
-      "provider": "OpenHands",
-      "category": "oss_program",
-      "amount": "$100 to $500 in OpenHands Cloud credits per maintainer (sized at review), with refills typically $100 to $300 scaled by usage; for maintainers with write access to a public GitHub repo with 100+ stars and 20+ merged PRs in the last 90 days, who personally authored 5+ merged PRs in that period",
-      "expiry_date": null,
-      "source_url": "https://www.openhands.dev/blog/openhands-cloud-oss-credit-program-supporting-open-source-maintainers",
-      "verified_date": "2026-11-30",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
     }
   ],
   "always_free": [
@@ -5551,6 +5551,35 @@
       "source_url": "https://bemusic.ai/black-friday",
       "verified_date": "2026-11-28",
       "description": "AI song generator, from text to a finished song with vocals. No code needed. Existing members qualify only when upgrading; credit packs are excluded."
+    },
+    {
+      "kind": "deal",
+      "slug": "blumify-unlimited",
+      "title": "Blumify Unlimited — Black Friday",
+      "provider": "Blumify",
+      "category": "ai_tool_api",
+      "discount": "A year of Unlimited for US$29.99",
+      "regular_price": "US$59.99/year",
+      "deal_price": "US$29.99 for a year",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://blumify.io/pro",
+      "verified_date": "2026-11-30",
+      "description": "AI transcripts of YouTube videos, podcasts and audio recordings."
+    },
+    {
+      "kind": "deal",
+      "slug": "chatbotgen-plans",
+      "title": "ChatbotGen plans — Black Friday",
+      "provider": "ChatbotGen",
+      "category": "ai_tool_api",
+      "discount": "50% off your first 3 months on any plan",
+      "promo_code": "BF50",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://www.chatbotgen.com/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI chatbot agents for WhatsApp with lead capture and human handoff."
     },
     {
       "kind": "deal",
@@ -5627,6 +5656,20 @@
     },
     {
       "kind": "deal",
+      "slug": "higgsfield-plus-ultra",
+      "title": "Higgsfield Plus and Ultra — Black Friday",
+      "provider": "Higgsfield",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off",
+      "deal_price": "$30/mo billed annually (Plus)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://higgsfield.ai/pricing.md",
+      "verified_date": "2026-11-30",
+      "description": "AI video and image generator. The sale ends 1 Dec 2026, 00:00 UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "kollab-annual-plans",
       "title": "Kollab annual plans — Black Friday",
       "provider": "Kollab",
@@ -5639,6 +5682,20 @@
       "source_url": "https://kollab.im/black-friday",
       "verified_date": "2026-11-29",
       "description": "Shared AI workspace for research, writing, slides, images, videos and websites."
+    },
+    {
+      "kind": "deal",
+      "slug": "legalnaut-plans",
+      "title": "Legalnaut plans — Black Friday",
+      "provider": "Legalnaut",
+      "category": "ai_tool_api",
+      "discount": "30% off any plan for 12 months",
+      "promo_code": "BF2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://legalnaut.com/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI case-file analysis for lawyers."
     },
     {
       "kind": "deal",
@@ -5705,18 +5762,18 @@
     },
     {
       "kind": "deal",
-      "slug": "note1-paid-plans",
-      "title": "note1 paid plans — Black Friday",
-      "provider": "note1",
+      "slug": "brazn-one-personal",
+      "title": "ONE Personal Assistant — Black Friday",
+      "provider": "ONE",
       "category": "ai_tool_api",
-      "discount": "60% off your first payment on any plan",
-      "regular_price": "$12/seat/month billed annually (Pro)",
-      "promo_code": "BLACKFRIDAY",
+      "discount": "Up to 80% off the Personal plan",
+      "regular_price": "$5/month (Personal)",
+      "deal_price": "$12 for your first year (Personal)",
       "occasion": "black_friday",
       "expiry_date": "2026-11-30",
-      "source_url": "https://note1.ai",
-      "verified_date": "2026-11-29",
-      "description": "AI note taker and meeting assistant that produces transcripts, summaries and action items."
+      "source_url": "https://brazn.one/en",
+      "verified_date": "2026-11-30",
+      "description": "AI assistant that links your chosen AI to your work tools for messages, meetings and tasks. Billed annually."
     },
     {
       "kind": "deal",
@@ -5829,6 +5886,21 @@
     },
     {
       "kind": "deal",
+      "slug": "screenpipe-annual",
+      "title": "Screenpipe annual plans — Black Friday",
+      "provider": "Screenpipe",
+      "category": "ai_tool_api",
+      "discount": "20% off your first year",
+      "regular_price": "$250/year (Basic)",
+      "deal_price": "$200 first year (Basic)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://screenpipe.com/black-friday",
+      "verified_date": "2026-11-30",
+      "description": "Records your screen and audio so your AI can draw on your work history. Ends 30 Nov, 11:59pm PT."
+    },
+    {
+      "kind": "deal",
       "slug": "seedeo-credit-pack",
       "title": "Seedeo 20,000-credit pack — Black Friday",
       "provider": "Seedeo",
@@ -5889,6 +5961,20 @@
     },
     {
       "kind": "deal",
+      "slug": "taskville-monthly-plans",
+      "title": "TaskVille monthly plans — Black Friday",
+      "provider": "TaskVille",
+      "category": "ai_tool_api",
+      "discount": "55% off your first month (monthly plans)",
+      "promo_code": "BLACK199",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://taskville.co/",
+      "verified_date": "2026-11-30",
+      "description": "AI agents that write posts, research markets, make images and video, and handle inbox and calendar work."
+    },
+    {
+      "kind": "deal",
       "slug": "the-new-black-ai-plans",
       "title": "The New Black AI plans — Black Friday",
       "provider": "The New Black",
@@ -5902,6 +5988,20 @@
       "source_url": "https://thenewblack.ai/pricing",
       "verified_date": "2026-11-28",
       "description": "AI fashion design tool. Add BLACKFRIDAY at checkout; monthly plans renew at the regular price after the first month."
+    },
+    {
+      "kind": "deal",
+      "slug": "transcribee-unlimited",
+      "title": "Transcribee Unlimited — Black Friday",
+      "provider": "Transcribee",
+      "category": "ai_tool_api",
+      "discount": "40% off Unlimited",
+      "promo_code": "BF2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-11-30",
+      "source_url": "https://transcribee.io/black-friday/",
+      "verified_date": "2026-11-30",
+      "description": "AI transcription with summaries and exports. Ends 30 Nov 2026, 11:59 PM UTC."
     },
     {
       "kind": "deal",
@@ -6077,10 +6177,11 @@
       "discount": "Save $20 on a lifetime license",
       "regular_price": "$79 one-time",
       "deal_price": "$59 one-time",
+      "promo_code": "BLACKFRIDAY20",
       "occasion": "black_friday",
       "expiry_date": "2026-12-01",
       "source_url": "https://carry.md/",
-      "verified_date": "2026-11-28",
+      "verified_date": "2026-11-30",
       "description": "Chrome and Edge extension that saves ChatGPT, Claude, Gemini and Grok chats as local Markdown files."
     },
     {
@@ -6145,6 +6246,20 @@
       "expiry_date": "2026-12-01",
       "source_url": "https://devintern.com/pricing/",
       "verified_date": "2026-11-27"
+    },
+    {
+      "kind": "deal",
+      "slug": "draw3d-plans",
+      "title": "Draw3D plans — Cyber Monday",
+      "provider": "Draw3D",
+      "category": "ai_tool_api",
+      "discount": "30% off all plans",
+      "promo_code": "CYBER30",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://draw3d.online/pricing",
+      "verified_date": "2026-11-30",
+      "description": "Turns sketches and region boxes into photorealistic AI renders and video. The code is applied automatically."
     },
     {
       "kind": "deal",
@@ -6363,6 +6478,21 @@
     },
     {
       "kind": "deal",
+      "slug": "note1-paid-plans",
+      "title": "note1 paid plans — Cyber Monday",
+      "provider": "note1",
+      "category": "ai_tool_api",
+      "discount": "60% off your first payment on any plan",
+      "regular_price": "$12/seat/month billed annually (Pro)",
+      "promo_code": "CYBERMONDAY",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://note1.ai",
+      "verified_date": "2026-11-30",
+      "description": "AI note taker and meeting assistant that produces transcripts, summaries and action items."
+    },
+    {
+      "kind": "deal",
       "slug": "parlo-mac",
       "title": "Parlo for Mac — Black Friday",
       "provider": "Parlo",
@@ -6467,6 +6597,21 @@
       "source_url": "https://rightblogger.com/pricing",
       "verified_date": "2026-11-29",
       "description": "AI blog writing and automation platform. Join an annual plan before 1 Dec, 11:59 PM CT to keep 50% off every year you renew."
+    },
+    {
+      "kind": "deal",
+      "slug": "runway-annual-plans",
+      "title": "Runway annual plans — Black Friday",
+      "provider": "Runway",
+      "category": "ai_tool_api",
+      "discount": "Extra 30% off the first year of annual plans",
+      "regular_price": "$12/month (Standard, annual)",
+      "deal_price": "$8.40/month (Standard)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://runway.com/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI video generation (Gen-4.5, Gen-4 Turbo) and image tools."
     },
     {
       "kind": "deal",
@@ -6727,6 +6872,20 @@
     },
     {
       "kind": "deal",
+      "slug": "notebooklm-tools-pro",
+      "title": "NotebookLM Tools Pro — Black Friday",
+      "provider": "NotebookLM Tools",
+      "category": "ai_tool_api",
+      "discount": "30% off the 1-Month and 1-Year plans",
+      "promo_code": "BLACKFRIDAY2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-02",
+      "source_url": "https://www.nlmtools.com/pricing",
+      "verified_date": "2026-11-30",
+      "description": "Browser extension that adds batch generation and workspace tools to Google NotebookLM. Lifetime is not included."
+    },
+    {
+      "kind": "deal",
       "slug": "outlier-pro",
       "title": "Outlier Pro — Black Friday",
       "provider": "Outlier",
@@ -6984,6 +7143,21 @@
     },
     {
       "kind": "deal",
+      "slug": "meetgeek-pro-business",
+      "title": "MeetGeek paid plans — Black Friday",
+      "provider": "MeetGeek",
+      "category": "ai_tool_api",
+      "discount": "30% off new monthly and annual subscriptions",
+      "promo_code": "BLACKFRIDAY2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://meetgeek.ai/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI meeting assistant that records, transcribes and summarises calls."
+    },
+    {
+      "kind": "deal",
       "slug": "meetingdebrief-licenses",
       "title": "MeetingDebrief licenses — Black Friday",
       "provider": "MeetingDebrief",
@@ -6999,6 +7173,22 @@
     },
     {
       "kind": "deal",
+      "slug": "mubert-render-annual",
+      "title": "Mubert Render annual plans — Cyber Monday",
+      "provider": "Mubert",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off annual plans for your first year",
+      "regular_price": "$14/month (Creator)",
+      "deal_price": "$98 for the first year (Creator)",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Cyber Monday window end (3 Dec) is used.",
+      "source_url": "https://mubert.com/render/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI music generator for creators, with royalty-cleared tracks."
+    },
+    {
+      "kind": "deal",
       "slug": "neuronwriter-yearly-plans",
       "title": "NeuronWriter yearly plans — Black Friday",
       "provider": "NeuronWriter",
@@ -7011,6 +7201,21 @@
       "source_url": "https://neuronwriter.com/",
       "verified_date": "2026-11-29",
       "description": "AI content-writing and SEO optimization workspace."
+    },
+    {
+      "kind": "deal",
+      "slug": "otter-pro-business-annual",
+      "title": "Otter Pro and Business annual — Black Friday",
+      "provider": "Otter.ai",
+      "category": "ai_tool_api",
+      "discount": "50% off Pro annual or Business annual",
+      "promo_code": "BANBF26PROA50OFF",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://otter.ai/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI meeting note taker. Code BANBF26PROA50OFF is for Pro annual; use BANBF26BIZA50OFF for Business annual."
     },
     {
       "kind": "deal",
@@ -7069,6 +7274,49 @@
     },
     {
       "kind": "deal",
+      "slug": "suno-annual-plans",
+      "title": "Suno annual plans — Black Friday",
+      "provider": "Suno",
+      "category": "ai_tool_api",
+      "discount": "Extra 30% off annual plans",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date (countdown only); the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://suno.com/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI music and song generator."
+    },
+    {
+      "kind": "deal",
+      "slug": "topaz-labs-plans",
+      "title": "Topaz Labs plans — Black Friday",
+      "provider": "Topaz Labs",
+      "category": "ai_tool_api",
+      "discount": "Save up to 50%",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://www.topazlabs.com/",
+      "verified_date": "2026-11-30",
+      "description": "AI photo and video enhancement: upscaling, sharpening, denoising and restoration."
+    },
+    {
+      "kind": "deal",
+      "slug": "wiredesk-growth-scale",
+      "title": "Wiredesk Growth and Scale — Black Friday",
+      "provider": "Wiredesk",
+      "category": "ai_tool_api",
+      "discount": "30% off Growth or Scale for your first year",
+      "promo_code": "BLACKFRIDAY2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://wiredesk.ai/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI support agents for chat, email and voice, priced by usage."
+    },
+    {
+      "kind": "deal",
       "slug": "wishbar-mac",
       "title": "Wishbar — Black Friday",
       "provider": "Wishbar",
@@ -7099,6 +7347,21 @@
       "source_url": "https://wordfully.ai/c/BLACKFRIDAY2026",
       "verified_date": "2026-11-28",
       "description": "AI writing assistant and grammar checker. For new paying customers only; cannot be combined with other offers."
+    },
+    {
+      "kind": "deal",
+      "slug": "openllm-pro",
+      "title": "OpenLLM Pro — limited-time price",
+      "provider": "OpenLLM",
+      "category": "ai_tool_api",
+      "discount": "$15 a month for the first 2 months",
+      "regular_price": "$30/month",
+      "deal_price": "$15/month for the first 2 months",
+      "occasion": "other",
+      "expiry_date": "2026-12-04",
+      "source_url": "https://openllm.sh/pricing",
+      "verified_date": "2026-11-30",
+      "description": "Hosted LLM inference with monthly token allowances. Pro removes the monthly token cap. Ends 4 Dec, 23:59 UTC."
     },
     {
       "kind": "deal",
@@ -7268,6 +7531,20 @@
     },
     {
       "kind": "deal",
+      "slug": "elaichi-yearly-plans",
+      "title": "Elaichi yearly plans — Black Friday",
+      "provider": "Elaichi",
+      "category": "ai_tool_api",
+      "discount": "50% off your first year on every yearly plan",
+      "promo_code": "BLACKFRIDAY",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-07",
+      "source_url": "https://elaichi.ai/pricing/",
+      "verified_date": "2026-11-30",
+      "description": "One MCP endpoint that connects Claude, ChatGPT, Cursor and other AI tools to your apps, with per-user permissions and logs."
+    },
+    {
+      "kind": "deal",
       "slug": "enconvo-lifetime-cloud",
       "title": "Enconvo Lifetime and Cloud — Black Friday",
       "provider": "Enconvo",
@@ -7384,6 +7661,21 @@
     },
     {
       "kind": "deal",
+      "slug": "duotyping-pro",
+      "title": "DuoTyping Pro — Black Friday and Cyber Monday",
+      "provider": "DuoTyping",
+      "category": "ai_tool_api",
+      "discount": "50% off your first Pro payment",
+      "regular_price": "US$9.90/month or US$89.90/year",
+      "promo_code": "BFCM2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-13",
+      "source_url": "https://duotyping.com/pricing",
+      "verified_date": "2026-11-30",
+      "description": "AI writing assistant that underlines, rewrites and translates text in place."
+    },
+    {
+      "kind": "deal",
       "slug": "hostinger-vps",
       "title": "Hostinger VPS — Black Friday",
       "provider": "Hostinger",
@@ -7467,6 +7759,21 @@
       "source_url": "https://docs.github.com/copilot/concepts/models/copilot-fusion",
       "verified_date": "2026-11-27",
       "description": "For users on paid Copilot plans (Pro, Pro+, Max). Each model is billed at its standard rate before the discount; Pro gets Fusion Standard only."
+    },
+    {
+      "kind": "deal",
+      "slug": "kindclerk-plans",
+      "title": "Kindclerk plans — Black Friday",
+      "provider": "Kindclerk",
+      "category": "ai_tool_api",
+      "discount": "30% off your first 3 months on any plan",
+      "regular_price": "$99/month (Enterprise)",
+      "deal_price": "$69.30/month for 3 months (Enterprise)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://kindclerk.com/",
+      "verified_date": "2026-11-30",
+      "description": "AI customer service and sales agent for small stores on WhatsApp, Instagram and Messenger. Applied at checkout."
     },
     {
       "kind": "deal",
