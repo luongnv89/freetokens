@@ -1,0 +1,17 @@
+{
+  "summary": "OpenHands Cloud credits for open-source maintainers. Eligibility: you have maintainer/write access on the repo and the repo has at least 100 GitHub stars; the repo shows at least 20 merged PRs total (all contributors) in the last 90 days; you personally authored at least 5 merged PRs across the repo/org in the last 90 days. Grants are sized during review, typically $100 to $500. After using OpenHands Cloud for maintenance work, maintainers can request refills, typically $100 to $300 scaled by usage. Applications are reviewed weekly with decisions emailed within about 7 days.",
+  "claim_steps": [
+    "Confirm you have maintainer/write access to a public GitHub repo with 100+ stars and 20+ merged PRs in the last 90 days, and that you authored 5+ merged PRs in that period",
+    "Apply through the application form linked from the official OpenHands blog post",
+    "Wait for the weekly review; the decision is emailed within about 7 days",
+    "After using the credits for maintenance work, request a refill (typically $100 to $300, scaled by usage)"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.openhands.dev/blog/openhands-cloud-oss-credit-program-supporting-open-source-maintainers",
+      "title": "OpenHands Cloud OSS Credit Program: Supporting Open Source Maintainers",
+      "text": "Get $100 to $500 in OpenHands Cloud credits. We size grants during review (typically in the $100 to $500 range). Refill amounts typically land between $100 to $300, scaled by usage. We review weekly and email decisions within ~7 days."
+    }
+  ]
+}
