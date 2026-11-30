@@ -1,0 +1,22 @@
+{
+  "summary": "CCode is a terminal coding agent. Its Free plan includes $10 of credits a month, spent at each model maker's official API price, on 7 open models: GLM 5.4, GLM 5.3, Kimi K3.1 Pro, Qwen 4 Max, Qwen 3.8 Max, DeepSeek V4.1 Flash and GLM 5.3 Flash. Usage refills on three schedules: $2 every 5 hours, $5 every week and $10 every month. Connecting GitHub unlocks the plan; no card is needed, and each GitHub account unlocks the Free plan for one CCode account.",
+  "claim_steps": [
+    "Sign up at CCode with GitHub, or sign up with email and then connect GitHub from your account.",
+    "Connect GitHub to access the Free plan; the plan starts the moment GitHub is connected.",
+    "Use the $10 monthly credits on the 7 Free-plan models; no card needed."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://ccode.si/docs/plans/free-plan",
+      "title": "Free plan · CCode Docs",
+      "text": "The Free plan includes $10 of credits a month, spent at each model maker's official API price. The Free plan runs on the 7 models below. Connect GitHub to access the Free plan. No card needed, and your credits refresh every month."
+    },
+    {
+      "type": "link",
+      "url": "https://ccode.si/",
+      "title": "The coding agent for every model, in your terminal.",
+      "text": "Free: $0 per month, no card — get $10 of credits a month on seven open models. Each GitHub account unlocks it for one CCode account."
+    }
+  ]
+}
