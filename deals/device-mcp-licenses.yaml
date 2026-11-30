@@ -1,0 +1,12 @@
+# Verified 2026-11-30 against https://devicemcp.ai/pricing ("Black Friday: 30% off" / "Only this week" / code BF2026). The page names no end date, so the window end is used.
+title: Device MCP licenses — Black Friday
+provider: Device MCP
+category: coding_agent
+discount: 30% off
+promo_code: BF2026
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page says only "Only this week" and names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://devicemcp.ai/pricing
+verified_date: 2026-11-30
+description: Device MCP is an MCP server that lets AI agents control an iPhone or iPad from a Mac.

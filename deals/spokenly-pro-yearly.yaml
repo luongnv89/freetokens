@@ -1,0 +1,12 @@
+# Verified 2026-11-30 against https://spokenly.app/pricing ("Black Friday 40% off Pro yearly" / "$7.20 /month Billed $86.40 for the first year, then $144 per year"). The page names no end date, so the window end is used.
+title: Spokenly Pro yearly — Black Friday
+provider: Spokenly
+category: ai_tool_api
+discount: 40% off Pro yearly (first year)
+regular_price: $144 per year
+deal_price: $86.40 for the first year
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://spokenly.app/pricing
+verified_date: 2026-11-30
