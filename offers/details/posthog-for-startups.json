@@ -32,6 +32,12 @@
       "url": "https://posthog.com/pricing.md",
       "title": "PostHog Pricing",
       "text": "$50,000 in free credits for 12 months. Eligible if less than 2 years old and less than $5M raised."
+    },
+    {
+      "type": "link",
+      "url": "https://raw.githubusercontent.com/PostHog/posthog.com/master/contents/handbook/marketing/startups.md",
+      "title": "Startup programs and partnerships",
+      "text": "$50,000 in PostHog credits (valid for 12 months). Any company that is <2 years old and has raised less than $5M in funding is eligible to apply. From September 14, 2026, credits cannot be used toward AI tools such as PostHog Desktop, the PostHog Slack app,"
     }
   ]
 }
