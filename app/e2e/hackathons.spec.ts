@@ -59,8 +59,115 @@ test("Hackathons is linked from the primary nav and lists events apart from offe
   const link = rows(page).first().locator("h2 a");
   await expect(link).toHaveAttribute("target", "_blank");
   await expect(link).toHaveAttribute("rel", /noopener/);
+  const cta = rows(page).first().locator(".hackathon-cta a");
+  await expect(cta).toHaveText(/Event page/);
+  await expect(cta).toHaveAttribute("target", "_blank");
+  await expect(cta).toHaveAttribute("rel", /noopener/);
   await expect(page.locator("[data-ft-offer-id]")).toHaveCount(0);
 });
+
+// Credits used to share the themes line's grid cell and paint over it. The
+// build's real data may have no event with credits on a given day, so when
+// none is open the first card gets the component's credits markup (the same
+// fixture sentence the unit tests use) before anything is measured.
+const CREDITS_FIXTURE =
+  "Credits: Every registered team receives $100 in Example API credits";
+
+for (const viewport of [
+  { width: 1440, height: 900 },
+  { width: 390, height: 844 },
+]) {
+  test.describe(`card layout at ${viewport.width}px`, () => {
+    test.use({ viewport });
+
+    test("tags, credits and the other card blocks never overlap; rail facts never wrap", async ({
+      page,
+    }) => {
+      test.skip(HACKATHONS.length === 0, "no open hackathons in this build");
+      await page.goto("/hackathons.html");
+      await expect(rows(page)).toHaveCount(HACKATHONS.length);
+      const report = await page.evaluate((fixture) => {
+        const grid = document.querySelector("#ft-hackathons-grid")!;
+        if (!grid.querySelector(".hackathon-credits")) {
+          const card = grid.querySelector("article")!;
+          const p = document.createElement("p");
+          p.className = "row-meta hackathon-credits";
+          const span = document.createElement("span");
+          span.textContent = fixture;
+          p.append(span);
+          card.insertBefore(p, card.querySelector(".hackathon-themes"));
+        }
+        const overlap = (a: DOMRect, b: DOMRect) =>
+          a.left < b.right - 0.5 &&
+          b.left < a.right - 0.5 &&
+          a.top < b.bottom - 0.5 &&
+          b.top < a.bottom - 0.5;
+        // Distinct line boxes a text node lays out on.
+        const lines = (el: Element) => {
+          const range = document.createRange();
+          range.selectNodeContents(el);
+          return new Set(
+            [...range.getClientRects()]
+              .filter((r) => r.width > 0)
+              .map((r) => Math.round(r.top)),
+          ).size;
+        };
+        const cards = [...grid.querySelectorAll("article")];
+        return {
+          withCredits: cards.filter((c) => c.querySelector(".hackathon-credits")).length,
+          creditsVsThemes: cards.flatMap((c) => {
+            const credits = c.querySelector(".hackathon-credits");
+            const themes = c.querySelector(".hackathon-themes");
+            if (!credits || !themes) return [];
+            const cr = credits.getBoundingClientRect();
+            const th = themes.getBoundingClientRect();
+            return [
+              {
+                card: c.id,
+                overlap: overlap(cr, th),
+                stacked: cr.bottom <= th.top + 0.5,
+              },
+            ];
+          }),
+          overlaps: cards.flatMap((c) => {
+            const blocks = [...c.children].filter((el) => {
+              const r = el.getBoundingClientRect();
+              return r.width > 0 && r.height > 0;
+            });
+            const hits: string[] = [];
+            for (let i = 0; i < blocks.length; i++)
+              for (let j = i + 1; j < blocks.length; j++)
+                if (
+                  overlap(
+                    blocks[i].getBoundingClientRect(),
+                    blocks[j].getBoundingClientRect(),
+                  )
+                )
+                  hits.push(`${c.id}: ${blocks[i].className} / ${blocks[j].className}`);
+            return hits;
+          }),
+          wrapped: cards.flatMap((c) =>
+            [
+              ...c.querySelectorAll(
+                ".hackathon-deadline > strong, .hackathon-deadline > time, .r-vfd",
+              ),
+            ]
+              .filter((el) => lines(el) > 1)
+              .map((el) => `${c.id}: ${el.textContent}`),
+          ),
+        };
+      }, CREDITS_FIXTURE);
+      expect(report.withCredits).toBeGreaterThan(0);
+      for (const pair of report.creditsVsThemes) {
+        expect(pair.overlap, `${pair.card}: credits overlap themes`).toBe(false);
+        expect(pair.stacked, `${pair.card}: credits stack above themes`).toBe(true);
+      }
+      expect(report.overlaps).toEqual([]);
+      expect(report.wrapped).toEqual([]);
+      await assertNoHorizontalOverflow(page);
+    });
+  });
+}
 
 test("format chips and region select filter after hydration and sync the URL", async ({
   page,

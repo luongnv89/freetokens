@@ -3528,3 +3528,73 @@ figure.proof-screenshot {
 [data-page="hackathons"] .grid > li {
   animation: none;
 }
+/* Hackathon card: every block gets its own area, so the credits line and the
+   themes line can never share the .row-meta cell and paint over each other. */
+.card.hackathon-card {
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  grid-template-areas:
+    "eyebrow rail"
+    "title   rail"
+    "amount  rail"
+    "lines   rail"
+    "credits rail"
+    "meta    rail"
+    "cta     rail";
+}
+.hackathon-lines {
+  grid-area: lines;
+}
+.hackathon-credits {
+  grid-area: credits;
+  margin-bottom: 0.15rem;
+}
+.hackathon-themes {
+  grid-area: meta;
+}
+.hackathon-cta {
+  grid-area: cta;
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.hackathon-cta a {
+  color: var(--ink);
+  text-underline-offset: 3px;
+}
+/* Deadline rail: one fact per line on desktop, and no fact ever breaks
+   inside itself ("closes in 10 days", "Dec 11, 2026", "checked …"). */
+.hackathon-card .row-rail > * {
+  display: block;
+}
+.hackathon-deadline {
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+}
+.hackathon-deadline > strong,
+.hackathon-deadline > time,
+.hackathon-card .r-vfd {
+  white-space: nowrap;
+}
+.hackathon-card .r-vfd::before {
+  content: none;
+}
+.hackathon-deadline-note {
+  font-style: italic;
+}
+@media (max-width: 48rem) {
+  .card.hackathon-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "eyebrow" "title" "amount" "lines" "credits" "meta" "cta" "rail";
+  }
+  /* Phones: the rail is one wrapping line again; facts wrap between each
+     other, never inside. */
+  .hackathon-card .row-rail > * {
+    display: inline;
+  }
+  .hackathon-deadline-note::before,
+  .hackathon-card .r-vfd::before {
+    content: " · ";
+  }
+}

@@ -58,7 +58,12 @@ const APP_ROOT = path.resolve(import.meta.dirname, "..");
 // rules), the place / prize-total / quoted prize-line styles and the
 // listing's no-animation rule — measured 59,906 raw, so the ceiling moves
 // to 60,000.
-const PYTHON_INLINE_CSS_BYTES = 60_000;
+//
+// 2026-12-01 (#848 review): the hackathon card gets its own grid areas
+// (credits and themes no longer share the meta cell), the "Event page" link,
+// and a no-wrap deadline rail — measured 60,910 raw, so the ceiling moves to
+// 61,000.
+const PYTHON_INLINE_CSS_BYTES = 61_000;
 
 function cssBytesIn(dir) {
   let total = 0;

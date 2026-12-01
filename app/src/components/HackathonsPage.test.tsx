@@ -175,11 +175,33 @@ describe("Hackathons page (#848)", () => {
     expect(within(online).queryByText("Honorable Mention: $500 USD")).toBeNull();
     expect(within(online).getByText("+1 more on the event page")).toBeInTheDocument();
     const link = within(online).getByRole("link", {
-      name: /Example Agents Online Hackathon/,
+      name: /^Example Agents Online Hackathon/,
     });
     expect(link).toHaveAttribute("href", "https://example.com/hackathon");
     expect(link).toHaveAttribute("target", "_blank");
     expect(link.getAttribute("rel")).toContain("noopener");
+    const cta = within(online).getByRole("link", { name: /Event page for/ });
+    expect(cta).toHaveTextContent("Event page →");
+    expect(cta).toHaveAttribute("href", "https://example.com/hackathon");
+    expect(cta).toHaveAttribute("target", "_blank");
+    expect(cta.getAttribute("rel")).toContain("noopener");
+    // Credits and themes are separate blocks with their own grid areas.
+    const credits = online.querySelector(".hackathon-credits");
+    const themes = online.querySelector(".hackathon-themes");
+    expect(credits).not.toBeNull();
+    expect(themes).not.toBeNull();
+    expect(credits).not.toBe(themes);
+    expect(credits!.compareDocumentPosition(themes!)).toBe(
+      Node.DOCUMENT_POSITION_FOLLOWING,
+    );
+    // "ends" (end-date fallback) always says the registration deadline is
+    // unstated; "closes" never does.
+    expect(within(sf).getByText("registration deadline not stated")).toBeInTheDocument();
+    expect(sf.querySelector(".hackathon-deadline")).toHaveAttribute(
+      "title",
+      expect.stringContaining("Registration deadline not stated"),
+    );
+    expect(within(online).queryByText("registration deadline not stated")).toBeNull();
     for (const card of cards) {
       expect(card.querySelector("[data-ft-offer-id]")).toBeNull();
     }

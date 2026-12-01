@@ -33,9 +33,11 @@ const FORMAT_CHIPS: { value: FormatFilter; label: string }[] = [
 /**
  * One hackathon as a ledger row (#848): organizer and format in the eyebrow,
  * the event name linking out to its own page, the prize total and the first
- * quoted prize lines, the credits line when the page names one, and the
- * deadline badge in the rail. No Save / Hide and no data-ft-offer-* hooks:
- * an event never enters the free offers' offer_click attribution.
+ * quoted prize lines, the credits line when the page names one, the themes,
+ * an "Event page" link out, and the deadline badge in the rail. Each block has
+ * its own grid area (.hackathon-card), so credits and themes always stack.
+ * No Save / Hide and no data-ft-offer-* hooks: an event never enters the free
+ * offers' offer_click attribution.
  */
 export function HackathonRow({
   hackathon: h,
@@ -51,6 +53,7 @@ export function HackathonRow({
   const shownLines = h.prizes.lines.slice(0, PRIZE_LINES_SHOWN);
   const moreLines = h.prizes.lines.length - shownLines.length;
   const closes = closingDate(h);
+  const deadlineStated = h.registration_deadline !== null;
   return (
     // `style` first, like OfferRow (React emits attributes in prop order).
     <li
@@ -99,13 +102,35 @@ export function HackathonRow({
             <span>Credits: {h.credits}</span>
           </p>
         ) : null}
-        <p className="row-meta row-quiet">
+        <p className="row-meta row-quiet hackathon-themes">
           <span>{h.themes.join(" · ")}</span>
         </p>
+        <p className="hackathon-cta">
+          <a
+            href={h.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Event page for ${h.title} (opens in a new tab)`}
+          >
+            Event page <span aria-hidden="true">&rarr;</span>
+          </a>
+        </p>
         <div className="row-rail">
-          <span className="status hackathon-deadline">
+          <span
+            className="status hackathon-deadline"
+            title={
+              deadlineStated
+                ? "Registration deadline"
+                : "Registration deadline not stated on the event page; counting to the event's end date"
+            }
+          >
             <strong>{deadlineBadge(h, buildDay)}</strong>{" "}
             <time dateTime={closes}>{humanDate(closes)}</time>
+            {deadlineStated ? null : (
+              <span className="hackathon-deadline-note">
+                registration deadline not stated
+              </span>
+            )}
           </span>
           <span className="r-vfd" title={`checked ${humanDate(h.verified_at)}`}>
             checked <time dateTime={h.verified_at}>{humanDate(h.verified_at)}</time>
