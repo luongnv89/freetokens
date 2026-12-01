@@ -685,10 +685,7 @@ describe("traffic strip silent hide", () => {
     const box = mountTrafficStrip();
     vi.mocked(fetch)
       .mockResolvedValueOnce(counterOk("9,001"))
-      .mockResolvedValueOnce({
-        ok: false,
-        json: async () => ({ count: "321" }),
-      } as Response);
+      .mockRejectedValueOnce(new Error("network blocked"));
     await initTrafficStrip(SITE);
     expect(box.hidden).toBe(false);
     expect(box.querySelector("#ft-traffic-total")?.textContent).toBe("9,001");
