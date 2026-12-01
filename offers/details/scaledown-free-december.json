@@ -1,0 +1,29 @@
+{
+  "summary": "ScaleDown, which serves task-specific Constrained Decoding Models (Compress, Summarize, Extract, Classify, Tool Calling) through one REST API, offers unlimited free usage for all of December 2026 (Dec 1–31). Its pricing card shows $0.00 with all models included and no rate limits. CEO Neal Patel announced it on X on Dec 1 to celebrate the company's pre-seed round. Outside the promotion, ScaleDown lists 50M free tokens to start with no credit card, then $0.05 per 1M tokens.",
+  "claim_steps": [
+    "Go to scaledown.ai and sign up or log in.",
+    "Create an API key from the dashboard.",
+    "Call any of the five models (Compress, Summarize, Extract, Classify, Tool Calling) via the REST API; usage is free through December 31, 2026."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://scaledown.ai",
+      "title": "ScaleDown pricing",
+      "text": "Unlimited Free Usage for December. $0.00. All five models included. No rate limits. Flat pricing."
+    },
+    {
+      "type": "link",
+      "url": "https://scaledown.ai",
+      "title": "ScaleDown",
+      "text": "50M free tokens to start, no credit card needed. API: $0.05 per 1M tokens."
+    },
+    {
+      "type": "x",
+      "author": "Neal Patel",
+      "handle": "@neal_k_patel",
+      "url": "https://x.com/neal_k_patel/status/2127764874721706490",
+      "text": "We're giving everyone free AI for all of December to celebrate our $5M pre-seed led by @MenloVentures."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Official site https://scaledown.ai (JS-rendered bundle, read 2026-12-01): default banner
+# "Unlimited Free Usage for December"; alternate banner variant (?banner=2) "DEC 1 – 31";
+# pricing card "$0.00" (the $0.05/1M list price struck through)
+# "Unlimited Free Usage for December" / "All five models included" / "No rate limits" / "Flat pricing".
+# Static homepage: "50M free tokens to start, no credit card needed"; "API: $0.05 per 1M tokens".
+# Static fallback HTML names four models; the live nav/pricing list five (adds Tool Calling).
+# Announcement: Neal Patel, 2026-12-01 (https://x.com/neal_k_patel/status/2127764874721706490):
+# "We're giving everyone free AI for all of December". scaledown.ai's team section lists
+# Neal Patel with role "CEO", so the post is an official company statement.
+# expiry_date = 2026-12-31 from the "DEC 1 – 31" banner variant and the CEO's "all of December". No official text says what happens to
+# usage after Dec 31; the 50M starter tokens are listed separately as the standing offer.
+title: ScaleDown — Unlimited Free API Usage for December
+provider: ScaleDown
+category: api_provider
+amount: Unlimited free usage of all ScaleDown models Dec 1–31, 2026, no rate limits; standing offer of 50M free tokens to start, no credit card
+expiry_date: 2026-12-31
+source_url: https://scaledown.ai
+verified_date: 2026-12-01
+verification: social_proof
+review_status: verified
+signup: required
