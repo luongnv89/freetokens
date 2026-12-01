@@ -28,6 +28,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import offer_model as build  # noqa: E402
 import lead_model  # noqa: E402
 import deal_model  # noqa: E402
+import hackathon_model  # noqa: E402
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
@@ -177,6 +178,43 @@ def check_deal_schema_matches_model(schema: dict) -> None:
             raise SchemaMismatch(f"deal schema {field} must be a boolean defaulting to false")
 
 
+def check_hackathon_schema_matches_model(schema: dict) -> None:
+    """Cross-check schemas/hackathon.schema.json against hackathon_model (#848)."""
+    if schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
+        raise SchemaMismatch("hackathon schema must declare the 2020-12 draft $schema")
+    if schema.get("additionalProperties") is not False:
+        raise SchemaMismatch("hackathon schema must set additionalProperties: false")
+    if set(schema.get("required", [])) != set(hackathon_model.REQUIRED_FIELDS):
+        raise SchemaMismatch(
+            "hackathon schema required fields do not match hackathon_model.REQUIRED_FIELDS"
+        )
+    props = schema.get("properties", {})
+    if set(props) != set(hackathon_model.FIELDS):
+        raise SchemaMismatch("hackathon schema properties do not match hackathon_model.FIELDS")
+    if props["format"].get("enum") != list(hackathon_model.FORMATS):
+        raise SchemaMismatch("hackathon schema format enum does not match hackathon_model.FORMATS")
+    location = props["location"].get("properties", {})
+    if location.get("region", {}).get("enum") != list(hackathon_model.REGIONS):
+        raise SchemaMismatch("hackathon schema region enum does not match hackathon_model.REGIONS")
+    limits = {
+        "title": props["title"],
+        "organizer": props["organizer"],
+        "credits": props["credits"],
+        "eligibility": props["eligibility"],
+        "existing_work_rule": props["existing_work_rule"],
+        "theme": props["themes"]["items"],
+        "prize_line": props["prizes"]["properties"]["lines"]["items"],
+        "prize_total": props["prizes"]["properties"]["total"],
+        "city": location["city"],
+        "country": location["country"],
+    }
+    for name, prop in limits.items():
+        if prop.get("maxLength") != hackathon_model.LIMITS[name]:
+            raise SchemaMismatch(
+                f"hackathon schema {name} maxLength does not match hackathon_model.LIMITS"
+            )
+
+
 def validate_leads(leads_dir: str, offer_slugs: set, today=None) -> tuple:
     """Validate unverified/*.yaml; return (leads, stale leads).
 
@@ -295,9 +333,17 @@ def main(argv=None) -> int:
     )
     parser.add_argument("--deal-schema", default="schemas/deal.schema.json")
     parser.add_argument(
+        "--hackathons-dir",
+        default=None,
+        help="hackathons folder (#848; default: <offers-dir>/../hackathons)",
+    )
+    parser.add_argument(
+        "--hackathon-schema", default="schemas/hackathon.schema.json"
+    )
+    parser.add_argument(
         "--today",
         default=None,
-        help="YYYY-MM-DD clock for deal date checks (default: UTC today)",
+        help="YYYY-MM-DD clock for deal and hackathon date checks (default: UTC today)",
     )
     parser.add_argument(
         "--always-free",
@@ -332,6 +378,12 @@ def main(argv=None) -> int:
         if args.today:
             day = deal_model._date(args.today, "--today", "validate_offers")
         deals = deal_model.load_deals(deals_dir, {o["slug"] for o in offers}, day)
+        if os.path.exists(args.hackathon_schema):
+            check_hackathon_schema_matches_model(load_schema(args.hackathon_schema))
+        hackathons_dir = args.hackathons_dir or os.path.join(
+            args.offers_dir, os.pardir, hackathon_model.HACKATHONS_DIRNAME
+        )
+        hackathons = hackathon_model.load_hackathons(hackathons_dir, day)
     except SchemaMismatch as exc:
         print(f"validation failed: {exc}", file=sys.stderr)
         return 1
@@ -356,6 +408,12 @@ def main(argv=None) -> int:
         print(
             f"validated {len(deals)} deals: OK"
             + (f" ({', '.join(hidden)}, hidden at build)" if hidden else "")
+        )
+    if hackathons:
+        closed = sum(not hackathon_model.is_listed(h, day) for h in hackathons)
+        print(
+            f"validated {len(hackathons)} hackathons: OK"
+            + (f" ({closed} closed, hidden at build)" if closed else "")
         )
     return 0
 
