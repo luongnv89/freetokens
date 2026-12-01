@@ -7,6 +7,7 @@ import UnverifiedPage from "./components/UnverifiedPage";
 import LeadDetailPage from "./components/LeadDetailPage";
 import DealsPage from "./components/DealsPage";
 import DealDetailPage from "./components/DealDetailPage";
+import HackathonsPage from "./components/HackathonsPage";
 import { EMPTY_LEADS, type LeadsIndex } from "./lib/leads";
 import PrivacyPage from "./components/PrivacyPage";
 import AboutPage from "./components/AboutPage";
@@ -52,6 +53,9 @@ export default function App({
       break;
     case "deal":
       page = <DealDetailPage index={index} slug={r.slug} baseUrl={baseUrl} />;
+      break;
+    case "hackathons":
+      page = <HackathonsPage index={index} baseUrl={baseUrl} />;
       break;
     case "privacy":
       page = <PrivacyPage baseUrl={baseUrl} />;

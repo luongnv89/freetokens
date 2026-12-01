@@ -1629,7 +1629,8 @@ a:focus-visible {
   min-width: 0;
 }
 
-#ft-sort {
+#ft-sort,
+#ft-hackathon-region {
   font-family: var(--font-sans);
   font-size: 0.8rem;
   color: var(--ink);
@@ -1642,7 +1643,8 @@ a:focus-visible {
   transition: border-color 0.15s ease;
 }
 
-#ft-sort:hover {
+#ft-sort:hover,
+#ft-hackathon-region:hover {
   border-color: var(--hairline-strong);
 }
 
@@ -1831,7 +1833,8 @@ a:focus-visible {
 }
 
 .chip:focus-visible,
-#ft-sort:focus-visible {
+#ft-sort:focus-visible,
+#ft-hackathon-region:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
@@ -3482,5 +3485,122 @@ figure.proof-screenshot {
 @media (max-width: 48rem) {
   .deal-card .r-actions {
     display: none;
+  }
+}
+
+/* ---- Hackathons (#848) --------------------------------------------------- */
+/* Events, not free offers: the note says so in words; the rows reuse the
+   ledger card and never carry the free-offer green. */
+.hackathon-note {
+  border: 1.5px solid var(--hairline-strong);
+  border-radius: 12px;
+  padding: 0.6rem 1.1rem;
+  margin: 0 0 1.5rem;
+}
+.hackathon-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin: 0 0 1rem;
+}
+.hackathon-region {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.badge-hackathon,
+.hackathon-total {
+  font-weight: 600;
+}
+.hackathon-place,
+.hackathon-more {
+  color: var(--gray);
+}
+.hackathon-lines {
+  margin: 0.25rem 0;
+  padding-left: 1.1rem;
+  font-size: 0.85rem;
+}
+.hackathon-card {
+  overflow-wrap: anywhere;
+}
+[data-page="hackathons"] .grid > li {
+  animation: none;
+}
+/* Hackathon card: every block gets its own area, so the credits line and the
+   themes line can never share the .row-meta cell and paint over each other. */
+.card.hackathon-card {
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  grid-template-areas:
+    "eyebrow rail"
+    "title   rail"
+    "amount  rail"
+    "lines   rail"
+    "credits rail"
+    "meta    rail"
+    "cta     rail";
+}
+.hackathon-lines {
+  grid-area: lines;
+}
+.hackathon-credits {
+  grid-area: credits;
+  margin-bottom: 0.15rem;
+}
+.hackathon-themes {
+  grid-area: meta;
+}
+.hackathon-cta {
+  grid-area: cta;
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.hackathon-cta a {
+  color: var(--ink);
+  text-underline-offset: 3px;
+}
+/* Deadline rail: one fact per line on desktop, and no fact ever breaks
+   inside itself ("closes in 10 days", "Dec 11, 2026", "reg. deadline not
+   stated", "checked …"). */
+.hackathon-card .row-rail > * {
+  display: block;
+}
+.hackathon-deadline > strong,
+.hackathon-deadline > time,
+.hackathon-deadline-note,
+.hackathon-card .r-vfd {
+  white-space: nowrap;
+}
+.hackathon-card .r-vfd::before {
+  content: none;
+}
+.hackathon-deadline-note {
+  display: block;
+  font-style: italic;
+}
+/* Separator before the note: hidden on desktop (the note is its own line),
+   shown on phones where the rail is one wrapping line. */
+.hackathon-deadline-sep {
+  display: none;
+}
+@media (max-width: 48rem) {
+  .card.hackathon-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "eyebrow" "title" "amount" "lines" "credits" "meta" "cta" "rail";
+  }
+  /* Phones: the rail is one wrapping line again; facts wrap between each
+     other, never inside. */
+  .hackathon-card .row-rail > * {
+    display: inline;
+  }
+  .hackathon-deadline-note,
+  .hackathon-deadline-sep {
+    display: inline;
+  }
+  .hackathon-card .r-vfd::before {
+    content: " · ";
   }
 }

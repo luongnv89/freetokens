@@ -16,9 +16,12 @@ import { setImmediate as yieldToEventLoop } from "node:timers/promises";
 import { promisify } from "node:util";
 import { SITEMAP_NAMESPACE } from "../scripts/sitemap.mjs";
 import { loadDeals } from "../scripts/load-deals.mjs";
+import { loadHackathons } from "../scripts/load-hackathons.mjs";
 
 // The one deal fixture (#809): fictional, test-only, never published.
 const DEAL_FIXTURES = path.resolve(import.meta.dirname, "..", "..", "tests", "fixtures", "deals");
+// Fictional hackathon fixtures (#848), test-only, never published.
+const HACKATHON_FIXTURES = path.resolve(import.meta.dirname, "..", "..", "tests", "fixtures", "hackathons");
 
 // Routing + prerender contract (issue #123): the built output must contain
 // one HTML file per live route — /, /archive, /privacy, offers/<slug>.html
@@ -273,7 +276,7 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
     expect(document.documentElement.namespaceURI).toBe(SITEMAP_NAMESPACE);
 
     const urls = [...document.getElementsByTagNameNS(SITEMAP_NAMESPACE, "url")];
-    expect(urls).toHaveLength(index.offers.length + (index.deals ?? []).length + 8);
+    expect(urls).toHaveLength(index.offers.length + (index.deals ?? []).length + 9);
     expect(
       urls.map(
         (url) =>
@@ -284,6 +287,7 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
       "https://freetokens.custats.info/archive.html",
       "https://freetokens.custats.info/unverified.html",
       "https://freetokens.custats.info/deals.html",
+      "https://freetokens.custats.info/hackathons.html",
       "https://freetokens.custats.info/privacy.html",
       "https://freetokens.custats.info/about.html",
       "https://freetokens.custats.info/brand-showcase.html",
@@ -504,6 +508,46 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
     expect(home).toContain('href="deals.html"');
     expect(readdirSync(path.join(dealsDist, "offers")).some((f) => f.startsWith("example-ai"))).toBe(false);
     rmSync(dealsDist, { recursive: true, force: true });
+    rmSync(dataDir, { recursive: true, force: true });
+  }, 120_000);
+
+  it("prerenders the Hackathons page from the hackathons section only (#848)", async () => {
+    const dataDir = scratch(`ft-routes-hackathons-data-${process.pid}`);
+    const hackDist = scratch(`ft-routes-hackathons-${process.pid}`);
+    rmSync(dataDir, { recursive: true, force: true });
+    mkdirSync(dataDir, { recursive: true });
+    copyFileSync(path.join(APP_ROOT, "src/data", "details.json"), path.join(dataDir, "details.json"));
+    // Build clock injected: three fixtures are open on 2026-11-28.
+    const hackathons = await loadHackathons(HACKATHON_FIXTURES, "2026-11-28");
+    const withHackathons = { ...index, generated_at: "2026-11-28T06:00:00Z", hackathons };
+    writeFileSync(path.join(dataDir, "offers.json"), JSON.stringify(withHackathons));
+    rmSync(hackDist, { recursive: true, force: true });
+    cpSync(outDir, hackDist, { recursive: true });
+    await prerender(hackDist, path.join(dataDir, "offers.json"));
+
+    const html = readFileSync(path.join(hackDist, "hackathons.html"), "utf8");
+    expect(html).toContain('data-page="hackathons"');
+    expect(html).toContain("<h1>Upcoming hackathons</h1>");
+    expect(html.match(/<article /g)).toHaveLength(3);
+    expect(html).toContain("closes today");
+    expect(html).toContain('href="https://example.org/devtools-berlin" target="_blank" rel="noopener noreferrer"');
+    expect(html).toContain('aria-label="Filter by format"');
+    expect(html).not.toContain("data-ft-offer-id");
+    expect(headOf(html)).toContain(
+      '<link rel="canonical" href="https://freetokens.custats.info/hackathons.html"',
+    );
+    const graph = graphData(html);
+    expect(graph.some((n) => n["@type"] === "Offer")).toBe(false);
+    expect(breadcrumbNames(new DOMParser().parseFromString(html, "text/html"))).toEqual([
+      "Offers",
+      "Hackathons",
+    ]);
+    // The free surfaces never mention an event.
+    expect(readFileSync(path.join(hackDist, "feed.xml"), "utf8")).not.toContain("Example DevTools");
+    const home = readFileSync(path.join(hackDist, "index.html"), "utf8");
+    expect(home).not.toContain("Example DevTools");
+    expect(home).toContain('href="hackathons.html"');
+    rmSync(hackDist, { recursive: true, force: true });
     rmSync(dataDir, { recursive: true, force: true });
   }, 120_000);
 

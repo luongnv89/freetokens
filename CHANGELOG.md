@@ -5,6 +5,22 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 
 ## Unreleased
 
+- **Hackathons (#848):** a separate `hackathon` kind for upcoming AI/ML,
+  LLM/agent and developer-tools hackathons with prizes or API credits.
+  Events are `hackathons/<slug>.yaml` files (schema
+  `schemas/hackathon.schema.json`, validated by `scripts/hackathon_model.py`
+  and `scripts/validate_offers.py`) with quoted prize lines, the existing-work
+  rule and `unknown` / `null` for anything the event page does not state. A
+  new Hackathons tab (`/hackathons.html`) lists open events nearest
+  registration deadline first, with a "closes in N days" badge counted from
+  the build day ("ends in N days" plus "reg. deadline not stated"
+  when the page gives only an end date), format chips (`?format=`) and a
+  region select (`?region=`); each card has an "Event page →" link out. Hackathons ride in a
+  separate `hackathons` section of `index.json` (each entry
+  `kind: "hackathon"`) and of `llms.txt` / `llms-full.txt`, never in the
+  free-offer counts, listing, search, feed or offer pages, and are dropped
+  at build time once registration closes. Seeded with 8 events open on
+  2026-12-01, each checked on its own page.
 - **Traffic strip (#847):** the header traffic strip no longer shows a
   "today" visit count, and page loads no longer request GoatCounter's
   1-day counter window. The all-time "visits" total and the "this page"

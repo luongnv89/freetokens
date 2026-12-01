@@ -12,6 +12,7 @@ const FIXED_PATHS = [
   "/archive.html",
   "/unverified.html",
   "/deals.html",
+  "/hackathons.html",
   "/privacy.html",
   "/about.html",
   "/brand-showcase.html",
@@ -72,6 +73,7 @@ describe("sitemap generation", () => {
       "2026-08-21",
       "2026-08-21",
       "2026-08-21",
+      "2026-08-21",
       "2026-08-20",
       "2026-08-01",
     ]);
@@ -122,6 +124,7 @@ describe("sitemap generation", () => {
     const entries = sitemapEntries(xml);
 
     expect(entries.map(({ lastmod }) => lastmod)).toEqual([
+      "2026-08-29",
       "2026-08-29",
       "2026-08-29",
       "2026-08-29",

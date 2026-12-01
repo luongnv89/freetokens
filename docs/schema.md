@@ -196,6 +196,53 @@ description. Sale windows live in `config/occasions.yaml`;
 `python3 scripts/deal_window.py --date YYYY-MM-DD` prints the open window as
 JSON (exit 0) or exits 3 when none is open.
 
+## Hackathons (`hackathons/<slug>.yaml`) — #848
+
+A hackathon is an **upcoming event** (AI/ML, LLMs and agents, developer
+tools) with prizes or API credits: online events worldwide plus major
+in-person ones. It is a separate kind, not an offer: it lives in
+`hackathons/` (never `offers/`), renders only on `/hackathons.html` (each
+card links out to the event's own page; there are no per-event pages), and
+appears in the `hackathons` section of `index.json` and the llms files with
+`kind: "hackathon"`. It never counts as a free offer. Schema:
+`schemas/hackathon.schema.json`; validator:
+`python3 scripts/hackathon_model.py validate [--today YYYY-MM-DD]`, also run
+by `scripts/validate_offers.py`.
+
+The file is flat `key: value` lines (no indentation); `themes`, `prizes` and
+`location` are one-line JSON values. Every fact is quoted from the event's
+own page; a text fact the page does not state is the string `unknown`, a
+date it does not state is `null`. Nothing is guessed.
+
+| Field | Required | Notes |
+|-------|----------|-------|
+| `title` | yes | Event name as the page states it (≤120). |
+| `organizer` | yes | Who runs it (≤80). |
+| `url` | yes | The event's own `https://` page; the card links here (new tab, `rel="noopener noreferrer"`). |
+| `format` | yes | `online`, `in-person` or `hybrid`. |
+| `location` | for in-person / hybrid | `{"city": …, "country": …, "region": …}`; `region` is `europe`, `north-america`, `latin-america`, `asia`, `africa`, `middle-east` or `oceania`. `null` (or absent) for online events. City / country may be `unknown`. |
+| `start_date`, `end_date` | yes (nullable) | `YYYY-MM-DD` or `null`; start not after end. |
+| `registration_deadline` | yes (nullable) | `YYYY-MM-DD` or `null`; not after `end_date`. At least one of `registration_deadline` and `end_date` must be set. |
+| `themes` | yes | 1-6 short tags from the page (≤40 each), e.g. `["AI agents", "Developer tools"]`. |
+| `prizes` | yes | `{"lines": [...], "total": "..."}`: up to 8 per-place lines quoted verbatim (≤200 each; may be empty) and the total as the page states it, or `unknown` (≤80). |
+| `credits` | no | API / cloud credits for participants, quoted from the page (≤300). Omit when the page names none. |
+| `eligibility` | yes | Who may enter, quoted, or `unknown` (≤400). |
+| `existing_work_rule` | yes | The rule on pre-existing work, quoted, or `unknown` (≤400). |
+| `source_url` | yes | The `https://` page the facts were checked on (event page or its rules page). |
+| `verified_at` | yes | `YYYY-MM-DD`, not in the future. |
+
+An event must offer something: at least one prize line, a known prize total
+or a `credits` line. The build lists an event through its closing day —
+`registration_deadline`, or `end_date` when the page states no deadline — and
+hides it from the next day (UTC build clock, ADR 0001). `/hackathons.html`
+sorts by that closing day, nearest first, shows a "closes today / tomorrow /
+in N days" badge counted from the build day ("ends …" plus a visible
+"reg. deadline not stated" label when only the end date is known),
+an "Event page →" link out on every card, and filters by format (`?format=online|in-person`; hybrid events
+match both) and region (`?region=`, in-person and hybrid events only).
+Fictional test fixtures live in `tests/fixtures/hackathons/`; never copy
+them into `hackathons/`.
+
 ## Detail files (`offers/details/<slug>.json`) — optional
 
 Summary cards stay lean; richer per-offer content lives in an **optional**

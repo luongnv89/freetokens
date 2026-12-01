@@ -329,6 +329,9 @@ offers/    # One YAML file per free-AI-credit offer (schema: docs/schema.md)
 deals/      # One YAML per deal (#809): a paid discount, never a free offer
            # (schema: schemas/deal.schema.json); shown only on /deals.html
            # and deals/<slug>.html, hidden after its expiry_date
+hackathons/ # One YAML per upcoming hackathon (#848): an event, never a free
+           # offer (schema: schemas/hackathon.schema.json); shown only on
+           # /hackathons.html, hidden after its registration deadline
 unverified/ # One YAML per unverified lead the offer-hunter could not confirm
            # (schema: schemas/unverified-lead.schema.json); shown only on
            # /unverified.html and its own unverified/<slug>.html page for 3

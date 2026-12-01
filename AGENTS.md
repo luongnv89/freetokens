@@ -82,6 +82,17 @@ separate `deals` section of `index.json` and the llms files. The
 `check_scope.py --mode deals`. The only example deal is the test fixture
 `tests/fixtures/deals/`; never publish it.
 
+Hackathons (#848) are upcoming AI/ML, LLM/agent and developer-tools events
+with prizes or API credits: `hackathons/<slug>.yaml` (schema
+`schemas/hackathon.schema.json`, validated by `scripts/hackathon_model.py`
+and `validate_offers.py`). A hackathon is never a free offer: it never goes
+in `offers/`, renders only on `/hackathons.html`, rides in the separate
+`hackathons` section of `index.json` and the llms files, and is hidden at
+build time after its `registration_deadline` (else `end_date`). Every fact
+(prize lines, existing-work rule, eligibility) is quoted from the event's
+own page; anything unstated is `unknown` or `null`. Never register, apply or
+RSVP. Test fixtures live only in `tests/fixtures/hackathons/`.
+
 Community offers (#748) are promo codes and giveaways a person shared in a
 public post, listed with `listing_type: community` in `offers/` and shown
 with the badge "Community · not verified by freetokens". **Only Luong adds

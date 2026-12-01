@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:51:08Z",
+  "generated_at": "2026-12-01T19:04:16Z",
   "count": 364,
   "active_count": 292,
   "expired_count": 72,
@@ -16,21 +16,6 @@
       "added_date": "2026-12-01",
       "verification": "social_proof",
       "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "scaledown-free-december",
-      "title": "ScaleDown — Unlimited Free API Usage for December",
-      "provider": "ScaleDown",
-      "category": "api_provider",
-      "amount": "Unlimited free usage of all ScaleDown models Dec 1–31, 2026, no rate limits; standing offer of 50M free tokens to start, no credit card",
-      "expiry_date": "2026-12-31",
-      "source_url": "https://scaledown.ai",
-      "verified_date": "2026-12-01",
-      "added_date": "2026-12-01",
-      "verification": "social_proof",
-      "review_status": "verified",
       "signup": "required",
       "status": "active"
     },
@@ -5525,6 +5510,21 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "scaledown-free-december",
+      "title": "ScaleDown — Unlimited Free API Usage for December",
+      "provider": "ScaleDown",
+      "category": "api_provider",
+      "amount": "Unlimited free usage of all ScaleDown models Dec 1–31, 2026, no rate limits; standing offer of 50M free tokens to start, no credit card",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://scaledown.ai",
+      "verified_date": "2026-12-01",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "verified",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -8071,6 +8071,267 @@
       "source_url": "https://voxwrite.app/",
       "verified_date": "2026-11-29",
       "description": "Chrome and Edge extension that turns speech into polished emails, notes and translations with AI. BF2026 covers the lifetime plan; use BF2026SAAS for the subscription."
+    }
+  ],
+  "hackathons": [
+    {
+      "kind": "hackathon",
+      "slug": "aws-msp-ai-hackathon",
+      "title": "AWS MSP AI Hackathon",
+      "organizer": "AWS",
+      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry, and who are employed by or authorized to act on behalf of an organization that has registered with the AWS Partner Network (APN) and signed the APN Terms & Conditions",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly updated after the start of the Hackathon Submission Period. Entrants should explain how their Project was significantly updated during the Submission Period.",
+      "url": "https://aws-agentic-msp.devpost.com/",
+      "source_url": "https://aws-agentic-msp.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-02",
+      "end_date": "2026-12-11",
+      "registration_deadline": "2026-12-11",
+      "themes": [
+        "Machine Learning/AI",
+        "Productivity",
+        "Web"
+      ],
+      "prizes": {
+        "lines": [
+          "Track 1: Run Your MSP Better — 1st Place — $10,000 in Cash",
+          "Track 1: Run Your MSP Better — 2nd Place — $7,000 in Cash",
+          "Track 1: Run Your MSP Better — 3rd Place — $5,000 in Cash",
+          "Track 2: Deliver AI-Driven Outcomes for Customers — 1st Place — $10,000 in Cash",
+          "Track 2: Deliver AI-Driven Outcomes for Customers — 2nd Place — $7,000 in Cash",
+          "Track 2: Deliver AI-Driven Outcomes for Customers — 3rd Place — $5,000 in Cash"
+        ],
+        "total": "$64,000 in prizes"
+      },
+      "credits": "Entrants may request $200 in AWS Promotional Credits per AWS Partner AWS Account ID for the purpose of completing your Project for the Hackathon while supplies last. … AWS Promotional Credits expire on December 31, 2026 at 11:59pm PT.",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "qnx-global-hackathon",
+      "title": "QNX Global Hackathon",
+      "organizer": "QNX",
+      "eligibility": "Individuals who are at least 18 years or older at the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, Russia, Crimea, Cuba, Iran, and North Korea …)",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant between November 2, 2026 and December 15, 2026, or, if the Entrant’s Project existed prior to the Hackathon Submission Period (November 2, 2026), must have been significantly updated after the start of the Hackathon Submission Period. …",
+      "url": "https://qnx.devpost.com/",
+      "source_url": "https://qnx.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-02",
+      "end_date": "2026-12-15",
+      "registration_deadline": "2026-12-15",
+      "themes": [
+        "IoT",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "prizes": {
+        "lines": [
+          "Grand Prize — $10,000 USD — Code the Future Podcast episode — Coffee chat with John Wall (QNX CEO) — 1",
+          "Best of Robotics & Medical — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Automotive & Mobility — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Low-level Software — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Developer Tooling & Host Tools — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Open-Source Contribution & Ports — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1"
+        ],
+        "total": "$50,000+ in prizes"
+      },
+      "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "dark-factory-hackathon",
+      "title": "Dark Factory Hackathon",
+      "organizer": "Starfield Labs",
+      "eligibility": "Teams of 1-6, fully online, free to join.",
+      "existing_work_rule": "Design your band before kick-off. The run you submit starts at kick-off. Open-source libraries, models and your own earlier tools are fine; say what you reused.",
+      "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+      "source_url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-21",
+      "registration_deadline": "2026-12-21",
+      "themes": [
+        "Multi-agent systems",
+        "Coding agents",
+        "Open-weight models"
+      ],
+      "prizes": {
+        "lines": [
+          "BAND prizes: 1st place $750",
+          "BAND prizes: 2nd place $500",
+          "BAND prizes: 3rd place $250",
+          "Starfield prizes (best builds on small models): 1st place $1,000",
+          "Starfield prizes (best builds on small models): 2nd place $600",
+          "Starfield prizes (best builds on small models): 3rd place $400"
+        ],
+        "total": "$3,500 total prize pool"
+      },
+      "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "codegeist-2026-build-with-context-ship-with-confidence",
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "organizer": "Atlassian",
+      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, Quebec, Russia, Belarus, Crimea, Cuba, Iran, North Korea, Syria, Sudan, Myanmar …)",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant, not yet published prior to The Hackathon Submission Period, or, if the Project existed prior to the Hackathon Submission Period, must have been updated or rebuilt in the Forge platform after the start of the Hackathon Submission Period and must have a Forge manifest file and include at least one Forge module.",
+      "url": "https://codegeist2026.devpost.com/",
+      "source_url": "https://codegeist2026.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-10-27",
+      "end_date": "2026-12-22",
+      "registration_deadline": "2026-12-22",
+      "themes": [
+        "Machine Learning/AI",
+        "Enterprise",
+        "Productivity"
+      ],
+      "prizes": {
+        "lines": [
+          "First Place — $15,000 USD — 3 (1 per Category)",
+          "Second Place — $8,000 USD — 3 (1 per Category)",
+          "Third Place — $5,000 USD — 3 (1 per Category)",
+          "Best Agents - Rovo/Assignable agents — $1,500 USD — 6",
+          "Best app with Atlassian MCP — $1,500 USD — 6",
+          "Best apps with Teamwork Graph integration — $1,500 USD — 6"
+        ],
+        "total": "$120,000+ in prizes"
+      },
+      "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "open-agentic-web-challenge",
+      "title": "Open Agentic Web Challenge",
+      "organizer": "Cognizant",
+      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry (“Eligible Individuals”) … All countries/territories, excluding standard exceptions",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly updated after the start of the Hackathon Submission Period. Entrants should explain how their Project was significantly updated during the Submission Period.",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "source_url": "https://cognizant-agenticweb.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-11",
+      "end_date": "2027-01-11",
+      "registration_deadline": null,
+      "themes": [
+        "Machine Learning/AI",
+        "Web",
+        "Social Good"
+      ],
+      "prizes": {
+        "lines": [
+          "First Prize — $5,000 USD — $1,500 USD Otari credits — Swag — Social Promotion",
+          "Second Prize — $3,000 USD — $750 USD Otari credits — Swag — Social Promotion",
+          "Third Prize — $2,000 USD — $500 USD Otari credits — Swag — Social Promotion",
+          "Employee Prize — $250 USD Otari credits — Swag — Social Promotion"
+        ],
+        "total": "$10,000+ in prizes"
+      },
+      "credits": "Entrants will receive information on accessing Otari credits upon registration",
+      "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "cloud9-x-jetbrains-skys-the-limit-hackathon-2026",
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "organizer": "Cloud9",
+      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea …)",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly updated after the start of the Hackathon Submission Period, for example with new features, a major redesign … Updates that don't change the user experience, such as bug fixes or documentation changes, do not count.",
+      "url": "https://cloud9.devpost.com/",
+      "source_url": "https://cloud9.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-17",
+      "end_date": "2027-01-12",
+      "registration_deadline": "2027-01-12",
+      "themes": [
+        "Databases",
+        "Gaming",
+        "Machine Learning/AI"
+      ],
+      "prizes": {
+        "lines": [
+          "Best of Category 1 (VAL/GC): VALORANT Tactical Scouting: Utility Placement & Operator Profiler — $6,000 (USD) Cash",
+          "Runner-up Category 1 (VAL/GC): VALORANT Tactical Scouting: Utility Placement & Operator Profiler — $2,000 (USD) Cash",
+          "Best of Category 2 (LoL): League of Legends Macro Scouting & Draft Management System — $6,000 (USD) Cash",
+          "Runner-up Category 2 (LoL): League of Legends Macro Scouting & Draft Management System — $2,000 (USD) Cash",
+          "Best of Category 3 (Event Mini Game) — $6,000 (USD) Cash",
+          "Bonus Prize: Best AI-Powered Workflow Story — $1,000 in cash — 1 winner"
+        ],
+        "total": "$25,000 in prizes"
+      },
+      "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "build-with-ai-pico-space-program",
+      "title": "Build with AI - PICO Space Program",
+      "organizer": "XR Bootcamp",
+      "eligibility": "Individuals who are at least eighteen (18) years old and the age of majority where they reside, and who are legal residents of the United States, Canada (excluding Quebec), a member state of the European Union or European Economic Area, the United Kingdom, Switzerland or Türkiye, Albania, … or Ukraine",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant during the Submission Period or, if the Entrant’s Project existed before the Submission Period, (a) ported to the PICO Platform from a mobile or another XR platform, or (b) if it is already a PICO app, significantly updated, with the port or update built after the start of the Hackathon Submission Period.",
+      "url": "https://pico-space-program.devpost.com/",
+      "source_url": "https://pico-space-program.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-18",
+      "end_date": "2027-02-01",
+      "registration_deadline": "2027-02-01",
+      "themes": [
+        "AR/VR",
+        "Machine Learning/AI",
+        "Web"
+      ],
+      "prizes": {
+        "lines": [
+          "Best Android Track Submission — $10,000 (USD)",
+          "Runner-Up: Best Android Track Submission — $5,000 in cash — 1 winner",
+          "Best Unity Track Submission — $5,000 (USD)",
+          "Runner-Up: Best Unity Track Submission — $2,000 in cash — 1 winner",
+          "Best Use of Agentic Workflow — $1,500 in cash — 1 winner",
+          "Best Use of Frontier Models — $1,500 in cash — 1 winner"
+        ],
+        "total": "$50,000 in prizes"
+      },
+      "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "developerweek-2027-hackathon",
+      "title": "DeveloperWeek 2027 Hackathon",
+      "organizer": "DevNetwork",
+      "eligibility": "Age - 18 years and older. Citizenship - Participants from any country are allowed to participate.",
+      "existing_work_rule": "unknown",
+      "url": "https://developerweek-2027-hackathon.devpost.com/",
+      "source_url": "https://developerweek-2027-hackathon.devpost.com/",
+      "format": "hybrid",
+      "location": {
+        "city": "Santa Clara",
+        "country": "USA",
+        "region": "north-america"
+      },
+      "start_date": "2027-01-25",
+      "end_date": "2027-02-11",
+      "registration_deadline": null,
+      "themes": [
+        "Enterprise",
+        "IoT",
+        "Machine Learning/AI"
+      ],
+      "prizes": {
+        "lines": [
+          "DeveloperWeek 2027 Overall Winner — 1 winner - $12,500 USD value",
+          "Red Hat: Challenge — $1,000 in cash — 2 winners",
+          "MESCIUS: Challenge — $1,000 in cash — 2 winners",
+          "Descope: Challenge — $1,000 in cash — 1 winner",
+          "Nimble: Challenge — $1,000 in cash — 1 winner"
+        ],
+        "total": "$6,000+ in prizes"
+      },
+      "verified_at": "2026-12-01"
     }
   ]
 }

@@ -1,0 +1,15 @@
+# Verified 2026-12-01 against https://codegeist2026.devpost.com/rules (prize lines quoted from its "8. Prizes" table: "First Place $15,000 USD … 3 (1 per Category)", "Best Agents - Rovo/Assignable agents $1,500 USD 6"; "Registration Period: ... Tuesday, December 22, 2026 (12:00 pm Pacific Time)") and https://codegeist2026.devpost.com/ (total: "$120,000+ in prizes")
+title: "Codegeist 2026: Build with context. Ship with confidence."
+organizer: "Atlassian"
+url: https://codegeist2026.devpost.com/
+format: online
+location: null
+start_date: 2026-10-27
+end_date: 2026-12-22
+registration_deadline: 2026-12-22
+themes: ["Machine Learning/AI", "Enterprise", "Productivity"]
+prizes: {"lines": ["First Place — $15,000 USD — 3 (1 per Category)", "Second Place — $8,000 USD — 3 (1 per Category)", "Third Place — $5,000 USD — 3 (1 per Category)", "Best Agents - Rovo/Assignable agents — $1,500 USD — 6", "Best app with Atlassian MCP — $1,500 USD — 6", "Best apps with Teamwork Graph integration — $1,500 USD — 6"], "total": "$120,000+ in prizes"}
+eligibility: "Individuals who are at least the age of majority where they reside as of the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, Quebec, Russia, Belarus, Crimea, Cuba, Iran, North Korea, Syria, Sudan, Myanmar …)"
+existing_work_rule: "New & Existing: Projects must be either newly created by the Entrant, not yet published prior to The Hackathon Submission Period, or, if the Project existed prior to the Hackathon Submission Period, must have been updated or rebuilt in the Forge platform after the start of the Hackathon Submission Period and must have a Forge manifest file and include at least one Forge module."
+source_url: https://codegeist2026.devpost.com/rules
+verified_at: 2026-12-01

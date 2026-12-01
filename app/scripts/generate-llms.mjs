@@ -165,6 +165,47 @@ function dealsSection() {
   return lines.join("\n");
 }
 
+// Hackathons (#848): upcoming events from offers.json's `hackathons` section,
+// already limited to events still open at build time. Never offers.
+const hackathons = Array.isArray(index.hackathons) ? index.hackathons : [];
+
+/**
+ * The hackathons section, identical in llms.txt and llms-full.txt: one
+ * compact line per open event, each marked kind=hackathon. Its bytes are
+ * reserved before the offers fill the llms-full budget, like deals. Empty
+ * when no event is open.
+ */
+function hackathonsSection() {
+  if (!hackathons.length) return "";
+  const lines = [
+    "## Hackathons (events, not free offers)",
+    "",
+    `Upcoming hackathons on AI/ML, LLMs and agents, and developer tools, with prizes or API credits, each checked on the event's own page. A hackathon is not a free offer and is not counted among the offers above. Every event disappears after its registration deadline. All hackathons: ${baseUrl}/hackathons.html.`,
+    "",
+  ];
+  for (const h of hackathons) {
+    const title = h.title.replace(/]/g, "\\]");
+    const where = h.location
+      ? `${h.format} (${h.location.city}, ${h.location.country})`
+      : h.format;
+    const facts = [
+      "kind=hackathon",
+      `format=${where}`,
+      h.registration_deadline
+        ? `registration closes ${h.registration_deadline}`
+        : `ends ${h.end_date}`,
+      `prizes: ${h.prizes.total}`,
+      h.credits ? `credits: ${h.credits}` : null,
+      `themes: ${h.themes.join(", ")}`,
+      `last_checked=${h.verified_at}`,
+      `source: ${h.source_url}`,
+    ].filter(Boolean);
+    lines.push(`- [${title}](${h.url}): ${h.organizer} — ${facts.join(" · ")}`);
+  }
+  lines.push("");
+  return lines.join("\n");
+}
+
 function offerDescription(offer) {
   // Keep short but trailing description after colon satisfies audit requiring ": Description".
   // The trust fields are appended, not summarised away (issue #509): a short
@@ -230,6 +271,7 @@ function buildLlmsTxt() {
   lines.push("");
   if (activeCommunity.length) lines.push(communitySection());
   if (deals.length) lines.push(dealsSection());
+  if (hackathons.length) lines.push(hackathonsSection());
   lines.push("## Pages");
   lines.push("");
   lines.push(
@@ -240,6 +282,9 @@ function buildLlmsTxt() {
   );
   lines.push(
     `- [Deals](${baseUrl}/deals.html): Seasonal discounts on paid AI plans (not free offers), each with its discount and end date.`,
+  );
+  lines.push(
+    `- [Hackathons](${baseUrl}/hackathons.html): Upcoming AI and developer-tools hackathons with prizes or API credits (events, not free offers), nearest registration deadline first.`,
   );
   lines.push(
     `- [About](${baseUrl}/about.html): What the site is, how listings are reviewed and checked, and what the numbers mean.`,
@@ -331,6 +376,9 @@ function buildFullFooter() {
     `- [Deals](${baseUrl}/deals.html): Discounts on paid AI plans (not free).`,
   );
   lines.push(
+    `- [Hackathons](${baseUrl}/hackathons.html): Upcoming hackathons (events, not free offers).`,
+  );
+  lines.push(
     `- [About](${baseUrl}/about.html): About the site — methodology and trust labels.`,
   );
   lines.push(`- [Privacy Policy](${baseUrl}/privacy.html): Privacy policy.`);
@@ -359,12 +407,16 @@ const fullCommunitySection = activeCommunity.length
     `\n${communitySection()}\n`
   : "";
 const fullDealsSection = deals.length ? `\n${dealsSection()}\n` : "";
+const fullHackathonsSection = hackathons.length
+  ? `\n${hackathonsSection()}\n`
+  : "";
 const fullFooter = buildFullFooter();
 const assembleFull = (emitted) =>
   buildFullHeader(emitted + activeCommunity.length) +
   offerBlocks.slice(0, emitted).join("") +
   fullCommunitySection +
   fullDealsSection +
+  fullHackathonsSection +
   fullFooter;
 let emittedOffers = regularOffers.length;
 while (
@@ -390,6 +442,6 @@ if (existsSync(distDir)) {
 
 console.log(
   `generate-llms: wrote llms.txt (${(Buffer.byteLength(llmsTxt, "utf8") / 1024).toFixed(1)} KB, ${top20.length} offers) ` +
-    `and llms-full.txt (${(fullBytes / 1024).toFixed(1)} KB, ${emittedFull}${emittedFull < activeOffers.length ? ` of ${activeOffers.length}` : ""} offers) + ${deals.length} deals -> ${publicDir}` +
+    `and llms-full.txt (${(fullBytes / 1024).toFixed(1)} KB, ${emittedFull}${emittedFull < activeOffers.length ? ` of ${activeOffers.length}` : ""} offers) + ${deals.length} deals + ${hackathons.length} hackathons -> ${publicDir}` +
     (existsSync(distDir) ? ` + ${distDir}` : ""),
 );

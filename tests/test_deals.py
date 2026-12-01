@@ -360,6 +360,7 @@ class DealLoaderTests(unittest.TestCase):
     def test_validate_offers_counts_upcoming_deals(self):
         result = subprocess.run(
             [sys.executable, "scripts/validate_offers.py", "--deals-dir", str(self.dir),
+             "--hackathons-dir", str(self.dir.parent / "no-hackathons"),
              "--today", "2026-11-27"],
             capture_output=True, text=True, cwd=str(REPO))
         self.assertEqual(result.returncode, 0, result.stderr)
@@ -368,6 +369,7 @@ class DealLoaderTests(unittest.TestCase):
                                                                   "start_date: 2026-11-30"))
         result = subprocess.run(
             [sys.executable, "scripts/validate_offers.py", "--deals-dir", str(self.dir),
+             "--hackathons-dir", str(self.dir.parent / "no-hackathons"),
              "--today", "2026-11-27"],
             capture_output=True, text=True, cwd=str(REPO))
         self.assertEqual(result.returncode, 0, result.stderr)
@@ -386,6 +388,7 @@ class DealLoaderTests(unittest.TestCase):
         def run(*extra):
             return subprocess.run(
                 [sys.executable, "scripts/validate_offers.py", "--deals-dir", str(self.dir),
+             "--hackathons-dir", str(self.dir.parent / "no-hackathons"),
                  "--today", TODAY.isoformat(), *extra],
                 capture_output=True, text=True, cwd=str(REPO))
         ok = run()

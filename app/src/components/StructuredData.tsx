@@ -13,6 +13,7 @@ import {
   dealMetaDescription,
   type Deal,
 } from "../lib/deals";
+import { HACKATHONS_DESCRIPTION } from "../lib/hackathons";
 
 type StructuredDataProps =
   | { page: "home"; index: OffersIndex; baseUrl?: string }
@@ -21,6 +22,7 @@ type StructuredDataProps =
   | { page: "lead"; lead: Lead | null; baseUrl?: string }
   | { page: "deals"; baseUrl?: string }
   | { page: "deal"; deal: Deal | null; baseUrl?: string }
+  | { page: "hackathons"; baseUrl?: string }
   | { page: "about"; baseUrl?: string }
   | { page: "privacy"; baseUrl?: string }
   | {
@@ -195,6 +197,18 @@ export function StructuredData(props: StructuredDataProps) {
       url: `${base}/deals.html`,
       name: "AI deals · Free AI Credits",
       description: DEALS_DESCRIPTION,
+      isPartOf: { "@id": `${base}/#website` },
+      inLanguage: "en",
+    };
+  } else if (props.page === "hackathons") {
+    // Plain WebPage (#848): events are not free offers, so nothing here is
+    // advertised to crawlers as a price-0 Offer.
+    pageNode = {
+      "@type": "WebPage",
+      "@id": `${base}/hackathons.html#webpage`,
+      url: `${base}/hackathons.html`,
+      name: "Upcoming hackathons · Free AI Credits",
+      description: HACKATHONS_DESCRIPTION,
       isPartOf: { "@id": `${base}/#website` },
       inLanguage: "en",
     };

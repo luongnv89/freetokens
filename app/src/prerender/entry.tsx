@@ -20,6 +20,8 @@ export {
   DEALS_DESCRIPTION as dealsPageDescription,
   dealMetaDescription,
 } from "../lib/deals";
+// Same for hackathons (#848).
+export { HACKATHONS_DESCRIPTION as hackathonsPageDescription } from "../lib/hackathons";
 
 const index = indexData as OffersIndex;
 // Node-side only: this entry is bundled separately by scripts/prerender.mjs,

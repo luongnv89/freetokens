@@ -1,0 +1,18 @@
+# TEST FIXTURE ONLY (#848) — a fictional hackathon used by the Python and Node
+# test suites. It is NOT a real event and must never be copied into hackathons/.
+# example.com / example.org are reserved for documentation (RFC 2606).
+title: "Example Agents Online Hackathon"
+organizer: "Example AI"
+url: https://example.com/hackathon
+format: online
+location: null
+start_date: 2026-11-20
+end_date: 2026-12-12
+registration_deadline: 2026-12-10
+themes: ["AI agents", "LLMs"]
+prizes: {"lines": ["First Place: $5,000 USD", "Second Place: $2,500 USD", "Third Place: $1,000 USD"], "total": "$8,500 in prizes"}
+credits: "Every registered team receives $100 in Example API credits"
+eligibility: "Open to individuals aged 18 or older, worldwide."
+existing_work_rule: "Projects must be newly created during the Submission Period."
+source_url: https://example.com/hackathon/rules
+verified_at: 2026-11-27

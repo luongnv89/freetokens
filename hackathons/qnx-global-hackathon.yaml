@@ -1,0 +1,15 @@
+# Verified 2026-12-01 against https://qnx.devpost.com/rules (top prize lines in "8. Prizes" table order: "Grand Prize $10,000 USD", then the five "Best of … $4,000 USD"; "Registration and Submission Period: November 2, 2026 ... – December 15, 2026 (2:00 pm Eastern Time)") and https://qnx.devpost.com/ (total: "$50,000+ in prizes")
+title: "QNX Global Hackathon"
+organizer: "QNX"
+url: https://qnx.devpost.com/
+format: online
+location: null
+start_date: 2026-11-02
+end_date: 2026-12-15
+registration_deadline: 2026-12-15
+themes: ["IoT", "Machine Learning/AI", "Open Ended"]
+prizes: {"lines": ["Grand Prize — $10,000 USD — Code the Future Podcast episode — Coffee chat with John Wall (QNX CEO) — 1", "Best of Robotics & Medical — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1", "Best of Automotive & Mobility — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1", "Best of Low-level Software — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1", "Best of Developer Tooling & Host Tools — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1", "Best of Open-Source Contribution & Ports — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1"], "total": "$50,000+ in prizes"}
+eligibility: "Individuals who are at least 18 years or older at the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, Russia, Crimea, Cuba, Iran, and North Korea …)"
+existing_work_rule: "New & Existing: Projects must be either newly created by the Entrant between November 2, 2026 and December 15, 2026, or, if the Entrant’s Project existed prior to the Hackathon Submission Period (November 2, 2026), must have been significantly updated after the start of the Hackathon Submission Period. …"
+source_url: https://qnx.devpost.com/rules
+verified_at: 2026-12-01

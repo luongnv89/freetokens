@@ -1,0 +1,17 @@
+# TEST FIXTURE ONLY (#848) — a fictional hackathon used by the Python and Node
+# test suites. It is NOT a real event and must never be copied into hackathons/.
+# example.com / example.org are reserved for documentation (RFC 2606).
+title: "Example Closed Hackathon"
+organizer: "Example AI"
+url: https://example.com/closed
+format: online
+location: null
+start_date: 2026-11-01
+end_date: 2026-12-05
+registration_deadline: 2026-11-27
+themes: ["AI/ML"]
+prizes: {"lines": ["Grand Prize: $1,000"], "total": "$1,000"}
+eligibility: "unknown"
+existing_work_rule: "unknown"
+source_url: https://example.com/closed
+verified_at: 2026-11-20

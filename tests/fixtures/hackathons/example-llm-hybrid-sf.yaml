@@ -1,0 +1,18 @@
+# TEST FIXTURE ONLY (#848) — a fictional hackathon used by the Python and Node
+# test suites. It is NOT a real event and must never be copied into hackathons/.
+# example.com / example.org are reserved for documentation (RFC 2606).
+title: "Example LLM Hybrid Jam"
+organizer: "Example Labs"
+url: https://example.com/llm-jam
+format: hybrid
+location: {"city": "San Francisco", "country": "United States", "region": "north-america"}
+start_date: 2026-11-27
+end_date: 2026-11-29
+registration_deadline: null
+themes: ["LLMs", "AI/ML"]
+prizes: {"lines": [], "total": "unknown"}
+credits: "$250 in Example Cloud credits per participant"
+eligibility: "Students and professionals."
+existing_work_rule: "You may build on an existing project if you disclose it."
+source_url: https://example.com/llm-jam
+verified_at: 2026-11-26
