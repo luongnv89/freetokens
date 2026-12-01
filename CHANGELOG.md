@@ -5,6 +5,21 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 
 ## Unreleased
 
+- **Hackathons (#848):** a separate `hackathon` kind for upcoming AI/ML,
+  LLM/agent and developer-tools hackathons with prizes or API credits.
+  Events are `hackathons/<slug>.yaml` files (schema
+  `schemas/hackathon.schema.json`, validated by `scripts/hackathon_model.py`
+  and `scripts/validate_offers.py`) with quoted prize lines, the existing-work
+  rule and `unknown` / `null` for anything the event page does not state. A
+  new Hackathons tab (`/hackathons.html`) lists open events nearest
+  registration deadline first, with a "closes in N days" badge counted from
+  the build day, format chips (`?format=`) and a region select
+  (`?region=`); each card links out to the event page. Hackathons ride in a
+  separate `hackathons` section of `index.json` (each entry
+  `kind: "hackathon"`) and of `llms.txt` / `llms-full.txt`, never in the
+  free-offer counts, listing, search, feed or offer pages, and are dropped
+  at build time once registration closes. Seeded with 8 events open on
+  2026-12-01, each checked on its own page.
 - **Featured deals (#815):** an optional boolean `featured` deal field
   (default `false`; `true` / `false` are accepted, an empty or null value
   means not featured, and anything else is rejected, identically by
