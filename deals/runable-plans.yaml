@@ -1,0 +1,13 @@
+# Verified 2026-12-01 against https://runable.com/offers/black-friday ("Black Friday✦75% off monthly and yearly plans" / "Billed $60 for your first year. Normally $240." / "Your 75% discount is applied at checkout. No code to type."). The page names no end date, so the window end is used.
+title: Runable monthly and yearly plans — Black Friday
+provider: Runable
+category: ai_subscription
+discount: 75% off monthly and yearly plans
+regular_price: $240/year
+deal_price: $60 first year
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://runable.com/offers/black-friday
+verified_date: 2026-12-01
+description: One subscription for chat, image and video AI models, plus websites and slides from a prompt. Monthly is $5 for the first month, then $20/month.
