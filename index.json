@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:12:43Z",
+  "generated_at": "2026-12-01T10:16:35Z",
   "count": 363,
   "active_count": 291,
   "expired_count": 72,
@@ -5535,6 +5535,22 @@
     },
     {
       "kind": "deal",
+      "slug": "agentscribe-mac",
+      "title": "AgentScribe for Mac — Black Friday",
+      "provider": "AgentScribe",
+      "category": "ai_tool_api",
+      "discount": "$14.99 instead of $19.99",
+      "regular_price": "$19.99 once",
+      "deal_price": "$14.99 once",
+      "occasion": "black_friday",
+      "start_date": "2026-11-27",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://psychosonicconsulting.com/agentscribe/",
+      "verified_date": "2026-12-01",
+      "description": "Shared memory on your Mac that AI assistants read and write through MCP."
+    },
+    {
+      "kind": "deal",
       "slug": "ai-music-creator-annual",
       "title": "AI Music Creator annual plans — Black Friday",
       "provider": "AI Music Creator",
@@ -5598,6 +5614,22 @@
     },
     {
       "kind": "deal",
+      "slug": "bibliome-mac",
+      "title": "Bibliome for Mac — Black Friday",
+      "provider": "Bibliome",
+      "category": "ai_tool_api",
+      "discount": "$19.99 instead of $29.99",
+      "regular_price": "$29.99 once",
+      "deal_price": "$19.99 once",
+      "occasion": "black_friday",
+      "start_date": "2026-11-27",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://psychosonicconsulting.com/bibliome",
+      "verified_date": "2026-12-01",
+      "description": "Mac document library that files and answers questions about your PDFs with an on-device AI model."
+    },
+    {
+      "kind": "deal",
       "slug": "blitzreels-annual",
       "title": "BlitzReels annual plans — Black Friday",
       "provider": "BlitzReels",
@@ -5610,6 +5642,19 @@
       "source_url": "https://blitzreels.com/pricing",
       "verified_date": "2026-11-28",
       "description": "AI video clipping. Renews at the normal annual price; monthly plans keep their normal price."
+    },
+    {
+      "kind": "deal",
+      "slug": "buble-annual-plans",
+      "title": "Buble annual plans — Black Friday",
+      "provider": "Buble",
+      "category": "ai_tool_api",
+      "discount": "10% off the first year of annual plans",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://buble.ai/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI video, image and audio generator with access to several models."
     },
     {
       "kind": "deal",
@@ -5674,6 +5719,21 @@
     },
     {
       "kind": "deal",
+      "slug": "crayo-hobby",
+      "title": "Crayo Hobby — Black Friday",
+      "provider": "Crayo",
+      "category": "ai_tool_api",
+      "discount": "90% off your first month of Hobby",
+      "regular_price": "$29/month",
+      "deal_price": "$3 for the first month",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://www.crayo.ai/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI clipping tool that turns podcasts, streams and long videos into short clips."
+    },
+    {
+      "kind": "deal",
       "slug": "creatune-annual",
       "title": "Creatune annual plans — Black Friday",
       "provider": "Creatune",
@@ -5703,20 +5763,6 @@
       "expiry_date": "2026-12-01",
       "source_url": "https://devintern.com/pricing/",
       "verified_date": "2026-11-27"
-    },
-    {
-      "kind": "deal",
-      "slug": "draw3d-plans",
-      "title": "Draw3D plans — Cyber Monday",
-      "provider": "Draw3D",
-      "category": "ai_tool_api",
-      "discount": "30% off all plans",
-      "promo_code": "CYBER30",
-      "occasion": "cyber_monday",
-      "expiry_date": "2026-12-01",
-      "source_url": "https://draw3d.online/pricing",
-      "verified_date": "2026-11-30",
-      "description": "Turns sketches and region boxes into photorealistic AI renders and video. The code is applied automatically."
     },
     {
       "kind": "deal",
@@ -6162,6 +6208,20 @@
     },
     {
       "kind": "deal",
+      "slug": "recraft-yearly-plans",
+      "title": "Recraft yearly plans — Black Friday",
+      "provider": "Recraft",
+      "category": "ai_tool_api",
+      "discount": "40% off the first year of any new yearly plan",
+      "deal_price": "From $6/month, billed annually",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://www.recraft.ai/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI image and vector design tool for brand assets, logos and illustrations."
+    },
+    {
+      "kind": "deal",
       "slug": "rightblogger-annual-plans",
       "title": "RightBlogger annual plans — Black Friday",
       "provider": "RightBlogger",
@@ -6360,6 +6420,21 @@
     },
     {
       "kind": "deal",
+      "slug": "vector-ink-lifetime",
+      "title": "Vector Ink Lifetime — Black Friday",
+      "provider": "Vector Ink",
+      "category": "ai_tool_api",
+      "discount": "Lifetime for $49.99 instead of $79.99",
+      "regular_price": "$79.99 once",
+      "deal_price": "$49.99 once",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://vectorink.io/",
+      "verified_date": "2026-12-01",
+      "description": "Browser vector design tool with AI image-to-SVG, upscaling and an AI assistant."
+    },
+    {
+      "kind": "deal",
       "slug": "vocova-yearly-plans",
       "title": "Vocova yearly plans — Black Friday",
       "provider": "Vocova",
@@ -6418,6 +6493,21 @@
       "source_url": "https://www.zebracat.ai/pricing",
       "verified_date": "2026-11-29",
       "description": "AI video generator that turns text, scripts and blog posts into short videos. Cat Mode 50% off, Super Cat 55% off, Unlimited Cat 65% off, yearly plans only."
+    },
+    {
+      "kind": "deal",
+      "slug": "zeptap-plans",
+      "title": "Zeptap plans — Black Friday",
+      "provider": "Zeptap",
+      "category": "coding_agent",
+      "discount": "50% off every plan",
+      "regular_price": "$199 once (Lifetime)",
+      "deal_price": "$99 once (Lifetime)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-01",
+      "source_url": "https://zeptap.com/pricing",
+      "verified_date": "2026-12-01",
+      "description": "Mac app for driving Claude Code and Codex from an iPhone or iPad; runs on your Mac."
     },
     {
       "kind": "deal",
@@ -6827,6 +6917,21 @@
     },
     {
       "kind": "deal",
+      "slug": "deepai-plans",
+      "title": "DeepAI plans — Black Friday",
+      "provider": "DeepAI",
+      "category": "ai_subscription",
+      "discount": "30% off any plan",
+      "promo_code": "BLACKFRIDAY",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://deepai.org/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI chat, image, video, music and voice tools in one subscription."
+    },
+    {
+      "kind": "deal",
       "slug": "device-mcp-licenses",
       "title": "Device MCP licenses — Black Friday",
       "provider": "Device MCP",
@@ -6839,6 +6944,20 @@
       "source_url": "https://devicemcp.ai/pricing",
       "verified_date": "2026-11-30",
       "description": "Device MCP is an MCP server that lets AI agents control an iPhone or iPad from a Mac."
+    },
+    {
+      "kind": "deal",
+      "slug": "draw3d-plans",
+      "title": "Draw3D plans — Cyber Monday",
+      "provider": "Draw3D",
+      "category": "ai_tool_api",
+      "discount": "30% off all plans",
+      "promo_code": "CYBER30",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-03",
+      "source_url": "https://draw3d.online/pricing",
+      "verified_date": "2026-12-01",
+      "description": "Turns sketches and region boxes into photorealistic AI renders and video. The code is applied automatically."
     },
     {
       "kind": "deal",
@@ -6972,6 +7091,20 @@
       "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
       "source_url": "https://layerwise.app/pricing",
       "verified_date": "2026-11-30"
+    },
+    {
+      "kind": "deal",
+      "slug": "luma-ai-plans",
+      "title": "Luma AI plans — Black Friday",
+      "provider": "Luma AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off your first plan payment",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://www.luma.ai/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI video and image generation (Dream Machine) from Luma."
     },
     {
       "kind": "deal",
@@ -7181,6 +7314,35 @@
     },
     {
       "kind": "deal",
+      "slug": "toone-lifetime",
+      "title": "Toone Lifetime — Black Friday Week",
+      "provider": "Toone",
+      "category": "coding_agent",
+      "discount": "80% off Toone Lifetime",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://trytoone.com/en",
+      "verified_date": "2026-12-01",
+      "description": "Mac app for routines that mix scripts and AI agent steps."
+    },
+    {
+      "kind": "deal",
+      "slug": "voicy-annual",
+      "title": "Voicy annual plan — Black Friday",
+      "provider": "Voicy",
+      "category": "ai_tool_api",
+      "discount": "Extra 20% off the annual plan",
+      "promo_code": "BFCM20",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://usevoicy.com/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI voice dictation that types into any app, including Gmail, Google Docs, ChatGPT and Claude."
+    },
+    {
+      "kind": "deal",
       "slug": "wiredesk-growth-scale",
       "title": "Wiredesk Growth and Scale — Black Friday",
       "provider": "Wiredesk",
@@ -7229,6 +7391,21 @@
     },
     {
       "kind": "deal",
+      "slug": "wordhero-plans",
+      "title": "WordHero plans — Black Friday",
+      "provider": "WordHero",
+      "category": "ai_tool_api",
+      "discount": "Extra 30% off at checkout",
+      "promo_code": "BF30",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://wordhero.co/pricing/",
+      "verified_date": "2026-12-01",
+      "description": "AI content writer for marketing and SEO copy."
+    },
+    {
+      "kind": "deal",
       "slug": "zxclip-license",
       "title": "ZxClip one-time license — Black Friday",
       "provider": "ZxClip",
@@ -7260,6 +7437,36 @@
     },
     {
       "kind": "deal",
+      "slug": "kanko-license",
+      "title": "Kanko licence — Cyber Monday week",
+      "provider": "Kanko",
+      "category": "coding_agent",
+      "discount": "Full licence for $5 instead of $19",
+      "regular_price": "$19 once",
+      "deal_price": "$5 once",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-04",
+      "source_url": "https://getkanko.com/",
+      "verified_date": "2026-12-01",
+      "description": "Mac app for visual prompt handoffs to AI coding tools."
+    },
+    {
+      "kind": "deal",
+      "slug": "musicfy-plans",
+      "title": "Musicfy plans — Black Friday",
+      "provider": "Musicfy",
+      "category": "ai_tool_api",
+      "discount": "60% off Starter, Professional and Studio, locked for life",
+      "regular_price": "$24.99/month (Starter, monthly)",
+      "deal_price": "$9.99/month (Starter, monthly)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-04",
+      "source_url": "https://www.musicfy.lol/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI music generator with custom AI voices and voice-to-instrument conversion."
+    },
+    {
+      "kind": "deal",
       "slug": "openllm-pro",
       "title": "OpenLLM Pro — limited-time price",
       "provider": "OpenLLM",
@@ -7286,6 +7493,19 @@
       "source_url": "https://snapdub.ai/",
       "verified_date": "2026-11-28",
       "description": "AI clipping tool that turns long videos into short captioned clips. First month only."
+    },
+    {
+      "kind": "deal",
+      "slug": "tripo-ai-annual-plans",
+      "title": "Tripo Studio annual plans — Black Friday",
+      "provider": "Tripo AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 65% off annual plans",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-04",
+      "source_url": "https://www.tripo3d.ai/pricing",
+      "verified_date": "2026-12-01",
+      "description": "AI 3D model generator that turns text and images into 3D assets."
     },
     {
       "kind": "deal",
