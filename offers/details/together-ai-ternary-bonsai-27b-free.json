@@ -1,0 +1,27 @@
+{
+  "summary": "Together AI lists PrismML's Ternary Bonsai 27B (API model Prism-ML/Ternary-Bonsai-27B, 262K context) on its serverless infrastructure at Free per 1M input tokens and Free per 1M output tokens. The model page says it serves 27B-class reasoning and tool calling at no cost. No end date or usage cap is stated.",
+  "claim_steps": [
+    "Create a Together AI account and API key",
+    "Call the serverless endpoint with model Prism-ML/Ternary-Bonsai-27B"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.together.ai/models/prism-ml-ternary-bonsai-27b",
+      "title": "Ternary Bonsai 27B API: Pricing, Benchmarks & Docs | Together AI",
+      "text": "On Together AI it costs Free per 1M input tokens and Free per 1M output tokens. Available free on Together AI serverless infrastructure. Serve 27B-class reasoning and tool calling through the Together AI serverless endpoint at no cost."
+    },
+    {
+      "type": "link",
+      "url": "https://www.together.ai/pricing",
+      "title": "Pricing | Together AI",
+      "text": "Ternary Bonsai 27B — Input: Free — Output: Free"
+    },
+    {
+      "type": "link",
+      "url": "https://dev.to/shiva_prasad_cc614c6ee026/new-free-llm-api-credits-added-in-mid-november-2026-4fbh",
+      "title": "New free LLM API credits added in mid-November 2026",
+      "text": "Together AI (single free model), added in the 13-16 Nov window: the pricing page is \"listing Ternary Bonsai 27B as free for input and output\"; the page also lists paid models."
+    }
+  ]
+}
