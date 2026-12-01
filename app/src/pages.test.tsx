@@ -1307,11 +1307,7 @@ describe("trust vocabulary on the rendered surfaces (#507)", () => {
     const markup = renderToStaticMarkup(<HomePage index={index} />);
     const graph = allJsonLd(markup)
       .map((block) => block["@graph"])
-      .find(Array.isArray) as {
-      "@type"?: string;
-      name: string;
-      description: string;
-    }[];
+      .find(Array.isArray) as { "@type"?: string; name: string; description: string }[];
     const collection = graph.find(
       (node) => node["@type"] === "CollectionPage",
     )!;

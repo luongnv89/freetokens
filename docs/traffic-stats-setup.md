@@ -3,8 +3,8 @@
 Issue #62 adds a live traffic view to the site; #250 extends it to an
 all-time visit total on every page. The traffic strip now shows that
 total plus the current page's own all-time views; it no longer shows a
-"today" count or requests the 1-day window (#847). Counts refresh on every page
-load — never baked in at build time. Counting is done by
+"today" count or requests the 1-day window (#847). Counts refresh on
+every page load — never baked in at build time. Counting is done by
 [GoatCounter](https://www.goatcounter.com), open-source (EUPL), cookieless
 web analytics whose hosted service is **free for non-commercial sites**
 (unlimited pageviews; donation-supported).
@@ -148,7 +148,8 @@ payload keeps the whole strip hidden.
 2. Visit the live site, open devtools, and confirm two strip requests:
    `…/counter/TOTAL.json` (all-time, no query) and the current page's
    `…/counter/%2F<path>.json` (offer detail pages skip it; their hero
-   already shows that count). No `start=`/`end=` window is requested.
+   already shows that count). The strip requests no `start=`/`end=`
+   window (the per-offer "Hot today" badge still does).
    Each returns `200` with `{"count": "…"}`; the strip reveals itself
    with the all-time number (the "this page" chip appears when its
    request succeeds). (If they return `403`, re-check Step 1.3 — the
