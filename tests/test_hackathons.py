@@ -244,6 +244,26 @@ class ValidateOffersWiringTests(unittest.TestCase):
         with self.assertRaises(validate_offers.SchemaMismatch):
             validate_offers.check_hackathon_schema_matches_model(drifted)
 
+    def test_schema_max_items_drift_detected(self):
+        for path, field in (
+            (("themes",), "themes"),
+            (("prizes", "properties", "lines"), "prizes.lines"),
+        ):
+            for bad in (None, 99):
+                drifted = json.loads(json.dumps(SCHEMA))
+                prop = drifted["properties"]
+                for key in path:
+                    prop = prop[key]
+                if bad is None:
+                    del prop["maxItems"]
+                else:
+                    prop["maxItems"] = bad
+                with self.subTest(field=field, max_items=bad):
+                    with self.assertRaisesRegex(
+                        validate_offers.SchemaMismatch, f"{field} maxItems"
+                    ):
+                        validate_offers.check_hackathon_schema_matches_model(drifted)
+
     def test_validate_offers_gates_hackathons(self):
         with tempfile.TemporaryDirectory() as tmp:
             hdir = Path(tmp, "hackathons")

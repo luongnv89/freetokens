@@ -213,6 +213,16 @@ def check_hackathon_schema_matches_model(schema: dict) -> None:
             raise SchemaMismatch(
                 f"hackathon schema {name} maxLength does not match hackathon_model.LIMITS"
             )
+    max_items = {
+        "themes": (props["themes"], hackathon_model.MAX_THEMES),
+        "prizes.lines": (props["prizes"]["properties"]["lines"], hackathon_model.MAX_PRIZE_LINES),
+    }
+    for name, (prop, limit) in max_items.items():
+        if prop.get("maxItems") != limit:
+            raise SchemaMismatch(
+                f"hackathon schema {name} maxItems does not match hackathon_model "
+                f"({prop.get('maxItems')!r} != {limit})"
+            )
 
 
 def validate_leads(leads_dir: str, offer_slugs: set, today=None) -> tuple:
