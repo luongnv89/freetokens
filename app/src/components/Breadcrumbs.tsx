@@ -35,6 +35,10 @@ type BreadcrumbsProps =
       baseUrl?: string;
     }
   | {
+      page: "hackathons";
+      baseUrl?: string;
+    }
+  | {
       page: "privacy";
       baseUrl?: string;
     }
@@ -94,6 +98,13 @@ function buildBreadcrumbItems(props: BreadcrumbsProps): BreadcrumbItem[] {
     return [
       { name: "Offers", href: "./index.html", item: `${baseUrl}/` },
       { name: "Deals", item: `${baseUrl}/deals.html` },
+    ];
+  }
+
+  if (props.page === "hackathons") {
+    return [
+      { name: "Offers", href: "./index.html", item: `${baseUrl}/` },
+      { name: "Hackathons", item: `${baseUrl}/hackathons.html` },
     ];
   }
 

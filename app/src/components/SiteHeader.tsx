@@ -29,7 +29,14 @@ export function SiteHeader({
   pageViews = true,
 }: {
   depth?: number;
-  current?: "home" | "archive" | "unverified" | "deals" | "privacy" | "about";
+  current?:
+    | "home"
+    | "archive"
+    | "unverified"
+    | "deals"
+    | "hackathons"
+    | "privacy"
+    | "about";
   pageViews?: boolean;
 }) {
   const up = "../".repeat(depth);
@@ -92,6 +99,13 @@ export function SiteHeader({
             aria-current={current === "deals" ? "page" : undefined}
           >
             Deals
+          </a>
+          <a
+            href={`${up}hackathons.html`}
+            title="Upcoming hackathons with prizes or API credits, not free offers"
+            aria-current={current === "hackathons" ? "page" : undefined}
+          >
+            Hackathons
           </a>
           <a
             href={`${up}about.html`}

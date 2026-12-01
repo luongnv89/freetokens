@@ -10,6 +10,7 @@ const ROUTES = [
   "/archive.html",
   "/unverified.html",
   "/deals.html",
+  "/hackathons.html",
   "/privacy.html",
   "/offers/cursor-hobby-plan.html",
 ];
@@ -54,6 +55,8 @@ for (const route of ROUTES) {
       await expect(page.locator("h1")).toHaveText("Unverified offers");
     } else if (route === "/deals.html") {
       await expect(page.locator("h1")).toHaveText("AI deals");
+    } else if (route === "/hackathons.html") {
+      await expect(page.locator("h1")).toHaveText("Upcoming hackathons");
     } else if (route.startsWith("/unverified/")) {
       await expect(page.locator("h1")).toHaveText(LEAD!.title);
     } else if (route === "/privacy.html") {

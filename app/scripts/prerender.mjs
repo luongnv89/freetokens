@@ -151,7 +151,13 @@ await build({
 });
 
 try {
-  const { renderRoute, leadMetaDescription, dealMetaDescription, dealsPageDescription } = await import(
+  const {
+    renderRoute,
+    leadMetaDescription,
+    dealMetaDescription,
+    dealsPageDescription,
+    hackathonsPageDescription,
+  } = await import(
     pathToFileURL(outfile).href
   );
   const indexPath = path.join(distDir, "index.html");
@@ -394,6 +400,22 @@ try {
     }),
   );
   written.push("deals.html");
+
+  // Hackathons page (/hackathons.html, #848): upcoming events, from
+  // offers.json's `hackathons` section only. No per-event pages: each card
+  // links out to the event's own page.
+  await writeFile(
+    path.join(distDir, "hackathons.html"),
+    fillPage({
+      markup: await renderRoute({ page: "hackathons" }, origin),
+      title: "Upcoming AI hackathons · Free AI Credits",
+      description: hackathonsPageDescription,
+      canonical: `${origin}/hackathons.html`,
+      page: "hackathons",
+      baseUrl: origin,
+    }),
+  );
+  written.push("hackathons.html");
 
   // Privacy policy (/privacy.html).
   await writeFile(

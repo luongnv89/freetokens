@@ -22,7 +22,14 @@ export function SiteFooter({
   current,
 }: {
   depth?: number;
-  current?: "home" | "archive" | "unverified" | "deals" | "privacy" | "about";
+  current?:
+    | "home"
+    | "archive"
+    | "unverified"
+    | "deals"
+    | "hackathons"
+    | "privacy"
+    | "about";
 }) {
   const up = "../".repeat(depth);
   const homeHref = `${up || "./"}index.html`;
@@ -61,6 +68,13 @@ export function SiteFooter({
           aria-current={current === "deals" ? "page" : undefined}
         >
           Deals
+        </a>
+        <span aria-hidden="true">&middot;</span>
+        <a
+          href={`${up}hackathons.html`}
+          aria-current={current === "hackathons" ? "page" : undefined}
+        >
+          Hackathons
         </a>
         <span aria-hidden="true">&middot;</span>
         <a

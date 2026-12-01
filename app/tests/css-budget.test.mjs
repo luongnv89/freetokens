@@ -52,7 +52,13 @@ const APP_ROOT = path.resolve(import.meta.dirname, "..");
 // banner, the discount pill with its struck-through regular price, and the
 // deals listing / related-card hue — measured 59,196 raw, so the ceiling
 // moves to 59,500.
-const PYTHON_INLINE_CSS_BYTES = 59_500;
+//
+// 2026-12-01 (#848): hackathons — the "events, not free offers" note, the
+// format chips + region select row (the select reuses the sort control's
+// rules), the place / prize-total / quoted prize-line styles and the
+// listing's no-animation rule — measured 59,906 raw, so the ceiling moves
+// to 60,000.
+const PYTHON_INLINE_CSS_BYTES = 60_000;
 
 function cssBytesIn(dir) {
   let total = 0;

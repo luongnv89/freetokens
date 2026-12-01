@@ -123,6 +123,7 @@ export function buildSitemap(index, baseUrl = DEFAULT_BASE_URL, options = {}) {
     { path: "/archive.html", lastmod: generatedDate },
     { path: "/unverified.html", lastmod: generatedDate },
     { path: "/deals.html", lastmod: generatedDate },
+    { path: "/hackathons.html", lastmod: generatedDate },
     { path: "/privacy.html", lastmod: generatedDate },
     { path: "/about.html", lastmod: generatedDate },
     { path: "/brand-showcase.html", lastmod: generatedDate },
