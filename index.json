@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:41:05Z",
+  "generated_at": "2026-12-01T02:49:38Z",
   "count": 363,
   "active_count": 291,
   "expired_count": 72,
@@ -7105,22 +7105,6 @@
       "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
       "source_url": "https://pixara.ai/pricing",
       "verified_date": "2026-11-28"
-    },
-    {
-      "kind": "deal",
-      "slug": "runable-plans",
-      "title": "Runable monthly and yearly plans — Black Friday",
-      "provider": "Runable",
-      "category": "ai_subscription",
-      "discount": "75% off monthly and yearly plans",
-      "regular_price": "$240/year",
-      "deal_price": "$60 first year",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-03",
-      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
-      "source_url": "https://runable.com/offers/black-friday",
-      "verified_date": "2026-12-01",
-      "description": "One subscription for chat, image and video AI models, plus websites and slides from a prompt. Monthly is $5 for the first month, then $20/month."
     },
     {
       "kind": "deal",
