@@ -149,7 +149,7 @@ for (const viewport of [
           wrapped: cards.flatMap((c) =>
             [
               ...c.querySelectorAll(
-                ".hackathon-deadline > strong, .hackathon-deadline > time, .r-vfd",
+                ".hackathon-deadline > strong, .hackathon-deadline > time, .hackathon-deadline-note, .r-vfd",
               ),
             ]
               .filter((el) => lines(el) > 1)

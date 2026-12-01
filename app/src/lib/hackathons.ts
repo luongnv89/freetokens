@@ -72,7 +72,7 @@ export function daysUntil(iso: string, today: string): number {
  * The deadline badge text, counted from the build day: "closes today",
  * "closes tomorrow", "closes in N days". When the page states no
  * registration deadline the event's end date is used, and the badge says
- * "ends" instead of "closes"; the card then adds a visible "registration
+ * "ends" instead of "closes"; the card then adds a visible "reg.
  * deadline not stated" label (and a tooltip) so the two never read alike.
  */
 export function deadlineBadge(h: Hackathon, today: string): string {

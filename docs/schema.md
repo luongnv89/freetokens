@@ -237,7 +237,7 @@ or a `credits` line. The build lists an event through its closing day —
 hides it from the next day (UTC build clock, ADR 0001). `/hackathons.html`
 sorts by that closing day, nearest first, shows a "closes today / tomorrow /
 in N days" badge counted from the build day ("ends …" plus a visible
-"registration deadline not stated" label when only the end date is known),
+"reg. deadline not stated" label when only the end date is known),
 an "Event page →" link out on every card, and filters by format (`?format=online|in-person`; hybrid events
 match both) and region (`?region=`, in-person and hybrid events only).
 Fictional test fixtures live in `tests/fixtures/hackathons/`; never copy

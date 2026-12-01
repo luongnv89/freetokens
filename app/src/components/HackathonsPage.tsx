@@ -130,7 +130,7 @@ export function HackathonRow({
               <>
                 <span className="hackathon-deadline-sep"> · </span>
                 <span className="hackathon-deadline-note">
-                  registration deadline not stated
+                  reg. deadline not stated
                 </span>
               </>
             )}

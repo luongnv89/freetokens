@@ -196,14 +196,14 @@ describe("Hackathons page (#848)", () => {
     );
     // "ends" (end-date fallback) always says the registration deadline is
     // unstated; "closes" never does.
-    expect(within(sf).getByText("registration deadline not stated")).toBeInTheDocument();
+    expect(within(sf).getByText("reg. deadline not stated")).toBeInTheDocument();
     expect(sf.querySelector(".hackathon-deadline")).toHaveAttribute(
       "title",
       expect.stringContaining("Registration deadline not stated"),
     );
-    expect(within(online).queryByText("registration deadline not stated")).toBeNull();
+    expect(within(online).queryByText("reg. deadline not stated")).toBeNull();
     // The unstated-deadline note never glues onto the date
-    // ("Nov 29, 2026registration deadline not stated").
+    // ("Nov 29, 2026reg. deadline not stated").
     expect(sf.querySelector(".row-rail")!.textContent).not.toMatch(/\d{4}[A-Za-z]/);
     for (const card of cards) {
       expect(card.querySelector("[data-ft-offer-id]")).toBeNull();

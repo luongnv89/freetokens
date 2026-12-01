@@ -13,7 +13,7 @@ regenerated on every deploy; entries here cover behavior, not content edits.
   rule and `unknown` / `null` for anything the event page does not state. A
   new Hackathons tab (`/hackathons.html`) lists open events nearest
   registration deadline first, with a "closes in N days" badge counted from
-  the build day ("ends in N days" plus "registration deadline not stated"
+  the build day ("ends in N days" plus "reg. deadline not stated"
   when the page gives only an end date), format chips (`?format=`) and a
   region select (`?region=`); each card has an "Event page →" link out. Hackathons ride in a
   separate `hackathons` section of `index.json` (each entry

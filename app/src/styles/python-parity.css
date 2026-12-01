@@ -3562,12 +3562,14 @@ figure.proof-screenshot {
   text-underline-offset: 3px;
 }
 /* Deadline rail: one fact per line on desktop, and no fact ever breaks
-   inside itself ("closes in 10 days", "Dec 11, 2026", "checked …"). */
+   inside itself ("closes in 10 days", "Dec 11, 2026", "reg. deadline not
+   stated", "checked …"). */
 .hackathon-card .row-rail > * {
   display: block;
 }
 .hackathon-deadline > strong,
 .hackathon-deadline > time,
+.hackathon-deadline-note,
 .hackathon-card .r-vfd {
   white-space: nowrap;
 }
