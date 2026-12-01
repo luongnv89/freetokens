@@ -202,6 +202,9 @@ describe("Hackathons page (#848)", () => {
       expect.stringContaining("Registration deadline not stated"),
     );
     expect(within(online).queryByText("registration deadline not stated")).toBeNull();
+    // The unstated-deadline note never glues onto the date
+    // ("Nov 29, 2026registration deadline not stated").
+    expect(sf.querySelector(".row-rail")!.textContent).not.toMatch(/\d{4}[A-Za-z]/);
     for (const card of cards) {
       expect(card.querySelector("[data-ft-offer-id]")).toBeNull();
     }

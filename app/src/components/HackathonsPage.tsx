@@ -127,9 +127,12 @@ export function HackathonRow({
             <strong>{deadlineBadge(h, buildDay)}</strong>{" "}
             <time dateTime={closes}>{humanDate(closes)}</time>
             {deadlineStated ? null : (
-              <span className="hackathon-deadline-note">
-                registration deadline not stated
-              </span>
+              <>
+                <span className="hackathon-deadline-sep"> · </span>
+                <span className="hackathon-deadline-note">
+                  registration deadline not stated
+                </span>
+              </>
             )}
           </span>
           <span className="r-vfd" title={`checked ${humanDate(h.verified_at)}`}>

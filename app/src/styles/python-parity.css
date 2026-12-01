@@ -3566,11 +3566,6 @@ figure.proof-screenshot {
 .hackathon-card .row-rail > * {
   display: block;
 }
-.hackathon-deadline {
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0;
-}
 .hackathon-deadline > strong,
 .hackathon-deadline > time,
 .hackathon-card .r-vfd {
@@ -3580,7 +3575,13 @@ figure.proof-screenshot {
   content: none;
 }
 .hackathon-deadline-note {
+  display: block;
   font-style: italic;
+}
+/* Separator before the note: hidden on desktop (the note is its own line),
+   shown on phones where the rail is one wrapping line. */
+.hackathon-deadline-sep {
+  display: none;
 }
 @media (max-width: 48rem) {
   .card.hackathon-card {
@@ -3593,7 +3594,10 @@ figure.proof-screenshot {
   .hackathon-card .row-rail > * {
     display: inline;
   }
-  .hackathon-deadline-note::before,
+  .hackathon-deadline-note,
+  .hackathon-deadline-sep {
+    display: inline;
+  }
   .hackathon-card .r-vfd::before {
     content: " · ";
   }
