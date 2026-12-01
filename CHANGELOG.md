@@ -5,6 +5,10 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 
 ## Unreleased
 
+- **Traffic strip (#847):** the header traffic strip no longer shows a
+  "today" visit count, and page loads no longer request GoatCounter's
+  1-day counter window. The all-time "visits" total and the "this page"
+  count are unchanged; the privacy page now describes only those two.
 - **Featured deals (#815):** an optional boolean `featured` deal field
   (default `false`; `true` / `false` are accepted, an empty or null value
   means not featured, and anything else is rejected, identically by

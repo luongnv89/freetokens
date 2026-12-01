@@ -1,9 +1,10 @@
 # Live traffic stats setup (GoatCounter)
 
 Issue #62 adds a live traffic view to the site; #250 extends it to an
-all-time visit total on every page, with today and trailing-90-day
-windows kept when those fetches succeed. Counts refresh on every page
-load — never baked in at build time. Counting is done by
+all-time visit total on every page. The traffic strip now shows that
+total plus the current page's own all-time views; it no longer shows a
+"today" count or requests the 1-day window (#847). Counts refresh on
+every page load — never baked in at build time. Counting is done by
 [GoatCounter](https://www.goatcounter.com), open-source (EUPL), cookieless
 web analytics whose hosted service is **free for non-commercial sites**
 (unlimited pageviews; donation-supported).
@@ -126,14 +127,14 @@ has two shapes:
 | Call | URL | Window |
 | --- | --- | --- |
 | `ftCounterUrl()` / `ftCounterUrl(null)` | `/counter/TOTAL.json` | **All-time** — no `start`/`end`. Same unwindowed route per-offer views already use (`/counter/%2Foffers%2F<slug>.html.json`). |
-| `ftCounterUrl(1)` | `/counter/TOTAL.json?start=&end=` | **Today** — `end` is exclusive midnight tomorrow so today is included. |
+| `ftCounterUrl(1)` | `/counter/TOTAL.json?start=&end=` | **Today** — `end` is exclusive midnight tomorrow so today is included. The traffic strip no longer requests it (#847). |
 | `ftCounterUrl(90)` | same, 90-day span | **Trailing 90 days** including today. |
 
 Do not add a cache-buster query param — it is inert (see *Freshness*
 above). Never pass `0` for `days` (`ftCounterUrl` clamps it to 1); a
-window with `start == end` returns 0 forever (#102). The footer strip
-reveals itself once the all-time total arrives and fills today / 90-day
-chips only when those responses parse; a blocked or empty all-time
+window with `start == end` returns 0 forever (#102). The traffic strip
+reveals itself once the all-time total arrives and fills the "this page"
+chip only when that response parses; a blocked or empty all-time
 payload keeps the whole strip hidden.
 
 ## Verification
@@ -144,11 +145,14 @@ payload keeps the whole strip hidden.
    - Every page footer contains the hidden strip
      (`<p class="stat-strip" id="ft-traffic" … hidden>`), including the
      all-time chip (`#ft-traffic-total`).
-2. Visit the live site, open devtools, and confirm three requests:
-   `…/counter/TOTAL.json` (all-time, no query), plus today and 90-day
-   windowed URLs. Each returns `200` with `{"count": "…"}`; the strip
-   reveals itself with the all-time number (today / 90-day chips appear
-   when those succeed). (If they return `403`, re-check Step 1.3 — the
+2. Visit the live site, open devtools, and confirm two strip requests:
+   `…/counter/TOTAL.json` (all-time, no query) and the current page's
+   `…/counter/%2F<path>.json` (offer detail pages skip it; their hero
+   already shows that count). The strip requests no `start=`/`end=`
+   window (the per-offer "Hot today" badge still does).
+   Each returns `200` with `{"count": "…"}`; the strip reveals itself
+   with the all-time number (the "this page" chip appears when its
+   request succeeds). (If they return `403`, re-check Step 1.3 — the
    visitor counter must be allowed.) `count.js` must load from
    `https://gc.zgo.at/count.js` — the CSP allowlists that origin in
    `script-src` and `connect-src` (#250 / the #227 regression).
