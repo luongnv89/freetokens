@@ -1,0 +1,13 @@
+# Unverified lead (offer-hunter): seen on X, Reddit, or the web; not confirmed on an official page.
+# Never an offer: listed on the Unverified page for 3 days after the newest post.
+slug: agentrouter-agentrouter-free-credits
+provider: "AgentRouter"
+title: "AgentRouter Free Credits"
+claim: "AgentRouter Free Credits: $25 one-time; $25 per daily check-in; $50 per invite. Invite bonus is referral-based; base credit is the lead."
+amount_claimed: "$25 one-time free credits"
+sources: [{"url": "https://aifree.dev/offer/agentrouter-free-credits", "type": "web", "author": null, "handle": null, "date": "2026-11-28"}]
+first_seen: 2026-12-01
+last_seen: 2026-12-01
+reason: bot_walled
+reason_detail: "The provider's homepage and about page returned only a WAF challenge script with no readable text, so no official page could confirm the credit. Other public posts cite different sign-up amounts, so the $25 figure is the lead's claim only."
+official_urls_tried: ["https://agentrouter.org/", "https://agentrouter.org/about"]
