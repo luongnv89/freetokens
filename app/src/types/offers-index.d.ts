@@ -34,6 +34,10 @@ export interface OffersIndex {
    * Deals (#809): time-limited DISCOUNTS on paid AI products, kept apart from the free offers. Never counted in count / active_count / expired_count, never in offers, offers.jsonl, search, the feed or offer pages. Only deals still running at build time are listed (a deal is hidden from the day after its expiry_date), soonest-ending first. Every entry carries kind: deal.
    */
   deals?: Deal[];
+  /**
+   * Hackathons (#848): upcoming hackathons (AI/ML, LLM/agents, developer tools) with prizes or API credits, kept apart from the free offers. Never counted in count / active_count / expired_count, never in offers, offers.jsonl, search, the feed or offer pages. Only events still open at build time are listed (hidden from the day after registration_deadline, or end_date when the deadline is null), nearest closing day first. Every entry carries kind: hackathon.
+   */
+  hackathons?: Hackathon[];
 }
 /**
  * One offer entry in the generated index. Mirrors the YAML source fields plus the slug and the build-time-computed status.
@@ -220,4 +224,119 @@ export interface Deal {
    * Optional: one or two sentences of terms quoted or closely paraphrased from the official page (who qualifies, which plan).
    */
   description?: string;
+}
+/**
+ * One open hackathon in the generated index (#848): the hackathons/<slug>.yaml fields plus kind and slug, with location always present (null for online events). Mirrors schemas/hackathon.schema.json.
+ */
+export interface Hackathon {
+  /**
+   * Always 'hackathon': marks the entry as an event, never a free offer.
+   */
+  kind: "hackathon";
+  /**
+   * File name of the source hackathons/<slug>.yaml without extension.
+   */
+  slug: string;
+  /**
+   * Event name as the event page states it.
+   */
+  title: string;
+  /**
+   * Who runs the event, as the event page names it.
+   */
+  organizer: string;
+  /**
+   * The event's own page (the card's outbound link).
+   */
+  url: string;
+  /**
+   * online = fully remote; in-person = on site only; hybrid = both.
+   */
+  format: "online" | "in-person" | "hybrid";
+  /**
+   * Where an in-person or hybrid event happens; required (never null) for those formats and null or absent for online events.
+   */
+  location: {
+    /**
+     * City as the page states it, or "unknown".
+     */
+    city: string;
+    /**
+     * Country as the page states it, or "unknown".
+     */
+    country: string;
+    /**
+     * World region used by the region filter on /hackathons.html.
+     */
+    region: "europe" | "north-america" | "latin-america" | "asia" | "africa" | "middle-east" | "oceania";
+  } | null;
+  /**
+   * First day of the event, YYYY-MM-DD, or null when the page does not state it. Not after end_date.
+   */
+  start_date: string | null;
+  /**
+   * Last day of the event (or of the submission period), YYYY-MM-DD, or null when the page does not state it.
+   */
+  end_date: string | null;
+  /**
+   * Last day to register, YYYY-MM-DD, or null when the page does not state it. Not after end_date. At least one of registration_deadline and end_date must be set: the build hides the event the day after registration_deadline, or after end_date when the deadline is null.
+   */
+  registration_deadline: string | null;
+  /**
+   * Short theme tags taken from the event page, e.g. ["AI agents", "Developer tools"].
+   *
+   * @minItems 1
+   * @maxItems 6
+   */
+  themes:
+    | [string]
+    | [string, string]
+    | [string, string, string]
+    | [string, string, string, string]
+    | [string, string, string, string, string]
+    | [string, string, string, string, string, string];
+  /**
+   * Prizes quoted from the event page.
+   */
+  prizes: {
+    /**
+     * Per-place prize lines quoted verbatim, e.g. "First Place: $5,000 USD". Empty when the page lists none.
+     *
+     * @maxItems 8
+     */
+    lines:
+      | []
+      | [string]
+      | [string, string]
+      | [string, string, string]
+      | [string, string, string, string]
+      | [string, string, string, string, string]
+      | [string, string, string, string, string, string]
+      | [string, string, string, string, string, string, string]
+      | [string, string, string, string, string, string, string, string];
+    /**
+     * The total prize pool as the page states it, or "unknown".
+     */
+    total: string;
+  };
+  /**
+   * Optional: API or cloud credits for participants, quoted from the page. Omit when the page names none.
+   */
+  credits?: string;
+  /**
+   * Who may enter, quoted from the page, or "unknown".
+   */
+  eligibility: string;
+  /**
+   * The rule on pre-existing work, quoted from the page, or "unknown".
+   */
+  existing_work_rule: string;
+  /**
+   * The page the facts were checked on (the event page or its rules page).
+   */
+  source_url: string;
+  /**
+   * Day the event was last checked on source_url, YYYY-MM-DD. Never in the future.
+   */
+  verified_at: string;
 }

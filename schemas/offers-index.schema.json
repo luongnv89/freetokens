@@ -53,6 +53,13 @@
         "$ref": "#/$defs/Deal"
       },
       "description": "Deals (#809): time-limited DISCOUNTS on paid AI products, kept apart from the free offers. Never counted in count / active_count / expired_count, never in offers, offers.jsonl, search, the feed or offer pages. Only deals still running at build time are listed (a deal is hidden from the day after its expiry_date), soonest-ending first. Every entry carries kind: deal."
+    },
+    "hackathons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Hackathon"
+      },
+      "description": "Hackathons (#848): upcoming hackathons (AI/ML, LLM/agents, developer tools) with prizes or API credits, kept apart from the free offers. Never counted in count / active_count / expired_count, never in offers, offers.jsonl, search, the feed or offer pages. Only events still open at build time are listed (hidden from the day after registration_deadline, or end_date when the deadline is null), nearest closing day first. Every entry carries kind: hackathon."
     }
   },
   "$defs": {
@@ -339,6 +346,197 @@
           "minLength": 1,
           "maxLength": 500,
           "description": "Optional: one or two sentences of terms quoted or closely paraphrased from the official page (who qualifies, which plan)."
+        }
+      }
+    },
+    "Hackathon": {
+      "title": "Hackathon",
+      "description": "One open hackathon in the generated index (#848): the hackathons/<slug>.yaml fields plus kind and slug, with location always present (null for online events). Mirrors schemas/hackathon.schema.json.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "slug",
+        "title",
+        "organizer",
+        "url",
+        "format",
+        "start_date",
+        "end_date",
+        "registration_deadline",
+        "themes",
+        "prizes",
+        "eligibility",
+        "existing_work_rule",
+        "source_url",
+        "verified_at",
+        "location"
+      ],
+      "properties": {
+        "kind": {
+          "const": "hackathon",
+          "description": "Always 'hackathon': marks the entry as an event, never a free offer."
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "File name of the source hackathons/<slug>.yaml without extension."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Event name as the event page states it."
+        },
+        "organizer": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Who runs the event, as the event page names it."
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://",
+          "description": "The event's own page (the card's outbound link)."
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "online",
+            "in-person",
+            "hybrid"
+          ],
+          "description": "online = fully remote; in-person = on site only; hybrid = both."
+        },
+        "location": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "city",
+            "country",
+            "region"
+          ],
+          "description": "Where an in-person or hybrid event happens; required (never null) for those formats and null or absent for online events.",
+          "properties": {
+            "city": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "description": "City as the page states it, or \"unknown\"."
+            },
+            "country": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "description": "Country as the page states it, or \"unknown\"."
+            },
+            "region": {
+              "type": "string",
+              "enum": [
+                "europe",
+                "north-america",
+                "latin-america",
+                "asia",
+                "africa",
+                "middle-east",
+                "oceania"
+              ],
+              "description": "World region used by the region filter on /hackathons.html."
+            }
+          }
+        },
+        "start_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "First day of the event, YYYY-MM-DD, or null when the page does not state it. Not after end_date."
+        },
+        "end_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "Last day of the event (or of the submission period), YYYY-MM-DD, or null when the page does not state it."
+        },
+        "registration_deadline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "Last day to register, YYYY-MM-DD, or null when the page does not state it. Not after end_date. At least one of registration_deadline and end_date must be set: the build hides the event the day after registration_deadline, or after end_date when the deadline is null."
+        },
+        "themes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "description": "Short theme tags taken from the event page, e.g. [\"AI agents\", \"Developer tools\"]."
+        },
+        "prizes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "lines",
+            "total"
+          ],
+          "description": "Prizes quoted from the event page.",
+          "properties": {
+            "lines": {
+              "type": "array",
+              "maxItems": 8,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "description": "Per-place prize lines quoted verbatim, e.g. \"First Place: $5,000 USD\". Empty when the page lists none."
+            },
+            "total": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "description": "The total prize pool as the page states it, or \"unknown\"."
+            }
+          }
+        },
+        "credits": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "description": "Optional: API or cloud credits for participants, quoted from the page. Omit when the page names none."
+        },
+        "eligibility": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400,
+          "description": "Who may enter, quoted from the page, or \"unknown\"."
+        },
+        "existing_work_rule": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400,
+          "description": "The rule on pre-existing work, quoted from the page, or \"unknown\"."
+        },
+        "source_url": {
+          "type": "string",
+          "pattern": "^https://",
+          "description": "The page the facts were checked on (the event page or its rules page)."
+        },
+        "verified_at": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "Day the event was last checked on source_url, YYYY-MM-DD. Never in the future."
         }
       }
     }

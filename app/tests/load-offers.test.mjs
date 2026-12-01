@@ -189,9 +189,9 @@ describe("generated artifacts vs committed index.json", () => {
         now: new Date(committed.generated_at),
       });
     } catch (err) {
-      // An offer verified after the last regen is a stale index.json, not a
-      // bad verified_date: never backdate it, regenerate the index.
-      if (/verified_date is in the future/.test(String(err?.message))) {
+      // An offer (or hackathon, #848) verified after the last regen is a
+      // stale index.json, not a bad date: never backdate it, regenerate.
+      if (/verified_(?:date|at) [^:]*is in the future/.test(String(err?.message))) {
         throw new Error(
           `committed index.json (generated_at ${committed.generated_at}) is ` +
             "older than offers/ — regenerate it: " +

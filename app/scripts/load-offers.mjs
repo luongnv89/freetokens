@@ -30,6 +30,7 @@ import {
 } from "./validate-artifacts.mjs";
 import { defaultLeadsDir, loadLeads } from "./load-leads.mjs";
 import { defaultDealsDir, loadDeals } from "./load-deals.mjs";
+import { defaultHackathonsDir, loadHackathons } from "./load-hackathons.mjs";
 
 const REQUIRED_FIELDS = [
   "title",
@@ -641,6 +642,7 @@ export async function runPipeline({
   alwaysFreePath = defaultAlwaysFreePath(offersDir),
   leadsDir = defaultLeadsDir(offersDir),
   dealsDir = defaultDealsDir(offersDir),
+  hackathonsDir = defaultHackathonsDir(offersDir),
 }) {
   const today = todayISO(now);
   const offers = await loadOffers(offersDir, today);
@@ -661,6 +663,10 @@ export async function runPipeline({
     today,
     offers.map((o) => o.slug),
   );
+  // Hackathons (#848): upcoming events, never free offers. Their own section,
+  // like deals; events whose registration has closed are dropped here, at
+  // build time.
+  index.hackathons = await loadHackathons(hackathonsDir, today);
 
   await rm(outDir, { recursive: true, force: true });
   const detailsOut = path.join(outDir, DETAILS_DIRNAME);
@@ -736,17 +742,21 @@ async function main(argv) {
   // FREETOKENS_DEALS_DIR / --deals-dir point the build at another deals
   // folder (local previews of a test fixture); never set in CI or deploys.
   let dealsDir = process.env.FREETOKENS_DEALS_DIR || null;
+  // Same for hackathons (#848): FREETOKENS_HACKATHONS_DIR / --hackathons-dir.
+  let hackathonsDir = process.env.FREETOKENS_HACKATHONS_DIR || null;
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--offers-dir") offersDir = argv[++i];
     else if (argv[i] === "--out") outDir = argv[++i];
     else if (argv[i] === "--index-json") indexJsonPath = argv[++i];
     else if (argv[i] === "--deals-dir") dealsDir = argv[++i];
+    else if (argv[i] === "--hackathons-dir") hackathonsDir = argv[++i];
   }
   const started = Date.now();
   const index = await runPipeline({
     offersDir,
     outDir,
     ...(dealsDir ? { dealsDir: path.resolve(dealsDir) } : {}),
+    ...(hackathonsDir ? { hackathonsDir: path.resolve(hackathonsDir) } : {}),
   });
   // --index-json additionally writes the committed repo-root index.json
   // (the artifact load-offers.test.mjs deep-equals against offers/).
@@ -756,6 +766,7 @@ async function main(argv) {
   console.log(
     `loaded ${index.count} offers (${index.active_count} active, ${index.expired_count} expired)` +
       ` + ${index.deals.length} running deals` +
+      ` + ${index.hackathons.length} open hackathons` +
       ` -> ${path.join(outDir, "offers.json")}, offers.jsonl, details.json, details/*.json` +
       (indexJsonPath ? `, ${indexJsonPath}` : "") +
       ` in ${Date.now() - started}ms`,
