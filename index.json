@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:55:46Z",
+  "generated_at": "2026-12-01T16:03:19Z",
   "count": 363,
   "active_count": 291,
   "expired_count": 72,
@@ -8036,7 +8036,7 @@
       "title": "QNX Global Hackathon",
       "organizer": "QNX",
       "eligibility": "Individuals who are at least 18 years or older at the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, Russia, Crimea, Cuba, Iran, and North Korea …)",
-      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant between November 2, 2026 and December 15, 2026, or, if the Entrant’s Project existed prior to the Hackathon Submission Period (November 2, 2026), must have been significantly updated after the start of the Hackathon Submission Period.",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant between November 2, 2026 and December 15, 2026, or, if the Entrant’s Project existed prior to the Hackathon Submission Period (November 2, 2026), must have been significantly updated after the start of the Hackathon Submission Period. …",
       "url": "https://qnx.devpost.com/",
       "source_url": "https://qnx.devpost.com/rules",
       "format": "online",
@@ -8051,12 +8051,12 @@
       ],
       "prizes": {
         "lines": [
-          "Grand Prize — $10,000 USD — Code the Future Podcast episode",
-          "Best of Robotics & Medical — $4,000 USD",
-          "Best of Developer Tooling & Host Tools — $4,000 in cash — 1 winner",
-          "Best Codelab / Tutorial — $3,500 in cash — 1 winner",
-          "Best use of QNX-specific Technologies — $3,500 in cash — 1 winner",
-          "Developer Tooling & Host Tools Runner-Up — $2,000 in cash — 1 winner"
+          "Grand Prize — $10,000 USD — Code the Future Podcast episode — Coffee chat with John Wall (QNX CEO) — 1",
+          "Best of Robotics & Medical — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Automotive & Mobility — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Low-level Software — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Developer Tooling & Host Tools — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
+          "Best of Open-Source Contribution & Ports — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1"
         ],
         "total": "$50,000+ in prizes"
       },
@@ -8119,8 +8119,8 @@
           "Second Place — $8,000 USD — 3 (1 per Category)",
           "Third Place — $5,000 USD — 3 (1 per Category)",
           "Best Agents - Rovo/Assignable agents — $1,500 USD — 6",
-          "Best app with Atlassian MCP — $1,500 in cash — 6 winners",
-          "Best apps with Teamwork Graph integration — $1,500 in cash — 6 winners"
+          "Best app with Atlassian MCP — $1,500 USD — 6",
+          "Best apps with Teamwork Graph integration — $1,500 USD — 6"
         ],
         "total": "$120,000+ in prizes"
       },
@@ -8229,7 +8229,7 @@
       "eligibility": "Age - 18 years and older. Citizenship - Participants from any country are allowed to participate.",
       "existing_work_rule": "unknown",
       "url": "https://developerweek-2027-hackathon.devpost.com/",
-      "source_url": "https://developerweek-2027-hackathon.devpost.com/",
+      "source_url": "https://developerweek-2027-hackathon.devpost.com/rules",
       "format": "hybrid",
       "location": {
         "city": "Santa Clara",
