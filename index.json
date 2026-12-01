@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T10:16:35Z",
-  "count": 363,
-  "active_count": 291,
+  "generated_at": "2026-12-01T18:37:36Z",
+  "count": 364,
+  "active_count": 292,
   "expired_count": 72,
   "offers": [
     {
@@ -16,6 +16,21 @@
       "added_date": "2026-12-01",
       "verification": "social_proof",
       "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "scaledown-free-december",
+      "title": "ScaleDown — Unlimited Free API Usage for December",
+      "provider": "ScaleDown",
+      "category": "api_provider",
+      "amount": "Unlimited free usage of all ScaleDown models Dec 1–31, 2026, no rate limits; standing offer of 50M free tokens to start, no credit card",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://scaledown.ai",
+      "verified_date": "2026-12-01",
+      "added_date": "2026-12-01",
+      "verification": "social_proof",
+      "review_status": "verified",
       "signup": "required",
       "status": "active"
     },
