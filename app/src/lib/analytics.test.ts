@@ -69,10 +69,6 @@ function mountTrafficStrip(): HTMLElement {
         <strong id="ft-traffic-total">&mdash;</strong>
         <span class="ft-stat-label">visits</span>
       </span>
-      <span class="ft-stat ft-traffic-today" hidden>
-        <strong id="ft-traffic-today">&mdash;</strong>
-        <span class="ft-stat-label">today</span>
-      </span>
       <span class="ft-stat ft-traffic-period" hidden>
         <strong id="ft-traffic-period">&mdash;</strong>
         <span class="ft-stat-label">90 days</span>
@@ -82,9 +78,9 @@ function mountTrafficStrip(): HTMLElement {
 }
 
 /**
- * The strip as SiteHeader actually ships it: total, today, this page, and no
- * 90-day span. mountTrafficStrip keeps the period element so the conditional
- * fetch has a case that exercises both branches.
+ * The strip as SiteHeader actually ships it: total and this page, with no
+ * today count (#847) and no 90-day span. mountTrafficStrip keeps the period
+ * element so the conditional fetch has a case that exercises both branches.
  */
 function mountHeaderStrip(): HTMLElement {
   document.body.innerHTML = `
@@ -92,10 +88,6 @@ function mountHeaderStrip(): HTMLElement {
       <span class="ft-stat ft-traffic-total">
         <strong id="ft-traffic-total">&mdash;</strong>
         <span class="ft-stat-label">visits</span>
-      </span>
-      <span class="ft-stat ft-traffic-today" hidden>
-        <strong id="ft-traffic-today">&mdash;</strong>
-        <span class="ft-stat-label">today</span>
       </span>
       <span class="ft-stat ft-traffic-page" hidden>
         <strong id="ft-traffic-page">&mdash;</strong>
@@ -639,7 +631,6 @@ describe("traffic strip silent hide", () => {
     await initTrafficStrip(SITE);
     expect(box.hidden).toBe(true);
     expect(box.querySelector("#ft-traffic-total")?.textContent).toBe("—");
-    expect(box.querySelector("#ft-traffic-today")?.textContent).toBe("—");
     // The masthead rail reserves the strip's box; marking it off collapses
     // that reservation so a blocked visitor sees no empty slot (#279).
     expect(box.dataset.traffic).toBe("off");
@@ -683,29 +674,21 @@ describe("traffic strip silent hide", () => {
     const box = mountTrafficStrip();
     vi.mocked(fetch)
       .mockResolvedValueOnce(counterOk("0"))
-      .mockResolvedValueOnce(counterOk("0"))
       .mockResolvedValueOnce(counterOk("0"));
     await initTrafficStrip(SITE);
     expect(box.hidden).toBe(false);
     expect(box.querySelector("#ft-traffic-total")?.textContent).toBe("0");
   });
 
-  it("reveals the all-time total even when today and 90-day fetches fail", async () => {
+  it("reveals the all-time total even when the 90-day fetch fails", async () => {
     configureAnalytics({ statsSite: SITE });
     const box = mountTrafficStrip();
     vi.mocked(fetch)
       .mockResolvedValueOnce(counterOk("9,001"))
-      .mockRejectedValueOnce(new Error("blocked"))
-      .mockResolvedValueOnce({
-        ok: false,
-        json: async () => ({ count: "321" }),
-      } as Response);
+      .mockRejectedValueOnce(new Error("network blocked"));
     await initTrafficStrip(SITE);
     expect(box.hidden).toBe(false);
     expect(box.querySelector("#ft-traffic-total")?.textContent).toBe("9,001");
-    expect((box.querySelector(".ft-traffic-today") as HTMLElement).hidden).toBe(
-      true,
-    );
     expect(
       (box.querySelector(".ft-traffic-period") as HTMLElement).hidden,
     ).toBe(true);
@@ -713,34 +696,26 @@ describe("traffic strip silent hide", () => {
     // itself stays on because the all-time total did arrive (#279).
     expect(box.dataset.traffic).toBeUndefined();
     expect(
-      (box.querySelector(".ft-traffic-today") as HTMLElement).dataset.traffic,
-    ).toBe("off");
-    expect(
       (box.querySelector(".ft-traffic-period") as HTMLElement).dataset.traffic,
     ).toBe("off");
   });
 
-  it("reveals all-time plus today/90-day windows when every fetch succeeds", async () => {
+  it("reveals all-time plus the 90-day window when every fetch succeeds", async () => {
     configureAnalytics({ statsSite: SITE });
     const box = mountTrafficStrip();
     vi.mocked(fetch)
       .mockResolvedValueOnce(counterOk("12,345"))
-      .mockResolvedValueOnce(counterOk("8"))
       .mockResolvedValueOnce(counterOk("321"));
     await initTrafficStrip(SITE);
     expect(box.hidden).toBe(false);
     expect(box.querySelector("#ft-traffic-total")?.textContent).toBe("12,345");
-    expect(box.querySelector("#ft-traffic-today")?.textContent).toBe("8");
     expect(box.querySelector("#ft-traffic-period")?.textContent).toBe("321");
-    expect((box.querySelector(".ft-traffic-today") as HTMLElement).hidden).toBe(
-      false,
-    );
     expect(
       (box.querySelector(".ft-traffic-period") as HTMLElement).hidden,
     ).toBe(false);
     expect(box.dataset.traffic).toBeUndefined();
     const urls = vi.mocked(fetch).mock.calls.map((c) => String(c[0]));
-    expect(urls).toHaveLength(3);
+    expect(urls).toHaveLength(2);
     expect(urls[0]).toBe(`${SITE}/counter/TOTAL.json`);
     expect([...new URL(urls[0]).searchParams.keys()]).toEqual([]);
     expect(urls.some((u) => u.includes("ftCounterUrl(0)"))).toBe(false);
@@ -904,13 +879,11 @@ describe("per-page traffic (#285 follow-up)", () => {
       const href = String(url);
       seen.push(href);
       if (href.includes("%2F")) return Promise.resolve(counterOk("512"));
-      if (href.includes("start=")) return Promise.resolve(counterOk("143"));
       return Promise.resolve(counterOk("12480"));
     });
     await initTrafficStrip(SITE);
     expect(box.hidden).toBe(false);
     expect(box.querySelector("#ft-traffic-total")?.textContent).toBe("12,480");
-    expect(box.querySelector("#ft-traffic-today")?.textContent).toBe("143");
     expect(box.querySelector("#ft-traffic-page")?.textContent).toBe("512");
     expect((box.querySelector(".ft-traffic-page") as HTMLElement).hidden).toBe(
       false,
@@ -926,10 +899,46 @@ describe("per-page traffic (#285 follow-up)", () => {
       return Promise.resolve(counterOk("1"));
     });
     await initTrafficStrip(SITE);
-    // The header strip has no 90-day span, so that request is never made.
+    // The header strip has no 90-day span and no today count, so neither
+    // windowed request is made: only the site total and this page (#847).
     expect(seen.some((u) => u.includes("%2F"))).toBe(true);
-    expect(seen.filter((u) => u.includes("start=")).length).toBe(1);
-    expect(seen.length).toBe(3);
+    expect(seen.filter((u) => u.includes("start=")).length).toBe(0);
+    expect(seen.length).toBe(2);
+  });
+
+  it("never requests the 1-day today window, even if a stale today span is mounted (#847)", async () => {
+    configureAnalytics({ statsSite: SITE });
+    const box = mountHeaderStrip();
+    box.insertAdjacentHTML(
+      "beforeend",
+      `<span class="ft-stat ft-traffic-today" hidden>
+        <strong id="ft-traffic-today">&mdash;</strong>
+        <span class="ft-stat-label">today</span>
+      </span>`,
+    );
+    const seen: string[] = [];
+    vi.mocked(fetch).mockImplementation((url) => {
+      seen.push(String(url));
+      return Promise.resolve(counterOk("5"));
+    });
+    await initTrafficStrip(SITE);
+    const oneDay = seen.filter((u) => {
+      const params = new URL(u).searchParams;
+      const start = params.get("start");
+      const end = params.get("end");
+      if (!start || !end) return false;
+      const days =
+        (Date.parse(`${end}T00:00:00`) - Date.parse(`${start}T00:00:00`)) /
+        86_400_000;
+      return days === 1;
+    });
+    expect(oneDay).toEqual([]);
+    expect(seen).not.toContain(ftCounterUrl(1, SITE));
+    expect(box.hidden).toBe(false);
+    expect(box.querySelector("#ft-traffic-today")?.textContent).toBe("—");
+    expect((box.querySelector(".ft-traffic-today") as HTMLElement).hidden).toBe(
+      true,
+    );
   });
 
   it("collapses only the this-page window when its counter has no data", async () => {
