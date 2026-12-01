@@ -202,6 +202,18 @@ describe("Hackathons page (#848)", () => {
       expect.stringContaining("Registration deadline not stated"),
     );
     expect(within(online).queryByText("reg. deadline not stated")).toBeNull();
+    // Screen readers get the full wording (the short note and the title
+    // tooltip are not reliably announced).
+    const fullNote =
+      /Registration deadline not stated on the event page; counting to the event's end date/;
+    const srNote = within(sf).getByText(fullNote);
+    expect(srNote).toHaveClass("sr-only");
+    expect(srNote.closest("[aria-hidden='true']")).toBeNull();
+    expect(within(sf).getByText("reg. deadline not stated")).toHaveAttribute(
+      "aria-hidden",
+      "true",
+    );
+    expect(within(online).queryByText(fullNote)).toBeNull();
     // The unstated-deadline note never glues onto the date
     // ("Nov 29, 2026reg. deadline not stated").
     expect(sf.querySelector(".row-rail")!.textContent).not.toMatch(/\d{4}[A-Za-z]/);

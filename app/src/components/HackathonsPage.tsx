@@ -128,9 +128,14 @@ export function HackathonRow({
             <time dateTime={closes}>{humanDate(closes)}</time>
             {deadlineStated ? null : (
               <>
-                <span className="hackathon-deadline-sep"> · </span>
-                <span className="hackathon-deadline-note">
+                <span className="hackathon-deadline-sep" aria-hidden="true">
+                  {" · "}
+                </span>
+                <span className="hackathon-deadline-note" aria-hidden="true">
                   reg. deadline not stated
+                </span>
+                <span className="sr-only">
+                  {" (Registration deadline not stated on the event page; counting to the event's end date)"}
                 </span>
               </>
             )}
