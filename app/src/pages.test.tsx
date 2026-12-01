@@ -850,7 +850,7 @@ describe("PrivacyPage (#132 shipped-analytics claims)", () => {
       "GoatCounter",
       "no cookies",
       "ft_ga_consent",
-      "exclusive-end",
+      "no date window",
       "four hours",
       "footer of every page",
       "all-time",
@@ -869,6 +869,8 @@ describe("PrivacyPage (#132 shipped-analytics claims)", () => {
       "Share actions",
       "fonts.googleapis",
       "Built ",
+      "exclusive-end",
+      "90-day windows",
     ]) {
       expect(markup).not.toContain(absent);
     }
@@ -1171,11 +1173,13 @@ describe("masthead stats rail (#279 / #280 / #281)", () => {
     }
   });
 
-  it("carries site total, today and this page, and no owner-only link", () => {
+  it("carries site total and this page, no today count, and no owner-only link", () => {
     configureAnalytics({ statsSite: "https://luongnv89.goatcounter.com" });
     const markup = home();
     expect(markup).toContain('class="ft-stat-label">visits<');
-    expect(markup).toContain('class="ft-stat-label">today<');
+    // #847: the strip no longer shows a today count.
+    expect(markup).not.toContain('class="ft-stat-label">today<');
+    expect(markup).not.toContain("ft-traffic-today");
     expect(markup).toContain('class="ft-stat-label">this page<');
     expect(markup.match(/id="ft-traffic-page"/g)?.length).toBe(1);
     // The GoatCounter dashboard is readable only by the site owner, so the
@@ -1303,7 +1307,11 @@ describe("trust vocabulary on the rendered surfaces (#507)", () => {
     const markup = renderToStaticMarkup(<HomePage index={index} />);
     const graph = allJsonLd(markup)
       .map((block) => block["@graph"])
-      .find(Array.isArray) as { "@type"?: string; name: string; description: string }[];
+      .find(Array.isArray) as {
+      "@type"?: string;
+      name: string;
+      description: string;
+    }[];
     const collection = graph.find(
       (node) => node["@type"] === "CollectionPage",
     )!;

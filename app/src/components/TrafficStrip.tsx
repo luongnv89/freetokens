@@ -2,17 +2,20 @@ import { getStatsSite } from "../lib/analytics";
 
 /**
  * Live-traffic line (#ft-traffic). Starts hidden; initTrafficStrip reveals
- * it once the all-time total arrives. The today and this-page windows stay
- * hidden until their own fetches succeed. Unconfigured site: null.
+ * it once the all-time total arrives. The this-page count stays hidden until
+ * its own fetch succeeds. Unconfigured site: null.
  *
- * Mounted once per page, in the header, so the same three numbers appear on
- * every route. The ids are what initTrafficStrip looks up, so there must
+ * Mounted once per page, in the header, so the same numbers appear on every
+ * route. The ids are what initTrafficStrip looks up, so there must
  * never be a second mount: getElementById returns only the first, and a
  * duplicate strip would sit permanently at an em dash.
  *
  * The 90-day window is deliberately absent. initTrafficStrip fetches it only
  * when `#ft-traffic-period` is in the DOM, so omitting it here costs one
  * fewer request per page load rather than leaving a dead element behind.
+ *
+ * There is no "today" count either (#847), and initTrafficStrip no longer
+ * requests the 1-day window at all.
  *
  * There is no link out to the GoatCounter dashboard: it is readable only by
  * the site owner, so for every visitor it was a link to a login wall. The
@@ -38,10 +41,6 @@ export function TrafficStrip({ pageViews = true }: { pageViews?: boolean }) {
       <span className="ft-stat ft-traffic-total">
         <strong id="ft-traffic-total">&mdash;</strong>{" "}
         <span className="ft-stat-label">visits</span>
-      </span>
-      <span className="ft-stat ft-traffic-today" hidden>
-        <strong id="ft-traffic-today">&mdash;</strong>{" "}
-        <span className="ft-stat-label">today</span>
       </span>
       {pageViews ? (
         <span className="ft-stat ft-traffic-page" hidden>

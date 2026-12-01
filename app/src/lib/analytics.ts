@@ -493,16 +493,16 @@ export async function initTrafficStrip(
   if (!box || typeof fetch !== "function") return;
   // Fetch a window only when its element is mounted. The header strip omits
   // the 90-day span, so this is one fewer request on every page load rather
-  // than a number nothing displays.
+  // than a number nothing displays. The 1-day "today" window is never
+  // requested: the strip stopped showing it (#847).
   const wanted = (selector: string, url: string) =>
     box.querySelector(selector)
       ? fetchCounterCount(url)
       : Promise.resolve(null);
   const pagePath = window.location?.pathname ?? "";
   try {
-    const [total, today, period, page] = await Promise.all([
+    const [total, period, page] = await Promise.all([
       fetchCounterCount(ftCounterUrl(null, site)),
-      wanted(".ft-traffic-today", ftCounterUrl(1, site)),
       wanted(".ft-traffic-period", ftCounterUrl(90, site)),
       pagePath
         ? wanted(".ft-traffic-page", ftPageCounterUrl(pagePath, site))
@@ -514,7 +514,6 @@ export async function initTrafficStrip(
     }
     const totalEl = box.querySelector("#ft-traffic-total");
     if (totalEl) totalEl.textContent = ftFormatCount(total);
-    revealTrafficWindow(box, today, "#ft-traffic-today", ".ft-traffic-today");
     revealTrafficWindow(
       box,
       period,

@@ -277,14 +277,12 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
               </h2>
               <p>
                 Separately from GA4, the site can show running totals in the
-                footer of every page &mdash; the all-time visit count, and today
-                / 90-day windows when those fetches succeed. They are a rough
-                popularity signal rather than a live readout: GoatCounter serves
-                each total through a CDN that caches the response for around
-                four hours, so the figures can lag by a few hours. The all-time
-                total uses the public counter route with no date window; today
-                and 90-day totals use an exclusive-end calendar window (the
-                range ends on tomorrow&apos;s date so today is included).
+                footer of every page &mdash; the all-time visit count, and the
+                all-time views of the page you are on when that fetch succeeds.
+                They are a rough popularity signal rather than a live readout:
+                GoatCounter serves each total through a CDN that caches the
+                response for around four hours, so the figures can lag by a few
+                hours. Both use the public counter route with no date window.
                 Counting is done by <strong>GoatCounter</strong>, open-source
                 software provided as a hosted service (goatcounter.com) under
                 the EU&apos;s strict GDPR rules. Like GA4 above, it is off
