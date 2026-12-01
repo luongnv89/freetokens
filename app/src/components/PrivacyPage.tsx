@@ -15,8 +15,8 @@ import {
 /**
  * The privacy policy page (Task 3.5 / PRD §5.2 / #132). Every factual claim
  * mirrors shipped React analytics (#127 / #131): query_length-only search,
- * cookieless GoatCounter, GA4 after grant with anonymize_ip, exclusive-end
- * counter windows, and ~4h CDN lag. No Google Fonts. No offer_share (#128).
+ * cookieless GoatCounter, GA4 after grant with anonymize_ip, and ~4h CDN
+ * lag. No Google Fonts. No offer_share (#128).
  *
  * #141 adds the "Your local data" section: names every personal-state
  * localStorage key, hosts client-side-only export/import/erase controls,
