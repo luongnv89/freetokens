@@ -1,0 +1,13 @@
+# Verified 2026-12-02 against https://sessionwatcher.com/ ("Black Friday Pro Lifetime $59 $39 Save $20" / "Black Friday Solo, Bundle and Pro Lifetime on sale ends in 4d 13h", countdown only, no date stated)
+title: SessionWatcher Lifetime — Black Friday
+provider: SessionWatcher
+category: coding_agent
+discount: Save $20 on Pro Lifetime; Solo and Bundle also on sale
+regular_price: $59 one-time (Pro Lifetime)
+deal_price: $39 one-time (Pro Lifetime)
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://sessionwatcher.com/
+verified_date: 2026-12-02
+description: Mac app that tracks usage limits and resets for AI coding tools (Claude, Codex, Cursor). Solo is $4.49 (was $6.99) and Bundle $9.99 (was $14.99), one-time.
