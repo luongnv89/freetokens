@@ -33,6 +33,24 @@
       "url": "https://github.com/anomalyco/opencode/pull/55993",
       "title": "OpenCode official rename: Cat Jam Free is now Beam Free",
       "text": "Cat Jam Free is now public as Beam Free. The documentation changes the model ID to beam-free; region restrictions and the data policy are unchanged."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/opencode/pull/67593",
+      "title": "docs(console): add Beam Contributor and deprecate Beam Free by opencode-agent[bot] · Pull Request #67593 · anomalyco/opencode",
+      "text": "Adds Beam Contributor (`beam-contributor`, Go only, free, trains on request data, 30-day retention) to the Go docs, localized Go model list, and data normalization aliases, and moves Beam Free (`beam-free`) to deprecated models."
+    },
+    {
+      "type": "link",
+      "url": "https://opencode.ai/docs/console/models/",
+      "title": "Console models | OpenCode",
+      "text": "Hy4 flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training. Jev 1.13 Free is available on OpenCode for a limited time. To hide free models in OpenCode, set OPENCODE_DISABLE_FREE_MODELS=1 ."
+    },
+    {
+      "type": "link",
+      "url": "https://opencode.ai/docs/console/go",
+      "title": "Go | OpenCode",
+      "text": "Beam Contributor: Free in exchange for permission to use your prompts and completions to train models. Data is retained for 30 days in accordance with Reflection’s Terms of Service ."
     }
   ]
 }
