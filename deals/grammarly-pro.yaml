@@ -1,0 +1,11 @@
+# Verified 2026-12-02 against https://www.grammarly.com/black-friday ("This Black Friday, get it all with our biggest savings of the year: 50% off Grammarly Pro."). The page names no end date ("This is a limited-time offer."), so the window end is used.
+title: Grammarly Pro — Black Friday
+provider: Grammarly
+category: ai_tool_api
+discount: 50% off Grammarly Pro
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://www.grammarly.com/black-friday
+verified_date: 2026-12-02
+description: AI writing assistant. The page says the offer is for new Pro customers and is applied automatically at checkout; Enterprise plans are excluded.
