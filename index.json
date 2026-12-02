@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:37:12Z",
+  "generated_at": "2026-12-02T11:04:39Z",
   "count": 365,
   "active_count": 292,
   "expired_count": 73,
@@ -6481,20 +6481,6 @@
       "source_url": "https://www.sembly.ai/pricing/",
       "verified_date": "2026-11-30",
       "description": "New accounts only, any billing period. Basic is not included. Ends Dec 3."
-    },
-    {
-      "kind": "deal",
-      "slug": "servermania-rtx-pro-gpu-servers",
-      "title": "ServerMania RTX PRO GPU servers — Black Friday",
-      "provider": "ServerMania",
-      "category": "agent_compute",
-      "discount": "15% off the recurring price of RTX PRO GPU servers, for life",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-03",
-      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
-      "source_url": "https://www.servermania.com/blackfriday",
-      "verified_date": "2026-12-02",
-      "description": "Dedicated NVIDIA RTX PRO 4500, 5000 and 6000 GPU servers. The discount stays on the bill for as long as the server is kept."
     },
     {
       "kind": "deal",
