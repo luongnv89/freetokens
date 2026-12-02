@@ -10,13 +10,19 @@
       "type": "link",
       "url": "https://wiki.agnes-ai.com/en/docs/pricing.md",
       "title": "Model Pricing",
-      "text": "Cached input, input tokens, and output tokens are currently free for `agnes-2.5-flash` and `agnes-3.0-flash`. Current price: $0 / M (list: cached input $0.005 / M, input $0.05 / M, output $0.15 / M). Promotional end dates are subject to Agnes AI platform announcements and your account bill."
+      "text": "agnes-2.5-flash Retires on November 30, 2026. ... Cached input, input tokens, and output tokens are currently free for agnes-2.5-flash and agnes-3.0-flash. ... Promotional end dates are subject to Agnes AI platform announcements and your account bill."
     },
     {
       "type": "link",
       "url": "https://agnes-ai.com/en/docs/overview",
       "title": "Overview",
       "text": "Set the API Base URL to: https://apihub.agnes-ai.com/v1. Log in to the Agnes AI console, go to the API Key management page, then create and copy your API Key."
+    },
+    {
+      "type": "link",
+      "url": "https://wiki.agnes-ai.com/en/docs/agnes-25-flash.md",
+      "title": "Agnes 2.5 Flash",
+      "text": "Agnes 2.5 Flash will be retired on November 30, 2026. Migrate to Agnes 3.0 Flash before retirement."
     }
   ]
 }
