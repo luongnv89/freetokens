@@ -1,0 +1,15 @@
+# Verified 2026-12-02 against https://relate.devpost.com/rules (source_url; prize lines from its "6. Prizes" table: "First 1 entry Mac Studio M5 Max, 64GB / 1TB $3,799"; "The Contest runs from 6:00 PM PST on Wednesday, November 11, 2026 to 6:00 PM PST on Friday, December 11, 2026"; no separate registration date) and https://relate.devpost.com/ (themes; its overview says "Your project can be new or extend something you already have.", which conflicts with the rules quoted in existing_work_rule)
+title: "Relate by Neo4j Hackathon"
+organizer: "Neo4j"
+url: https://relate.devpost.com/
+format: online
+location: null
+start_date: 2026-11-11
+end_date: 2026-12-11
+registration_deadline: null
+themes: ["Databases", "Machine Learning/AI", "Productivity"]
+prizes: {"lines": ["First — 1 entry — Mac Studio M5 Max, 64GB / 1TB — $3,799", "Second — 1 entry — Mac mini M6, 32GB / 512GB — $1,499", "Third — 1 entry — Mac mini M6, 16GB / 256GB — $899"], "total": "Values are approximate U.S. retail values and total $6,197."}
+eligibility: "To enter, you must be at least 18 years old (or the age of majority where you live, if higher) and located in a place where the Contest is allowed by law. You may not enter if you are located in, or ordinarily resident in, a country or region subject to U.S. embargo or comprehensive sanctions …"
+existing_work_rule: "Rules: “New projects only. The project must be started on or after Wednesday, November 11, 2026. Pre-existing projects will not be accepted. You may reuse your own earlier code or open-source libraries if you disclose them in your submission …” (the overview page instead says “Your project can be new or extend something you already have.”)"
+source_url: https://relate.devpost.com/rules
+verified_at: 2026-12-02

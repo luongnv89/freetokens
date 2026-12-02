@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:08:01Z",
+  "generated_at": "2026-12-02T10:37:34Z",
   "count": 365,
   "active_count": 292,
   "expired_count": 73,
@@ -7219,6 +7219,108 @@
   "hackathons": [
     {
       "kind": "hackathon",
+      "slug": "kiroween-2026-10",
+      "title": "Kiroween 2026",
+      "organizer": "Kiro (AWS)",
+      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry … Teams of Eligible Individuals, maximum 3 participants per team … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to the province of Quebec, Argentina, Brazil, Italy, Philippines, Russia, Cuba, Iran, North Korea, Syria, Belarus …)",
+      "existing_work_rule": "New Projects Only : Projects must be newly created by the Entrant after the start of the Hackathon Submission Period. Participants may use standard development resources, including frameworks, libraries, starter templates, but must disclose any other pre-existing code or work incorporated into the Project.",
+      "url": "https://kiroween.devpost.com/",
+      "source_url": "https://kiroween.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-10-30",
+      "end_date": "2026-12-04",
+      "registration_deadline": "2026-12-04",
+      "themes": [
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "prizes": {
+        "lines": [
+          "1st Place — $30,000 USD — 1",
+          "2nd Place — $20,000 USD — 1",
+          "3rd Place — $10,000 USD — 1",
+          "Best Resurrection — $5,000 USD — 1",
+          "Best Frankenstein — $5,000 USD — 1",
+          "Best Skeleton Crew — $5,000 USD — 1",
+          "Best Costume Contest — $5,000 USD — 1",
+          "Best Startup Project — $10,000 USD — 1"
+        ],
+        "total": "$100,000+ in prizes"
+      },
+      "credits": "Entrants (Eligible Individuals, including each member of a Team) may be provided with a one-time allotment of 4,000 Kiro credits for the duration of their participation throughout the Hackathon submission period. … To receive Kiro credits, Entrants must request through the Credit Request Form",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "apart-threat-intelligence-2026-12",
+      "title": "Threat Intelligence & Threat Modelling Hackathon",
+      "organizer": "Apart Research and SL5",
+      "eligibility": "Can I participate from any country? Yes. The Sprint is open globally and runs online.",
+      "existing_work_rule": "Only the weekend's work is judged, and you have to clearly state what the previous work is. Every submission is screened for it. Mark any code you wrote before the sprint as preexisting in the README and the report.",
+      "url": "https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026",
+      "source_url": "https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026",
+      "format": "hybrid",
+      "location": {
+        "city": "San Francisco",
+        "country": "unknown",
+        "region": "north-america"
+      },
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "registration_deadline": null,
+      "themes": [
+        "LLMs",
+        "Threat intelligence",
+        "Threat modelling",
+        "AI security"
+      ],
+      "prizes": {
+        "lines": [
+          "🥇 1st Place $2,500",
+          "🥈 2nd Place $1,250",
+          "🥉 3rd Place $750",
+          "🏅 4th Place $250",
+          "🏅 5th Place $250"
+        ],
+        "total": "$5,000 in cash prizes across all tracks"
+      },
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "anthropic-sim-hackathon-2026-12",
+      "title": "Anthropic x Sim Hackathon",
+      "organizer": "Sim and Anthropic",
+      "eligibility": "unknown",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/wkbxlawk",
+      "source_url": "https://luma.com/wkbxlawk",
+      "format": "in-person",
+      "location": {
+        "city": "San Francisco",
+        "country": "USA",
+        "region": "north-america"
+      },
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "registration_deadline": null,
+      "themes": [
+        "Agentic workflows",
+        "Claude"
+      ],
+      "prizes": {
+        "lines": [
+          "a grand prize judged by founders and engineers from Sim"
+        ],
+        "total": "unknown"
+      },
+      "credits": "Every participant receives Claude and Sim API credits",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
       "slug": "aws-msp-ai-hackathon",
       "title": "AWS MSP AI Hackathon",
       "organizer": "AWS",
@@ -7252,6 +7354,62 @@
     },
     {
       "kind": "hackathon",
+      "slug": "relate-neo4j-2026-11",
+      "title": "Relate by Neo4j Hackathon",
+      "organizer": "Neo4j",
+      "eligibility": "To enter, you must be at least 18 years old (or the age of majority where you live, if higher) and located in a place where the Contest is allowed by law. You may not enter if you are located in, or ordinarily resident in, a country or region subject to U.S. embargo or comprehensive sanctions …",
+      "existing_work_rule": "Rules: “New projects only. The project must be started on or after Wednesday, November 11, 2026. Pre-existing projects will not be accepted. You may reuse your own earlier code or open-source libraries if you disclose them in your submission …” (the overview page instead says “Your project can be new or extend something you already have.”)",
+      "url": "https://relate.devpost.com/",
+      "source_url": "https://relate.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-11",
+      "registration_deadline": null,
+      "themes": [
+        "Databases",
+        "Machine Learning/AI",
+        "Productivity"
+      ],
+      "prizes": {
+        "lines": [
+          "First — 1 entry — Mac Studio M5 Max, 64GB / 1TB — $3,799",
+          "Second — 1 entry — Mac mini M6, 32GB / 512GB — $1,499",
+          "Third — 1 entry — Mac mini M6, 16GB / 256GB — $899"
+        ],
+        "total": "Values are approximate U.S. retail values and total $6,197."
+      },
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "santas-agenthon-2026-12",
+      "title": "Santa’s Agenthon: Build Agents, Save Christmas",
+      "organizer": "1Password",
+      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/1password-hra2",
+      "source_url": "https://luma.com/1password-hra2",
+      "format": "in-person",
+      "location": {
+        "city": "San Francisco",
+        "country": "USA",
+        "region": "north-america"
+      },
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_deadline": null,
+      "themes": [
+        "AI agents"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "$10,000 in prizes"
+      },
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
       "slug": "qnx-global-hackathon",
       "title": "QNX Global Hackathon",
       "organizer": "QNX",
@@ -7281,6 +7439,34 @@
         "total": "$50,000+ in prizes"
       },
       "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "merry-shipmas-online-2026-12",
+      "title": "Merry Shipmas · Online",
+      "organizer": "NERDCONF",
+      "eligibility": "This is the online edition. Saturday 12 to Saturday 19 December, from anywhere.",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/26pn0mh3",
+      "source_url": "https://luma.com/26pn0mh3",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-19",
+      "registration_deadline": null,
+      "themes": [
+        "Build something with AI",
+        "Find your first users"
+      ],
+      "prizes": {
+        "lines": [
+          "🥇 1st place: $1,000 in Nebius Token Factory credits",
+          "🥈 2nd place: $500 in Nebius Token Factory credits"
+        ],
+        "total": "$1,500 in prizes"
+      },
+      "credits": "⚡ Every builder who joins gets $100 in OpenAI API credits.",
+      "verified_at": "2026-12-02"
     },
     {
       "kind": "hackathon",
@@ -7411,6 +7597,97 @@
     },
     {
       "kind": "hackathon",
+      "slug": "contextcon-2026-11",
+      "title": "ContextCon: Remember Everything",
+      "organizer": "Yugabyte",
+      "eligibility": "Developers from anywhere in the world, aged 18 or older. Students, professionals and indie builders are all welcome.",
+      "existing_work_rule": "unknown",
+      "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "source_url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-07",
+      "end_date": "2027-01-17",
+      "registration_deadline": null,
+      "themes": [
+        "Agentic apps",
+        "Coding agents and ADLC",
+        "Agentic support",
+        "Agentic fraud detection"
+      ],
+      "prizes": {
+        "lines": [
+          "Grand prize $4,000",
+          "Runner-up $2,500",
+          "Second runner-up $1,500",
+          "Best use of shared memory $1,000",
+          "People’s choice $1,000"
+        ],
+        "total": "Total prize pool $10,000"
+      },
+      "credits": "Sign up, form a team of 1–4, get free Meko access and start building. … If you are out of credits and if you need additional meko credits, you can submit your request via discord",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "twilio-voice-ai-hackathon-2026-12",
+      "title": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio",
+      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, province of Quebec, Russia, Crimea, Cuba, Iran, and North Korea …)",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly modified after the start of the Hackathon Submission Period. Entrants should explain how their Project was significantly updated during the Submission Period.",
+      "url": "https://twilio.devpost.com/",
+      "source_url": "https://twilio.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-01",
+      "end_date": "2027-01-25",
+      "registration_deadline": "2027-01-25",
+      "themes": [
+        "Machine Learning/AI",
+        "Communication",
+        "Voice skills"
+      ],
+      "prizes": {
+        "lines": [
+          "Track 1 1st Place — $7,500 — 1",
+          "Track 1 2nd Place — $3,000 — 1",
+          "Track 2 1st Place — $7,500 — 1",
+          "Track 2 2nd Place — $3,000 — 1",
+          "Honorable Mention — $1,500 — 6"
+        ],
+        "total": "$30,000 in prizes"
+      },
+      "credits": "Eligible Entrants who are registered for the Hackathon may request one (1) Twilio promo code worth USD $25 … Entrants must complete the credit request form by January 22, 2027 at 12:00 pm Pacific Time. Limit one (1) promo code per Entrant.",
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "ultimate-ai-game-hackathon-2026-11",
+      "title": "Ultimate AI Game Hackathon",
+      "organizer": "Starfield Labs",
+      "eligibility": "Anyone 18 or older. Starfield Labs staff can join but can't win prizes.",
+      "existing_work_rule": "The game must be new and built for this hackathon. Engines, libraries, models and your own earlier tools are fine; say what you reused.",
+      "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+      "source_url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-30",
+      "end_date": "2027-01-31",
+      "registration_deadline": "2027-01-31",
+      "themes": [
+        "AI game development",
+        "Generative AI"
+      ],
+      "prizes": {
+        "lines": [
+          "Grand prize — PS5 Pro + GTA VI — for every member of the winning team — 1 prize"
+        ],
+        "total": "unknown"
+      },
+      "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
       "slug": "build-with-ai-pico-space-program",
       "title": "Build with AI - PICO Space Program",
       "organizer": "XR Bootcamp",
@@ -7467,14 +7744,17 @@
       "prizes": {
         "lines": [
           "DeveloperWeek 2027 Overall Winner — 1 winner - $12,500 USD value",
+          "Crusoe: Challenge — $1,000 in cash — 1 winner",
+          "Databricks: Challenge — $1,000 in cash — 1 winner",
+          "Spotify: Challenge — $1,000 in cash — 1 winner",
           "Red Hat: Challenge — $1,000 in cash — 2 winners",
           "MESCIUS: Challenge — $1,000 in cash — 2 winners",
           "Descope: Challenge — $1,000 in cash — 1 winner",
           "Nimble: Challenge — $1,000 in cash — 1 winner"
         ],
-        "total": "$6,000+ in prizes"
+        "total": "$10,000+ in prizes"
       },
-      "verified_at": "2026-12-01"
+      "verified_at": "2026-12-02"
     }
   ]
 }
