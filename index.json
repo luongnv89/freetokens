@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:34:51Z",
+  "generated_at": "2026-12-02T18:52:13Z",
   "count": 365,
   "active_count": 292,
   "expired_count": 73,
@@ -7363,23 +7363,6 @@
       "source_url": "https://elevenlabs.io/pricing",
       "verified_date": "2026-12-01",
       "description": "First-month offers can be used once. Creator monthly also has a first month at $11, then $22 per month."
-    },
-    {
-      "kind": "deal",
-      "slug": "gorby-licenses",
-      "title": "Gorby 1-year and Lifetime licenses — Black Friday",
-      "provider": "Gorby",
-      "category": "ai_tool_api",
-      "discount": "30% off the 1-year and Lifetime licenses",
-      "regular_price": "$75 (1-year) / $150 (Lifetime)",
-      "deal_price": "$52.50 (1-year) / $105 (Lifetime)",
-      "promo_code": "GORBYBF26",
-      "occasion": "black_friday",
-      "start_date": "2026-11-20",
-      "expiry_date": "2026-12-15",
-      "source_url": "https://gorby.app/offers/black-friday-2026/",
-      "verified_date": "2026-12-02",
-      "description": "Manuscript editing app with readability checks and an AI writing assistant; the licenses include AI credits."
     },
     {
       "kind": "deal",
