@@ -18,12 +18,6 @@
       "url": "https://console.groq.com/docs/models",
       "title": "Supported Models - GroqDocs",
       "text": "Preview models are intended for evaluation purposes only and should not be used in production environments as they may be discontinued at short notice. Qwen/Qwen3.8-27B: qwen/qwen3.8-27b."
-    },
-    {
-      "type": "link",
-      "url": "https://console.groq.com/docs/billing-faqs",
-      "title": "Billing FAQs",
-      "text": "you'll need to provide a valid payment method (credit card, US bank account, or SEPA debit account) ... Free tier rate limits and restrictions"
     }
   ]
 }
