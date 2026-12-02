@@ -1,0 +1,16 @@
+# Verified 2026-12-02 against https://twilio.devpost.com/rules (source_url; prize lines from its prize table: "Track 1 1st Place ... $7,500", "Honorable Mention ... $1,500" x6; "Registration Period and Submission Period: December 1, 2026 (9:00 am Pacific Time) – January 25, 2027 (5:00 pm Pacific Time)") and https://twilio.devpost.com/ (total: "$30,000 in prizes"; themes)
+title: "Twilio Voice AI Hackathon"
+organizer: "Twilio"
+url: https://twilio.devpost.com/
+format: online
+location: null
+start_date: 2026-12-01
+end_date: 2027-01-25
+registration_deadline: 2027-01-25
+themes: ["Machine Learning/AI", "Communication", "Voice skills"]
+prizes: {"lines": ["Track 1 1st Place — $7,500 — 1", "Track 1 2nd Place — $3,000 — 1", "Track 2 1st Place — $7,500 — 1", "Track 2 2nd Place — $3,000 — 1", "Honorable Mention — $1,500 — 6"], "total": "$30,000 in prizes"}
+credits: "Eligible Entrants who are registered for the Hackathon may request one (1) Twilio promo code worth USD $25 … Entrants must complete the credit request form by January 22, 2027 at 12:00 pm Pacific Time. Limit one (1) promo code per Entrant."
+eligibility: "Individuals who are at least the age of majority where they reside as of the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, province of Quebec, Russia, Crimea, Cuba, Iran, and North Korea …)"
+existing_work_rule: "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly modified after the start of the Hackathon Submission Period. Entrants should explain how their Project was significantly updated during the Submission Period."
+source_url: https://twilio.devpost.com/rules
+verified_at: 2026-12-02
