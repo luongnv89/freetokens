@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:23:57Z",
+  "generated_at": "2026-12-02T19:03:13Z",
   "count": 365,
   "active_count": 292,
   "expired_count": 73,
@@ -5614,6 +5614,20 @@
     },
     {
       "kind": "deal",
+      "slug": "clipcreator-ai-monthly-plans",
+      "title": "ClipCreator.ai monthly plans — Black Friday",
+      "provider": "ClipCreator.ai",
+      "category": "ai_tool_api",
+      "discount": "40% off your first month",
+      "promo_code": "BF2026",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-02",
+      "source_url": "https://clipcreator.ai/black-friday",
+      "verified_date": "2026-12-02",
+      "description": "AI faceless video creation for TikTok, YouTube and Instagram. The plan renews at the regular price after the first month."
+    },
+    {
+      "kind": "deal",
       "slug": "contadu-annual-plans",
       "title": "CONTADU annual plans — Black Friday",
       "provider": "CONTADU",
@@ -5697,20 +5711,6 @@
       "expiry_date": "2026-12-02",
       "source_url": "https://www.linkmodel.ai/blog/black-friday-ai-api-deals",
       "verified_date": "2026-11-28"
-    },
-    {
-      "kind": "deal",
-      "slug": "meetily-pro",
-      "title": "Meetily Pro — Black Friday",
-      "provider": "Meetily",
-      "category": "ai_tool_api",
-      "discount": "55% off Meetily Pro, billed annually",
-      "deal_price": "$4.50/user/month, billed annually",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-02",
-      "source_url": "https://meetily.ai/pricing",
-      "verified_date": "2026-11-28",
-      "description": "Privacy-first meeting transcription and notes that run on your device. The page states the sale price as \"effectively $4.50/user/month\"."
     },
     {
       "kind": "deal",
@@ -6135,6 +6135,20 @@
     },
     {
       "kind": "deal",
+      "slug": "fish-audio-annual-plans",
+      "title": "Fish Audio annual plans — Black Friday",
+      "provider": "Fish Audio",
+      "category": "ai_tool_api",
+      "discount": "50% off your first year on annual plans",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date in its text; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://fish.audio/pricing",
+      "verified_date": "2026-12-02",
+      "description": "AI text to speech and voice cloning."
+    },
+    {
+      "kind": "deal",
       "slug": "fliki-annual-plans",
       "title": "Fliki annual Standard and Premium — Black Friday",
       "provider": "Fliki",
@@ -6162,6 +6176,20 @@
       "source_url": "https://getyoutubetranscript.com/pricing",
       "verified_date": "2026-11-28",
       "description": "YouTube transcript API, MCP server and Chrome extension, billed in credits."
+    },
+    {
+      "kind": "deal",
+      "slug": "grammarly-pro",
+      "title": "Grammarly Pro — Black Friday",
+      "provider": "Grammarly",
+      "category": "ai_tool_api",
+      "discount": "50% off Grammarly Pro",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://www.grammarly.com/black-friday",
+      "verified_date": "2026-12-02",
+      "description": "AI writing assistant. The page says the offer is for new Pro customers (existing paid users get it on their next renewal) and is applied automatically at checkout; Enterprise plans are excluded."
     },
     {
       "kind": "deal",
@@ -6325,6 +6353,20 @@
     },
     {
       "kind": "deal",
+      "slug": "meetily-pro",
+      "title": "Meetily Pro — Black Friday",
+      "provider": "Meetily",
+      "category": "ai_tool_api",
+      "discount": "55% off Meetily Pro, billed annually",
+      "deal_price": "$4.50/user/month, billed annually",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "source_url": "https://meetily.ai/pricing",
+      "verified_date": "2026-12-02",
+      "description": "Privacy-first meeting transcription and notes that run on your device. The page states the sale price as \"effectively $4.50/user/month\"."
+    },
+    {
+      "kind": "deal",
       "slug": "meetingdebrief-licenses",
       "title": "MeetingDebrief licenses — Black Friday",
       "provider": "MeetingDebrief",
@@ -6356,33 +6398,33 @@
     {
       "kind": "deal",
       "slug": "off-grid-ai-pro-lifetime",
-      "title": "Off Grid AI Pro lifetime — Black Friday",
+      "title": "Off Grid AI Pro lifetime — Christmas sale",
       "provider": "Off Grid AI",
       "category": "ai_subscription",
-      "discount": "Pro for life at $39.99 instead of $119",
+      "discount": "Pro for life at $34.99 instead of $119",
       "regular_price": "$119 one-time",
-      "deal_price": "$39.99 one-time",
-      "occasion": "black_friday",
+      "deal_price": "$34.99 one-time",
+      "occasion": "other",
       "expiry_date": "2026-12-03",
       "expiry_note": "The page names no end date and says the sale can end at any time; the Black Friday window end (3 Dec) is used.",
       "source_url": "https://getoffgridai.co/pro",
-      "verified_date": "2026-11-30",
+      "verified_date": "2026-12-02",
       "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. Discount applied at checkout."
     },
     {
       "kind": "deal",
       "slug": "otter-pro-business-annual",
-      "title": "Otter Pro and Business annual — Black Friday",
+      "title": "Otter Pro and Business annual — Cyber Monday",
       "provider": "Otter.ai",
       "category": "ai_tool_api",
       "discount": "50% off Pro annual or Business annual",
-      "promo_code": "BANBF26PROA50OFF",
-      "occasion": "black_friday",
+      "promo_code": "BANCM26PROA50OFF",
+      "occasion": "cyber_monday",
       "expiry_date": "2026-12-03",
-      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "expiry_note": "The page names no end date; the Black Friday to Cyber Monday window end (3 Dec) is used.",
       "source_url": "https://otter.ai/pricing",
-      "verified_date": "2026-11-30",
-      "description": "AI meeting note taker. Code BANBF26PROA50OFF is for Pro annual; use BANBF26BIZA50OFF for Business annual."
+      "verified_date": "2026-12-02",
+      "description": "AI meeting note taker. Code BANCM26PROA50OFF is for Pro annual; use BANCM26BIZA50OFF for Business annual. First-time subscribers only."
     },
     {
       "kind": "deal",
@@ -6736,6 +6778,20 @@
     },
     {
       "kind": "deal",
+      "slug": "interviewflowai-yearly-plans",
+      "title": "InterviewFlowAI Growth and Scale yearly — Black Friday",
+      "provider": "InterviewFlowAI",
+      "category": "ai_tool_api",
+      "discount": "40% off the first year of Growth or Scale, billed yearly",
+      "promo_code": "BFCM40",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-04",
+      "source_url": "https://interviewflowai.com/black-friday",
+      "verified_date": "2026-12-02",
+      "description": "AI phone and video interviews for hiring. The code does not apply to monthly billing, Pilot or Enterprise."
+    },
+    {
+      "kind": "deal",
       "slug": "kanko-license",
       "title": "Kanko licence — Cyber Monday week",
       "provider": "Kanko",
@@ -6836,6 +6892,21 @@
       "source_url": "https://uxpilot.ai/blogs/black-friday",
       "verified_date": "2026-11-28",
       "description": "AI UI/UX design generator with Figma and code export. The cut grows with the credit tier, from 50% to 70%; annual plans only, no code needed."
+    },
+    {
+      "kind": "deal",
+      "slug": "atlasaidev-pro-plugins",
+      "title": "AtlasAiDev Pro plugins — Black Friday",
+      "provider": "AtlasAiDev",
+      "category": "ai_tool_api",
+      "discount": "30% off every Pro plugin, yearly and lifetime plans",
+      "promo_code": "FSBFCM2026",
+      "occasion": "black_friday",
+      "start_date": "2026-11-25",
+      "expiry_date": "2026-12-05",
+      "source_url": "https://atlasaidev.com/deals/",
+      "verified_date": "2026-12-02",
+      "description": "WordPress AI plugins (AtlasVoice, AtlasMCP, AtlasAR, Smart Local AI Pro). The code also works on upgrades; the page says the sale ends 5 Dec at 23:59 UTC."
     },
     {
       "kind": "deal",
@@ -7058,6 +7129,19 @@
     },
     {
       "kind": "deal",
+      "slug": "seowriting-ai-yearly-plans",
+      "title": "SEO Writing yearly plans — Black Friday",
+      "provider": "SEO Writing",
+      "category": "ai_tool_api",
+      "discount": "40% off yearly plans, every year",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-07",
+      "source_url": "https://seowriting.ai/pricing",
+      "verified_date": "2026-12-02",
+      "description": "AI article writer and autoblogging tool (SEOwriting.ai)."
+    },
+    {
+      "kind": "deal",
       "slug": "speakmac-licenses",
       "title": "Speakmac licenses — Black Friday",
       "provider": "Speakmac",
@@ -7131,6 +7215,21 @@
       "source_url": "https://hyper3d.ai/legal/black-friday-2026-offer-terms",
       "verified_date": "2026-11-28",
       "description": "Rodin AI text- and image-to-3D generator. Covers Creator yearly and Business quarterly, 6-month and yearly plans; renews at the regular price."
+    },
+    {
+      "kind": "deal",
+      "slug": "molyin-annual-plans-credit-packs",
+      "title": "Molyin annual plans and credit packs — Black Friday",
+      "provider": "Molyin",
+      "category": "ai_tool_api",
+      "discount": "Extra 20% off the first year of annual plans; 20% off credit packs",
+      "regular_price": "$348/year (Pro)",
+      "deal_price": "$278.40 first year (Pro)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-08",
+      "source_url": "https://molyin.com/black-friday",
+      "verified_date": "2026-12-02",
+      "description": "One credit pool for AI video, image and music models. Annual plans renew at the regular annual rate after the first year."
     },
     {
       "kind": "deal",
