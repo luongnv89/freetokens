@@ -1,0 +1,12 @@
+# Verified 2026-12-02 against https://supercmd.sh/ ("Buy now $14 .99 $39 .99" / "Black Friday sale · 62% off · 3 Macs included")
+title: SuperCmd — Black Friday
+provider: SuperCmd
+category: ai_subscription
+discount: 62% off (3 Macs included)
+regular_price: $39.99
+deal_price: $14.99
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://supercmd.sh/
+verified_date: 2026-12-02

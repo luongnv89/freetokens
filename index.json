@@ -1,9 +1,24 @@
 {
-  "generated_at": "2026-12-02T02:09:28Z",
+  "generated_at": "2026-12-02T03:05:02Z",
   "count": 365,
   "active_count": 292,
   "expired_count": 73,
   "offers": [
+    {
+      "slug": "quadrillion-qualia-50-gpu-credits",
+      "title": "Quadrillion Qualia — $50 GPU Credits",
+      "provider": "Quadrillion",
+      "category": "api_provider",
+      "amount": "$50 of GPU credits when you try Qualia, Quadrillion's autonomous research agent",
+      "expiry_date": null,
+      "source_url": "https://quadrillion.ai",
+      "verified_date": "2026-12-02",
+      "added_date": "2026-12-02",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "moonshot-ai-kimi-for-science",
       "title": "Kimi for Science — Up to RMB 150,000 in Kimi API Credits for Researchers",
@@ -5525,21 +5540,6 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
-    },
-    {
-      "slug": "quadrillion-qualia-50-gpu-credits",
-      "title": "Quadrillion Qualia — $50 GPU Credits",
-      "provider": "Quadrillion",
-      "category": "api_provider",
-      "amount": "$50 of GPU credits when you try Qualia, Quadrillion's autonomous research agent",
-      "expiry_date": null,
-      "source_url": "https://quadrillion.ai",
-      "verified_date": "2026-12-02",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
     }
   ],
   "always_free": [
@@ -5611,6 +5611,20 @@
       "source_url": "https://www.blipai.app/black-friday",
       "verified_date": "2026-11-28",
       "description": "AI voice dictation in any app plus a bot-less meeting notetaker. Pro monthly drops from $15 to $7.50. One redemption per customer."
+    },
+    {
+      "kind": "deal",
+      "slug": "contadu-annual-plans",
+      "title": "CONTADU annual plans — Black Friday",
+      "provider": "CONTADU",
+      "category": "ai_tool_api",
+      "discount": "50% off all annual plans and the Advanced Add-on",
+      "deal_price": "From $276/year",
+      "occasion": "black_friday",
+      "start_date": "2026-11-26",
+      "expiry_date": "2026-12-02",
+      "source_url": "https://contadu.com/contadu-black-friday-2026/",
+      "verified_date": "2026-12-02"
     },
     {
       "kind": "deal",
@@ -5724,6 +5738,19 @@
       "expiry_date": "2026-12-02",
       "source_url": "https://narrationbox.com/pricing",
       "verified_date": "2026-11-30"
+    },
+    {
+      "kind": "deal",
+      "slug": "nil-coalescing-swiftfairy",
+      "title": "SwiftFairy — Black Friday",
+      "provider": "Nil Coalescing",
+      "category": "coding_agent",
+      "discount": "30% off SwiftFairy",
+      "occasion": "black_friday",
+      "start_date": "2026-11-18",
+      "expiry_date": "2026-12-02",
+      "source_url": "https://nilcoalescing.com/black-friday",
+      "verified_date": "2026-12-02"
     },
     {
       "kind": "deal",
@@ -6092,6 +6119,19 @@
     },
     {
       "kind": "deal",
+      "slug": "hitpaw-ai-tools",
+      "title": "HitPaw AI tools — Cyber Monday",
+      "provider": "HitPaw",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off; VikPea 40% off; online AI credits 20% off",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://www.hitpaw.com/sales-promotion.html",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
       "slug": "invideo-ai-plans",
       "title": "InVideo AI plans — Black Friday",
       "provider": "InVideo",
@@ -6296,6 +6336,34 @@
     },
     {
       "kind": "deal",
+      "slug": "runheed-annual-plans",
+      "title": "Runheed annual plans — Black Friday",
+      "provider": "Runheed",
+      "category": "coding_agent",
+      "discount": "40% off the first year of any annual plan (new customers)",
+      "regular_price": "$290/year (Solo)",
+      "deal_price": "$174 first year (Solo)",
+      "promo_code": "RUNHEEDBF26",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "source_url": "https://runheed.com/black-friday",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
+      "slug": "scalenut-annual-plans",
+      "title": "Scalenut annual plans — Black Friday",
+      "provider": "Scalenut",
+      "category": "ai_tool_api",
+      "discount": "65% off annual plans, plus 3X limits",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://www.scalenut.com/pricing",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
       "slug": "sembly-pro-max-cyber-monday",
       "title": "Sembly AI Pro and MAX — Cyber Monday",
       "provider": "Sembly",
@@ -6355,6 +6423,21 @@
     },
     {
       "kind": "deal",
+      "slug": "supercmd-license",
+      "title": "SuperCmd — Black Friday",
+      "provider": "SuperCmd",
+      "category": "ai_subscription",
+      "discount": "62% off (3 Macs included)",
+      "regular_price": "$39.99",
+      "deal_price": "$14.99",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://supercmd.sh/",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
       "slug": "surfer-annual-plans",
       "title": "Surfer annual plans — Cyber Week",
       "provider": "Surfer",
@@ -6380,6 +6463,19 @@
       "source_url": "https://trytoone.com/en",
       "verified_date": "2026-12-01",
       "description": "Mac app for routines that mix scripts and AI agent steps."
+    },
+    {
+      "kind": "deal",
+      "slug": "topaz-labs-plans",
+      "title": "Topaz Labs plans — Black Friday",
+      "provider": "Topaz Labs",
+      "category": "ai_tool_api",
+      "discount": "Save up to 67%",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://www.topazlabs.com/pricing",
+      "verified_date": "2026-12-02"
     },
     {
       "kind": "deal",
@@ -6474,6 +6570,19 @@
       "source_url": "https://zxclip.com/",
       "verified_date": "2026-12-01",
       "description": "Mac app that edits audio and video by editing the transcript, using AI models that run on your device."
+    },
+    {
+      "kind": "deal",
+      "slug": "cloudways-managed-ai-agents",
+      "title": "Cloudways Managed AI Agents — Black Friday",
+      "provider": "Cloudways",
+      "category": "agent_compute",
+      "discount": "80% off the first 2 months (up to $200 off per month, new accounts)",
+      "promo_code": "BFCM802",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-04",
+      "source_url": "https://www.cloudways.com/en/managed-ai-agents/hermes.php",
+      "verified_date": "2026-12-02"
     },
     {
       "kind": "deal",
@@ -6620,6 +6729,19 @@
       "expiry_date": "2026-12-05",
       "source_url": "https://www.supergrow.ai/pricing",
       "verified_date": "2026-11-30"
+    },
+    {
+      "kind": "deal",
+      "slug": "termrover-pro",
+      "title": "TermRover Pro — Black Friday",
+      "provider": "TermRover",
+      "category": "coding_agent",
+      "discount": "Half price on TermRover Pro (iOS and Android)",
+      "deal_price": "$12.49 first year or $39.99 Lifetime",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-05",
+      "source_url": "https://termrover.sh/blog/termrover-black-friday-2026/",
+      "verified_date": "2026-12-02"
     },
     {
       "kind": "deal",
@@ -6877,6 +6999,19 @@
     },
     {
       "kind": "deal",
+      "slug": "devworkspace-pro-plans",
+      "title": "DevWorkspace Pro — Black Friday",
+      "provider": "DevWorkspace Pro",
+      "category": "coding_agent",
+      "discount": "40% off all plans (monthly, yearly and lifetime)",
+      "promo_code": "BLACKFRIDAY40OFF",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-09",
+      "source_url": "https://devworkspacepro.com/",
+      "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
       "slug": "decktopus-annual-plans",
       "title": "Decktopus annual plans — Black Friday",
       "provider": "Decktopus",
@@ -7064,6 +7199,21 @@
       "source_url": "https://voxwrite.app/",
       "verified_date": "2026-11-29",
       "description": "Chrome and Edge extension that turns speech into polished emails, notes and translations with AI. BF2026 covers the lifetime plan; use BF2026SAAS for the subscription."
+    },
+    {
+      "kind": "deal",
+      "slug": "fluent-mac-licenses",
+      "title": "Fluent 2 licenses — Christmas",
+      "provider": "Fluent",
+      "category": "ai_subscription",
+      "discount": "25% off",
+      "regular_price": "$49 (Basic)",
+      "deal_price": "$36.75 (Basic)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://fluentmac.app/",
+      "verified_date": "2026-12-02"
     }
   ],
   "hackathons": [
