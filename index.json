@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:00:46Z",
+  "generated_at": "2026-12-03T04:42:18Z",
   "count": 365,
   "active_count": 291,
   "expired_count": 74,
@@ -5302,21 +5302,6 @@
       "status": "active"
     },
     {
-      "slug": "cursor-hobby-plan",
-      "title": "Cursor Free Plan",
-      "provider": "Cursor (Anysphere)",
-      "category": "coding",
-      "amount": "Free plan ($0/month) — limited Agent and Chat requests; shared AI usage allowance refreshes weekly",
-      "expiry_date": "2026-12-03",
-      "source_url": "https://cursor.com/pricing",
-      "verified_date": "2026-12-03",
-      "added_date": "2026-08-22",
-      "verification": "social_proof",
-      "review_status": "verified",
-      "signup": "required",
-      "status": "active"
-    },
-    {
       "slug": "deepgram-free-credit",
       "title": "Deepgram $200 Free Credit",
       "provider": "Deepgram",
@@ -5358,6 +5343,21 @@
       "added_date": "2026-08-22",
       "verification": "social_proof",
       "review_status": "unverified",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "cursor-hobby-plan",
+      "title": "Cursor Free Plan",
+      "provider": "Cursor (Anysphere)",
+      "category": "coding",
+      "amount": "Free plan ($0/month) — limited Agent and Chat requests; shared AI usage allowance refreshes weekly",
+      "expiry_date": null,
+      "source_url": "https://cursor.com/pricing",
+      "verified_date": "2026-11-30",
+      "added_date": "2026-08-22",
+      "verification": "social_proof",
+      "review_status": "verified",
       "signup": "required",
       "status": "active"
     },
