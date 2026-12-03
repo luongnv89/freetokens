@@ -1,0 +1,13 @@
+# Verified 2026-12-03 against https://vmpal.com/pricing ("Black Friday: 25% off with code BLACK_FRIDAY_2026" / "Use the code BLACK_FRIDAY_2026 at checkout to get 25% off.")
+title: VMPal licenses — Black Friday
+provider: VMPal
+category: agent_compute
+discount: 25% off a license
+regular_price: $69 Individual; $99/seat Team
+promo_code: BLACK_FRIDAY_2026
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+source_url: https://vmpal.com/pricing
+verified_date: 2026-12-03
+description: Virtual machines for Apple silicon built for AI agents, with a built-in MCP server and a vmpal command line.
