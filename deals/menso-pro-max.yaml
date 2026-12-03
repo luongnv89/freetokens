@@ -1,0 +1,12 @@
+# Verified 2026-12-03 against https://menso.io/black-friday ("Get 40% OFF Pro & Max (first month) · Ends Dec 10." / "Pro costs $17.40 instead of $29, and Max costs $41.40 instead of $69.")
+title: Menso Pro and Max — Black Friday
+provider: Menso
+category: ai_tool_api
+discount: 40% off the first month of Pro or Max (new subscriptions)
+regular_price: $29/month Pro; $69/month Max
+deal_price: $17.40 Pro; $41.40 Max (first month)
+occasion: black_friday
+expiry_date: 2026-12-10
+source_url: https://menso.io/black-friday
+verified_date: 2026-12-03
+description: AI usability testing tool: AI users run tasks on a live website and report where they get stuck.

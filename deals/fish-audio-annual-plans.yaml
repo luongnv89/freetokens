@@ -1,0 +1,11 @@
+# Verified 2026-12-02 against https://fish.audio/pricing ("Black Friday: 50% off your first year on annual plans."). The banner is rendered by JavaScript; its text is in the page's own campaign data (percent_off 50, ends_at 2026-12-05T07:59:00Z), but no end date is written on the page, so the window end is used.
+title: Fish Audio annual plans — Black Friday
+provider: Fish Audio
+category: ai_tool_api
+discount: 50% off your first year on annual plans
+occasion: black_friday
+expiry_date: 2026-12-03
+expiry_note: The page names no end date in its text; the Black Friday window end (3 Dec) is used.
+source_url: https://fish.audio/pricing
+verified_date: 2026-12-02
+description: AI text to speech and voice cloning.

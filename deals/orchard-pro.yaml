@@ -1,0 +1,14 @@
+# Verified 2026-12-03 against https://orchard.5km.tech/black-friday ("Pro Annual (the first year: $24.99 becomes $16.74) and Lifetime ($39.99 becomes $26.79)." / "Black Friday pricing runs from November 20, 2026 00:00 PT until December 6, 2026 11:59 PM PT")
+title: Orchard Pro — Black Friday
+provider: Orchard
+category: ai_tool_api
+discount: 33% off Pro Annual (first year) and Lifetime
+regular_price: $24.99/year; $39.99 lifetime
+deal_price: $16.74 first year; $26.79 lifetime
+promo_code: BF2026
+occasion: black_friday
+start_date: 2026-11-20
+expiry_date: 2026-12-06
+source_url: https://orchard.5km.tech/black-friday
+verified_date: 2026-12-03
+description: Mac MCP server and CLI that lets AI assistants such as Claude Code, ChatGPT and Cursor use Apple apps like Notes, Mail and Calendar.

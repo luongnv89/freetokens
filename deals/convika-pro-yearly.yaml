@@ -1,0 +1,13 @@
+# Verified 2026-12-03 against https://convika.com/black-friday/ ("Pro yearly is $54 for your first year, down from $108." / "Dates Nov 23 to Dec 31, 2026, 23:59 JST")
+title: Convika Pro yearly — Black Friday
+provider: Convika
+category: ai_tool_api
+discount: 50% off the first year of Pro yearly (new customers)
+regular_price: $108/year
+deal_price: $54 first year
+occasion: black_friday
+start_date: 2026-11-23
+expiry_date: 2026-12-31
+source_url: https://convika.com/black-friday/
+verified_date: 2026-12-03
+description: Publishes HTML pages made with ChatGPT, Claude or Gemini at a shareable link, with forms, analytics and an MCP server.
