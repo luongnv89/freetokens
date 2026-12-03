@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:42:18Z",
+  "generated_at": "2026-12-03T11:08:15Z",
   "count": 365,
   "active_count": 291,
   "expired_count": 74,
@@ -5782,6 +5782,22 @@
     },
     {
       "kind": "deal",
+      "slug": "filterpixel-annual-plans",
+      "title": "FilterPixel annual plans — Black Friday",
+      "provider": "FilterPixel",
+      "category": "ai_tool_api",
+      "discount": "50% off annual plans with the Launch Pass",
+      "regular_price": "$180/year (Standard)",
+      "deal_price": "$90/year (Standard)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "expiry_note": "The page names no end date; the Black Friday window end (3 Dec) is used.",
+      "source_url": "https://founderclub.filterpixel.com/bflaunchpass",
+      "verified_date": "2026-12-03",
+      "description": "AI photo culling and editing for photographers. Black Friday and Cyber Monday Launch Pass, no code; Pro is $210/year (was $420) and Studio $390/year (was $780). Monthly plans stay at their regular price."
+    },
+    {
+      "kind": "deal",
       "slug": "firecut-yearly-plans",
       "title": "FireCut yearly plans — Black Friday",
       "provider": "FireCut",
@@ -6606,19 +6622,6 @@
     },
     {
       "kind": "deal",
-      "slug": "tripo-ai-annual-plans",
-      "title": "Tripo Studio annual plans — Black Friday",
-      "provider": "Tripo AI",
-      "category": "ai_tool_api",
-      "discount": "Up to 65% off annual plans",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://www.tripo3d.ai/pricing",
-      "verified_date": "2026-12-01",
-      "description": "AI 3D model generator that turns text and images into 3D assets."
-    },
-    {
-      "kind": "deal",
       "slug": "ux-pilot-annual-plans",
       "title": "UX Pilot annual plans — Black Friday",
       "provider": "UX Pilot",
@@ -6635,6 +6638,21 @@
     },
     {
       "kind": "deal",
+      "slug": "agentceres-monthly-plans",
+      "title": "AgentCeres plans — Black Friday",
+      "provider": "AgentCeres",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off your first 3 months on monthly plans",
+      "regular_price": "$15/month (Basic)",
+      "deal_price": "$9.00/month for 3 months (Basic)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-05",
+      "source_url": "https://agentceres.com/pricing",
+      "verified_date": "2026-12-03",
+      "description": "AI growth agents for small businesses (website, social posts, campaigns, SEO). On an annual plan the offer price covers the whole first year. Ends 5 Dec, 11:59 pm Pacific."
+    },
+    {
+      "kind": "deal",
       "slug": "atlasaidev-pro-plugins",
       "title": "AtlasAiDev Pro plugins — Black Friday",
       "provider": "AtlasAiDev",
@@ -6647,6 +6665,21 @@
       "source_url": "https://atlasaidev.com/deals/",
       "verified_date": "2026-12-02",
       "description": "WordPress AI plugins (AtlasVoice, AtlasMCP, AtlasAR, Smart Local AI Pro). The code also works on upgrades; the page says the sale ends 5 Dec at 23:59 UTC."
+    },
+    {
+      "kind": "deal",
+      "slug": "cartpilot-woocommerce-plans",
+      "title": "CartPilot WooCommerce plans — Cyber Monday",
+      "provider": "CartPilot",
+      "category": "ai_tool_api",
+      "discount": "Up to 35% off WooCommerce plans",
+      "regular_price": "$39/month (Pilot)",
+      "deal_price": "$30 first month (Pilot)",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-05",
+      "source_url": "https://cartpilot.ai/pricing/",
+      "verified_date": "2026-12-03",
+      "description": "AI sales agent for online stores that helps shoppers find products, get answers and add items to cart. Monthly and annual plans are 25% off, Lifetime 35% off. WooCommerce plans only; ends 5 Dec."
     },
     {
       "kind": "deal",
@@ -6678,6 +6711,21 @@
       "source_url": "https://heysidekick.app/black-friday/",
       "verified_date": "2026-12-03",
       "description": "Puts Google Tasks inside Claude, ChatGPT and other AI apps, and as a floating list on the Mac desktop."
+    },
+    {
+      "kind": "deal",
+      "slug": "storepulse-tryaura-pro",
+      "title": "TryAura Pro plans — Cyber Monday",
+      "provider": "StorePulse",
+      "category": "ai_tool_api",
+      "discount": "30% to 45% off every Pro plan, annual and lifetime",
+      "regular_price": "$39/year (Starter)",
+      "deal_price": "$28/year (Starter, first year)",
+      "occasion": "cyber_monday",
+      "expiry_date": "2026-12-05",
+      "source_url": "https://storepulse.co/plugins/tryaura/pricing/",
+      "verified_date": "2026-12-03",
+      "description": "AI product images and video for WooCommerce stores, using your own Gemini API key. Starter 30% off, Professional 35% off, Agency 40% off yearly or 45% off lifetime. Annual plans renew at the regular price."
     },
     {
       "kind": "deal",
@@ -7019,6 +7067,19 @@
       "source_url": "https://translatewp.ai/black-friday/",
       "verified_date": "2026-11-29",
       "description": "AI translation plugin for WordPress from the Code Snippets team. Lifetime is $249 instead of $499."
+    },
+    {
+      "kind": "deal",
+      "slug": "tripo-ai-annual-plans",
+      "title": "Tripo Studio annual plans — Black Friday",
+      "provider": "Tripo AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 65% off annual plans",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-07",
+      "source_url": "https://www.tripo3d.ai/pricing",
+      "verified_date": "2026-12-03",
+      "description": "AI 3D model generator that turns text and images into 3D assets."
     },
     {
       "kind": "deal",
