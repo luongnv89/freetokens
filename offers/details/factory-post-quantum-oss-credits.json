@@ -1,0 +1,23 @@
+{
+  "summary": "Factory (maker of the Droid coding agent) is committing up to $1 million in Factory credits in total to help critical open source projects move to post-quantum cryptography (the NIST standards FIPS 203, 204 and 205 that replace RSA, elliptic curve cryptography and Diffie-Hellman). The program targets open source maintainers who want to do this infrastructure work with AI agents. The $1 million is the total pool: the page states no per-project amount and no deadline. Applicants say who they are and how they plan to use the credits. Factory also published migrate-post-quantum, an open source Agent Skill that audits a codebase for classical public-key cryptography, ranks findings and opens pull requests with fixes.",
+  "claim_steps": [
+    "Open factory.com/news/migrate-post-quantum and scroll to the section \"Apply for open source credits\".",
+    "Fill in the form: your name, email, how you plan to use the credits, and your project's website.",
+    "Submit with \"Apply for credits\"; the page does not say how or when applications are reviewed.",
+    "Optional: install the migrate-post-quantum skill (npx skills add https://github.com/Factory-AI/migrate-post-quantum --skill migrate-post-quantum) to start the audit."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://factory.com/news/migrate-post-quantum",
+      "title": "How to audit and migrate your systems to post-quantum cryptography with Factory | Factory",
+      "text": "Factory is committing up to $1 million in Factory credits to help critical open source projects move to post-quantum cryptography. We want to make it easier for maintainers to take on this infrastructure work with AI agents. If you maintain an open source project, tell us who you are and how you plan to use the credits."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/Factory-AI/migrate-post-quantum",
+      "title": "Factory-AI/migrate-post-quantum",
+      "text": "An agent skill for finding where an engineering system relies on quantum-vulnerable public-key cryptography, and for migrating it to post-quantum standards."
+    }
+  ]
+}

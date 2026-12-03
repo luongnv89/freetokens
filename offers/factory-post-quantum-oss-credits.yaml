@@ -1,0 +1,20 @@
+# Verified 2026-12-03 against https://factory.com/news/migrate-post-quantum
+# (Factory Research, December 3, 2026), section "Apply for open source credits":
+# "Factory is committing up to $1 million in Factory credits to help critical
+# open source projects move to post-quantum cryptography. ... If you maintain an
+# open source project, tell us who you are and how you plan to use the credits."
+# The form asks for name, email, how you plan to use the credits, and a website.
+# "$1 million" is the TOTAL pool; the page states no per-project amount and no
+# deadline, so expiry_date is null. Requested by Luong (issue #867).
+# Factory's Free plan ("bring your own inference", $0/month) is not listed:
+# it includes no free credits or tokens, so it is below the value floor.
+title: Factory Open Source Credits — Post-Quantum Cryptography Migration
+provider: Factory
+category: oss_program
+amount: "Factory credits for open-source maintainers moving their projects to post-quantum cryptography, from a total pool of up to $1 million; per-project amount not stated; apply via form"
+expiry_date: null
+source_url: https://factory.com/news/migrate-post-quantum
+verified_date: 2026-12-03
+verification: social_proof
+review_status: under-review
+signup: required
