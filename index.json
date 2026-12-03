@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:08:15Z",
+  "generated_at": "2026-12-03T18:18:45Z",
   "count": 365,
   "active_count": 291,
   "expired_count": 74,
@@ -6032,20 +6032,6 @@
     },
     {
       "kind": "deal",
-      "slug": "meetily-pro",
-      "title": "Meetily Pro — Black Friday",
-      "provider": "Meetily",
-      "category": "ai_tool_api",
-      "discount": "55% off Meetily Pro, billed annually",
-      "deal_price": "$4.50/user/month, billed annually",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-03",
-      "source_url": "https://meetily.ai/pricing",
-      "verified_date": "2026-12-02",
-      "description": "Privacy-first meeting transcription and notes that run on your device. The page states the sale price as \"effectively $4.50/user/month\"."
-    },
-    {
-      "kind": "deal",
       "slug": "meetingdebrief-licenses",
       "title": "MeetingDebrief licenses — Black Friday",
       "provider": "MeetingDebrief",
@@ -6278,6 +6264,20 @@
       "source_url": "https://skylum.com/luminar/pricing",
       "verified_date": "2026-12-03",
       "description": "AI photo editor for desktop, web and mobile with generative and AI masking tools. Prices shown vary by region."
+    },
+    {
+      "kind": "deal",
+      "slug": "snapdub-plans",
+      "title": "SnapDub plans — Black Friday",
+      "provider": "SnapDub",
+      "category": "ai_tool_api",
+      "discount": "20% off your first month on any plan",
+      "promo_code": "BLACKFRIDAY20",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-03",
+      "source_url": "https://snapdub.ai/",
+      "verified_date": "2026-12-03",
+      "description": "AI clipping tool that turns long videos into short captioned clips. First month only."
     },
     {
       "kind": "deal",
@@ -6578,6 +6578,20 @@
     },
     {
       "kind": "deal",
+      "slug": "meetily-pro",
+      "title": "Meetily Pro — Black Friday",
+      "provider": "Meetily",
+      "category": "ai_tool_api",
+      "discount": "55% off Meetily Pro, billed annually",
+      "deal_price": "$4.50/user/month, billed annually",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-04",
+      "source_url": "https://meetily.ai/pricing",
+      "verified_date": "2026-12-03",
+      "description": "Privacy-first meeting transcription and notes that run on your device. The page states the sale price as \"effectively $4.50/user/month\"."
+    },
+    {
+      "kind": "deal",
       "slug": "musicfy-plans",
       "title": "Musicfy plans — Black Friday",
       "provider": "Musicfy",
@@ -6605,20 +6619,6 @@
       "source_url": "https://openllm.sh/pricing",
       "verified_date": "2026-11-30",
       "description": "Hosted LLM inference with monthly token allowances. Pro removes the monthly token cap. Ends 4 Dec, 23:59 UTC."
-    },
-    {
-      "kind": "deal",
-      "slug": "snapdub-plans",
-      "title": "SnapDub plans — Black Friday",
-      "provider": "SnapDub",
-      "category": "ai_tool_api",
-      "discount": "20% off your first month on any plan",
-      "promo_code": "BLACKFRIDAY20",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://snapdub.ai/",
-      "verified_date": "2026-11-28",
-      "description": "AI clipping tool that turns long videos into short captioned clips. First month only."
     },
     {
       "kind": "deal",
@@ -7332,6 +7332,21 @@
       "source_url": "https://superresolution.online/black-friday/",
       "verified_date": "2026-12-01",
       "description": "AI image upscaler to 4K and 8K. Code BFCREDITS30 takes 30% off credit packs; both codes are filled in at checkout. Pro renews at $199 a year."
+    },
+    {
+      "kind": "deal",
+      "slug": "adsturbo-credit-packs",
+      "title": "AdsTurbo credit packs — Black Friday and Year-End Sale",
+      "provider": "AdsTurbo",
+      "category": "ai_tool_api",
+      "discount": "Credit packs up to 64% off",
+      "regular_price": "$25 (Starter Refill, 500 credits)",
+      "deal_price": "$8.9 (Starter Refill, 500 credits)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.adsturbo.ai/pricing",
+      "verified_date": "2026-12-03",
+      "description": "AI generator for video and image ads. Volume Pack (2000 credits) is $35, was $90; Business Bulk (5000 credits) is $85, was $200. Packs top up a plan's monthly credits."
     },
     {
       "kind": "deal",
