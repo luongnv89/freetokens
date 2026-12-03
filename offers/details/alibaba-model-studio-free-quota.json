@@ -41,6 +41,12 @@
       "url": "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/new-free-quota",
       "title": "Free Quota Only activation delay",
       "text": "Enabling or disabling the Free Quota Only feature does not take effect immediately. Wait a moment before making further invocations. If you continue to make invocations while the setting change is taking effect, the delay may cause charges even after your free quota has been exhausted."
+    },
+    {
+      "type": "link",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+      "title": "Alibaba Cloud Model Studio:Free quota for new users",
+      "text": "Each model has its own independent free quota (typically 1 million tokens). The free quota is valid for 90 days, starting from the date you activate Alibaba Cloud Model Studio. Only models in the Singapore region are entitled to free quotas; other regions have no free quota. The free quota only covers charges for real-time inference (invocations)."
     }
   ]
 }
