@@ -2,11 +2,21 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-04T09:34:53Z — 108 of 292 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-04T20:44:44Z — 108 of 293 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Grok for Builders — Free Grok Ultra for Developers and OSS Maintainers
+- Provider: SpaceX Super Intelligence (Grok)
+- Category: oss_program
+- Amount: Grok Ultra subscription (listed at $200/month) for accepted developers and open-source maintainers building with Grok, plus early access to new features and a direct line to the Grok team; application required, duration not stated; API usage is billed separately
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-04 — review_status=verified · verification=social_proof · signup=required
+- Source: https://grok.com/builders
+- Page: https://freetokens.custats.info/offers/grok-for-builders.html
+- Summary: Grok for Builders is a program for developers and open-source maintainers building with Grok. Everyone accepted gets a Grok Ultra subscription, which grok.com/pricing lists at $200 per month, plus early access to new models and features and a direct line to the Grok team. Ultra covers Grok Chat, Grok Build, Grok Bot and X benefits on one plan, with a shared AI usage pool. Grok's pricing FAQ says paid plans include Grok API access, but API usage is billed separately at standard model rates. The page states no duration, acceptance criteria or end date.
+- Claim steps: Open grok.com/builders and choose "Sign in to apply" | Sign in with your Grok account and submit the application | Wait for acceptance; accepted members get the Ultra subscription
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -1045,16 +1055,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/notion-education-plus.html
 - Summary: Notion gives eligible college/university students and teachers a free individual Education plan for a one-member workspace, with included pages & blocks, file uploads, 30-day version history and up to 100 guests. Eligibility requires an active WHED-recognized higher-education institution email as the account's main email; K–12 is not eligible. Each school email can claim the Education Plan once, for one workspace. Upgrading that workspace to Plus, Business or Enterprise permanently ends its Education eligibility. You must re-verify your status with your school email once a year; if you can no longer verify a valid education email, the workspace and content move to the Free plan. Claim the plan on web or desktop, not mobile.
 - Claim steps: Use your active WHED-recognized college/university email as the main email on your Notion account, and keep only one workspace member for the individual Education plan. K–12 is not eligible. | On web or desktop (not mobile), go to Settings → Upgrade plan → Get free Education plan. Each school email may claim once, for one workspace. | If your school is recognized, the upgrade applies automatically. If you meet the requirements but the option is missing, use the support contact linked in Notion's education help page. | Re-verify your education status with your school email once a year to keep the Education plan. If verification fails, the workspace moves to the Free plan. | Do not upgrade your Education workspace to Plus, Business or Enterprise expecting to return later: a paid-plan upgrade permanently ends that workspace's Education eligibility.
-### NeuralSpeak Free Plan
-- Provider: NeuralSpeak
-- Category: api_provider
-- Amount: Free plan: 500 NST/month (~40 min voice or ~1K texts), 1 service, 2 API keys
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-03 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://neuralspeak.ai/
-- Page: https://freetokens.custats.info/offers/neuralspeak-free-plan.html
-- Summary: NeuralSpeak's Free plan is $0/month with 500 NST (NeuralSpeak Tokens) included — roughly 40 minutes of voice or about 1,000 text exchanges — plus 1 service and 2 API keys, with STT/LLM/TTS orchestration, RAG, structured outputs, and analytics. No credit card required.
-- Claim steps: Sign up for the Free plan at neuralspeak.ai (/register or 'Start free'). | No credit card stated for the Free plan; once signed in, create a service and get API keys from the dashboard.
 
 ## Community offers (not verified by freetokens)
 

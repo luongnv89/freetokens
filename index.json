@@ -1,9 +1,24 @@
 {
-  "generated_at": "2026-12-04T09:34:18Z",
-  "count": 366,
-  "active_count": 292,
+  "generated_at": "2026-12-04T20:44:44Z",
+  "count": 367,
+  "active_count": 293,
   "expired_count": 74,
   "offers": [
+    {
+      "slug": "grok-for-builders",
+      "title": "Grok for Builders — Free Grok Ultra for Developers and OSS Maintainers",
+      "provider": "SpaceX Super Intelligence (Grok)",
+      "category": "oss_program",
+      "amount": "Grok Ultra subscription (listed at $200/month) for accepted developers and open-source maintainers building with Grok, plus early access to new features and a direct line to the Grok team; application required, duration not stated; API usage is billed separately",
+      "expiry_date": null,
+      "source_url": "https://grok.com/builders",
+      "verified_date": "2026-12-04",
+      "added_date": "2026-12-04",
+      "verification": "social_proof",
+      "review_status": "verified",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "factory-post-quantum-oss-credits",
       "title": "Factory Open Source Credits — Post-Quantum Cryptography Migration",

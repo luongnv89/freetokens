@@ -1,0 +1,29 @@
+{
+  "summary": "Grok for Builders is a program for developers and open-source maintainers building with Grok. Everyone accepted gets a Grok Ultra subscription, which grok.com/pricing lists at $200 per month, plus early access to new models and features and a direct line to the Grok team. Ultra covers Grok Chat, Grok Build, Grok Bot and X benefits on one plan, with a shared AI usage pool. Grok's pricing FAQ says paid plans include Grok API access, but API usage is billed separately at standard model rates. The page states no duration, acceptance criteria or end date.",
+  "claim_steps": [
+    "Open grok.com/builders and choose \"Sign in to apply\"",
+    "Sign in with your Grok account and submit the application",
+    "Wait for acceptance; accepted members get the Ultra subscription"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://grok.com/builders",
+      "title": "Grok for Builders",
+      "text": "For developers and open source maintainers building with Grok. Everyone in the program gets Ultra to build with Grok. Early access to new features. A direct line to the team. Sign in to apply."
+    },
+    {
+      "type": "link",
+      "url": "https://grok.com/pricing",
+      "title": "Pricing | Grok",
+      "text": "Ultra $200 /month. Paid plans include Grok API access. API usage is billed separately at standard model rates and doesn’t draw from your plan’s usage pool."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/ericzakariasson/status/2128904992685973913",
+      "author": "eric zakariasson",
+      "handle": "ericzakariasson",
+      "text": "today we're launching Grok for Builders! it's a program for builders, developers and open source maintainers that wants to build with grok. you get tokens, early access, and a direct line to the team building grok"
+    }
+  ]
+}

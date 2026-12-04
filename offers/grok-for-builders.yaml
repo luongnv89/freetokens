@@ -1,0 +1,18 @@
+# Added 2026-12-04 from a link Luong sent; verified on https://grok.com/builders
+# ("For developers and open source maintainers building with Grok",
+# "Everyone in the program gets Ultra to build with Grok.", "Sign in to apply").
+# Ultra price from https://grok.com/pricing: Ultra "$200 /month".
+# Caveat from the same pricing FAQ: "Paid plans include Grok API access. API usage
+# is billed separately at standard model rates and doesn't draw from your plan's
+# usage pool." So no free API credits are claimed here.
+# The builders page states no duration, acceptance criteria or end date.
+title: Grok for Builders — Free Grok Ultra for Developers and OSS Maintainers
+provider: SpaceX Super Intelligence (Grok)
+category: oss_program
+amount: Grok Ultra subscription (listed at $200/month) for accepted developers and open-source maintainers building with Grok, plus early access to new features and a direct line to the Grok team; application required, duration not stated; API usage is billed separately
+expiry_date: null
+source_url: https://grok.com/builders
+verified_date: 2026-12-04
+verification: social_proof
+review_status: verified
+signup: required
