@@ -18,6 +18,12 @@
       "url": "https://cloud.google.com/text-to-speech/docs/list-voices-and-types",
       "title": "Supported voices and languages | Cloud Text-to-Speech",
       "text": "Vietnamese (Vietnam) vi-VN: vi-VN-Neural2-A (FEMALE), vi-VN-Neural2-D (MALE), vi-VN-Wavenet-A to D, vi-VN-Chirp3-HD-Achernar (FEMALE). French (France) fr-FR: fr-FR-Neural2-F (FEMALE), fr-FR-Neural2-G (MALE), fr-FR-Studio-A, fr-FR-Studio-D."
+    },
+    {
+      "type": "link",
+      "url": "https://cloud.google.com/text-to-speech/pricing?hl=en",
+      "title": "Review pricing for Text-to-Speech | Google Cloud",
+      "text": "You must enable billing to use Text-to-Speech, and will be automatically charged if your usage exceeds the number of free characters allowed per month. ... Standard voices 0 to 4 million characters ... WaveNet voices 0 to 4 million characters ... Neural2 voices 0 to 1 million characters"
     }
   ]
 }

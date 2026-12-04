@@ -10,6 +10,5 @@
 # are early reports (`verification: unverified`) are skipped automatically.
 # Rule and rationale: docs/schema.md, "Always free list".
 - kilo-code-free-models
-- cline-ox-alpha-free
 - cline-gemini-3-8-flash-free
 - opencode-mimo-v2-6-flash-free
