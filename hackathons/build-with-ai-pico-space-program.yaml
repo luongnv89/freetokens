@@ -1,4 +1,4 @@
-# Verified 2026-12-01 against https://pico-space-program.devpost.com/rules ("Best Android Track Submission $10,000 (USD)", "Registration and Submission Period: November 18, 2026 ... – February 1, 2027 (12:00 pm Pacific Time)")
+# Verified 2026-12-04 against https://pico-space-program.devpost.com/rules (source_url; prize lines are the first 8 rows of its "8. Prizes" table in page order, "Best Android Track Submission $10,000 (USD) 1" … "Runner-Up: Best Use of Frontier Models $1,000 (USD) 1"; the table now adds Honorable Mentions rows and more categories; total "Total value of all prizes: $51,000 (USD).", up from "$50,000 in prizes" on 2026-12-01; "Registration and Submission Period: November 18, 2026 (6:00 am Pacific Time) – February 1, 2027 (12:00 pm Pacific Time)")
 title: "Build with AI - PICO Space Program"
 organizer: "XR Bootcamp"
 url: https://pico-space-program.devpost.com/
@@ -8,8 +8,8 @@ start_date: 2026-11-18
 end_date: 2027-02-01
 registration_deadline: 2027-02-01
 themes: ["AR/VR", "Machine Learning/AI", "Web"]
-prizes: {"lines": ["Best Android Track Submission — $10,000 (USD)", "Runner-Up: Best Android Track Submission — $5,000 in cash — 1 winner", "Best Unity Track Submission — $5,000 (USD)", "Runner-Up: Best Unity Track Submission — $2,000 in cash — 1 winner", "Best Use of Agentic Workflow — $1,500 in cash — 1 winner", "Best Use of Frontier Models — $1,500 in cash — 1 winner"], "total": "$50,000 in prizes"}
+prizes: {"lines": ["Best Android Track Submission — $10,000 (USD) — 1", "Runner-Up: Best Android Track Submission — $5,000 (USD) — 1", "Honorable Mentions: Best Android Track Submission (3rd–10th place) — $1,000 (USD) — 8", "Best Unity Track Submission — $5,000 (USD) — 1", "Runner-Up: Best Unity Track Submission — $2,000 (USD) — 1", "Honorable Mentions: Best Unity Track Submission (3rd–10th place) — $1,000 (USD) — 8", "Best Use of Frontier Models — $1,500 (USD) — 1", "Runner-Up: Best Use of Frontier Models — $1,000 (USD) — 1"], "total": "Total value of all prizes: $51,000 (USD)."}
 eligibility: "Individuals who are at least eighteen (18) years old and the age of majority where they reside, and who are legal residents of the United States, Canada (excluding Quebec), a member state of the European Union or European Economic Area, the United Kingdom, Switzerland or Türkiye, Albania, … or Ukraine"
 existing_work_rule: "New & Existing: Projects must be either newly created by the Entrant during the Submission Period or, if the Entrant’s Project existed before the Submission Period, (a) ported to the PICO Platform from a mobile or another XR platform, or (b) if it is already a PICO app, significantly updated, with the port or update built after the start of the Hackathon Submission Period."
 source_url: https://pico-space-program.devpost.com/rules
-verified_at: 2026-12-01
+verified_at: 2026-12-04

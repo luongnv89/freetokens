@@ -1,0 +1,15 @@
+# Verified 2026-12-04 against https://luma.com/el08bdgn via https://api.lu.ma/url?url=el08bdgn (source_url; "Agent Build Day with MongoDB & Cerebral Valley", "Sprint hack competition: Team up for a closing build sprint. Three winning teams will split a $10K prize pool." — no per-place amounts; start_at 2027-01-21T17:30Z = Jan 21, 9:30 AM in America/Los_Angeles; Luma city Seattle, country United States; registration needs approval, no deadline stated)
+title: "Agent Build Day with MongoDB & Cerebral Valley"
+organizer: "MongoDB and Cerebral Valley"
+url: https://luma.com/el08bdgn
+format: in-person
+location: {"city": "Seattle", "country": "United States", "region": "north-america"}
+start_date: 2027-01-21
+end_date: 2027-01-21
+registration_deadline: null
+themes: ["Production-grade agent", "Memory and retrieval", "Security and governance"]
+prizes: {"lines": ["Three winning teams will split a $10K prize pool."], "total": "$10K prize pool"}
+eligibility: "This event is fully in-person in Seattle. Teams may have up to four members. All attendees must apply and be approved."
+existing_work_rule: "unknown"
+source_url: https://luma.com/el08bdgn
+verified_at: 2026-12-04

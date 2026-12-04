@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:34:18Z",
+  "generated_at": "2026-12-04T21:01:01Z",
   "count": 366,
   "active_count": 292,
   "expired_count": 74,
@@ -6549,6 +6549,38 @@
     },
     {
       "kind": "hackathon",
+      "slug": "justbuildlah-gemini-2026-12",
+      "title": "JustBuildLah with Gemini 4 for Everyone",
+      "organizer": "Google DevSpace, Google DeepMind and 65labs",
+      "eligibility": "Whether you are an experienced engineer or have never written a line of code in your life … Come solo or in pairs. … Registration is approval-based. We review every application.",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/6k3jow8e",
+      "source_url": "https://luma.com/6k3jow8e",
+      "format": "in-person",
+      "location": {
+        "city": "Singapore",
+        "country": "Singapore",
+        "region": "asia"
+      },
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "registration_deadline": null,
+      "themes": [
+        "Vibe coding",
+        "Gemini",
+        "Prompt Builders",
+        "Technical Developers"
+      ],
+      "prizes": {
+        "lines": [
+          "$2,000 USD cash awards per track"
+        ],
+        "total": "$6,000 USD in cash prizes"
+      },
+      "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
       "slug": "apart-threat-intelligence-2026-12",
       "title": "Threat Intelligence & Threat Modelling Hackathon",
       "organizer": "Apart Research and SL5",
@@ -6600,8 +6632,8 @@
       "end_date": "2026-12-09",
       "registration_deadline": null,
       "themes": [
-        "Build agentic workflows",
-        "One-day hackathon"
+        "Agentic workflows",
+        "Claude and Sim API"
       ],
       "prizes": {
         "lines": [
@@ -6610,7 +6642,36 @@
         "total": "unknown"
       },
       "credits": "Every participant receives Claude and Sim API credits",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "built-for-chatgpt-2026-12",
+      "title": "Built for ChatGPT Hackathon",
+      "organizer": "OpenAI & Cerebral Valley",
+      "eligibility": "Apply for an invitation solo or with a team of up to three. … This event is fully in-person in San Francisco. Capacity is limited. Teams may have up to three members. All attendees must apply and be approved.",
+      "existing_work_rule": "unknown",
+      "url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
+      "source_url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
+      "format": "in-person",
+      "location": {
+        "city": "San Francisco",
+        "country": "unknown",
+        "region": "north-america"
+      },
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "registration_deadline": null,
+      "themes": [
+        "Plugin experiences",
+        "Plugin design patterns"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "Prizes include $1,000,000 in OpenAI API credits"
+      },
+      "credits": "get API credits to use for your build",
+      "verified_at": "2026-12-04"
     },
     {
       "kind": "hackathon",
@@ -6676,6 +6737,38 @@
     },
     {
       "kind": "hackathon",
+      "slug": "paris-ai-hackathon-2026-12",
+      "title": "Paris AI Hackathon - Cybersecurity Edition",
+      "organizer": "Lytvyn.AI.Foundation and L'Aventura",
+      "eligibility": "AI engineers. People who build with models and agents … up to 70 places, selected. When you apply, show us one thing you've built — a repo, a product, a company.",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/59bj0lgf",
+      "source_url": "https://luma.com/59bj0lgf",
+      "format": "in-person",
+      "location": {
+        "city": "Paris",
+        "country": "France",
+        "region": "europe"
+      },
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_deadline": null,
+      "themes": [
+        "AI security",
+        "Red team",
+        "Blue team",
+        "Attack and defend"
+      ],
+      "prizes": {
+        "lines": [
+          "€10,000 to the winning team. Cash."
+        ],
+        "total": "€10,000"
+      },
+      "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
       "slug": "santas-agenthon-2026-12",
       "title": "Santa’s Agenthon: Build Agents, Save Christmas",
       "organizer": "1Password",
@@ -6705,6 +6798,34 @@
         "total": "$10,000 in prizes"
       },
       "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "apart-agent-attribution-2026-12",
+      "title": "Agent Attribution Hackathon",
+      "organizer": "Apart Research and Abarian",
+      "eligibility": "Can I participate from any country? Yes. The Sprint is open globally and runs online.",
+      "existing_work_rule": "Only the weekend's work is judged, and you have to clearly state what the previous work is. Every submission is screened for it. Mark any code you wrote before the sprint as preexisting in the README and the report.",
+      "url": "https://apartresearch.com/sprints/agent-attribution-2026",
+      "source_url": "https://apartresearch.com/sprints/agent-attribution-2026",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "registration_deadline": null,
+      "themes": [
+        "Track 1: Collect",
+        "Track 2: Simulate",
+        "Track 3: Attribute"
+      ],
+      "prizes": {
+        "lines": [
+          "every member of a winning team receives $1,000 in Adaption credits"
+        ],
+        "total": "$8,000 in cash prizes to be distributed across the tracks …"
+      },
+      "credits": "All participants receive $500 in Adaption Platform credits",
+      "verified_at": "2026-12-04"
     },
     {
       "kind": "hackathon",
@@ -6897,12 +7018,12 @@
     {
       "kind": "hackathon",
       "slug": "contextcon-2026-11",
-      "title": "ContextCon: Remember Everything",
+      "title": "ContextCon",
       "organizer": "Yugabyte",
       "eligibility": "Developers from anywhere in the world, aged 18 or older. Students, professionals and indie builders are all welcome.",
       "existing_work_rule": "unknown",
-      "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
-      "source_url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "url": "https://www.hackerearth.com/lp/challenges/contextcon",
+      "source_url": "https://www.hackerearth.com/lp/challenges/contextcon",
       "format": "online",
       "location": null,
       "start_date": "2026-11-07",
@@ -6927,7 +7048,38 @@
         "total": "Total prize pool $10,000"
       },
       "credits": "Sign up, form a team of 1–4, get free Meko access and start building. … If you are out of credits and if you need additional meko credits, you can submit your request via discord",
-      "verified_at": "2026-12-02"
+      "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "mongodb-agent-build-day-2027-01",
+      "title": "Agent Build Day with MongoDB & Cerebral Valley",
+      "organizer": "MongoDB and Cerebral Valley",
+      "eligibility": "This event is fully in-person in Seattle. Teams may have up to four members. All attendees must apply and be approved.",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/el08bdgn",
+      "source_url": "https://luma.com/el08bdgn",
+      "format": "in-person",
+      "location": {
+        "city": "Seattle",
+        "country": "United States",
+        "region": "north-america"
+      },
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "registration_deadline": null,
+      "themes": [
+        "Production-grade agent",
+        "Memory and retrieval",
+        "Security and governance"
+      ],
+      "prizes": {
+        "lines": [
+          "Three winning teams will split a $10K prize pool."
+        ],
+        "total": "$10K prize pool"
+      },
+      "verified_at": "2026-12-04"
     },
     {
       "kind": "hackathon",
@@ -7011,16 +7163,18 @@
       ],
       "prizes": {
         "lines": [
-          "Best Android Track Submission — $10,000 (USD)",
-          "Runner-Up: Best Android Track Submission — $5,000 in cash — 1 winner",
-          "Best Unity Track Submission — $5,000 (USD)",
-          "Runner-Up: Best Unity Track Submission — $2,000 in cash — 1 winner",
-          "Best Use of Agentic Workflow — $1,500 in cash — 1 winner",
-          "Best Use of Frontier Models — $1,500 in cash — 1 winner"
+          "Best Android Track Submission — $10,000 (USD) — 1",
+          "Runner-Up: Best Android Track Submission — $5,000 (USD) — 1",
+          "Honorable Mentions: Best Android Track Submission (3rd–10th place) — $1,000 (USD) — 8",
+          "Best Unity Track Submission — $5,000 (USD) — 1",
+          "Runner-Up: Best Unity Track Submission — $2,000 (USD) — 1",
+          "Honorable Mentions: Best Unity Track Submission (3rd–10th place) — $1,000 (USD) — 8",
+          "Best Use of Frontier Models — $1,500 (USD) — 1",
+          "Runner-Up: Best Use of Frontier Models — $1,000 (USD) — 1"
         ],
-        "total": "$50,000 in prizes"
+        "total": "Total value of all prizes: $51,000 (USD)."
       },
-      "verified_at": "2026-12-01"
+      "verified_at": "2026-12-04"
     },
     {
       "kind": "hackathon",
@@ -7056,7 +7210,99 @@
           "Descope: Challenge — $1,000 in cash — 1 winner",
           "Nimble: Challenge — $1,000 in cash — 1 winner"
         ],
-        "total": "$ 11,000+ in prizes"
+        "total": "$11,000+ in prizes"
+      },
+      "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "hack-nation-global-ai-2027-02",
+      "title": "Hack-Nation 8th Global AI Hackathon",
+      "organizer": "Hack-Nation, MIT Club of Northern California and MIT Club of Germany",
+      "eligibility": "No idea or team required. … Spots at hubs are limited and application-only. No walk-ins.",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/9j6zoc6n",
+      "source_url": "https://luma.com/9j6zoc6n",
+      "format": "hybrid",
+      "location": {
+        "city": "unknown",
+        "country": "unknown",
+        "region": "north-america"
+      },
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "registration_deadline": null,
+      "themes": [
+        "AI challenges",
+        "Working AI product",
+        "Real ventures"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "$30K+ in cash prizes and API credits across approximately 6–8 AI challenges"
+      },
+      "credits": "$200K+ in AI tools and credits available to participating teams",
+      "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "developerweek-new-york-2027-05",
+      "title": "DeveloperWeek New York 2027 Hackathon",
+      "organizer": "DevNetwork",
+      "eligibility": "Age - 18 years and older. Citizenship - Participants from any country are allowed to participate.",
+      "existing_work_rule": "unknown",
+      "url": "https://developerweek-new-york-2027.devpost.com/",
+      "source_url": "https://developerweek-new-york-2027.devpost.com/",
+      "format": "hybrid",
+      "location": {
+        "city": "unknown",
+        "country": "unknown",
+        "region": "north-america"
+      },
+      "start_date": "2027-05-31",
+      "end_date": "2027-06-17",
+      "registration_deadline": null,
+      "themes": [
+        "DevOps",
+        "Enterprise",
+        "Machine Learning/AI"
+      ],
+      "prizes": {
+        "lines": [
+          "DeveloperWeek New York Hackathon 2027 Overall Winner — $12,500 in cash — 1 winner — 1 winner - $12,500 USD value"
+        ],
+        "total": "$12,500 in prizes"
+      },
+      "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "devnetwork-api-cloud-ai-2027-08",
+      "title": "DevNetwork [API + Cloud + AI] Hackathon 2027",
+      "organizer": "DevNetwork",
+      "eligibility": "Age - 18 years and older. Citizenship - Participants from any country are allowed to participate.",
+      "existing_work_rule": "unknown",
+      "url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+      "source_url": "https://devnetwork-api-hackathon-2027.devpost.com/",
+      "format": "hybrid",
+      "location": {
+        "city": "Santa Clara",
+        "country": "unknown",
+        "region": "north-america"
+      },
+      "start_date": "2027-08-23",
+      "end_date": "2027-09-10",
+      "registration_deadline": null,
+      "themes": [
+        "IoT",
+        "Low/No Code",
+        "Machine Learning/AI"
+      ],
+      "prizes": {
+        "lines": [
+          "DevNetwork [API + Cloud + AI] Hackathon 2027 Overall Winner — $12,500 in cash — 1 winner — $12,500 in cash value"
+        ],
+        "total": "$12,500 in prizes"
       },
       "verified_at": "2026-12-04"
     }

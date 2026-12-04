@@ -1,0 +1,16 @@
+# Verified 2026-12-04 against https://luma.com/9j6zoc6n via https://api.lu.ma/url?url=9j6zoc6n (source_url; "Hack-Nation 8th Global AI Hackathon", "February 27-28, 2027", "We have 15+ in-person hubs … Harvard, MIT, Stanford, NYC, London, Munich, ETH Zurich", "💰 $30K+ in cash prizes and API credits across approximately 6–8 AI challenges", "February 28 9:00 AM ET: Project submission deadline"; "Hosted in collaboration with the MIT Club of Northern California, MIT Club of Germany, and Hack-Nation."; no per-place lines and no registration deadline stated) and https://hack-nation.ai/ ("ship a working AI product, online or at a hub near you", the basis for format hybrid; hubs span North America and Europe, so city and country are unknown and region is set from the event's America/New_York time zone)
+title: "Hack-Nation 8th Global AI Hackathon"
+organizer: "Hack-Nation, MIT Club of Northern California and MIT Club of Germany"
+url: https://luma.com/9j6zoc6n
+format: hybrid
+location: {"city": "unknown", "country": "unknown", "region": "north-america"}
+start_date: 2027-02-27
+end_date: 2027-02-28
+registration_deadline: null
+themes: ["AI challenges", "Working AI product", "Real ventures"]
+prizes: {"lines": [], "total": "$30K+ in cash prizes and API credits across approximately 6–8 AI challenges"}
+credits: "$200K+ in AI tools and credits available to participating teams"
+eligibility: "No idea or team required. … Spots at hubs are limited and application-only. No walk-ins."
+existing_work_rule: "unknown"
+source_url: https://luma.com/9j6zoc6n
+verified_at: 2026-12-04
