@@ -7,7 +7,7 @@ location: {"city": "San Francisco", "country": "USA", "region": "north-america"}
 start_date: 2026-12-09
 end_date: 2026-12-09
 registration_deadline: null
-themes: ["Agentic workflows", "Claude"]
+themes: ["Build agentic workflows", "One-day hackathon"]
 prizes: {"lines": ["a grand prize judged by founders and engineers from Sim"], "total": "unknown"}
 credits: "Every participant receives Claude and Sim API credits"
 eligibility: "unknown"

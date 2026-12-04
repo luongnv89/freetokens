@@ -1,4 +1,4 @@
-# Verified 2026-12-02 against https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026 (source_url; "$5,000 in cash prizes across all tracks", "🥇 1st Place $2,500"; "Friday 4 to Sunday 6 December 2026, online, with an in-person hub at SL5 in San Francisco on Saturday and Sunday. Submissions close Sunday 6 December at 11:59 PM Anywhere on Earth (AoE)."; no registration deadline stated)
+# Verified 2026-12-02 against https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026 (source_url; "$5,000 in cash prizes across all tracks", "🥇 1st Place $2,500"; "Friday 4 to Sunday 6 December 2026, online, with an in-person hub at SL5 in San Francisco on Saturday and Sunday. Submissions close Sunday 6 December at 11:59 PM Anywhere on Earth (AoE)."; also a Bengaluru hub listed on the page: "Threat Intelligence & Threat Modelling Hackathon | Bengaluru | AI Safety India", "Bengaluru hub for Apart Research's Threat Intelligence & Threat Modelling Hackathon, co-organised with Security Level 5 (SL5)."; no registration deadline stated)
 title: "Threat Intelligence & Threat Modelling Hackathon"
 organizer: "Apart Research and SL5"
 url: https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026
@@ -7,7 +7,7 @@ location: {"city": "San Francisco", "country": "unknown", "region": "north-ameri
 start_date: 2026-12-04
 end_date: 2026-12-06
 registration_deadline: null
-themes: ["LLMs", "Threat intelligence", "Threat modelling", "AI security"]
+themes: ["Threat Intelligence", "Threat Modelling"]
 prizes: {"lines": ["🥇 1st Place $2,500", "🥈 2nd Place $1,250", "🥉 3rd Place $750", "🏅 4th Place $250", "🏅 5th Place $250"], "total": "$5,000 in cash prizes across all tracks"}
 eligibility: "Can I participate from any country? Yes. The Sprint is open globally and runs online."
 existing_work_rule: "Only the weekend's work is judged, and you have to clearly state what the previous work is. Every submission is screened for it. Mark any code you wrote before the sprint as preexisting in the README and the report."
