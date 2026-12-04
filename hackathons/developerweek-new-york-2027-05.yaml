@@ -1,0 +1,15 @@
+# Verified 2026-12-04 against https://developerweek-new-york-2027.devpost.com/ (source_url; "$12,500 in prizes", "DeveloperWeek New York Hackathon 2027 Overall Winner $12,500 in cash 1 winner", "1 winner - $12,500 USD value", "In Person & Awards - Meadowlands Exposition Center - June 15-17, 2027", "Online - May 31 - June 17, 2027"; themes are its Devpost tags) and https://developerweek-new-york-2027.devpost.com/rules (eligibility quoted from here: "Age - 18 years and older.", "Citizenship - Participants from any country are allowed to participate."). Neither page names the venue's city or country, so both are unknown; no registration date and no existing-work rule are stated
+title: "DeveloperWeek New York 2027 Hackathon"
+organizer: "DevNetwork"
+url: https://developerweek-new-york-2027.devpost.com/
+format: hybrid
+location: {"city": "unknown", "country": "unknown", "region": "north-america"}
+start_date: 2027-05-31
+end_date: 2027-06-17
+registration_deadline: null
+themes: ["DevOps", "Enterprise", "Machine Learning/AI"]
+prizes: {"lines": ["DeveloperWeek New York Hackathon 2027 Overall Winner — $12,500 in cash — 1 winner - $12,500 USD value"], "total": "$12,500 in prizes"}
+eligibility: "Age - 18 years and older. Citizenship - Participants from any country are allowed to participate."
+existing_work_rule: "unknown"
+source_url: https://developerweek-new-york-2027.devpost.com/
+verified_at: 2026-12-04

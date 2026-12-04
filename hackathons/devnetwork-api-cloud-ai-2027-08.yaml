@@ -1,0 +1,15 @@
+# Verified 2026-12-04 against https://devnetwork-api-hackathon-2027.devpost.com/ (source_url; "$12,500 in prizes", "DevNetwork [API + Cloud + AI] Hackathon 2027 Overall Winner $12,500 in cash 1 winner", "$12,500 in cash value"; "Age - 18 years and older.", "Citizenship - Participants from any country are allowed to participate."; dates from the overview text "August 23 - September 10, 2027 - Online" and "September 9-10- Santa Clara Convention Center - Santa Clara, CA - In person + Awards" — the Devpost header shows "Sep 3 – 10, 2027" instead; the page names no country; themes are its Devpost tags; no registration date and no existing-work rule stated)
+title: "DevNetwork [API + Cloud + AI] Hackathon 2027"
+organizer: "DevNetwork"
+url: https://devnetwork-api-hackathon-2027.devpost.com/
+format: hybrid
+location: {"city": "Santa Clara", "country": "unknown", "region": "north-america"}
+start_date: 2027-08-23
+end_date: 2027-09-10
+registration_deadline: null
+themes: ["IoT", "Low/No Code", "Machine Learning/AI"]
+prizes: {"lines": ["DevNetwork [API + Cloud + AI] Hackathon 2027 Overall Winner — $12,500 in cash — 1 winner — $12,500 in cash value"], "total": "$12,500 in prizes"}
+eligibility: "Age - 18 years and older. Citizenship - Participants from any country are allowed to participate."
+existing_work_rule: "unknown"
+source_url: https://devnetwork-api-hackathon-2027.devpost.com/
+verified_at: 2026-12-04
