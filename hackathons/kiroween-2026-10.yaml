@@ -1,0 +1,15 @@
+# Verified 2026-12-04 against https://kiroween.devpost.com/rules (source_url; prize lines are the first 8 rows of its "8. Prizes" table in order: "1st Place $30,000 USD 1" … "Best Startup Project $10,000 USD 1"; "Registration Period : October 13, 2026 (8:30 am Pacific Time) – December 4, 2026 (2:00 pm Pacific Time)", "Submission Period : October 30, 2026 (9:00 am Pacific Time) – December 4, 2026 (2:00 pm Pacific Time)"; no credits field: "Credit requests must be submitted by Tuesday, December 1, 2026 at 12:00 pm Pacific Time." — that deadline has passed) and https://kiroween.devpost.com/ (total: "$100,000+ in prizes"; themes)
+title: "Kiroween 2026"
+organizer: "Kiro (AWS)"
+url: https://kiroween.devpost.com/
+format: online
+location: null
+start_date: 2026-10-30
+end_date: 2026-12-04
+registration_deadline: 2026-12-04
+themes: ["Beginner Friendly", "Machine Learning/AI", "Open Ended"]
+prizes: {"lines": ["1st Place — $30,000 USD — 1", "2nd Place — $20,000 USD — 1", "3rd Place — $10,000 USD — 1", "Best Resurrection — $5,000 USD — 1", "Best Frankenstein — $5,000 USD — 1", "Best Skeleton Crew — $5,000 USD — 1", "Best Costume Contest — $5,000 USD — 1", "Best Startup Project — $10,000 USD — 1"], "total": "$100,000+ in prizes"}
+eligibility: "Individuals who are at least the age of majority where they reside as of the time of entry … Teams of Eligible Individuals, maximum 3 participants per team … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to the province of Quebec, Argentina, Brazil, Italy, Philippines, Russia, Cuba, Iran, North Korea, Syria, Belarus …)"
+existing_work_rule: "New Projects Only : Projects must be newly created by the Entrant after the start of the Hackathon Submission Period. Participants may use standard development resources, including frameworks, libraries, starter templates, but must disclose any other pre-existing code or work incorporated into the Project."
+source_url: https://kiroween.devpost.com/rules
+verified_at: 2026-12-04
