@@ -1,0 +1,17 @@
+{
+  "summary": "ModelRunner's Open Source Program gives maintainers a one-time credit of $25 to $500 for image, video, audio, 3D and language models. Tiers: Starter $25–50 (100–1,000 GitHub stars), Growth $75–150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–500 (10,000+ stars or ecosystem-critical infrastructure); stars are a first-pass signal, not the whole decision. Eligibility: primary or core maintainer; public project under an OSI-approved license; a commit within the last 3 months; one application per project from the email on your ModelRunner account; toy projects, demos and star-farmed repositories are not eligible. Credits expire 365 days after they are added, do not renew automatically, cannot be used with coding assistants or AI coding agents, and cover building, testing and demoing the integration, not a free hosted public AI service. The credit is added only after ModelRunner's integration pull request is merged, and the README badge must stay visible while the grant is active (removing it pauses the grant). A person reads every application and usually replies within 3–5 business days.",
+  "claim_steps": [
+    "Submit the application form on the official page with your repository, your role, and where AI providers plug into the code",
+    "ModelRunner's engineers write the integration and open a pull request",
+    "Review and merge the pull request; once it merges, the credit is added to your ModelRunner account",
+    "Add the README badge and keep it visible while the grant is active"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://modelrunner.ai/oss-program",
+      "title": "Free AI API Credits for Open Source Projects | ModelRunner",
+      "text": "Every tier is a one-time credit: $25–50 for Starter (100–1,000 stars), $75–150 for Growth, and $200–500 for Flagship. Every credit expires 365 days after it is added. Credits cannot be used with coding assistants or AI coding agents."
+    }
+  ]
+}

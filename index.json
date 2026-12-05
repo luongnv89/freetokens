@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T21:20:11Z",
-  "count": 366,
-  "active_count": 292,
+  "generated_at": "2026-12-05T02:05:37Z",
+  "count": 367,
+  "active_count": 293,
   "expired_count": 74,
   "offers": [
     {
@@ -5555,6 +5555,21 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "modelrunner-oss-program-credits",
+      "title": "ModelRunner Open Source Program — $25–$500 One-Time API Credit",
+      "provider": "ModelRunner",
+      "category": "oss_program",
+      "amount": "One-time API credit for OSS maintainers: Starter $25–$50 (100–1,000 stars), Growth $75–$150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–$500 (10,000+ stars); credits expire 365 days after they are added and cannot be used with coding assistants or AI coding agents",
+      "expiry_date": null,
+      "source_url": "https://modelrunner.ai/oss-program",
+      "verified_date": "2026-12-05",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -5564,138 +5579,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "cloudways-managed-ai-agents",
-      "title": "Cloudways Managed AI Agents — Black Friday",
-      "provider": "Cloudways",
-      "category": "agent_compute",
-      "discount": "80% off the first 2 months (up to $200 off per month, new accounts)",
-      "promo_code": "BFCM802",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://www.cloudways.com/en/managed-ai-agents/hermes.php",
-      "verified_date": "2026-12-02"
-    },
-    {
-      "kind": "deal",
-      "slug": "gensong-max-ultra-yearly",
-      "title": "GenSong Max and Ultra yearly — Black Friday",
-      "provider": "GenSong",
-      "category": "ai_tool_api",
-      "discount": "Max yearly $124.80 for the first year, then $178.80 a year",
-      "regular_price": "$178.80/year (Max)",
-      "deal_price": "$124.80 first year (Max)",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://gensong.ai/black-friday",
-      "verified_date": "2026-12-01",
-      "description": "AI song generator that makes complete songs with vocals. Ultra yearly is $208.80 for the first year, then $298.80 a year."
-    },
-    {
-      "kind": "deal",
-      "slug": "interviewflowai-yearly-plans",
-      "title": "InterviewFlowAI Growth and Scale yearly — Black Friday",
-      "provider": "InterviewFlowAI",
-      "category": "ai_tool_api",
-      "discount": "40% off the first year of Growth or Scale, billed yearly",
-      "promo_code": "BFCM40",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://interviewflowai.com/black-friday",
-      "verified_date": "2026-12-02",
-      "description": "AI phone and video interviews for hiring. The code does not apply to monthly billing, Pilot or Enterprise."
-    },
-    {
-      "kind": "deal",
-      "slug": "kanko-license",
-      "title": "Kanko licence — Cyber Monday week",
-      "provider": "Kanko",
-      "category": "coding_agent",
-      "discount": "Full licence for $5 instead of $19",
-      "regular_price": "$19 once",
-      "deal_price": "$5 once",
-      "occasion": "cyber_monday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://getkanko.com/",
-      "verified_date": "2026-12-01",
-      "description": "Mac app for visual prompt handoffs to AI coding tools."
-    },
-    {
-      "kind": "deal",
-      "slug": "lalal-ai-pro-annual",
-      "title": "LALAL.AI annual PRO — Black Friday",
-      "provider": "LALAL.AI",
-      "category": "ai_tool_api",
-      "discount": "40% off the first year of annual PRO and the Premium and Enterprise packs",
-      "regular_price": "$180/year",
-      "deal_price": "$108 for the first year",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://www.lalal.ai/blog/black-friday-sale-2026/",
-      "verified_date": "2026-12-01",
-      "description": "AI stem splitter and vocal remover, with API access on PRO."
-    },
-    {
-      "kind": "deal",
-      "slug": "musicfy-plans",
-      "title": "Musicfy plans — Black Friday",
-      "provider": "Musicfy",
-      "category": "ai_tool_api",
-      "discount": "60% off Starter, Professional and Studio, locked for life",
-      "regular_price": "$24.99/month (Starter, monthly)",
-      "deal_price": "$9.99/month (Starter, monthly)",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://www.musicfy.lol/pricing",
-      "verified_date": "2026-12-01",
-      "description": "AI music generator with custom AI voices and voice-to-instrument conversion."
-    },
-    {
-      "kind": "deal",
-      "slug": "openllm-pro",
-      "title": "OpenLLM Pro — limited-time price",
-      "provider": "OpenLLM",
-      "category": "ai_tool_api",
-      "discount": "$15 a month for the first 2 months",
-      "regular_price": "$30/month",
-      "deal_price": "$15/month for the first 2 months",
-      "occasion": "other",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://openllm.sh/pricing",
-      "verified_date": "2026-11-30",
-      "description": "Hosted LLM inference with monthly token allowances. Pro removes the monthly token cap. Ends 4 Dec, 23:59 UTC."
-    },
-    {
-      "kind": "deal",
-      "slug": "snapdub-plans",
-      "title": "SnapDub plans — Black Friday",
-      "provider": "SnapDub",
-      "category": "ai_tool_api",
-      "discount": "20% off your first month on any plan",
-      "promo_code": "BLACKFRIDAY20",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://snapdub.ai/",
-      "verified_date": "2026-11-28",
-      "description": "AI clipping tool that turns long videos into short captioned clips. First month only."
-    },
-    {
-      "kind": "deal",
-      "slug": "ux-pilot-annual-plans",
-      "title": "UX Pilot annual plans — Black Friday",
-      "provider": "UX Pilot",
-      "category": "ai_tool_api",
-      "discount": "Up to 70% off annual plans",
-      "regular_price": "$29/month (entry tier, annual)",
-      "deal_price": "$14/month (entry tier, annual)",
-      "occasion": "black_friday",
-      "start_date": "2026-11-27",
-      "expiry_date": "2026-12-04",
-      "source_url": "https://uxpilot.ai/blogs/black-friday",
-      "verified_date": "2026-11-28",
-      "description": "AI UI/UX design generator with Figma and code export. The cut grows with the credit tier, from 50% to 70%; annual plans only, no code needed."
-    },
     {
       "kind": "deal",
       "slug": "agentceres-monthly-plans",
@@ -6513,40 +6396,6 @@
     }
   ],
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "slug": "kiroween-2026-10",
-      "title": "Kiroween 2026",
-      "organizer": "Kiro (AWS)",
-      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry … Teams of Eligible Individuals, maximum 3 participants per team … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to the province of Quebec, Argentina, Brazil, Italy, Philippines, Russia, Cuba, Iran, North Korea, Syria, Belarus …)",
-      "existing_work_rule": "New Projects Only : Projects must be newly created by the Entrant after the start of the Hackathon Submission Period. Participants may use standard development resources, including frameworks, libraries, starter templates, but must disclose any other pre-existing code or work incorporated into the Project.",
-      "url": "https://kiroween.devpost.com/",
-      "source_url": "https://kiroween.devpost.com/rules",
-      "format": "online",
-      "location": null,
-      "start_date": "2026-10-30",
-      "end_date": "2026-12-04",
-      "registration_deadline": "2026-12-04",
-      "themes": [
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "prizes": {
-        "lines": [
-          "1st Place — $30,000 USD — 1",
-          "2nd Place — $20,000 USD — 1",
-          "3rd Place — $10,000 USD — 1",
-          "Best Resurrection — $5,000 USD — 1",
-          "Best Frankenstein — $5,000 USD — 1",
-          "Best Skeleton Crew — $5,000 USD — 1",
-          "Best Costume Contest — $5,000 USD — 1",
-          "Best Startup Project — $10,000 USD — 1"
-        ],
-        "total": "$100,000+ in prizes"
-      },
-      "verified_at": "2026-12-04"
-    },
     {
       "kind": "hackathon",
       "slug": "justbuildlah-gemini-2026-12",
