@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:30:35Z",
+  "generated_at": "2026-12-05T09:46:52Z",
   "count": 367,
   "active_count": 293,
   "expired_count": 74,
@@ -6584,6 +6584,38 @@
     },
     {
       "kind": "hackathon",
+      "slug": "santas-agenthon-2026-12",
+      "title": "1Password x Grok Bot Santa’s Agenthon",
+      "organizer": "1Password",
+      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/1password-hra2",
+      "source_url": "https://luma.com/1password-hra2",
+      "format": "in-person",
+      "location": {
+        "city": "San Francisco",
+        "country": "USA",
+        "region": "north-america"
+      },
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_deadline": null,
+      "themes": [
+        "The Gift Whisperer",
+        "Where’s My Present?",
+        "The Dinner Elf",
+        "The On-Call Elf",
+        "Santa’s Security Elf",
+        "Santa’s Chief of Staff"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "$10,000 in prizes"
+      },
+      "verified_at": "2026-12-05"
+    },
+    {
+      "kind": "hackathon",
       "slug": "paris-ai-hackathon-2026-12",
       "title": "Paris AI Hackathon - Cybersecurity Edition",
       "organizer": "Lytvyn.AI.Foundation and L'Aventura",
@@ -6613,38 +6645,6 @@
         "total": "€10,000"
       },
       "verified_at": "2026-12-04"
-    },
-    {
-      "kind": "hackathon",
-      "slug": "santas-agenthon-2026-12",
-      "title": "Santa’s Agenthon: Build Agents, Save Christmas",
-      "organizer": "1Password",
-      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
-      "existing_work_rule": "unknown",
-      "url": "https://luma.com/1password-hra2",
-      "source_url": "https://luma.com/1password-hra2",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "USA",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "registration_deadline": null,
-      "themes": [
-        "The Gift Whisperer",
-        "Where’s My Present?",
-        "The Dinner Elf",
-        "The On-Call Elf",
-        "Santa’s Security Elf",
-        "Santa’s Chief of Staff"
-      ],
-      "prizes": {
-        "lines": [],
-        "total": "$10,000 in prizes"
-      },
-      "verified_at": "2026-12-02"
     },
     {
       "kind": "hackathon",
