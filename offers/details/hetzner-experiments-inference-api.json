@@ -11,6 +11,18 @@
       "url": "https://docs.hetzner.com/general/company-and-policy/experiments/inference/",
       "title": "Inference API - Hetzner Docs",
       "text": "Note: This Experiment will end on 8 December 2026. ... As long as the Inference API remains in experimental status, it is free of charge. ... Timeframe Input Tokens Output Tokens 60s 4M 100k ... Requests 60s 10"
+    },
+    {
+      "type": "link",
+      "url": "https://www.hetzner.com/ai/inference-api",
+      "title": "AI Inference API hosted in the EU",
+      "text": "How an experiment turned into a finished product: The Hetzner Inference API started as an experiment in which we provided our customers with a free prototype so we could gain and share experiences together. Is there a free trial? No. Initial tests usually cost only a few cents."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.hetzner.com/ai/inference-api/overview/",
+      "title": "Overview - Hetzner Docs",
+      "text": "Billing varies depending on the model, but most models are charged based on the number of tokens used. For this reason, output and input are billed separately at different pricing."
     }
   ]
 }
