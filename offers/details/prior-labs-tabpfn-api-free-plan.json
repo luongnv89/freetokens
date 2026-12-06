@@ -1,0 +1,28 @@
+{
+  "summary": "Prior Labs' Free API plan is for teams running evaluation, research and workflows that fit inside the free limits. It includes the latest model, TabPFN-4-Plus with Thinking mode, the Python SDK, REST API and MCP, and support on Discord. Usage is metered in token pools (computation units, not text tokens): 5,000,000 tokens per day and 5,000,000 per month, or 20,000,000 per month for the first 14 days on a new account. Thinking fits draw from the same pools. Requests are rejected until the limit resets daily or monthly.",
+  "claim_steps": [
+    "Open priorlabs.ai/pricing",
+    "Choose 'Get an API key' on the Free plan"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://priorlabs.ai/pricing",
+      "title": "Pricing | Prior Labs",
+      "text": "For teams running evaluation, research, and workflows that fit inside the free limits. Latest model, TabPFN-4-Plus, including Thinking mode. Free daily & monthly limits. Python SDK, REST API and MCP. Requests get rejected until the limit resets, so you'll see an error straight away. Limit reset happens daily & monthly."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.priorlabs.ai/api-reference/metering",
+      "title": "Metering",
+      "text": "Daily tokens: 5,000,000 (reset midnight UTC). Monthly tokens: 20,000,000 for the first 14 days on a new standard account, then 5,000,000 (reset 1st of each month, midnight UTC). Tokens measure computation. They are usage units, not a count of words or characters in your data."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/Marktechpost/status/2128047516608561163",
+      "author": "▲ Marktechpost AI",
+      "text": "▲ Prior Labs just released TabPFN-4, a tabular foundation model that uses 10M rows as context in a single forward pass. The key idea is a sub-quadratic architecture. ... [search snippet:] It is live now through the Prior Labs API, with a free tier.",
+      "handle": "@Marktechpost"
+    }
+  ]
+}

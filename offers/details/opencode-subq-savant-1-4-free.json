@@ -1,0 +1,21 @@
+{
+  "summary": "OpenCode's console models page lists SubQ Savant 1.4 Free (model id subq-savant-1.4-free), free on OpenCode for a limited time with its own daily request limit and free input, output and cached-read pricing. It is not used for model training, but requests are retained and may be reviewed by the provider to detect misuse. Free-tier chat models are only available from within OpenCode.",
+  "claim_steps": [
+    "Open the OpenCode app",
+    "Select the SubQ Savant 1.4 Free model (subq-savant-1.4-free)"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://opencode.ai/v2/docs/console/models/",
+      "title": "Console models",
+      "text": "SubQ Savant 1.4 Free is free on OpenCode for a limited time, with its own daily request limit. Pricing (per 1M tokens): SubQ Savant 1.4 Free | Free | Free | Free | -. SubQ Savant 1.4 Free: Not used for model training, but requests are retained and may be reviewed by the provider to detect misuse."
+    },
+    {
+      "type": "link",
+      "url": "https://opencode.ai/v2/docs/console/api/inference/",
+      "title": "Inference API",
+      "text": "Free-tier chat models are only available from within OpenCode; other clients receive HTTP 403, even with an API key."
+    }
+  ]
+}

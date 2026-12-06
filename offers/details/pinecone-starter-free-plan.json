@@ -1,0 +1,27 @@
+{
+  "summary": "Pinecone's Starter plan is free, for trying out and for small applications: up to 2 GB storage, up to 1M read units and 2M write units per month, up to 5 indexes on AWS us-east-1, and 5M included embedding tokens per month per model. A promo gives twice the included embedding tokens through Dec 31, 2026. The page does not mention a credit card requirement.",
+  "claim_steps": [
+    "Open pinecone.io/pricing and choose 'Start for free' on Starter",
+    "Create a Pinecone account"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.pinecone.io/pricing/",
+      "title": "Pricing",
+      "text": "Starter: Free. For trying out and for small applications. Start for free. Twice the included embedding tokens through Dec 31, 2026. Storage up to 2 GB; Read units up to 1M/mo; Write units up to 2M/mo; Indexes up to 5; us-east-1; text-embedding-3-large 5M tokens/mo incl."
+    },
+    {
+      "type": "link",
+      "url": "https://www.pinecone.io/pricing/md/",
+      "title": "Pricing",
+      "text": "Starter: Free; Up to 2 GB; Up to 1M/mo read units; Up to 2M/mo write units; Up to 5 indexes; AWS us-east-1; 5M tokens/mo incl. Promo: Twice the included embedding tokens through Dec 31, 2026."
+    },
+    {
+      "type": "link",
+      "url": "https://aiymao.com/api-credits/",
+      "title": "Free AI API Credits & Rate Limits (No-Card Options) · aiymao",
+      "text": "Pinecone Starter: $0/mo: 2 GB storage, 1M read and 2M write units/mo. Up to 5 indexes, AWS us-east-1 only; embedding tokens doubled to 10M/mo through Dec 31; no card. Tagged 2026-11."
+    }
+  ]
+}

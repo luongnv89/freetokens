@@ -1,0 +1,21 @@
+{
+  "summary": "Browserbase's Free plan costs $0/mo and includes $5 in model tokens, 1 browser hour, 3 concurrent browsers, 1,000 Search calls, 1,000 Fetch calls and 3 agent runs. The plans docs say each plan includes a monthly allocation of browser hours and that no credit card is needed; the Free plan has no proxy bandwidth (0 GB).",
+  "claim_steps": [
+    "Open browserbase.com/pricing and choose 'Start for free' on the Free plan",
+    "Create an account (no credit card needed per the plans docs)"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.browserbase.com/pricing",
+      "title": "Browserbase Pricing: Free, $20, $99, or Custom | Browserbase",
+      "text": "Free $0/mo: 1 browser hour; 3 concurrent browsers; Models $5 in tokens; 1,000 Search calls; 1,000 Fetch calls; 3 Agent runs included. CTA: Start for free."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.browserbase.com/account/billing/plans",
+      "title": "Plans & pricing",
+      "text": "Each plan includes a monthly allocation of browser hours and proxy bandwidth. Free: 1 hr; Includes 3 concurrent sessions; Search 1,000 calls; Fetch 1,000 calls; Proxies 0 GB; no credit card needed."
+    }
+  ]
+}
