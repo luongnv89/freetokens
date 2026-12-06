@@ -23,6 +23,12 @@
       "author": "▲ Marktechpost AI",
       "text": "▲ Prior Labs just released TabPFN-4, a tabular foundation model that uses 10M rows as context in a single forward pass. The key idea is a sub-quadratic architecture. ... [search snippet:] It is live now through the Prior Labs API, with a free tier.",
       "handle": "@Marktechpost"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.priorlabs.ai/api/metering",
+      "title": "Metering - Prior Labs",
+      "text": "Daily tokens 5,000,000 Midnight UTC Monthly tokens 20,000,000 for the first 14 days on a new standard account, then 5,000,000 1st of each month, midnight UTC"
     }
   ]
 }

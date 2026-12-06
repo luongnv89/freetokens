@@ -16,6 +16,12 @@
       "url": "https://opencode.ai/v2/docs/console/api/inference/",
       "title": "Inference API",
       "text": "Free-tier chat models are only available from within OpenCode; other clients receive HTTP 403, even with an API key."
+    },
+    {
+      "type": "link",
+      "url": "https://opencode.ai/docs/console/models/",
+      "title": "Console models | OpenCode",
+      "text": "SubQ Savant 1.4 Free is free on OpenCode for a limited time, with its own daily request limit. ... SubQ Savant 1.4 Free: Not used for model training, but requests are retained and may be reviewed by the provider to detect misuse."
     }
   ]
 }
