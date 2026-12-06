@@ -1,5 +1,5 @@
 {
-  "summary": "Codiv serves OpenJev through a Jev-compatible API. The free public experiment supplies 100M input tokens per account and a separate 10M text-generation-token allowance, with 60 requests per minute per key. Signup is required; no credit card or paid plan is required. No enrollment end date is stated on the loaded official pages.",
+  "summary": "Codiv serves OpenJev through a Jev-compatible API. The free public experiment gives every account 5M tokens a day and 50M a month, with 60 requests per minute per key. Signup is required; no credit card or paid plan is required. No enrollment end date is stated on the loaded official pages.",
   "claim_steps": [
     "Sign up with Google, GitHub or email.",
     "Open the dashboard and create an API key.",
