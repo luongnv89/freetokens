@@ -2,11 +2,81 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-05T02:30:35Z — 108 of 293 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-06T02:08:31Z — 113 of 298 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Vapi — $5 Free Voice AI Credits
+- Provider: Vapi
+- Category: voice
+- Amount: $5 in free credits to get started with Vapi voice agents
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-06 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://vapi.ai/pricing
+- Page: https://freetokens.custats.info/offers/vapi-5-free-credits.html
+- Summary: Vapi's pricing page offers $5 free credits to get started on the pay-as-you-go tier without a Success Package. The page does not say whether a credit card is required.
+- Claim steps: Open vapi.ai/pricing | Sign up for a Vapi account to receive the $5 starter credits
+### Prior Labs TabPFN API — Free Plan
+- Provider: Prior Labs
+- Category: api_provider
+- Amount: Free API plan with TabPFN-4-Plus (incl. Thinking mode), Python SDK, REST API and MCP: 5M usage tokens/day and 5M/month (20M/month for the first 14 days on a new account); requests are rejected until limits reset
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-06 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://priorlabs.ai/pricing
+- Page: https://freetokens.custats.info/offers/prior-labs-tabpfn-api-free-plan.html
+- Summary: Prior Labs' Free API plan is for teams running evaluation, research and workflows that fit inside the free limits. It includes the latest model, TabPFN-4-Plus with Thinking mode, the Python SDK, REST API and MCP, and support on Discord. Usage is metered in token pools (computation units, not text tokens): 5,000,000 tokens per day and 5,000,000 per month, or 20,000,000 per month for the first 14 days on a new account. Thinking fits draw from the same pools. Requests are rejected until the limit resets daily or monthly.
+- Claim steps: Open priorlabs.ai/pricing | Choose 'Get an API key' on the Free plan
+### Pinecone Starter — Free Plan with 5M Embedding Tokens/Month (2x through Dec 31, 2026)
+- Provider: Pinecone
+- Category: api_provider
+- Amount: Free Starter plan: up to 2 GB storage, 1M read units/mo, 2M write units/mo, up to 5 indexes (AWS us-east-1), 5M embedding tokens/mo per model — doubled to 10M through Dec 31, 2026
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-06 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.pinecone.io/pricing/
+- Page: https://freetokens.custats.info/offers/pinecone-starter-free-plan.html
+- Summary: Pinecone's Starter plan is free, for trying out and for small applications: up to 2 GB storage, up to 1M read units and 2M write units per month, up to 5 indexes on AWS us-east-1, and 5M included embedding tokens per month per model. A promo gives twice the included embedding tokens through Dec 31, 2026. The page does not mention a credit card requirement.
+- Claim steps: Open pinecone.io/pricing and choose 'Start for free' on Starter | Create a Pinecone account
+### packet.ai Token Factory — Free at Launch
+- Provider: packet.ai
+- Category: api_provider
+- Amount: All input and output tokens free for every account, new or existing, until December 16, 2026 (DeepSeek-V4.1-Flash-NVFP4, MiniMax-M3.1-Flash, Qwen2.5-1.5B-Instruct), then per-million-token pricing; no credit card; email and one SMS phone verification
+- Status: active — enrollment deadline: 2026-12-16
+- Last checked: 2026-12-06 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://packet.ai/token-factory
+- Page: https://freetokens.custats.info/offers/packet-ai-token-factory-free-launch.html
+- Summary: Token Factory is packet.ai's pay-per-token inference API. It serves open-weight models behind an OpenAI-compatible endpoint. The product page says it is free at launch for one month, then billed per 1M tokens. Input and output tokens are metered separately and drawn from the same wallet as GPU usage. The three live models are DeepSeek V4.1 Flash NVFP4 (1M-token context), MiniMax M3.1 Flash (1M-token context, built for agentic and coding tasks) and Qwen2.5 1.5B Instruct (32,768-token context). The 2026-11-17 launch post says no card is required, no public rate limit has been published for the free tier, and no exact end date for the free period has been announced.
+- Claim steps: Sign up at https://dash.packet.ai/signup (no card required) | Open the serverless models page in the dashboard (https://dash.packet.ai/serverless) | Call the OpenAI-compatible Token Factory endpoint with one of the three live models
+### SubQ Savant 1.4 Free on OpenCode
+- Provider: OpenCode
+- Category: coding
+- Amount: Free SubQ Savant 1.4 model access in the OpenCode app (free input, output and cached reads; limited time; own daily request limit); not used for model training, but requests are retained and may be reviewed by the provider to detect misuse
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-06 — review_status=under-review · verification=social_proof · signup=none
+- Source: https://opencode.ai/v2/docs/console/models/
+- Page: https://freetokens.custats.info/offers/opencode-subq-savant-1-4-free.html
+- Summary: OpenCode's console models page lists SubQ Savant 1.4 Free (model id subq-savant-1.4-free), free on OpenCode for a limited time with its own daily request limit and free input, output and cached-read pricing. It is not used for model training, but requests are retained and may be reviewed by the provider to detect misuse. Free-tier chat models are only available from within OpenCode.
+- Claim steps: Open the OpenCode app | Select the SubQ Savant 1.4 Free model (subq-savant-1.4-free)
+### Hy4 flash Free on OpenCode
+- Provider: OpenCode
+- Category: coding
+- Amount: Free Tencent Hy4 flash in the OpenCode app (1M context, multimodal; free input, output and cached reads; limited time)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-06 — review_status=under-review · verification=social_proof · signup=none
+- Source: https://opencode.ai/v2/docs/console/models/
+- Page: https://freetokens.custats.info/offers/opencode-hy4-flash-free.html
+- Summary: OpenCode made Tencent's Hy4 flash free on 2026-11-16, announcing near-unlimited usage for the next 2 weeks. Hy4 flash is Hy's fastest and most cost-efficient model, with a 1M-token context window and image input. OpenCode's Console docs list Hy4 flash Free (hy4-flash-free) with free input, output and cached reads for a limited time, and its provider follows a zero-retention policy. No exact end date is published: the 2026-11-30 expiry is derived from "the next 2 weeks" in the announcement and is approximate. The free tier works only inside the OpenCode app. The Inference API docs say other clients receive HTTP 403, even with an API key, and a keyless direct call on 2026-11-16 was rejected (HTTP 429, "Free models work in OpenCode"). No in-app request was tested.
+- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select Hy4 flash Free (opencode/hy4-flash-free). | Use it from inside OpenCode only. Per OpenCode's Inference API docs, other clients receive HTTP 403 for free-tier models, even with an API key. | The free period is about 2 weeks from 2026-11-16 ("for the next 2 weeks"); OpenCode has not published an exact end date.
+### Browserbase Free Plan — $5 Model Tokens + 1 Browser Hour
+- Provider: Browserbase
+- Category: api_provider
+- Amount: Free plan ($0/mo): $5 in model tokens, 1 browser hour, 3 concurrent browsers, 1,000 Search calls, 1,000 Fetch calls, 3 agent runs; no credit card needed
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-06 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.browserbase.com/pricing
+- Page: https://freetokens.custats.info/offers/browserbase-free-plan.html
+- Summary: Browserbase's Free plan costs $0/mo and includes $5 in model tokens, 1 browser hour, 3 concurrent browsers, 1,000 Search calls, 1,000 Fetch calls and 3 agent runs. The plans docs say each plan includes a monthly allocation of browser hours and that no credit card is needed; the Free plan has no proxy bandwidth (0 GB).
+- Claim steps: Open browserbase.com/pricing and choose 'Start for free' on the Free plan | Create an account (no credit card needed per the plans docs)
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -615,16 +685,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/parallel-startups-250-credits.html
 - Summary: Parallel for Startups gives early-stage teams building on live web data credits usable across any Parallel API. Founders in YC, a16z speedrun, Neo, Entrepreneurs First, Founders Inc and Null Fellows have a program-set offer; founders who apply directly start with $250. Credits expire six months after they are issued (Founders Inc credits do not expire). The startups page headline reads '250,000 searches on us'.
 - Claim steps: Create a Parallel account at platform.parallel.ai and copy your org ID | Apply with the form at parallel.ai/startups, describing what you are building | YC founders redeem via Bookface Deals; a16z speedrun founders via the speedrun partner portal
-### packet.ai Token Factory — Free at Launch
-- Provider: packet.ai
-- Category: api_provider
-- Amount: Free OpenAI-compatible inference for one month at launch (DeepSeek V4.1 Flash NVFP4 and MiniMax M3.1 Flash with 1M context, Qwen2.5 1.5B Instruct with 32K context), then billed per 1M tokens; no card required; no published rate limit
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-05 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://packet.ai/token-factory
-- Page: https://freetokens.custats.info/offers/packet-ai-token-factory-free-launch.html
-- Summary: Token Factory is packet.ai's pay-per-token inference API. It serves open-weight models behind an OpenAI-compatible endpoint. The product page says it is free at launch for one month, then billed per 1M tokens. Input and output tokens are metered separately and drawn from the same wallet as GPU usage. The three live models are DeepSeek V4.1 Flash NVFP4 (1M-token context), MiniMax M3.1 Flash (1M-token context, built for agentic and coding tasks) and Qwen2.5 1.5B Instruct (32,768-token context). The 2026-11-17 launch post says no card is required, no public rate limit has been published for the free tier, and no exact end date for the free period has been announced.
-- Claim steps: Sign up at https://dash.packet.ai/signup (no card required) | Open the serverless models page in the dashboard (https://dash.packet.ai/serverless) | Call the OpenAI-compatible Token Factory endpoint with one of the three live models
 ### OVHcloud Startup Program
 - Provider: OVHcloud
 - Category: startup_program
@@ -1045,16 +1105,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/nebius-startups-nvidia-inception-credits.html
 - Summary: Nebius for Startups offer for NVIDIA Inception members: $5,000 in introductory credits for training or inference on Nebius on demand, plus up to $150,000 in compute savings. Due to demand, selection is temporarily limited to AI-native startups with $5M+ in venture backing, with preference for startups backed by Nebius's partner VC firms. All applications go to a waitlist, acceptance is not guaranteed, and applicants should use a company email address.
 - Claim steps: Be an NVIDIA Inception member | Apply on the Nebius Inception offering page using a company email address | Wait for waitlist review and acceptance
-### Nebius AI Builder Program — $25 Token Factory + $25 Tavily Credits
-- Provider: Nebius
-- Category: startup_program
-- Amount: $25 Nebius Token Factory + $25 Tavily promo credits after registration and email verification (expire 90 days after issuance); marketing cites $400+ total in partner credits/discounts
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-05 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://nebius.com/builders-terms-and-conditions
-- Page: https://freetokens.custats.info/offers/nebius-ai-builder-program.html
-- Summary: The Nebius AI Builder Program is a free membership layer for AI builders. After completing the registration form and verifying your email (double opt-in), members receive promotional credit codes for USD $25 in Nebius Token Factory credits and USD $25 in Tavily partner credits; both expire 90 days from issuance. Programme credits cannot be used for production workloads, large-scale commercial deployment, or revenue-generating activity beyond prototyping and experimentation. Nebius marketing cites $400+ in total credits and discounts across partners (LangChain, Toloka, and more), plus member-rate $1 certifications, office hours, and community benefits. One account per verified email; disposable email domains are blocked and corporate/educational addresses preferred. Distinct from the existing $1 Nebius Token Factory trial credit.
-- Claim steps: Complete the Builder Program registration form (name, email, company or university, role, country, what you are building) and accept the program terms. | Verify your email via the double opt-in message — membership activates only after verification. | Redeem the issued promo codes: $25 for Nebius Token Factory and $25 for Tavily. Credits expire 90 days from issuance. | Use Programme credits for prototyping and experimentation, not production workloads, large-scale commercial deployment, or revenue-generating activity beyond that scope.
 
 ## Community offers (not verified by freetokens)
 
@@ -1069,16 +1119,6 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html.
 
-- [AgentCeres plans — Black Friday](https://freetokens.custats.info/deals/agentceres-monthly-plans.html): AgentCeres — kind=deal · discount: Up to 60% off your first 3 months on monthly plans · price: $9.00/month for 3 months (Basic) (regular $15/month (Basic)) · occasion=black_friday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-12-03 · source: https://agentceres.com/pricing
-- [AtlasAiDev Pro plugins — Black Friday](https://freetokens.custats.info/deals/atlasaidev-pro-plugins.html): AtlasAiDev — kind=deal · discount: 30% off every Pro plugin, yearly and lifetime plans · code: FSBFCM2026 · occasion=black_friday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-12-02 · source: https://atlasaidev.com/deals/
-- [CartPilot WooCommerce plans — Cyber Monday](https://freetokens.custats.info/deals/cartpilot-woocommerce-plans.html): CartPilot — kind=deal · discount: Up to 35% off WooCommerce plans · price: $30 first month (Pilot) (regular $39/month (Pilot)) · occasion=cyber_monday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-12-03 · source: https://cartpilot.ai/pricing/
-- [ScreenVerb Pro — Black Friday](https://freetokens.custats.info/deals/screenverb-pro.html): ScreenVerb — kind=deal · discount: 50% off Pro · price: $19.50 one-time (Universal) (regular $39 one-time (Universal)) · occasion=black_friday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-11-28 · source: https://screenverb.com/pricing
-- [Sidekick Premium — Cyber Week](https://freetokens.custats.info/deals/sidekick-premium.html): Sidekick — kind=deal · discount: 33% off Premium · price: $6 once (regular $9 once) · code: CYBERWEEK · occasion=cyber_monday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-12-03 · source: https://heysidekick.app/black-friday/
-- [TryAura Pro plans — Cyber Monday](https://freetokens.custats.info/deals/storepulse-tryaura-pro.html): StorePulse — kind=deal · discount: 30% to 45% off every Pro plan, annual and lifetime · price: $28/year (Starter, first year) (regular $39/year (Starter)) · occasion=cyber_monday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-12-03 · source: https://storepulse.co/plugins/tryaura/pricing/
-- [Supergrow annual plans — Black Friday](https://freetokens.custats.info/deals/supergrow-annual-plans.html): Supergrow — kind=deal · discount: 50% off annual plans · code: BF50 · occasion=black_friday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-11-30 · source: https://www.supergrow.ai/pricing
-- [TermRover Pro — Black Friday](https://freetokens.custats.info/deals/termrover-pro.html): TermRover — kind=deal · discount: Half price on TermRover Pro (iOS and Android) · price: $12.49 first year or $39.99 Lifetime · occasion=black_friday · category=coding_agent · ends 2026-12-05 · last_checked=2026-12-02 · source: https://termrover.sh/blog/termrover-black-friday-2026/
-- [Vadoo AI annual plans — Black Friday](https://freetokens.custats.info/deals/vadoo-ai-annual-plans.html): Vadoo AI — kind=deal · discount: 30% off Pro or Advance annual plan · code: BF30 · occasion=black_friday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-12-03 · source: https://www.vadoo.tv/zh/black-friday-deals-saas-2022/vadoo-black-friday
-- [VoiceInk — Black Friday](https://freetokens.custats.info/deals/voiceink-licenses.html): VoiceInk — kind=deal · discount: 40% off VoiceInk · code: BFVI2640 · occasion=black_friday · category=ai_tool_api · ends 2026-12-05 · last_checked=2026-11-28 · source: https://tryvoiceink.com/black-friday
 - [Adobe Firefly plans — Black Friday](https://freetokens.custats.info/deals/adobe-firefly-plans.html): Adobe — kind=deal · discount: Up to 60% off select plans for 6 months; Firefly Pro is 50% off · price: US$9.99/mo (Firefly Pro) (regular US$19.99/mo (Firefly Pro)) · occasion=black_friday · category=ai_tool_api · ends 2026-12-06 · last_checked=2026-11-27 · source: https://www.adobe.com/products/firefly/plans.html
 - [ClipUGC plans — Black Friday](https://freetokens.custats.info/deals/clipugc-plans.html): ClipUGC — kind=deal · discount: 50% off your first 2 months on any plan · price: $7.50/month (Professional) (regular $14.99/month (Professional)) · code: BLACKFRIDAY · occasion=black_friday · category=ai_tool_api · ends 2026-12-06 · last_checked=2026-11-28 · source: https://clipugc.com/black-friday
 - [ContentForce AI plans — Black Friday](https://freetokens.custats.info/deals/contentforce-ai-plans.html): ContentForce AI — kind=deal · discount: 30% off the first month on all plans · code: BLACKFRIDAYAI · occasion=black_friday · category=ai_tool_api · ends 2026-12-06 · last_checked=2026-12-01 · source: https://blog.contentforce.ai/saas-black-friday-and-cyber-monday-deals/
@@ -1130,7 +1170,6 @@ Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, eac
 
 Upcoming hackathons on AI/ML, LLMs and agents, and developer tools, with prizes or API credits, each checked on the event's own page. A hackathon is not a free offer and is not counted among the offers above. Every event disappears after its registration deadline. All hackathons: https://freetokens.custats.info/hackathons.html.
 
-- [JustBuildLah with Gemini 4 for Everyone](https://luma.com/6k3jow8e): Google DevSpace, Google DeepMind and 65labs — kind=hackathon · format=in-person (Singapore, Singapore) · ends 2026-12-05 · prizes: $6,000 USD in cash prizes · themes: Vibe coding, Gemini, Prompt Builders, Technical Developers · last_checked=2026-12-04 · source: https://luma.com/6k3jow8e
 - [Threat Intelligence & Threat Modelling Hackathon](https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026): Apart Research and SL5 — kind=hackathon · format=hybrid (San Francisco, unknown) · ends 2026-12-06 · prizes: $5,000 in cash prizes across all tracks · themes: Threat Intelligence, Threat Modelling · last_checked=2026-12-02 · source: https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026
 - [Anthropic x Sim Hackathon](https://luma.com/wkbxlawk): Sim and Anthropic — kind=hackathon · format=in-person (San Francisco, USA) · ends 2026-12-09 · prizes: unknown · credits: Every participant receives Claude and Sim API credits · themes: Agentic workflows · last_checked=2026-12-04 · source: https://luma.com/wkbxlawk
 - [Built for ChatGPT Hackathon](https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon): OpenAI & Cerebral Valley — kind=hackathon · format=in-person (San Francisco, unknown) · ends 2026-12-10 · prizes: Prizes include $1,000,000 in OpenAI API credits · credits: get API credits to use for your build · themes: Plugin experiences · last_checked=2026-12-04 · source: https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon

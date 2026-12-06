@@ -1,0 +1,21 @@
+{
+  "summary": "Vapi's pricing page offers $5 free credits to get started on the pay-as-you-go tier without a Success Package. The page does not say whether a credit card is required.",
+  "claim_steps": [
+    "Open vapi.ai/pricing",
+    "Sign up for a Vapi account to receive the $5 starter credits"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://vapi.ai/pricing",
+      "title": "Vapi - Build Advanced Voice AI Agents",
+      "text": "No Success Package: $5 free credits to get you started"
+    },
+    {
+      "type": "link",
+      "url": "https://aiymao.com/api-credits/",
+      "title": "Free AI API Credits & Rate Limits (No-Card Options) · aiymao",
+      "text": "Vapi: $5 in free credits. Per official pricing page; card not stated. Tagged 2026-11."
+    }
+  ]
+}
