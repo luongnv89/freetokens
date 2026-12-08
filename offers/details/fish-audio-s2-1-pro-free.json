@@ -49,6 +49,12 @@
       "url": "https://fish.audio/plan/",
       "title": "Pricing & Plans - Fish Audio",
       "text": "Free plan users can only use generated content for personal, non-commercial projects. the S2.1 Pro Free model can be called without any credit."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+      "title": "Model Deprecations - Fish Audio Documentation",
+      "text": "s2.1-pro-free - The free s2.1-pro-free model is replaced by s3-pro-free, the free tier of S3 Pro. Requests that send model: s2.1-pro-free are routed to s3-pro-free and stay free. Update your requests to model: s3-pro-free."
     }
   ]
 }
