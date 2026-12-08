@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-08T03:47:14Z — 117 of 297 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-08T03:48:37Z — 117 of 297 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -143,8 +143,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-08 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://vectoree.ai
 - Page: https://freetokens.custats.info/offers/vectoree-welcome-credit-5.html
-- Summary: Vectoree is a backend for AI coding agents: models, templates, tools, auth, database and storage. Its model gateway is OpenAI-compatible with one project key across providers including xAI, OpenAI, Google, Anthropic and DeepSeek. Sign-up and the basics are free with no monthly fee; after logging in with the CLI and linking a project, the account gets $5, enough to try models and Tool Hub. Further gateway use is paid from a Stripe-funded org wallet billed per model; an empty wallet cannot call the gateway.
-- Claim steps: Sign up at vectoree.ai and create a project | Log in with the CLI: npx @vectoree/cli login --api-url https://vectoree.ai | Link the project with the CLI to receive the $5 welcome credit | Pick a model (e.g. vectoree/auto) and call the OpenAI-compatible gateway
+- Summary: Vectoree is a backend for AI coding agents: models, templates, tools, auth, database and storage. Its model gateway is OpenAI-compatible with one project key across providers including xAI, OpenAI, Google, Anthropic and DeepSeek. Sign-up and the basics are free with no monthly fee; finishing 3 onboarding steps earns up to $3 in welcome credit, enough to try models and Tool Hub. Further gateway use is paid from a Stripe-funded org wallet billed per model; an empty wallet cannot call the gateway.
+- Claim steps: Sign up at vectoree.ai and create a project | Log in with the CLI: npx @vectoree/cli login --api-url https://vectoree.ai | Complete the 3 onboarding steps shown in the dashboard to earn up to $3 in welcome credit | Pick a model (e.g. vectoree/auto) and call the OpenAI-compatible gateway
 ### Vapi — $5 Free Voice AI Credits
 - Provider: Vapi
 - Category: voice
