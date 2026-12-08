@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:48:37Z",
+  "generated_at": "2026-12-08T10:03:11Z",
   "count": 372,
   "active_count": 297,
   "expired_count": 75,
@@ -6148,6 +6148,38 @@
     },
     {
       "kind": "hackathon",
+      "slug": "santas-agenthon-2026-12",
+      "title": "1Password x Grok Bot Santa’s Agenthon",
+      "organizer": "1Password",
+      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/1password-hra2",
+      "source_url": "https://luma.com/1password-hra2",
+      "format": "in-person",
+      "location": {
+        "city": "San Francisco",
+        "country": "USA",
+        "region": "north-america"
+      },
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_deadline": null,
+      "themes": [
+        "The Gift Whisperer",
+        "Where’s My Present?",
+        "The Dinner Elf",
+        "The On-Call Elf",
+        "Santa’s Security Elf",
+        "Santa’s Chief of Staff"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "$10,000 in prizes"
+      },
+      "verified_at": "2026-12-08"
+    },
+    {
+      "kind": "hackathon",
       "slug": "paris-ai-hackathon-2026-12",
       "title": "Paris AI Hackathon - Cybersecurity Edition",
       "organizer": "Lytvyn.AI.Foundation and L'Aventura",
@@ -6180,40 +6212,8 @@
     },
     {
       "kind": "hackathon",
-      "slug": "santas-agenthon-2026-12",
-      "title": "Santa’s Agenthon: Build Agents, Save Christmas",
-      "organizer": "1Password",
-      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
-      "existing_work_rule": "unknown",
-      "url": "https://luma.com/1password-hra2",
-      "source_url": "https://luma.com/1password-hra2",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "USA",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "registration_deadline": null,
-      "themes": [
-        "The Gift Whisperer",
-        "Where’s My Present?",
-        "The Dinner Elf",
-        "The On-Call Elf",
-        "Santa’s Security Elf",
-        "Santa’s Chief of Staff"
-      ],
-      "prizes": {
-        "lines": [],
-        "total": "$10,000 in prizes"
-      },
-      "verified_at": "2026-12-02"
-    },
-    {
-      "kind": "hackathon",
       "slug": "apart-agent-attribution-2026-12",
-      "title": "Agent Attribution Hackathon",
+      "title": "Rogue AI: Early Warning & Attribution Hackathon",
       "organizer": "Apart Research and Abarian",
       "eligibility": "Can I participate from any country? Yes. The Sprint is open globally and runs online.",
       "existing_work_rule": "Only the weekend's work is judged, and you have to clearly state what the previous work is. Every submission is screened for it. Mark any code you wrote before the sprint as preexisting in the README and the report.",
@@ -6231,12 +6231,13 @@
       ],
       "prizes": {
         "lines": [
-          "every member of a winning team receives $1,000 in Adaption credits"
+          "every member of a winning team receives $1,000 in Adaption credits",
+          "$5,000 team prize in onBuzz credits for the highest-rated project that used onBuzz agents …"
         ],
         "total": "$8,000 in cash prizes to be distributed across the tracks …"
       },
-      "credits": "All participants receive $500 in Adaption Platform credits",
-      "verified_at": "2026-12-04"
+      "credits": "All participants receive $500 in Adaption Platform credits … Every participant gets $50 in onBuzz starter credits",
+      "verified_at": "2026-12-08"
     },
     {
       "kind": "hackathon",
@@ -6425,6 +6426,40 @@
         "total": "$25,000 in prizes"
       },
       "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "eeml-hackathon-2027-03",
+      "title": "Eastern European Machine Learning Hackathon",
+      "organizer": "EEML organising team (Google DeepMind, Mila, ANNT, University of Sarajevo)",
+      "eligibility": "We welcome students, researchers, engineers, entrepreneurs, professionals, and anyone interested in using AI-assisted software development to solve real-world problems. … Registration fees 100 EUR … The registration fee includes two nights at Hotel Holiday Sarajevo, from 19 to 21 March 2027, and meals throughout the event.",
+      "existing_work_rule": "unknown",
+      "url": "https://www.hackathon.eeml.eu/",
+      "source_url": "https://www.hackathon.eeml.eu/",
+      "format": "in-person",
+      "location": {
+        "city": "Sarajevo",
+        "country": "Bosnia and Herzegovina",
+        "region": "europe"
+      },
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-21",
+      "registration_deadline": "2027-01-15",
+      "themes": [
+        "Solutions to real-world challenges",
+        "AI code generation tools",
+        "Domain expertise meets AI"
+      ],
+      "prizes": {
+        "lines": [
+          "€3,000 1st place",
+          "€2,000 2nd place",
+          "€1,000 3rd place"
+        ],
+        "total": "unknown"
+      },
+      "credits": "Compute : Each team will receive dedicated compute credits",
+      "verified_at": "2026-12-08"
     },
     {
       "kind": "hackathon",
