@@ -1,9 +1,9 @@
 {
-  "summary": "Limited-time promo: new Docker Agentic Platform sign-ups get a one-time $250 Cloud Sandbox compute credit (instead of the standard $25), claimable September 22\u201326, 2026 11:59 PM PT. Credit applies to metered sandbox compute only; model/API usage is billed separately. Credit card required at signup; unused credit expires 6 months after redemption.",
+  "summary": "Limited-time promo: new Docker Agentic Platform sign-ups get a one-time $250 Cloud Sandbox compute credit (instead of the standard $25), claimable September 22–26, 2026 11:59 PM PT. Credit applies to metered sandbox compute only; model/API usage is billed separately. Credit card required at signup; unused credit expires 6 months after redemption.",
   "claim_steps": [
     "Open the Docker Sandboxes promotion page and use Claim my $250 credit (or sign up at app.docker.com).",
     "Create or sign in to a Docker account and complete Docker Agentic Platform signup with a valid credit card (charged only for usage beyond the credit).",
-    "Limit one credit per user and account; claim during the offer window (terms: September 22\u201326, 2026, 11:59 PM PT).",
+    "Limit one credit per user and account; claim during the offer window (terms: September 22–26, 2026, 11:59 PM PT).",
     "Use Cloud Sandboxes via the web console or sbx CLI (sbx 0.45.1+); compute draws down the $250 credit first."
   ],
   "social_proof": [
@@ -11,7 +11,7 @@
       "type": "link",
       "url": "https://www.docker.com/c/sbx-promo/",
       "title": "Docker Sandboxes Promotion | Claim your $250 Cloud Sandbox Credit",
-      "text": "New Docker Agentic Platform signups receive a one-time $250 compute credit in lieu of the standard $25 credit. Offer valid September 22\u201326, 2026, 11:59 PM PT. Credits expire 6 months after redemption."
+      "text": "New Docker Agentic Platform signups receive a one-time $250 compute credit in lieu of the standard $25 credit. Offer valid September 22–26, 2026, 11:59 PM PT. Credits expire 6 months after redemption."
     },
     {
       "type": "link",
@@ -35,7 +35,13 @@
       "type": "link",
       "url": "https://web.docker.com/index.php/email/emailWebview?email=NzkwLVNTQi0zNzUAAAGkdEXn-6GxrVUZl9OZdGs6_9MpVYL6vde3d03_tFHBd-7aUO6l871d1LGdmqZpa8o73oteDJ0d6zwbVCP3wFoPfgCNgur71iD6vw",
       "title": "Docker email: Introducing Cloud Sandboxes + $250 credit",
-      "text": "Pay as you go, starting at $0.07/hour. For a limited time, new sign-ups get $250 in credit. New Docker Agentic Platform sign-ups receive a one-time $250 compute credit. Offer valid September 22\u201326, 2026, 11:59 PM PT."
+      "text": "Pay as you go, starting at $0.07/hour. For a limited time, new sign-ups get $250 in credit. New Docker Agentic Platform sign-ups receive a one-time $250 compute credit. Offer valid September 22–26, 2026, 11:59 PM PT."
+    },
+    {
+      "type": "link",
+      "url": "https://aifree.dev/offers",
+      "title": "405 Free AI Tools & API Credits (Dec 2026)",
+      "text": "Docker Sandboxes $250 Credit — $250 one-time (card required). Sign up by Jan 31, 2027. Verified Nov 29, 2026. (Possible update: snapshot slug docker-cloud-sandbox-250-credit expired 2026-09-26.)"
     }
   ]
 }

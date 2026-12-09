@@ -1,0 +1,17 @@
+{
+  "summary": "Wiro for Startups gives approved startups up to $5,000 in Wiro API credits, placed by a human reviewer into one of three tiers: Ignition ($200, pre-revenue startups and hobbyists), Velocity ($1,000, funded teams shipping to production) and Hyperdrive ($5,000, live products with real monthly AI spend). The page asks for a company or a product with users behind it, and says Wiro replies within 24 hours. Nothing charges automatically and there is no subscription behind the grant; after the credits, you top up at list prices.",
+  "claim_steps": [
+    "Sign up for a Wiro account with your own email, your work email if you have one",
+    "On wiro.ai/startups press Apply; the chat opens with the questions already in it",
+    "Say where the product is today and name the models and the feature you will build with them",
+    "A person reviews the application and places you in a tier ($200, $1,000 or $5,000 in credits)"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://wiro.ai/startups",
+      "title": "Wiro for Startups: Up to $5,000 in AI API Credits - Wiro AI",
+      "text": "Approved startups get up to $5,000 in API credits, starting at $200 for pre-revenue teams. Ignition: $200 in credits. For pre-revenue startups and hobbyists. Velocity: $1,000 in credits. For funded teams shipping to production. Hyperdrive: $5,000 in credits. For live products with real monthly AI spend."
+    }
+  ]
+}
