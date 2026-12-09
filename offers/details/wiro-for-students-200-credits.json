@@ -1,0 +1,29 @@
+{
+  "summary": "Wiro for Students gives anyone currently enrolled in higher education (undergraduate, master's or PhD), anywhere in the world, up to $200 in Wiro credits as a one-time grant. Applicants need an email address issued by their school as the address on their Wiro account; a personal Gmail or Outlook address is not enough on its own. Wiro reviews by hand, usually within two business days, then issues a personal, single-use coupon code tied to the account. Credits are valid for 12 months from the day they land on your balance, with no payment, card, subscription or auto-renewal.",
+  "claim_steps": [
+    "Create your Wiro account using the email address your university gave you",
+    "On wiro.ai/student press Apply and send it from that account (university, programme and year, LinkedIn profile URL, what you plan to build, how you'll use Wiro)",
+    "Wiro reviews by hand, usually within two business days, and issues a coupon code tied to your account",
+    "Redeem the code; the credit lands on your balance with no payment or card and is valid for 12 months"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://wiro.ai/student",
+      "title": "Wiro for Students: Up to $200 in Free AI Credits - Wiro AI",
+      "text": "Enrolled students get up to $200 in Wiro credits — enough to actually finish the thing. Credits are valid for 12 months from the day they land on your balance. Redeem it and the credit lands on your balance — no payment, no card."
+    },
+    {
+      "type": "link",
+      "url": "https://wiro.ai/startups",
+      "title": "Wiro for Startups: Up to $5,000 in AI API Credits - Wiro AI",
+      "text": "Student credits: up to $200 in credits for enrolled students; asks for a school email."
+    },
+    {
+      "type": "link",
+      "url": "https://aifree.dev/offers",
+      "title": "405 Free AI Tools & API Credits (Dec 2026)",
+      "text": "Wiro for Students — $200 one-time grant over 12 months. Verified Dec 8, 2026."
+    }
+  ]
+}

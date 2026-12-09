@@ -43,6 +43,24 @@
       "author": "Punch AI",
       "handle": "@punchw45k",
       "text": "100M free API tokens, no card 😳 Inception's Mercury 2. Reasoning model, 10x rate limits, built for voice/coding agents."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.inceptionlabs.ai/",
+      "title": "Inception Platform",
+      "text": "The Mercury API is winding down. It remains fully available through December 28, 2026; after that date you will no longer have access to the service or to any data submitted to the platform."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.inceptionlabs.ai/support/wind-down.md",
+      "title": "Mercury API wind-down",
+      "text": "The service will remain fully available through December 28, 2026. After that date, API requests stop being served, and you lose access to the platform and to any data submitted to it."
+    },
+    {
+      "type": "link",
+      "url": "https://aifree.dev/offers",
+      "title": "405 Free AI Tools & API Credits (Dec 2026)",
+      "text": "Inception, 100M Free Tokens for Mercury 3 — 100M tokens; ends with the Mercury API shutdown, Dec 28, 2026. Search listing: new accounts get 100 million free tokens with no payment details, but Inception announced the Mercury API will wind down after December 28, 2026. (Possible update: snapshot lists Mercury 2 with expiry_date null.)"
     }
   ]
 }

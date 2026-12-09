@@ -1,12 +1,13 @@
+# Refreshed 2026-12-09 by offer-hunter against https://docs.inceptionlabs.ai/support/wind-down.md ("The Mercury API is winding down. It remains fully available through December 28, 2026; after that date you will no longer have access to the service or to any …")
 # Verified 2026-09-02 against https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens
 # ("Every new Inception API key now includes 100 million free tokens.")
 title: Inception Mercury 2 — 100M Free API Tokens
 provider: Inception
 category: api_provider
 amount: 100 million API tokens (one-time credit, no payment details required)
-expiry_date: null
+expiry_date: 2026-12-28
 source_url: https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens
-verified_date: 2026-12-08
+verified_date: 2026-12-09
 verification: social_proof
 review_status: under-review
 signup: required

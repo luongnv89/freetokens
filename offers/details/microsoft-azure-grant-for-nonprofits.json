@@ -1,0 +1,24 @@
+{
+  "summary": "Eligible nonprofits that complete Microsoft's nonprofit eligibility validation can activate a $2,000 USD annual Azure Sponsorship grant. The credit is active for one year, must be renewed annually, and does not roll over. It applies only to first-party Azure services (not reserved instances, third-party marketplace offers, or support plans). The credit must be activated within 90 days of offer issuance. A valid credit card might be required during setup, but you won't be charged if you stay within the $2,000 grant limit.",
+  "claim_steps": [
+    "Complete the nonprofit eligibility validation with Microsoft for Nonprofits.",
+    "Sign in to the Nonprofit Hub with your validated Microsoft account.",
+    "Go to the Offers tab and locate the Azure $2,000 Sponsorship offer.",
+    "Select Activate and complete the guided setup: accept the Azure Sponsorship terms, choose or create a billing profile, and set up your Azure subscription.",
+    "Activate within 90 days of offer issuance."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/claim-activate-nonprofit-azure-grant",
+      "title": "Activate Your Azure Grant - Microsoft for Nonprofits | Microsoft Learn",
+      "text": "Once your organization is approved for Microsoft's nonprofit programs, you can access the $2,000 USD annual Azure Sponsorship grant ... Your Azure credit is active for one year and must be renewed annually. ... Your credit does not roll over from year to year. A valid credit card might be required during setup, but you won't be charged if you stay within the $2,000 grant limit."
+    },
+    {
+      "type": "link",
+      "url": "https://www.microsoft.com/en-us/nonprofits/azure",
+      "title": "Azure cloud solutions | Microsoft for Nonprofits",
+      "text": "Leverage $2,000 (USD) Azure services credits per year and access the complete portfolio of Azure products and cloud services."
+    }
+  ]
+}
