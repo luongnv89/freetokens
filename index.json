@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T10:03:11Z",
-  "count": 372,
-  "active_count": 297,
-  "expired_count": 75,
+  "generated_at": "2026-12-09T09:32:49Z",
+  "count": 377,
+  "active_count": 299,
+  "expired_count": 78,
   "offers": [
     {
       "slug": "browserbase-free-plan",
@@ -137,7 +137,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "together-ai-ternary-bonsai-27b-free",
@@ -347,7 +347,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "parallel-startups-250-credits",
@@ -2974,7 +2974,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "openrouter-nemotron-3-nano-omni-free",
@@ -4797,9 +4797,9 @@
       "provider": "Inception",
       "category": "api_provider",
       "amount": "100 million API tokens (one-time credit, no payment details required)",
-      "expiry_date": null,
+      "expiry_date": "2026-12-28",
       "source_url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
-      "verified_date": "2026-12-08",
+      "verified_date": "2026-12-09",
       "added_date": "2026-09-02",
       "verification": "social_proof",
       "review_status": "under-review",
@@ -5645,6 +5645,81 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "alibaba-cloud-ai-catalyst-program",
+      "title": "Alibaba Cloud AI Catalyst Program — Up to 2B Model Studio Tokens",
+      "provider": "Alibaba Cloud",
+      "category": "startup_program",
+      "amount": "Up to 2B free Model Studio tokens plus up to $120k cloud credits support and POC coupons for accepted AI startups; apply via online form, decision by email within 4-5 business days",
+      "expiry_date": null,
+      "source_url": "https://www.alibabacloud.com/en/startup/ai",
+      "verified_date": "2026-12-09",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "microsoft-azure-grant-for-nonprofits",
+      "title": "Microsoft Azure Grant for Nonprofits — $2,000 per Year",
+      "provider": "Microsoft Azure",
+      "category": "startup_program",
+      "amount": "$2,000 (USD) Azure services credits per year for eligible nonprofits (activated via the Nonprofit Hub; renewed annually; unused credit does not roll over)",
+      "expiry_date": null,
+      "source_url": "https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/claim-activate-nonprofit-azure-grant",
+      "verified_date": "2026-12-09",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "wiro-for-startups-5000-credits",
+      "title": "Wiro for Startups — Up to $5,000 in AI API Credits",
+      "provider": "Wiro",
+      "category": "startup_program",
+      "amount": "Up to $5,000 in Wiro API credits for approved startups, by tier: $200 (Ignition, pre-revenue startups and hobbyists), $1,000 (Velocity, funded teams shipping to production), $5,000 (Hyperdrive, live products with real monthly AI spend); each application reviewed by a person; no subscription",
+      "expiry_date": null,
+      "source_url": "https://wiro.ai/startups",
+      "verified_date": "2026-12-09",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "wiro-for-students-200-credits",
+      "title": "Wiro for Students — Up to $200 in Free AI Credits",
+      "provider": "Wiro",
+      "category": "student",
+      "amount": "Up to $200 in Wiro credits for students currently enrolled in higher education (undergraduate, master's or PhD), one-time; credits valid for 12 months from the day they land on your balance; school-issued email required; no card",
+      "expiry_date": null,
+      "source_url": "https://wiro.ai/student",
+      "verified_date": "2026-12-09",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "yotta-rudra-startup-program",
+      "title": "Yotta Rudra — Up to $100K Cloud Credits for AI Startups",
+      "provider": "Yotta",
+      "category": "startup_program",
+      "amount": "Up to USD 100K in free cloud credits for AI/ML, data science and HPC startups; up to USD 35K unlocked immediately on joining, more as the startup progresses in the program (bootstrapped up to Series A, no prior Yotta credits of equal or greater value)",
+      "expiry_date": null,
+      "source_url": "https://yotta.com/rudra/",
+      "verified_date": "2026-12-09",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -5654,35 +5729,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "hyper3d-rodin-plans",
-      "title": "Hyper3D Rodin Creator and Business — Black Friday",
-      "provider": "Hyper3D",
-      "category": "ai_tool_api",
-      "discount": "At least 50% off the first billing term",
-      "occasion": "black_friday",
-      "start_date": "2026-11-17",
-      "expiry_date": "2026-12-08",
-      "source_url": "https://hyper3d.ai/legal/black-friday-2026-offer-terms",
-      "verified_date": "2026-11-28",
-      "description": "Rodin AI text- and image-to-3D generator. Covers Creator yearly and Business quarterly, 6-month and yearly plans; renews at the regular price."
-    },
-    {
-      "kind": "deal",
-      "slug": "molyin-annual-plans-credit-packs",
-      "title": "Molyin annual plans and credit packs — Black Friday",
-      "provider": "Molyin",
-      "category": "ai_tool_api",
-      "discount": "Extra 20% off the first year of annual plans; 20% off credit packs",
-      "regular_price": "$348/year (Pro)",
-      "deal_price": "$278.40 first year (Pro)",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-08",
-      "source_url": "https://molyin.com/black-friday",
-      "verified_date": "2026-12-02",
-      "description": "One credit pool for AI video, image and music models. Annual plans renew at the regular annual rate after the first year."
-    },
     {
       "kind": "deal",
       "slug": "devworkspace-pro-plans",
