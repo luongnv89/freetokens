@@ -1,9 +1,84 @@
 {
-  "generated_at": "2026-12-09T09:32:49Z",
+  "generated_at": "2026-12-09T09:43:23Z",
   "count": 377,
   "active_count": 299,
   "expired_count": 78,
   "offers": [
+    {
+      "slug": "alibaba-cloud-ai-catalyst-program",
+      "title": "Alibaba Cloud AI Catalyst Program — Up to 2B Model Studio Tokens",
+      "provider": "Alibaba Cloud",
+      "category": "startup_program",
+      "amount": "Up to 2B free Model Studio tokens plus up to $120k cloud credits support and POC coupons for accepted AI startups; apply via online form, decision by email within 4-5 business days",
+      "expiry_date": null,
+      "source_url": "https://www.alibabacloud.com/en/startup/ai",
+      "verified_date": "2026-12-09",
+      "added_date": "2026-12-09",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "microsoft-azure-grant-for-nonprofits",
+      "title": "Microsoft Azure Grant for Nonprofits — $2,000 per Year",
+      "provider": "Microsoft Azure",
+      "category": "startup_program",
+      "amount": "$2,000 (USD) Azure services credits per year for eligible nonprofits (activated via the Nonprofit Hub; renewed annually; unused credit does not roll over)",
+      "expiry_date": null,
+      "source_url": "https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/claim-activate-nonprofit-azure-grant",
+      "verified_date": "2026-12-09",
+      "added_date": "2026-12-09",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "wiro-for-startups-5000-credits",
+      "title": "Wiro for Startups — Up to $5,000 in AI API Credits",
+      "provider": "Wiro",
+      "category": "startup_program",
+      "amount": "Up to $5,000 in Wiro API credits for approved startups, by tier: $200 (Ignition, pre-revenue startups and hobbyists), $1,000 (Velocity, funded teams shipping to production), $5,000 (Hyperdrive, live products with real monthly AI spend); each application reviewed by a person; no subscription",
+      "expiry_date": null,
+      "source_url": "https://wiro.ai/startups",
+      "verified_date": "2026-12-09",
+      "added_date": "2026-12-09",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "wiro-for-students-200-credits",
+      "title": "Wiro for Students — Up to $200 in Free AI Credits",
+      "provider": "Wiro",
+      "category": "student",
+      "amount": "Up to $200 in Wiro credits for students currently enrolled in higher education (undergraduate, master's or PhD), one-time; credits valid for 12 months from the day they land on your balance; school-issued email required; no card",
+      "expiry_date": null,
+      "source_url": "https://wiro.ai/student",
+      "verified_date": "2026-12-09",
+      "added_date": "2026-12-09",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "yotta-rudra-startup-program",
+      "title": "Yotta Rudra — Up to $100K Cloud Credits for AI Startups",
+      "provider": "Yotta",
+      "category": "startup_program",
+      "amount": "Up to USD 100K in free cloud credits for AI/ML, data science and HPC startups; up to USD 35K unlocked immediately on joining, more as the startup progresses in the program (bootstrapped up to Series A, no prior Yotta credits of equal or greater value)",
+      "expiry_date": null,
+      "source_url": "https://yotta.com/rudra/",
+      "verified_date": "2026-12-09",
+      "added_date": "2026-12-09",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "browserbase-free-plan",
       "title": "Browserbase Free Plan — $5 Model Tokens + 1 Browser Hour",
@@ -5645,81 +5720,6 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
-    },
-    {
-      "slug": "alibaba-cloud-ai-catalyst-program",
-      "title": "Alibaba Cloud AI Catalyst Program — Up to 2B Model Studio Tokens",
-      "provider": "Alibaba Cloud",
-      "category": "startup_program",
-      "amount": "Up to 2B free Model Studio tokens plus up to $120k cloud credits support and POC coupons for accepted AI startups; apply via online form, decision by email within 4-5 business days",
-      "expiry_date": null,
-      "source_url": "https://www.alibabacloud.com/en/startup/ai",
-      "verified_date": "2026-12-09",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "microsoft-azure-grant-for-nonprofits",
-      "title": "Microsoft Azure Grant for Nonprofits — $2,000 per Year",
-      "provider": "Microsoft Azure",
-      "category": "startup_program",
-      "amount": "$2,000 (USD) Azure services credits per year for eligible nonprofits (activated via the Nonprofit Hub; renewed annually; unused credit does not roll over)",
-      "expiry_date": null,
-      "source_url": "https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/claim-activate-nonprofit-azure-grant",
-      "verified_date": "2026-12-09",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "wiro-for-startups-5000-credits",
-      "title": "Wiro for Startups — Up to $5,000 in AI API Credits",
-      "provider": "Wiro",
-      "category": "startup_program",
-      "amount": "Up to $5,000 in Wiro API credits for approved startups, by tier: $200 (Ignition, pre-revenue startups and hobbyists), $1,000 (Velocity, funded teams shipping to production), $5,000 (Hyperdrive, live products with real monthly AI spend); each application reviewed by a person; no subscription",
-      "expiry_date": null,
-      "source_url": "https://wiro.ai/startups",
-      "verified_date": "2026-12-09",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "wiro-for-students-200-credits",
-      "title": "Wiro for Students — Up to $200 in Free AI Credits",
-      "provider": "Wiro",
-      "category": "student",
-      "amount": "Up to $200 in Wiro credits for students currently enrolled in higher education (undergraduate, master's or PhD), one-time; credits valid for 12 months from the day they land on your balance; school-issued email required; no card",
-      "expiry_date": null,
-      "source_url": "https://wiro.ai/student",
-      "verified_date": "2026-12-09",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "yotta-rudra-startup-program",
-      "title": "Yotta Rudra — Up to $100K Cloud Credits for AI Startups",
-      "provider": "Yotta",
-      "category": "startup_program",
-      "amount": "Up to USD 100K in free cloud credits for AI/ML, data science and HPC startups; up to USD 35K unlocked immediately on joining, more as the startup progresses in the program (bootstrapped up to Series A, no prior Yotta credits of equal or greater value)",
-      "expiry_date": null,
-      "source_url": "https://yotta.com/rudra/",
-      "verified_date": "2026-12-09",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
     }
   ],
   "always_free": [
@@ -6220,7 +6220,7 @@
       ],
       "prizes": {
         "lines": [],
-        "total": "$10,000 in prizes"
+        "total": "$15,000 in prizes"
       },
       "verified_at": "2026-12-08"
     },
@@ -6277,10 +6277,14 @@
       ],
       "prizes": {
         "lines": [
+          "Track 1: $2,000 / $1,000 / $500",
+          "Track 2: $1,250 / $750 / $500",
+          "Track 3: $1,000 / $600 / $400",
+          "Up to four bounties of $500",
           "every member of a winning team receives $1,000 in Adaption credits",
           "$5,000 team prize in onBuzz credits for the highest-rated project that used onBuzz agents …"
         ],
-        "total": "$8,000 in cash prizes to be distributed across the tracks …"
+        "total": "$10,000 in cash prizes and bounties."
       },
       "credits": "All participants receive $500 in Adaption Platform credits … Every participant gets $50 in onBuzz starter credits",
       "verified_at": "2026-12-08"
@@ -6478,7 +6482,7 @@
       "slug": "eeml-hackathon-2027-03",
       "title": "Eastern European Machine Learning Hackathon",
       "organizer": "EEML organising team (Google DeepMind, Mila, ANNT, University of Sarajevo)",
-      "eligibility": "We welcome students, researchers, engineers, entrepreneurs, professionals, and anyone interested in using AI-assisted software development to solve real-world problems. … Registration fees 100 EUR … The registration fee includes two nights at Hotel Holiday Sarajevo, from 19 to 21 March 2027, and meals throughout the event.",
+      "eligibility": "We welcome students, researchers, engineers, entrepreneurs, professionals … open to everyone aged 18 or above … Participation in the event is subject to selection. … Registration fees 100 EUR … The registration fee includes two nights at Hotel Holiday Sarajevo … and meals throughout the event.",
       "existing_work_rule": "unknown",
       "url": "https://www.hackathon.eeml.eu/",
       "source_url": "https://www.hackathon.eeml.eu/",
@@ -6492,9 +6496,7 @@
       "end_date": "2027-03-21",
       "registration_deadline": "2027-01-15",
       "themes": [
-        "Solutions to real-world challenges",
-        "AI code generation tools",
-        "Domain expertise meets AI"
+        "Where Domain Expertise Meets AI"
       ],
       "prizes": {
         "lines": [
