@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-09T02:15:48Z — 118 of 300 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-09T02:43:41Z — 118 of 299 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -57,16 +57,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/inception-mercury-2-100m-free-tokens.html
 - Summary: New Inception accounts receive a one-time credit of 100 million API tokens shared across available models rather than per model; no payment details are required to start. Current documentation includes Mercury 2.5, Mercury 2, Mercury Edit 2 and Mercury Decide. Mercury Voice is enterprise-gated and requires enablement, so the signup credit is not a guarantee of access to it. The free tier is limited per minute to 1,000 requests, 1,000,000 input tokens and 100,000 output tokens. Add payment information when the shared balance runs low.
 - Claim steps: Create a new account or sign in at platform.inceptionlabs.ai. | Open API Keys and create an Inception API key. | Use the key with the OpenAI-compatible base URL https://api.inceptionlabs.ai/v1 and model mercury-2. | Monitor the shared one-time balance and per-minute free-tier limits; check the current models documentation for supported endpoints and availability. Mercury Voice requires enterprise enablement. Add billing details only if you want paid usage after the free credit.
-### Docker Cloud Sandboxes — $250 Compute Credit
-- Provider: Docker
-- Category: coding
-- Amount: $250 one-time Cloud Sandbox compute credit for new Docker Agentic Platform sign-ups (in lieu of standard $25); credit card required; unused credit expires 6 months after redemption
-- Status: active — enrollment deadline: 2027-01-31
-- Last checked: 2026-12-09 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.docker.com/c/sbx-promo/
-- Page: https://freetokens.custats.info/offers/docker-cloud-sandbox-250-credit.html
-- Summary: Limited-time promo: new Docker Agentic Platform sign-ups get a one-time $250 Cloud Sandbox compute credit (instead of the standard $25), claimable September 22–26, 2026 11:59 PM PT. Credit applies to metered sandbox compute only; model/API usage is billed separately. Credit card required at signup; unused credit expires 6 months after redemption.
-- Claim steps: Open the Docker Sandboxes promotion page and use Claim my $250 credit (or sign up at app.docker.com). | Create or sign in to a Docker account and complete Docker Agentic Platform signup with a valid credit card (charged only for usage beyond the credit). | Limit one credit per user and account; claim during the offer window (terms: September 22–26, 2026, 11:59 PM PT). | Use Cloud Sandboxes via the web console or sbx CLI (sbx 0.45.1+); compute draws down the $250 credit first.
 ### Alibaba Cloud AI Catalyst Program — Up to 2B Model Studio Tokens
 - Provider: Alibaba Cloud
 - Category: startup_program
@@ -1155,6 +1145,16 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/nebius-ai-builder-program.html
 - Summary: The Nebius AI Builder Program is a free membership layer for AI builders. After completing the registration form and verifying your email (double opt-in), members receive promotional credit codes for USD $25 in Nebius Token Factory credits and USD $25 in Tavily partner credits; both expire 90 days from issuance. Programme credits cannot be used for production workloads, large-scale commercial deployment, or revenue-generating activity beyond prototyping and experimentation. Nebius marketing cites $400+ in total credits and discounts across partners (LangChain, Toloka, and more), plus member-rate $1 certifications, office hours, and community benefits. One account per verified email; disposable email domains are blocked and corporate/educational addresses preferred. Distinct from the existing $1 Nebius Token Factory trial credit.
 - Claim steps: Complete the Builder Program registration form (name, email, company or university, role, country, what you are building) and accept the program terms. | Verify your email via the double opt-in message — membership activates only after verification. | Redeem the issued promo codes: $25 for Nebius Token Factory and $25 for Tavily. Credits expire 90 days from issuance. | Use Programme credits for prototyping and experimentation, not production workloads, large-scale commercial deployment, or revenue-generating activity beyond that scope.
+### Murf Startup Incubator Program
+- Provider: Murf AI
+- Category: startup_program
+- Amount: $1,500 free TTS/voice API credits for 3 months (one-time; overage $0.03/1K characters)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-08 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://murf.ai/startup-program
+- Page: https://freetokens.custats.info/offers/murf-startup-incubator-program.html
+- Summary: Murf's Startup Incubator Program gives early-stage startups $1,500 in free Murf API (TTS/voice) credits for a 3-month period, one-time only. Overage beyond the credits is charged at $0.03 per 1,000 characters. Eligibility: under 10 years since incorporation, fewer than 100 employees, a fully functioning company website, and a valid use case for the Murf API. Applications are reviewed; the page gives 1–2 days in the process section and up to one week in the application FAQ. The application is a HubSpot form. Continued usage after the three-month period requires upgrading to Pay-As-You-Go; confirm account billing before continuing. The linked form requires a work email and phone; LinkedIn is optional.
+- Claim steps: Open Apply Now at murf.ai/startup-program. Prepare your work email, phone, company website, founding year, location, headcount and product/API use case; the linked HubSpot form requires them. LinkedIn is optional. | Meet criteria: under 10 years since incorporation, fewer than 100 employees, functioning company website, valid Murf API use case (no reselling/non-compliant use). | Wait for application review: the process section says 1–2 days, while the application FAQ says within one week. On approval the credit plan is activated and $1,500 added to your account.
 
 ## Community offers (not verified by freetokens)
 
