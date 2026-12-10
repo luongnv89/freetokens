@@ -1,0 +1,29 @@
+{
+  "summary": "OpenRouter serves Recursive's Flint 1.1 as the free model ID recursive/flint-v1.1:free at $0 prompt and completion, with a 262,144-token context and up to 235,929 completion tokens. Flint 1.1 is an open-weight mixture-of-experts model (about 2.5B active of 39.8B total parameters) built for coding agents. OpenRouter's :free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased.",
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints",
+      "title": "Recursive: Flint 1.1 (free) — OpenRouter endpoints API",
+      "text": "id \"recursive/flint-v1.1:free\", name \"Recursive: Flint 1.1 (free)\"; endpoint provider_name \"Recursive\", pricing prompt \"0\", completion \"0\", context_length 262144, max_completion_tokens 235929, status 0. Description: open-weight MoE from Recursive, ~2.5B active of 39.8B total parameters, built for coding agents."
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/docs/api-reference/limits",
+      "title": "Limits",
+      "text": "If you're using a free model variant (with an ID ending in :free), the following limits apply: 20 requests per minute; 50 requests per day if you have purchased fewer than 10 credits, 1000 if at least 10. On free variants, purchase at least 10 credits to raise your daily limit."
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/api/v1/models/recursive/flint-v1.0:free/endpoints",
+      "title": "Recursive: Flint — OpenRouter endpoints API",
+      "text": "id \"recursive/flint-v1.0:free\", name \"Recursive: Flint\"; endpoints: [] (no endpoint currently serves the v1.0 free variant)."
+    },
+    {
+      "type": "link",
+      "url": "https://freemodels.surge.sh/",
+      "title": "Free AI models — checked 7 Dec 2026",
+      "text": "Recursive Flint 1.1 — OpenRouter (:free) — 20/min, 50/day (1,000/day after 10 credits purchased); no end date."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T02:43:41Z",
-  "count": 377,
-  "active_count": 299,
+  "generated_at": "2026-12-10T02:20:39Z",
+  "count": 383,
+  "active_count": 305,
   "expired_count": 78,
   "offers": [
     {
@@ -5720,6 +5720,96 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "commandcode-beam-contributor-flint-1-1-free",
+      "title": "Beam 1.0 Contributor + Flint 1.1 Free on Command Code",
+      "provider": "Command Code",
+      "category": "coding",
+      "amount": "Free Beam 1.0 Contributor and Flint 1.1 in Command Code: $0.00 per million input and output tokens, up to 1000 requests a day per account on each, while the free tier lasts; all customers; needs $1 of credits to start a session; provider may keep and train on prompts and outputs (no CMD_ZDR=1)",
+      "expiry_date": null,
+      "source_url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "verified_date": "2026-12-10",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "meta-muse-ember-1-1-free",
+      "title": "Muse Ember 1.1 Free on Meta Model API",
+      "provider": "Meta",
+      "category": "api_provider",
+      "amount": "Muse Ember 1.1 (muse-ember-1.1) free on Meta Model API and Muse Code plans until 11:59pm PT on December 15, 2026; rate limited to 150 RPM and 3,000,000 TPM while free; then $0.07/M input and $0.35/M output tokens",
+      "expiry_date": "2026-12-15",
+      "source_url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "verified_date": "2026-12-10",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "openrouter-flint-v1-1-free",
+      "title": "Recursive Flint 1.1 Free (OpenRouter)",
+      "provider": "OpenRouter",
+      "category": "api_provider",
+      "amount": "Free recursive/flint-v1.1:free inference at $0 prompt and completion (262,144-token context, up to 235,929 completion tokens; ~2.5B-active / 39.8B-total MoE for coding agents); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits)",
+      "expiry_date": null,
+      "source_url": "https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints",
+      "verified_date": "2026-12-10",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "perplexity-orchestrator-glm-deepseek-flash-free",
+      "title": "Perplexity Orchestrator API — GLM 5.3 Flash and DeepSeek V4.1 Flash Free",
+      "provider": "Perplexity",
+      "category": "api_provider",
+      "amount": "$0.00 per million input, output and cache-read tokens on perplexity/glm-5.3-flash and perplexity/deepseek-v4.1-flash through December 15, 2026; promo token limits of 1,000,000 TPM and 5,000,000 TPH per model per API organization",
+      "expiry_date": "2026-12-15",
+      "source_url": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "verified_date": "2026-12-10",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "unisound-u-plan-free",
+      "title": "Unisound U Plan — Free Tier",
+      "provider": "Unisound",
+      "category": "api_provider",
+      "amount": "U Plan Free tier: 2,500 credits per week and 500 credits per rolling 5-hour window for U-Model series models (U2-Flash, U2-Med and others), plus gift allowances including 475k U2-RadiMed tokens, 8 hours of U2-ASR, 40k U2-TTS characters and 7.375M U2-OCR tokens per plan cycle",
+      "expiry_date": null,
+      "source_url": "https://maas.unisound.com/docs/token-plan/overview",
+      "verified_date": "2026-12-10",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "vercel-reflection-beam-contributor-free",
+      "title": "Beam 1.0 Contributor Free (Vercel AI Gateway)",
+      "provider": "Vercel",
+      "category": "api_provider",
+      "amount": "Free Reflection Beam 1.0 Contributor on AI Gateway (reflection/beam-contributor, 1,048,576-token context) under contributor terms: Reflection may use prompts and outputs to improve its models",
+      "expiry_date": null,
+      "source_url": "https://vercel.com/ai-gateway/models/beam-contributor",
+      "verified_date": "2026-12-10",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -5729,19 +5819,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "devworkspace-pro-plans",
-      "title": "DevWorkspace Pro — Black Friday",
-      "provider": "DevWorkspace Pro",
-      "category": "coding_agent",
-      "discount": "40% off all plans (monthly, yearly and lifetime)",
-      "promo_code": "BLACKFRIDAY40OFF",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-09",
-      "source_url": "https://devworkspacepro.com/",
-      "verified_date": "2026-12-02"
-    },
     {
       "kind": "deal",
       "slug": "getyoutubetranscript-annual",
@@ -6072,36 +6149,6 @@
     }
   ],
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "slug": "anthropic-sim-hackathon-2026-12",
-      "title": "Anthropic x Sim Hackathon",
-      "organizer": "Sim and Anthropic",
-      "eligibility": "unknown",
-      "existing_work_rule": "unknown",
-      "url": "https://luma.com/wkbxlawk",
-      "source_url": "https://luma.com/wkbxlawk",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "USA",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "registration_deadline": null,
-      "themes": [
-        "Agentic workflows"
-      ],
-      "prizes": {
-        "lines": [
-          "a grand prize judged by founders and engineers from Sim"
-        ],
-        "total": "unknown"
-      },
-      "credits": "Every participant receives Claude and Sim API credits",
-      "verified_at": "2026-12-04"
-    },
     {
       "kind": "hackathon",
       "slug": "built-for-chatgpt-2026-12",
