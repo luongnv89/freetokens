@@ -10,20 +10,20 @@
     {
       "type": "link",
       "url": "https://developer.amd.com.cn/radeon/tokenfactory",
-      "title": "Radeon Cloud",
-      "text": "Public Free Model APIs — 15 models — Ready-to-use free API endpoints. FREE — Clef, d3, d3-flash, OmniVoice, MinerU2.5-Pro. OmniVoice: Non-commercial use only. Dedicated Model APIs — 3 models."
+      "title": "Token Factory · Radeon Cloud",
+      "text": "Token Factory adds credit redemption. The free base allowance stays. Every API key gets a free daily base allowance. With it off, the base allowance and rate may change with demand. Base: Free; allowance and rate may be adjusted. Model cards badged Free: Clef, d3, d3-flash, MiMo-V2.6-Flash, DeepSeek-V4.1-Flash-1017, DeepSeek-V4-Flash-0731, GLM-5.3-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Hy4-flash, Gemma-4-31B-IT, MiniCPM-V-4.7-35B-A3B, MiniCPM-V-4.7-1B, MiniCPM5-2B."
     },
     {
       "type": "link",
       "url": "https://amd-aim.github.io/radeon-cloud-docs/api/models/",
-      "title": "AMD Radeon Cloud model API documentation",
-      "text": "Whether calls are billed against your daily allowance at zero cost."
+      "title": "List models | Radeon Cloud Docs",
+      "text": "free Whether calls are billed against your daily allowance at zero cost. ... Counted against your daily allowance in Token Factory points, not charged as money."
     },
     {
       "type": "link",
       "url": "https://amd-aim.github.io/radeon-cloud-docs/api/usage/",
-      "title": "AMD Radeon Cloud usage API documentation",
-      "text": "Quota values are per account"
+      "title": "Usage and quota | Radeon Cloud Docs",
+      "text": "Usage and cost values are in Token Factory points (pts), the unit shown on Credits & Usage . The field names end in _usd , but you aren’t charged money, and these points have nothing to do with your credits."
     },
     {
       "type": "x",
