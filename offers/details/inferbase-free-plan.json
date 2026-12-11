@@ -1,0 +1,15 @@
+{
+  "summary": "Inferbase is an AI gateway with an OpenAI-compatible API. Its $0 Free plan needs no card. During an organization's first 10 days, managed chat, embeddings and rerank are free on models priced up to $2 per 1M output tokens at the provider, within daily limits of 50 requests and $0.50 of model usage. After that, a credit purchase of $10 or more keeps the daily allowance. Bring-your-own-key use allows up to 5,000 requests a month with no markup on tokens. Images, speech, transcription and video on managed models need purchased credit.",
+  "claim_steps": [
+    "Sign up for the Inferbase Free plan at inferbase.ai (no card required)",
+    "Use free managed models within the daily limits during the 10-day trial"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://inferbase.ai/pricing",
+      "title": "AI Gateway Pricing: Free, Pro and Enterprise | Inferbase",
+      "text": "Up to 5,000 requests a month, with a daily allowance on free models. Free models for a 10-day trial; one credit top-up keeps the daily allowance. Managed inference per day: 50 requests, $0.50, for 10 days or after one credit top-up."
+    }
+  ]
+}

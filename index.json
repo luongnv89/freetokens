@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T02:43:41Z",
-  "count": 377,
-  "active_count": 299,
+  "generated_at": "2026-12-11T02:23:38Z",
+  "count": 382,
+  "active_count": 304,
   "expired_count": 78,
   "offers": [
     {
@@ -5720,6 +5720,81 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "asari-ai-ultrafast-inference-20-credits",
+      "title": "Asari AI — $20 Free Ultrafast Inference Credits",
+      "provider": "Asari AI",
+      "category": "api_provider",
+      "amount": "$20 in free ultrafast inference credits (DeepSeek V4.1 Flash API); limited spots available through Dec 31",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://asari.ai/pricing",
+      "verified_date": "2026-12-11",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "inferbase-free-plan",
+      "title": "Inferbase Free Plan — 10-Day Managed Model Trial",
+      "provider": "Inferbase",
+      "category": "api_provider",
+      "amount": "Free plan, no card: 50 requests and $0.50 of usage a day on managed models priced up to $2 per 1M output tokens for a 10-day trial; up to 5,000 requests a month on your own provider keys",
+      "expiry_date": null,
+      "source_url": "https://inferbase.ai/pricing",
+      "verified_date": "2026-12-11",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "meldport-free-models-3m-monthly-tokens",
+      "title": "Meldport Free Models — 3M Free Tokens per Month",
+      "provider": "Meldport",
+      "category": "api_provider",
+      "amount": "3,000,000 free tokens per month shared across eligible :free models, resets monthly (00:00 UTC on the 1st), no rollover; email-verified account required",
+      "expiry_date": null,
+      "source_url": "https://meldport.com/free-models",
+      "verified_date": "2026-12-11",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "naga-ai-free-models-plan",
+      "title": "NagaAI Free Plan — Free Models API Access",
+      "provider": "NagaAI",
+      "category": "api_provider",
+      "amount": "$0 Free plan with API access to free models only, rate-limited to 10 requests/minute and 100 requests/day",
+      "expiry_date": null,
+      "source_url": "https://naga.ac/pricing",
+      "verified_date": "2026-12-11",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "plugsky-free-plan",
+      "title": "Plugsky Free Plan — 50K Tokens a Day",
+      "provider": "Plugsky",
+      "category": "api_provider",
+      "amount": "Free plan, no card: 100 requests and 50K tokens a day on Plugsky's micro/lite models for accounts created from 2 November 2026",
+      "expiry_date": null,
+      "source_url": "https://plugsky.com/",
+      "verified_date": "2026-12-11",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -5729,49 +5804,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "devworkspace-pro-plans",
-      "title": "DevWorkspace Pro — Black Friday",
-      "provider": "DevWorkspace Pro",
-      "category": "coding_agent",
-      "discount": "40% off all plans (monthly, yearly and lifetime)",
-      "promo_code": "BLACKFRIDAY40OFF",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-09",
-      "source_url": "https://devworkspacepro.com/",
-      "verified_date": "2026-12-02"
-    },
-    {
-      "kind": "deal",
-      "slug": "getyoutubetranscript-annual",
-      "title": "GetYouTubeTranscript annual plan — Black Friday",
-      "provider": "GetYouTubeTranscript",
-      "category": "ai_tool_api",
-      "discount": "30% off the first year of the annual plan",
-      "regular_price": "$54/year",
-      "promo_code": "BF26GYT",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-10",
-      "source_url": "https://getyoutubetranscript.com/pricing",
-      "verified_date": "2026-12-03",
-      "description": "YouTube transcript API, MCP server and Chrome extension, billed in credits."
-    },
-    {
-      "kind": "deal",
-      "slug": "menso-pro-max",
-      "title": "Menso Pro and Max — Black Friday",
-      "provider": "Menso",
-      "category": "ai_tool_api",
-      "discount": "40% off the first month of Pro or Max (new subscriptions)",
-      "regular_price": "$29/month Pro; $69/month Max",
-      "deal_price": "$17.40 Pro; $41.40 Max (first month)",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-10",
-      "source_url": "https://menso.io/black-friday",
-      "verified_date": "2026-12-03",
-      "description": "AI usability testing tool: AI users run tasks on a live website and report where they get stuck."
-    },
     {
       "kind": "deal",
       "slug": "decktopus-annual-plans",
@@ -6072,64 +6104,6 @@
     }
   ],
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "slug": "anthropic-sim-hackathon-2026-12",
-      "title": "Anthropic x Sim Hackathon",
-      "organizer": "Sim and Anthropic",
-      "eligibility": "unknown",
-      "existing_work_rule": "unknown",
-      "url": "https://luma.com/wkbxlawk",
-      "source_url": "https://luma.com/wkbxlawk",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "USA",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "registration_deadline": null,
-      "themes": [
-        "Agentic workflows"
-      ],
-      "prizes": {
-        "lines": [
-          "a grand prize judged by founders and engineers from Sim"
-        ],
-        "total": "unknown"
-      },
-      "credits": "Every participant receives Claude and Sim API credits",
-      "verified_at": "2026-12-04"
-    },
-    {
-      "kind": "hackathon",
-      "slug": "built-for-chatgpt-2026-12",
-      "title": "Built for ChatGPT Hackathon",
-      "organizer": "OpenAI & Cerebral Valley",
-      "eligibility": "Apply for an invitation solo or with a team of up to three. … This event is fully in-person in San Francisco. Capacity is limited. Teams may have up to three members. All attendees must apply and be approved.",
-      "existing_work_rule": "unknown",
-      "url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
-      "source_url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "unknown",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "registration_deadline": null,
-      "themes": [
-        "Plugin experiences"
-      ],
-      "prizes": {
-        "lines": [],
-        "total": "Prizes include $1,000,000 in OpenAI API credits"
-      },
-      "credits": "get API credits to use for your build",
-      "verified_at": "2026-12-04"
-    },
     {
       "kind": "hackathon",
       "slug": "aws-msp-ai-hackathon",

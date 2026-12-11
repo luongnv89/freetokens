@@ -1,0 +1,21 @@
+{
+  "summary": "Asari AI offers $20 in free ultrafast inference credits, with limited spots available through Dec 31. The credits are claimed on platform.asari.ai, where users get an inference API key. DeepSeek V4.1 Flash is priced at $0.35 per 1M input tokens, $0.007 per 1M cached input tokens and $1.40 per 1M output tokens.",
+  "claim_steps": [
+    "Open asari.ai and click \"Claim credits\"",
+    "Sign up on platform.asari.ai and get your inference API key"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://asari.ai/pricing",
+      "title": "Pricing | Asari AI",
+      "text": "Get $20 in free ultrafast inference credits. Limited spots available through Dec 31."
+    },
+    {
+      "type": "link",
+      "url": "https://asari.ai/",
+      "title": "Asari AI | Autonomous discovery, optimization, and inference",
+      "text": "Get $20 in free ultrafast inference credits. Limited spots available through Dec 31. DeepSeek V4.1 Flash: $0.35 / 1M input tokens, $1.40 / 1M output tokens."
+    }
+  ]
+}

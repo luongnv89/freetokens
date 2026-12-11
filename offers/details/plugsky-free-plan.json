@@ -1,0 +1,15 @@
+{
+  "summary": "Plugsky is a flat-rate AI API. Its Free plan needs no card and covers the in-house Plugsky AI engine models micro and lite. Accounts created from 2 November 2026 get 100 requests and 50K tokens a day. Older accounts keep 500 requests and 250K tokens a day until migration. Free trials were retired in November 2026.",
+  "claim_steps": [
+    "Create a Plugsky account at plugsky.com (no card required)",
+    "Use the micro/lite models within the daily Free plan limits"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://plugsky.com/",
+      "title": "The Flat-Rate AI API for Every Model | Plugsky",
+      "text": "Free to start. No card. 100 req/day new · 500 legacy. 50K / 250K tokens/day. 100 requests and 50K tokens/day for accounts created from 2 November 2026. 500 requests and 250K tokens/day for older accounts until migration."
+    }
+  ]
+}
