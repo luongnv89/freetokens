@@ -1,5 +1,5 @@
-# Verified 2026-12-04 against https://apartresearch.com/sprints/agent-attribution-2026 (source_url; "Dec 11 - 13, 2026·Online", "Co-organized by Apart Research and Abarian.", "When: Friday, December 11 to Sunday, December 13, 2026, online. Submissions close Sunday, December 13 at 11:59 PM Anywhere on Earth (AoE).", "Cash Prizes $8,000 in cash prizes to be distributed across the tracks, plus more to be announced." — no per-place lines; themes are its three tracks "Track 1: Collect", "Track 2: Simulate", "Track 3: Attribute"; no registration deadline stated)
-title: "Agent Attribution Hackathon"
+# Verified 2026-12-12 against https://apartresearch.com/sprints/agent-attribution-2026 (source_url; the page title and heading now read "Rogue AI: Early Warning & Attribution Hackathon" (was "Agent Attribution Hackathon"); "Dec 11 - 13, 2026·Online", "Co-organized by Apart Research and Abarian.", "When: Friday, December 11 to Sunday, December 13, 2026, online. Submissions close Sunday, December 13 at 11:59 PM Anywhere on Earth (AoE).", "All participants receive $500 in Adaption Platform credits, and every member of a winning team receives $1,000 in Adaption credits.", "Cash Prizes $10,000 in cash prizes and bounties. The top three teams in each track win:" with 1st/2nd/3rd Place amounts per track, "Dataset bounties … Up to four bounties of $500"; its onBuzz sponsor section adds "Every participant gets $50 in onBuzz starter credits" and "$5,000 team prize in onBuzz credits for the highest-rated project that used onBuzz agents, judged on the same criteria as every other project."; themes are its three tracks "Track 1: Collect", "Track 2: Simulate", "Track 3: Attribute"; no registration deadline stated)
+title: "Rogue AI: Early Warning & Attribution Hackathon"
 organizer: "Apart Research and Abarian"
 url: https://apartresearch.com/sprints/agent-attribution-2026
 format: online
@@ -8,9 +8,9 @@ start_date: 2026-12-11
 end_date: 2026-12-13
 registration_deadline: null
 themes: ["Track 1: Collect", "Track 2: Simulate", "Track 3: Attribute"]
-prizes: {"lines": ["every member of a winning team receives $1,000 in Adaption credits"], "total": "$8,000 in cash prizes to be distributed across the tracks …"}
-credits: "All participants receive $500 in Adaption Platform credits"
+prizes: {"lines": ["every member of a winning team receives $1,000 in Adaption credits", "Track 1: Collect — 🥇 1st Place $2,000 · 🥈 2nd Place $1,000 · 🥉 3rd Place $500", "Track 2: Simulate. Sponsored by White Circle — 🥇 1st Place $1,250 · 🥈 2nd Place $750 · 🥉 3rd Place $500", "Track 3: Attribute — 🥇 1st Place: Best attribution classifier under evasion, sponsored by Redberry $1,000 · 🥈 2nd Place $600 · 🥉 3rd Place $400", "Dataset bounties — Up to four bounties of $500", "$5,000 team prize in onBuzz credits for the highest-rated project that used onBuzz agents …"], "total": "$10,000 in cash prizes and bounties."}
+credits: "All participants receive $500 in Adaption Platform credits … Every participant gets $50 in onBuzz starter credits"
 eligibility: "Can I participate from any country? Yes. The Sprint is open globally and runs online."
 existing_work_rule: "Only the weekend's work is judged, and you have to clearly state what the previous work is. Every submission is screened for it. Mark any code you wrote before the sprint as preexisting in the README and the report."
 source_url: https://apartresearch.com/sprints/agent-attribution-2026
-verified_at: 2026-12-04
+verified_at: 2026-12-12
