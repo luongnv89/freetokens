@@ -2,11 +2,61 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-10T02:20:39Z — 119 of 305 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-12T01:13:53Z — 123 of 310 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Plugsky Free Plan — 50K Tokens a Day
+- Provider: Plugsky
+- Category: api_provider
+- Amount: Free plan, no card: 100 requests and 50K tokens a day on Plugsky's micro/lite models for accounts created from 2 November 2026
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://plugsky.com/
+- Page: https://freetokens.custats.info/offers/plugsky-free-plan.html
+- Summary: Plugsky is a flat-rate AI API. Its Free plan needs no card and covers the in-house Plugsky AI engine models micro and lite. Accounts created from 2 November 2026 get 100 requests and 50K tokens a day. Older accounts keep 500 requests and 250K tokens a day until migration. Free trials were retired in November 2026.
+- Claim steps: Create a Plugsky account at plugsky.com (no card required) | Use the micro/lite models within the daily Free plan limits
+### NagaAI Free Plan — Free Models API Access
+- Provider: NagaAI
+- Category: api_provider
+- Amount: $0 Free plan with API access to free models only, rate-limited to 10 requests/minute and 100 requests/day
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://naga.ac/pricing
+- Page: https://freetokens.custats.info/offers/naga-ai-free-models-plan.html
+- Summary: NagaAI's Free plan costs $0 and gives access to its zero-cost models only (the pricing page says 15+ models), with rate limits of 10 requests per minute and 100 requests per day. Paid pay-as-you-go unlocks the full catalog. API keys are created from the NagaAI dashboard.
+- Claim steps: Sign up at naga.ac via 'Get started for free' | Create an API key on the dashboard API Keys page | Call free models within 10 RPM / 100 RPD
+### Meldport Free Models — 3M Free Tokens per Month
+- Provider: Meldport
+- Category: api_provider
+- Amount: 3,000,000 free tokens per month shared across eligible :free models, resets monthly (00:00 UTC on the 1st), no rollover; email-verified account required
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://meldport.com/free-models
+- Page: https://freetokens.custats.info/offers/meldport-free-models-3m-monthly-tokens.html
+- Summary: Meldport is an API gateway offering LLM, image, video and audio models behind one API key and wallet. Eligible accounts get 3,000,000 free tokens per month, shared across eligible :free models (including DeepSeek V4.1 Flash 1017 Free, GLM 5.3 Flash Free, GPT 6 Luna Free, Hy3 Free, MiniMax M3.1 Flash Free, MiniMax M3 Free and Mistral Medium 3.5 Free). The allowance resets at the start of each calendar month, 00:00 UTC, and unused tokens do not roll over. Email verification is required; no phone verification is required. Paid models need credit top-up.
+- Claim steps: Create a Meldport account | Verify your email | Use an eligible :free model; the 3,000,000 monthly free tokens apply automatically
+### Inferbase Free Plan — 10-Day Managed Model Trial
+- Provider: Inferbase
+- Category: api_provider
+- Amount: Free plan, no card: 50 requests and $0.50 of usage a day on managed models priced up to $2 per 1M output tokens for a 10-day trial; up to 5,000 requests a month on your own provider keys
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://inferbase.ai/pricing
+- Page: https://freetokens.custats.info/offers/inferbase-free-plan.html
+- Summary: Inferbase is an AI gateway with an OpenAI-compatible API. Its $0 Free plan needs no card. During an organization's first 10 days, managed chat, embeddings and rerank are free on models priced up to $2 per 1M output tokens at the provider, within daily limits of 50 requests and $0.50 of model usage. After that, a credit purchase of $10 or more keeps the daily allowance. Bring-your-own-key use allows up to 5,000 requests a month with no markup on tokens. Images, speech, transcription and video on managed models need purchased credit.
+- Claim steps: Sign up for the Inferbase Free plan at inferbase.ai (no card required) | Use free managed models within the daily limits during the 10-day trial
+### Asari AI — $20 Free Ultrafast Inference Credits
+- Provider: Asari AI
+- Category: api_provider
+- Amount: $20 in free ultrafast inference credits (DeepSeek V4.1 Flash API); limited spots available through Dec 31
+- Status: active — enrollment deadline: 2026-12-31
+- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://asari.ai/pricing
+- Page: https://freetokens.custats.info/offers/asari-ai-ultrafast-inference-20-credits.html
+- Summary: Asari AI offers $20 in free ultrafast inference credits, with limited spots available through Dec 31. The credits are claimed on platform.asari.ai, where users get an inference API key. DeepSeek V4.1 Flash is priced at $0.35 per 1M input tokens, $0.007 per 1M cached input tokens and $1.40 per 1M output tokens.
+- Claim steps: Open asari.ai and click "Claim credits" | Sign up on platform.asari.ai and get your inference API key
 ### Beam 1.0 Contributor Free (Vercel AI Gateway)
 - Provider: Vercel
 - Category: api_provider
@@ -1153,16 +1203,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/novita-ai-for-startups.html
 - Summary: Novita AI for Startups offers up to $10,000 in usage credits across Novita's Model APIs (LLM, image, video, voice) and Agent Sandbox: up to $1,000 upfront, the next $5,000 matched 1:1 (every dollar spent earns a dollar of credit), and the final $4,000 matched 2:1 (every two dollars spent earns one). Credits are redeemable for one year and split up to $5K Agent Sandbox + $5K Model API. The landing lists venture-backed, Series B or earlier, AI-native and new-user criteria. Its linked official application is stricter: pre-seed through early Series B, latest funding round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. Final eligibility and credit amount remain at Novita's discretion; confirm any mismatch before relying on the broader landing criteria.
 - Claim steps: Apply via the Google Form linked from https://startups.novita.ai/ . | Check the linked application: venture-backed pre-seed through early Series B, latest round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. | If the broader landing criteria and stricter application differ for your case, ask startups@novita.ai to confirm eligibility. Final eligibility and credit amount are discretionary. | On approval: up to $1K upfront credit, then spend-match to unlock the rest (1:1 up to $5K, then 2:1 up to $4K); redeemable for one year.
-### Notion for Startups — Up to 6 Months Business + AI
-- Provider: Notion
-- Category: startup_program
-- Amount: 1–6 months free Notion Business including monthly AI credits: 6 months eligible partner startups, 3 months eligible non-partner startups, 1 month SMBs/teams under 10; $12K is advertised nominal value, not credits
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-08 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.notion.com/help/notion-for-startups
-- Page: https://freetokens.custats.info/offers/notion-for-startups.html
-- Summary: Free subscription time, not cash or a $12,000 credit balance. Eligible partner-affiliated startups may get six months of Business including monthly AI credits; eligible non-partner startups three months. SMBs/service businesses, companies under ten employees or insufficiently verified applicants may receive one month. Requires new/non-paying Notion customer, fewer than 100 employees, company website, work-domain email, valid Notion domain and no prior Notion promotions. Three/six-month offers target scalable tech products/services. Six months requires partner code. One redemption; offers do not stack. No public campaign end date established; legal page was JS-only so separate issuance-expiry terms were not fully verified. No application or benefit delivery tested.
-- Claim steps: Confirm new/non-paying Notion status, fewer than 100 employees, and no previous Notion promotions. | Prepare a public company website, company-domain email and valid Notion workspace/domain. | If partner-affiliated, request the partner code; this is needed for consideration for the six-month offer. | Apply via https://www.notion.com/startups-apply and sign in; Notion determines eligibility and the 1/3/6-month benefit. | If approved, confirm the Business plan (with its monthly AI credits) was applied; review billing and expiry before the free period ends.
 
 ## Community offers (not verified by freetokens)
 
@@ -1177,10 +1217,6 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html.
 
-- [GetYouTubeTranscript annual plan — Black Friday](https://freetokens.custats.info/deals/getyoutubetranscript-annual.html): GetYouTubeTranscript — kind=deal · discount: 30% off the first year of the annual plan · code: BF26GYT · occasion=black_friday · category=ai_tool_api · ends 2026-12-10 · last_checked=2026-12-03 · source: https://getyoutubetranscript.com/pricing
-- [Menso Pro and Max — Black Friday](https://freetokens.custats.info/deals/menso-pro-max.html): Menso — kind=deal · discount: 40% off the first month of Pro or Max (new subscriptions) · price: $17.40 Pro; $41.40 Max (first month) (regular $29/month Pro; $69/month Max) · occasion=black_friday · category=ai_tool_api · ends 2026-12-10 · last_checked=2026-12-03 · source: https://menso.io/black-friday
-- [Decktopus annual plans — Black Friday](https://freetokens.custats.info/deals/decktopus-annual-plans.html): Decktopus — kind=deal · discount: 66% off annual plans · code: BF26 · occasion=black_friday · category=ai_tool_api · ends 2026-12-11 · last_checked=2026-11-28 · source: https://www.decktopus.com/pricing
-- [MindPal annual plans — Black Friday](https://freetokens.custats.info/deals/mindpal-annual-plans.html): MindPal — kind=deal · discount: 60% off your first year on annual plans · price: $187.20 first year (Pro) (regular $468/year (Pro)) · code: BLACKFRIDAY2026 · occasion=black_friday · category=ai_tool_api · ends 2026-12-11 · last_checked=2026-11-27 · source: https://mindpal.space/pricing
 - [DuoTyping Pro — Black Friday and Cyber Monday](https://freetokens.custats.info/deals/duotyping-pro.html): DuoTyping — kind=deal · discount: 50% off your first Pro payment · code: BFCM2026 · occasion=black_friday · category=ai_tool_api · ends 2026-12-13 · last_checked=2026-11-30 · source: https://duotyping.com/pricing
 - [Hostinger Agent — Black Friday](https://freetokens.custats.info/deals/hostinger-agent.html): Hostinger — kind=deal · discount: 30% off Hostinger Agent · price: $6.99/month (regular $9.99/month) · occasion=black_friday · category=ai_subscription · ends 2026-12-14 · last_checked=2026-12-02 · source: https://www.hostinger.com/black-friday
 - [Hostinger managed OpenClaw — Cyber Week](https://freetokens.custats.info/deals/hostinger-managed-openclaw.html): Hostinger — kind=deal · discount: Up to 77% off managed OpenClaw plans on a 24-month term · price: $4.99/mo (APP 1) (regular $14.99/mo (APP 1)) · occasion=cyber_monday · category=agent_compute · ends 2026-12-14 · last_checked=2026-12-02 · source: https://www.hostinger.com/managed-openclaw
@@ -1205,9 +1241,6 @@ Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, eac
 
 Upcoming hackathons on AI/ML, LLMs and agents, and developer tools, with prizes or API credits, each checked on the event's own page. A hackathon is not a free offer and is not counted among the offers above. Every event disappears after its registration deadline. All hackathons: https://freetokens.custats.info/hackathons.html.
 
-- [Built for ChatGPT Hackathon](https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon): OpenAI & Cerebral Valley — kind=hackathon · format=in-person (San Francisco, unknown) · ends 2026-12-10 · prizes: Prizes include $1,000,000 in OpenAI API credits · credits: get API credits to use for your build · themes: Plugin experiences · last_checked=2026-12-04 · source: https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon
-- [AWS MSP AI Hackathon](https://aws-agentic-msp.devpost.com/): AWS — kind=hackathon · format=online · registration closes 2026-12-11 · prizes: $64,000 in prizes · credits: Entrants may request $200 in AWS Promotional Credits per AWS Partner AWS Account ID for the purpose of completing your Project for the Hackathon while supplies last. … AWS Promotional Credits expire on December 31, 2026 at 11:59pm PT. · themes: Machine Learning/AI, Productivity, Web · last_checked=2026-12-01 · source: https://aws-agentic-msp.devpost.com/rules
-- [Relate by Neo4j Hackathon](https://relate.devpost.com/): Neo4j — kind=hackathon · format=online · ends 2026-12-11 · prizes: Values are approximate U.S. retail values and total $6,197. · themes: Databases, Machine Learning/AI, Productivity · last_checked=2026-12-02 · source: https://relate.devpost.com/rules
 - [Paris AI Hackathon - Cybersecurity Edition](https://luma.com/59bj0lgf): Lytvyn.AI.Foundation and L'Aventura — kind=hackathon · format=in-person (Paris, France) · ends 2026-12-12 · prizes: €10,000 · themes: AI security, Red team, Blue team, Attack and defend · last_checked=2026-12-04 · source: https://luma.com/59bj0lgf
 - [Santa’s Agenthon: Build Agents, Save Christmas](https://luma.com/1password-hra2): 1Password — kind=hackathon · format=in-person (San Francisco, USA) · ends 2026-12-12 · prizes: $10,000 in prizes · themes: The Gift Whisperer, Where’s My Present?, The Dinner Elf, The On-Call Elf, Santa’s Security Elf, Santa’s Chief of Staff · last_checked=2026-12-02 · source: https://luma.com/1password-hra2
 - [Agent Attribution Hackathon](https://apartresearch.com/sprints/agent-attribution-2026): Apart Research and Abarian — kind=hackathon · format=online · ends 2026-12-13 · prizes: $8,000 in cash prizes to be distributed across the tracks … · credits: All participants receive $500 in Adaption Platform credits · themes: Track 1: Collect, Track 2: Simulate, Track 3: Attribute · last_checked=2026-12-04 · source: https://apartresearch.com/sprints/agent-attribution-2026

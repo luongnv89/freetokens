@@ -1,9 +1,84 @@
 {
-  "generated_at": "2026-12-10T02:20:39Z",
-  "count": 383,
-  "active_count": 305,
+  "generated_at": "2026-12-12T01:13:53Z",
+  "count": 388,
+  "active_count": 310,
   "expired_count": 78,
   "offers": [
+    {
+      "slug": "asari-ai-ultrafast-inference-20-credits",
+      "title": "Asari AI — $20 Free Ultrafast Inference Credits",
+      "provider": "Asari AI",
+      "category": "api_provider",
+      "amount": "$20 in free ultrafast inference credits (DeepSeek V4.1 Flash API); limited spots available through Dec 31",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://asari.ai/pricing",
+      "verified_date": "2026-12-11",
+      "added_date": "2026-12-11",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "inferbase-free-plan",
+      "title": "Inferbase Free Plan — 10-Day Managed Model Trial",
+      "provider": "Inferbase",
+      "category": "api_provider",
+      "amount": "Free plan, no card: 50 requests and $0.50 of usage a day on managed models priced up to $2 per 1M output tokens for a 10-day trial; up to 5,000 requests a month on your own provider keys",
+      "expiry_date": null,
+      "source_url": "https://inferbase.ai/pricing",
+      "verified_date": "2026-12-11",
+      "added_date": "2026-12-11",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "meldport-free-models-3m-monthly-tokens",
+      "title": "Meldport Free Models — 3M Free Tokens per Month",
+      "provider": "Meldport",
+      "category": "api_provider",
+      "amount": "3,000,000 free tokens per month shared across eligible :free models, resets monthly (00:00 UTC on the 1st), no rollover; email-verified account required",
+      "expiry_date": null,
+      "source_url": "https://meldport.com/free-models",
+      "verified_date": "2026-12-11",
+      "added_date": "2026-12-11",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "naga-ai-free-models-plan",
+      "title": "NagaAI Free Plan — Free Models API Access",
+      "provider": "NagaAI",
+      "category": "api_provider",
+      "amount": "$0 Free plan with API access to free models only, rate-limited to 10 requests/minute and 100 requests/day",
+      "expiry_date": null,
+      "source_url": "https://naga.ac/pricing",
+      "verified_date": "2026-12-11",
+      "added_date": "2026-12-11",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "plugsky-free-plan",
+      "title": "Plugsky Free Plan — 50K Tokens a Day",
+      "provider": "Plugsky",
+      "category": "api_provider",
+      "amount": "Free plan, no card: 100 requests and 50K tokens a day on Plugsky's micro/lite models for accounts created from 2 November 2026",
+      "expiry_date": null,
+      "source_url": "https://plugsky.com/",
+      "verified_date": "2026-12-11",
+      "added_date": "2026-12-11",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "alibaba-cloud-ai-catalyst-program",
       "title": "Alibaba Cloud AI Catalyst Program — Up to 2B Model Studio Tokens",
@@ -5821,64 +5896,6 @@
   "deals": [
     {
       "kind": "deal",
-      "slug": "getyoutubetranscript-annual",
-      "title": "GetYouTubeTranscript annual plan — Black Friday",
-      "provider": "GetYouTubeTranscript",
-      "category": "ai_tool_api",
-      "discount": "30% off the first year of the annual plan",
-      "regular_price": "$54/year",
-      "promo_code": "BF26GYT",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-10",
-      "source_url": "https://getyoutubetranscript.com/pricing",
-      "verified_date": "2026-12-03",
-      "description": "YouTube transcript API, MCP server and Chrome extension, billed in credits."
-    },
-    {
-      "kind": "deal",
-      "slug": "menso-pro-max",
-      "title": "Menso Pro and Max — Black Friday",
-      "provider": "Menso",
-      "category": "ai_tool_api",
-      "discount": "40% off the first month of Pro or Max (new subscriptions)",
-      "regular_price": "$29/month Pro; $69/month Max",
-      "deal_price": "$17.40 Pro; $41.40 Max (first month)",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-10",
-      "source_url": "https://menso.io/black-friday",
-      "verified_date": "2026-12-03",
-      "description": "AI usability testing tool: AI users run tasks on a live website and report where they get stuck."
-    },
-    {
-      "kind": "deal",
-      "slug": "decktopus-annual-plans",
-      "title": "Decktopus annual plans — Black Friday",
-      "provider": "Decktopus",
-      "category": "ai_tool_api",
-      "discount": "66% off annual plans",
-      "promo_code": "BF26",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-11",
-      "source_url": "https://www.decktopus.com/pricing",
-      "verified_date": "2026-11-28"
-    },
-    {
-      "kind": "deal",
-      "slug": "mindpal-annual-plans",
-      "title": "MindPal annual plans — Black Friday",
-      "provider": "MindPal",
-      "category": "ai_tool_api",
-      "discount": "60% off your first year on annual plans",
-      "regular_price": "$468/year (Pro)",
-      "deal_price": "$187.20 first year (Pro)",
-      "promo_code": "BLACKFRIDAY2026",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-11",
-      "source_url": "https://mindpal.space/pricing",
-      "verified_date": "2026-11-27"
-    },
-    {
-      "kind": "deal",
       "slug": "duotyping-pro",
       "title": "DuoTyping Pro — Black Friday and Cyber Monday",
       "provider": "DuoTyping",
@@ -6149,96 +6166,6 @@
     }
   ],
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "slug": "built-for-chatgpt-2026-12",
-      "title": "Built for ChatGPT Hackathon",
-      "organizer": "OpenAI & Cerebral Valley",
-      "eligibility": "Apply for an invitation solo or with a team of up to three. … This event is fully in-person in San Francisco. Capacity is limited. Teams may have up to three members. All attendees must apply and be approved.",
-      "existing_work_rule": "unknown",
-      "url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
-      "source_url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "unknown",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "registration_deadline": null,
-      "themes": [
-        "Plugin experiences"
-      ],
-      "prizes": {
-        "lines": [],
-        "total": "Prizes include $1,000,000 in OpenAI API credits"
-      },
-      "credits": "get API credits to use for your build",
-      "verified_at": "2026-12-04"
-    },
-    {
-      "kind": "hackathon",
-      "slug": "aws-msp-ai-hackathon",
-      "title": "AWS MSP AI Hackathon",
-      "organizer": "AWS",
-      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry, and who are employed by or authorized to act on behalf of an organization that has registered with the AWS Partner Network (APN) and signed the APN Terms & Conditions",
-      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly updated after the start of the Hackathon Submission Period. Entrants should explain how their Project was significantly updated during the Submission Period.",
-      "url": "https://aws-agentic-msp.devpost.com/",
-      "source_url": "https://aws-agentic-msp.devpost.com/rules",
-      "format": "online",
-      "location": null,
-      "start_date": "2026-11-02",
-      "end_date": "2026-12-11",
-      "registration_deadline": "2026-12-11",
-      "themes": [
-        "Machine Learning/AI",
-        "Productivity",
-        "Web"
-      ],
-      "prizes": {
-        "lines": [
-          "Track 1: Run Your MSP Better — 1st Place — $10,000 in Cash",
-          "Track 1: Run Your MSP Better — 2nd Place — $7,000 in Cash",
-          "Track 1: Run Your MSP Better — 3rd Place — $5,000 in Cash",
-          "Track 2: Deliver AI-Driven Outcomes for Customers — 1st Place — $10,000 in Cash",
-          "Track 2: Deliver AI-Driven Outcomes for Customers — 2nd Place — $7,000 in Cash",
-          "Track 2: Deliver AI-Driven Outcomes for Customers — 3rd Place — $5,000 in Cash"
-        ],
-        "total": "$64,000 in prizes"
-      },
-      "credits": "Entrants may request $200 in AWS Promotional Credits per AWS Partner AWS Account ID for the purpose of completing your Project for the Hackathon while supplies last. … AWS Promotional Credits expire on December 31, 2026 at 11:59pm PT.",
-      "verified_at": "2026-12-01"
-    },
-    {
-      "kind": "hackathon",
-      "slug": "relate-neo4j-2026-11",
-      "title": "Relate by Neo4j Hackathon",
-      "organizer": "Neo4j",
-      "eligibility": "To enter, you must be at least 18 years old (or the age of majority where you live, if higher) and located in a place where the Contest is allowed by law. You may not enter if you are located in, or ordinarily resident in, a country or region subject to U.S. embargo or comprehensive sanctions …",
-      "existing_work_rule": "Rules: “New projects only. The project must be started on or after Wednesday, November 11, 2026. Pre-existing projects will not be accepted. You may reuse your own earlier code or open-source libraries if you disclose them in your submission …” (the overview page instead says “Your project can be new or extend something you already have.”)",
-      "url": "https://relate.devpost.com/",
-      "source_url": "https://relate.devpost.com/rules",
-      "format": "online",
-      "location": null,
-      "start_date": "2026-11-11",
-      "end_date": "2026-12-11",
-      "registration_deadline": null,
-      "themes": [
-        "Databases",
-        "Machine Learning/AI",
-        "Productivity"
-      ],
-      "prizes": {
-        "lines": [
-          "First — 1 entry — Mac Studio M5 Max, 64GB / 1TB — $3,799",
-          "Second — 1 entry — Mac mini M6, 32GB / 512GB — $1,499",
-          "Third — 1 entry — Mac mini M6, 16GB / 256GB — $899"
-        ],
-        "total": "Values are approximate U.S. retail values and total $6,197."
-      },
-      "verified_at": "2026-12-02"
-    },
     {
       "kind": "hackathon",
       "slug": "paris-ai-hackathon-2026-12",

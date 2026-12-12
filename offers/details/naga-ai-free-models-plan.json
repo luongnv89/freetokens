@@ -1,0 +1,22 @@
+{
+  "summary": "NagaAI's Free plan costs $0 and gives access to its zero-cost models only (the pricing page says 15+ models), with rate limits of 10 requests per minute and 100 requests per day. Paid pay-as-you-go unlocks the full catalog. API keys are created from the NagaAI dashboard.",
+  "claim_steps": [
+    "Sign up at naga.ac via 'Get started for free'",
+    "Create an API key on the dashboard API Keys page",
+    "Call free models within 10 RPM / 100 RPD"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://naga.ac/pricing",
+      "title": "NagaAI Pricing",
+      "text": "Start free on zero-cost models, then switch to pay-as-you-go for the full catalog. Free plan $0 — Free models only — Rate limits: 10 RPM / 100 RPD — Get started for free"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.naga.ac/",
+      "title": "NagaAI documentation",
+      "text": "Set NAGA_API_KEY to a key from the API Keys page and run: ... Create a key and get your first answer in five minutes."
+    }
+  ]
+}
