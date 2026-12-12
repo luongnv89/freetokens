@@ -1,0 +1,13 @@
+# Unverified lead (offer-hunter): seen on X, Reddit, or the web; not confirmed on an official page.
+# Never an offer: listed on the Unverified page for 3 days after the newest post.
+slug: munito-ai-free-tier-for-phone-verified-accounts
+provider: "Munito AI"
+title: "Free tier for phone-verified accounts"
+claim: "New free provider: EU zero-retention provider; free tier for phone-verified accounts when capacity allows"
+amount_claimed: null
+sources: [{"url": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/changelog/free-tier-changes.md", "type": "web", "author": null, "handle": null, "date": "2026-12-10"}]
+first_seen: 2026-12-12
+last_seen: 2026-12-12
+reason: no_amount
+reason_detail: "Munito's pricing page lists a $0 Free inference plan needing a verified phone number, running on spare capacity with daily limits on each model. It gives no token, request or dollar figure for those limits."
+official_urls_tried: ["https://munito.ai/pricing"]

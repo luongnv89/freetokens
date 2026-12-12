@@ -1,0 +1,23 @@
+{
+  "summary": "BeatAPI is a pay-as-you-go unified model API gateway (OpenAI-compatible). Its homepage lists three models as free for a limited time: DeepSeek V4.1 Flash, GLM 5.3 Flash and Hunyuan HY4 Flash. Each account gets 1 successful free request per minute before its first top-up and up to 10 per minute afterward; topping up does not switch you to a paid model. The daily allowance can change, and free access may be restricted or withdrawn. No end date is stated.",
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://beatapi.io/",
+      "title": "BeatAPI | AI Agent Gateway: Unified API for AI Agents",
+      "text": "3 models, free for a limited time: DeepSeek V4.1 Flash, GLM 5.3 Flash, Hunyuan HY4 Flash (Free). Each account gets 1 successful free request per minute before its first top-up and up to 10 afterward. Topping up does not switch you to a paid model."
+    },
+    {
+      "type": "link",
+      "url": "https://beatapi.io/pricing",
+      "title": "AI Model API Pricing Comparison | BeatAPI",
+      "text": "Free for now (3). There is no monthly model subscription."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/changelog/free-tier-changes.md",
+      "title": "awesome-free-ai-apis changelog: free-tier-changes.md",
+      "text": "2026-12-10 | BeatAPI | New free provider | DeepSeek V4.1 Flash, GLM-5.3-Flash, Hunyuan HY4 Flash for a limited time"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "summary": "Bolt's Free plan costs $0/month and includes up to 1 million tokens a month for its AI website and app builder, with a daily usage limit of 300K tokens (about 3 prompts). Daily tokens reset each day at 00:00 UTC and the monthly limit resets on the 1st of each month at 00:00 UTC. Tokens on the free plan don't roll over.",
+  "claim_steps": [
+    "Open https://bolt.new/pricing and choose the Free plan",
+    "Sign up for a Bolt account",
+    "Use up to 300K tokens a day and 1M tokens a month; limits reset at 00:00 UTC daily and on the 1st monthly"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://bolt.new/pricing",
+      "title": "Plans & pricing: Bolt's AI powered website and app builder",
+      "text": "Free — $0/ month — 1M tokens per month — 300K daily token limit (~3 prompts)"
+    },
+    {
+      "type": "link",
+      "url": "https://support.bolt.new/account-and-subscription/tokens",
+      "title": "Tokens",
+      "text": "If you're on the Free plan, you can use up to 300K tokens a day and up to 1 million tokens a month. Your daily tokens reset each day at 00:00 UTC, and your monthly limit resets on the 1st of each month at 00:00 UTC. Tokens on the free plan don't roll over."
+    },
+    {
+      "type": "link",
+      "url": "https://www.aicredits.space/",
+      "title": "Free credits for AI tokens, GPUs and Agentic tools",
+      "text": "Coding Agents: Bolt.new | Bolt.new | 1M tokens/mo. (Directory page re-checked for December 2026.)"
+    }
+  ]
+}
