@@ -23,6 +23,12 @@
       "url": "https://opencode.ai/docs/console/models/",
       "title": "Models (OpenCode docs)",
       "text": "Flint 40B Free is free on OpenCode for a limited time."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/opencode/pull/69230",
+      "title": "docs(console): add Flint 1.1 Free, remove Flint 40B Free - #69230",
+      "text": "Replaces Flint 40B Free ( flint-40b-free ) with Flint 1.1 Free ( flint-v1.1-free ) on the console models page in every locale: endpoints table, pricing, free-model notes and privacy. Same endpoint (Chat Completions), free, and data may be used to improve the model. Flint 40B Free is a free model, so it isn't added to Deprecated models."
     }
   ]
 }
