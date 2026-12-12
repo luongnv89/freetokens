@@ -24,6 +24,12 @@
       "url": "https://docs.ideogram.ai/using-ideogram/getting-started/signup-and-registration",
       "title": "Sign In and Accounts",
       "text": "New accounts without a creator badge get zero free credits, whether you sign up with Google, Apple, Microsoft, SSO or email. Previously eligible accounts created before November 26, 2026 at 03:30 UTC keep 30 credits a week. Accounts with a creator badge get their tier's weekly amount, regardless of signup date or method."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
+      "title": "Plans and Credits | Ideogram Docs",
+      "text": "New accounts without a creator badge start with zero free credits, regardless of sign-in method. ... Leading Creator gets 250, Top Creator gets 500 and Elite Creator gets 1,250 credits a week ... accounts created before November 26, 2026 at 03:30 UTC keep 30 credits a week if they were already eligible."
     }
   ]
 }

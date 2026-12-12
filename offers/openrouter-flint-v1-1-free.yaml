@@ -7,7 +7,7 @@ category: api_provider
 amount: Free recursive/flint-v1.1:free inference at $0 prompt and completion (262,144-token context, up to 235,929 completion tokens; ~2.5B-active / 39.8B-total MoE for coding agents); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits)
 expiry_date: null
 source_url: https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints
-verified_date: 2026-12-10
+verified_date: 2026-12-12
 verification: social_proof
 review_status: under-review
 signup: required
