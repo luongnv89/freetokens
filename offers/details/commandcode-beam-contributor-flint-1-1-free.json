@@ -1,0 +1,11 @@
+{
+  "summary": "Command Code's Pricing & Limits page lists Beam 1.0 Contributor (beam-contributor:free) and Flint 1.1 (flint-v1.1:free) as free models: requests cost no credits, input and output are $0.00 per million tokens (cache reads too for Beam), and each allows 1000 requests a day per account, resetting at midnight UTC. They are available to Go, GOAT, Pro, Max, Ultra and Team Pro customers; an account needs $1 of credits to start a session. The provider may keep prompts and outputs and train on them, so neither runs in a CMD_ZDR=1 session. A free tier can change or end without notice.",
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "title": "Pricing Limits | Command Code - Command Code Docs",
+      "text": "flint-v1.1:free is free, up to 1000 requests a day. while the free tier lasts. Flint 1.1 is free. Requests cost no credits: Input and output are both $0.00 per million tokens. Need to have $1 of credits in your account to start a session. 1000 requests a day, per account: the quota resets at midnight UTC. A free tier can change or end without notice."
+    }
+  ]
+}

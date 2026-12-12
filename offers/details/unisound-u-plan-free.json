@@ -1,0 +1,22 @@
+{
+  "summary": "Unisound's U Plan token plan has Free, Standard and Plus tiers; the Free tier is for trying the models and is claimed at no cost. Free gives 2,500 credits per week (refreshing every 7 days from the order date) and 500 credits per rolling 5-hour window, usable on U-Model series models (U2-Flash, U2-Med, U2-RadiMed, U2-ASR, U2-TTS, U2-OCR, U2-OCR-Med). Credits are consumed per token using per-model factors (U2-Flash: input 1, cached input 0.2, output 2, divided by 10,000). Free also includes gift allowances outside the windows: 475k U2-RadiMed tokens, 8 hours of U2-ASR, 40k U2-TTS characters, and 7.375M tokens each for U2-OCR and U2-OCR-Med. Unused credits do not carry over. No end date is stated.",
+  "claim_steps": [
+    "Sign in to the Unisound MaaS platform",
+    "Claim the U Plan Free tier",
+    "Call U-Model series models within the weekly and 5-hour credit windows"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://maas.unisound.com/docs/token-plan/overview",
+      "title": "U Plan | 文档中心",
+      "text": "U Plan 正式上线！Free 档免费领。U Plan 提供 Free、Standard 和 Plus 三档套餐，分别面向模型体验、日常使用和更高频的调用需求。每周积分: Free 2500；5 小时动态窗口积分: Free 500。所有套餐均可使用U-Model系列模型。模型消耗积分数=（输入 Token × Input 抵扣系数 + 缓存命中 Token × Cached Input 抵扣系数 + 输出 Token × Output 抵扣系数） / 10000"
+    },
+    {
+      "type": "link",
+      "url": "https://freeai.alexai.top/",
+      "title": "Free AI API Credits & Free Model Offers (2026, Updated Weekly)",
+      "text": "Unisound (U Plan Free) — 2,500 credits/week, 500 per 5 hrs — end not published — last verified Oct 31, 2026."
+    }
+  ]
+}

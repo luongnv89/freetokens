@@ -1,0 +1,27 @@
+{
+  "summary": "Through December 15, 2026, Perplexity's Orchestrator API bills perplexity/glm-5.3-flash (1,000,000-token context) and perplexity/deepseek-v4.1-flash (262,144-token context) at $0.00 per million input, output and cache-read tokens. Both are Tier 0 models, and Tier 0 is for new accounts with $0 in cumulative credit purchases. During the promotion, each API organization is limited to 1,000,000 tokens per minute and 5,000,000 tokens per hour on each model. After December 15, glm-5.3-flash costs $0.15 per million input tokens, $0.50 per million output tokens and $0.03 per million cache-read tokens.",
+  "claim_steps": [
+    "Create a Perplexity API account and an API key",
+    "Call the Orchestrator API with model perplexity/glm-5.3-flash or perplexity/deepseek-v4.1-flash using Authorization: Bearer $PERPLEXITY_API_KEY"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "title": "Orchestrator Models & Pricing",
+      "text": "Through December 15, 2026, the Orchestrator API bills perplexity/deepseek-v4.1-flash and perplexity/glm-5.3-flash at $0.00 per million input, output, and cache-read tokens. During this promotion, token limits apply to the two models."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers",
+      "title": "Rate Limits & Usage Tiers",
+      "text": "Promotion limits per API organization on each of the two models: 1,000,000 tokens per minute (TPM) and 5,000,000 tokens per hour (TPH). Tier 0: New accounts, limited access — $0 cumulative credit purchases."
+    },
+    {
+      "type": "link",
+      "url": "https://freemodels.surge.sh/",
+      "title": "Free AI models — checked 7 Dec 2026",
+      "text": "GLM 5.3 Flash and DeepSeek V4.1 Flash (Perplexity Orchestrator promo) — Perplexity Orchestrator API — $0 per million tokens through 15 Dec 2026; promo token limits apply. Docs: \"Through December 15, 2026, the Orchestrator API bills perplexity/deepseek-v4.1-flash and perplexity/glm-5.3-flash at $0.00 per million input, output, and cache-read tokens.\""
+    }
+  ]
+}

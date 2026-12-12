@@ -2,11 +2,69 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-09T02:43:41Z — 118 of 299 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-10T02:20:39Z — 119 of 305 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Beam 1.0 Contributor Free (Vercel AI Gateway)
+- Provider: Vercel
+- Category: api_provider
+- Amount: Free Reflection Beam 1.0 Contributor on AI Gateway (reflection/beam-contributor, 1,048,576-token context) under contributor terms: Reflection may use prompts and outputs to improve its models
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-10 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://vercel.com/ai-gateway/models/beam-contributor
+- Page: https://freetokens.custats.info/offers/vercel-reflection-beam-contributor-free.html
+- Summary: Vercel AI Gateway lists Reflection's Beam 1.0 Contributor (reflection/beam-contributor) at Free input and Free output. It is a reasoning model for coding and agentic workflows with a 1,048,576-token context window and up to 131,072 output tokens. It is offered free under contributor terms, which means Reflection may use your prompts and outputs to improve its models.
+- Claim steps: Create an AI Gateway API key in your Vercel account | Call the model as reflection/beam-contributor through AI Gateway
+### Unisound U Plan — Free Tier
+- Provider: Unisound
+- Category: api_provider
+- Amount: U Plan Free tier: 2,500 credits per week and 500 credits per rolling 5-hour window for U-Model series models (U2-Flash, U2-Med and others), plus gift allowances including 475k U2-RadiMed tokens, 8 hours of U2-ASR, 40k U2-TTS characters and 7.375M U2-OCR tokens per plan cycle
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-10 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://maas.unisound.com/docs/token-plan/overview
+- Page: https://freetokens.custats.info/offers/unisound-u-plan-free.html
+- Summary: Unisound's U Plan token plan has Free, Standard and Plus tiers; the Free tier is for trying the models and is claimed at no cost. Free gives 2,500 credits per week (refreshing every 7 days from the order date) and 500 credits per rolling 5-hour window, usable on U-Model series models (U2-Flash, U2-Med, U2-RadiMed, U2-ASR, U2-TTS, U2-OCR, U2-OCR-Med). Credits are consumed per token using per-model factors (U2-Flash: input 1, cached input 0.2, output 2, divided by 10,000). Free also includes gift allowances outside the windows: 475k U2-RadiMed tokens, 8 hours of U2-ASR, 40k U2-TTS characters, and 7.375M tokens each for U2-OCR and U2-OCR-Med. Unused credits do not carry over. No end date is stated.
+- Claim steps: Sign in to the Unisound MaaS platform | Claim the U Plan Free tier | Call U-Model series models within the weekly and 5-hour credit windows
+### Perplexity Orchestrator API — GLM 5.3 Flash and DeepSeek V4.1 Flash Free
+- Provider: Perplexity
+- Category: api_provider
+- Amount: $0.00 per million input, output and cache-read tokens on perplexity/glm-5.3-flash and perplexity/deepseek-v4.1-flash through December 15, 2026; promo token limits of 1,000,000 TPM and 5,000,000 TPH per model per API organization
+- Status: active — enrollment deadline: 2026-12-15
+- Last checked: 2026-12-10 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://docs.perplexity.ai/docs/orchestrator/models
+- Page: https://freetokens.custats.info/offers/perplexity-orchestrator-glm-deepseek-flash-free.html
+- Summary: Through December 15, 2026, Perplexity's Orchestrator API bills perplexity/glm-5.3-flash (1,000,000-token context) and perplexity/deepseek-v4.1-flash (262,144-token context) at $0.00 per million input, output and cache-read tokens. Both are Tier 0 models, and Tier 0 is for new accounts with $0 in cumulative credit purchases. During the promotion, each API organization is limited to 1,000,000 tokens per minute and 5,000,000 tokens per hour on each model. After December 15, glm-5.3-flash costs $0.15 per million input tokens, $0.50 per million output tokens and $0.03 per million cache-read tokens.
+- Claim steps: Create a Perplexity API account and an API key | Call the Orchestrator API with model perplexity/glm-5.3-flash or perplexity/deepseek-v4.1-flash using Authorization: Bearer $PERPLEXITY_API_KEY
+### Recursive Flint 1.1 Free (OpenRouter)
+- Provider: OpenRouter
+- Category: api_provider
+- Amount: Free recursive/flint-v1.1:free inference at $0 prompt and completion (262,144-token context, up to 235,929 completion tokens; ~2.5B-active / 39.8B-total MoE for coding agents); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-10 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints
+- Page: https://freetokens.custats.info/offers/openrouter-flint-v1-1-free.html
+- Summary: OpenRouter serves Recursive's Flint 1.1 as the free model ID recursive/flint-v1.1:free at $0 prompt and completion, with a 262,144-token context and up to 235,929 completion tokens. Flint 1.1 is an open-weight mixture-of-experts model (about 2.5B active of 39.8B total parameters) built for coding agents. OpenRouter's :free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased.
+### Muse Ember 1.1 Free on Meta Model API
+- Provider: Meta
+- Category: api_provider
+- Amount: Muse Ember 1.1 (muse-ember-1.1) free on Meta Model API and Muse Code plans until 11:59pm PT on December 15, 2026; rate limited to 150 RPM and 3,000,000 TPM while free; then $0.07/M input and $0.35/M output tokens
+- Status: active — enrollment deadline: 2026-12-15
+- Last checked: 2026-12-10 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://dev.meta.ai/docs/pricing-rate-limits
+- Page: https://freetokens.custats.info/offers/meta-muse-ember-1-1-free.html
+- Summary: Meta's Muse Ember 1.1 (muse-ember-1.1) is free on Meta Model API from December 8 until 11:59pm Pacific Time on December 15, 2026. It is also free at no charge on Muse Code plans. While it is free, the model is rate limited to 150 RPM and 3,000,000 TPM, and rate limits apply per team rather than per API key. After the free window, standard rates apply: $0.07 per million input tokens, $0.35 per million output tokens, and $0.002 per million cached input tokens. Meta's blog says the free trial also applies on Google Cloud (subject to capacity), OpenCode, OpenRouter, Oracle, and Vercel, subject to the Meta Model API Terms of Service and rate limits.
+- Claim steps: Get a Meta Model API account and API key, or install Muse Code | Configure an OpenAI-compatible client for Meta Model API with your API key | Set the model to muse-ember-1.1
+### Beam 1.0 Contributor + Flint 1.1 Free on Command Code
+- Provider: Command Code
+- Category: coding
+- Amount: Free Beam 1.0 Contributor and Flint 1.1 in Command Code: $0.00 per million input and output tokens, up to 1000 requests a day per account on each, while the free tier lasts; all customers; needs $1 of credits to start a session; provider may keep and train on prompts and outputs (no CMD_ZDR=1)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-10 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://commandcode.ai/docs/resources/pricing-limits
+- Page: https://freetokens.custats.info/offers/commandcode-beam-contributor-flint-1-1-free.html
+- Summary: Command Code's Pricing & Limits page lists Beam 1.0 Contributor (beam-contributor:free) and Flint 1.1 (flint-v1.1:free) as free models: requests cost no credits, input and output are $0.00 per million tokens (cache reads too for Beam), and each allows 1000 requests a day per account, resetting at midnight UTC. They are available to Go, GOAT, Pro, Max, Ultra and Team Pro customers; an account needs $1 of credits to start a session. The provider may keep prompts and outputs and train on them, so neither runs in a CMD_ZDR=1 session. A free tier can change or end without notice.
 ### Yotta Rudra — Up to $100K Cloud Credits for AI Startups
 - Provider: Yotta
 - Category: startup_program
@@ -1105,56 +1163,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/notion-for-startups.html
 - Summary: Free subscription time, not cash or a $12,000 credit balance. Eligible partner-affiliated startups may get six months of Business including monthly AI credits; eligible non-partner startups three months. SMBs/service businesses, companies under ten employees or insufficiently verified applicants may receive one month. Requires new/non-paying Notion customer, fewer than 100 employees, company website, work-domain email, valid Notion domain and no prior Notion promotions. Three/six-month offers target scalable tech products/services. Six months requires partner code. One redemption; offers do not stack. No public campaign end date established; legal page was JS-only so separate issuance-expiry terms were not fully verified. No application or benefit delivery tested.
 - Claim steps: Confirm new/non-paying Notion status, fewer than 100 employees, and no previous Notion promotions. | Prepare a public company website, company-domain email and valid Notion workspace/domain. | If partner-affiliated, request the partner code; this is needed for consideration for the six-month offer. | Apply via https://www.notion.com/startups-apply and sign in; Notion determines eligibility and the 1/3/6-month benefit. | If approved, confirm the Business plan (with its monthly AI credits) was applied; review billing and expiry before the free period ends.
-### Notion for Education — Free Education Plan
-- Provider: Notion
-- Category: student
-- Amount: Free Education Plan for students/teachers via school email: included pages & blocks, file uploads, 30-day version history
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-08 — review_status=unverified · verification=social_proof · signup=required
-- Source: https://www.notion.com/help/notion-for-education
-- Page: https://freetokens.custats.info/offers/notion-education-plus.html
-- Summary: Notion gives eligible college/university students and teachers a free individual Education plan for a one-member workspace, with included pages & blocks, file uploads, 30-day version history and up to 100 guests. Eligibility requires an active WHED-recognized higher-education institution email as the account's main email; K–12 is not eligible. Each school email can claim the Education Plan once, for one workspace. Upgrading that workspace to Plus, Business or Enterprise permanently ends its Education eligibility. You must re-verify your status with your school email once a year; if you can no longer verify a valid education email, the workspace and content move to the Free plan. Claim the plan on web or desktop, not mobile.
-- Claim steps: Use your active WHED-recognized college/university email as the main email on your Notion account, and keep only one workspace member for the individual Education plan. K–12 is not eligible. | On web or desktop (not mobile), go to Settings → Upgrade plan → Get free Education plan. Each school email may claim once, for one workspace. | If your school is recognized, the upgrade applies automatically. If you meet the requirements but the option is missing, use the support contact linked in Notion's education help page. | Re-verify your education status with your school email once a year to keep the Education plan. If verification fails, the workspace moves to the Free plan. | Do not upgrade your Education workspace to Plus, Business or Enterprise expecting to return later: a paid-plan upgrade permanently ends that workspace's Education eligibility.
-### NeuralSpeak Free Plan
-- Provider: NeuralSpeak
-- Category: api_provider
-- Amount: Free plan: 500 NST/month (~40 min voice or ~1K texts), 1 service, 2 API keys
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-08 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://neuralspeak.ai/
-- Page: https://freetokens.custats.info/offers/neuralspeak-free-plan.html
-- Summary: NeuralSpeak's Free plan is $0/month with 500 NST (NeuralSpeak Tokens) included — roughly 40 minutes of voice or about 1,000 text exchanges — plus 1 service and 2 API keys, with STT/LLM/TTS orchestration, RAG, structured outputs, and analytics. No credit card required.
-- Claim steps: Sign up for the Free plan at neuralspeak.ai (/register or 'Start free'). | No credit card stated for the Free plan; once signed in, create a service and get API keys from the dashboard.
-### Nebius for Startups (NVIDIA Inception) — $5,000 Introductory Credits
-- Provider: Nebius
-- Category: startup_program
-- Amount: $5,000 in introductory credits plus up to $150,000 in compute savings for NVIDIA Inception members accepted to Nebius for Startups (currently limited to AI-native startups with $5M+ raised; applications are waitlisted, acceptance not guaranteed)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-08 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://nebius.com/nebius-nvidia-inception-credit-offering
-- Page: https://freetokens.custats.info/offers/nebius-startups-nvidia-inception-credits.html
-- Summary: Nebius for Startups offer for NVIDIA Inception members: $5,000 in introductory credits for training or inference on Nebius on demand, plus up to $150,000 in compute savings. Due to demand, selection is temporarily limited to AI-native startups with $5M+ in venture backing, with preference for startups backed by Nebius's partner VC firms. All applications go to a waitlist, acceptance is not guaranteed, and applicants should use a company email address.
-- Claim steps: Be an NVIDIA Inception member | Apply on the Nebius Inception offering page using a company email address | Wait for waitlist review and acceptance
-### Nebius AI Builder Program — $25 Token Factory + $25 Tavily Credits
-- Provider: Nebius
-- Category: startup_program
-- Amount: $25 Nebius Token Factory + $25 Tavily promo credits after registration and email verification (expire 90 days after issuance); marketing cites $400+ total in partner credits/discounts
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-08 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://nebius.com/builders-terms-and-conditions
-- Page: https://freetokens.custats.info/offers/nebius-ai-builder-program.html
-- Summary: The Nebius AI Builder Program is a free membership layer for AI builders. After completing the registration form and verifying your email (double opt-in), members receive promotional credit codes for USD $25 in Nebius Token Factory credits and USD $25 in Tavily partner credits; both expire 90 days from issuance. Programme credits cannot be used for production workloads, large-scale commercial deployment, or revenue-generating activity beyond prototyping and experimentation. Nebius marketing cites $400+ in total credits and discounts across partners (LangChain, Toloka, and more), plus member-rate $1 certifications, office hours, and community benefits. One account per verified email; disposable email domains are blocked and corporate/educational addresses preferred. Distinct from the existing $1 Nebius Token Factory trial credit.
-- Claim steps: Complete the Builder Program registration form (name, email, company or university, role, country, what you are building) and accept the program terms. | Verify your email via the double opt-in message — membership activates only after verification. | Redeem the issued promo codes: $25 for Nebius Token Factory and $25 for Tavily. Credits expire 90 days from issuance. | Use Programme credits for prototyping and experimentation, not production workloads, large-scale commercial deployment, or revenue-generating activity beyond that scope.
-### Murf Startup Incubator Program
-- Provider: Murf AI
-- Category: startup_program
-- Amount: $1,500 free TTS/voice API credits for 3 months (one-time; overage $0.03/1K characters)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-08 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://murf.ai/startup-program
-- Page: https://freetokens.custats.info/offers/murf-startup-incubator-program.html
-- Summary: Murf's Startup Incubator Program gives early-stage startups $1,500 in free Murf API (TTS/voice) credits for a 3-month period, one-time only. Overage beyond the credits is charged at $0.03 per 1,000 characters. Eligibility: under 10 years since incorporation, fewer than 100 employees, a fully functioning company website, and a valid use case for the Murf API. Applications are reviewed; the page gives 1–2 days in the process section and up to one week in the application FAQ. The application is a HubSpot form. Continued usage after the three-month period requires upgrading to Pay-As-You-Go; confirm account billing before continuing. The linked form requires a work email and phone; LinkedIn is optional.
-- Claim steps: Open Apply Now at murf.ai/startup-program. Prepare your work email, phone, company website, founding year, location, headcount and product/API use case; the linked HubSpot form requires them. LinkedIn is optional. | Meet criteria: under 10 years since incorporation, fewer than 100 employees, functioning company website, valid Murf API use case (no reselling/non-compliant use). | Wait for application review: the process section says 1–2 days, while the application FAQ says within one week. On approval the credit plan is activated and $1,500 added to your account.
 
 ## Community offers (not verified by freetokens)
 
@@ -1169,7 +1177,6 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html.
 
-- [DevWorkspace Pro — Black Friday](https://freetokens.custats.info/deals/devworkspace-pro-plans.html): DevWorkspace Pro — kind=deal · discount: 40% off all plans (monthly, yearly and lifetime) · code: BLACKFRIDAY40OFF · occasion=black_friday · category=coding_agent · ends 2026-12-09 · last_checked=2026-12-02 · source: https://devworkspacepro.com/
 - [GetYouTubeTranscript annual plan — Black Friday](https://freetokens.custats.info/deals/getyoutubetranscript-annual.html): GetYouTubeTranscript — kind=deal · discount: 30% off the first year of the annual plan · code: BF26GYT · occasion=black_friday · category=ai_tool_api · ends 2026-12-10 · last_checked=2026-12-03 · source: https://getyoutubetranscript.com/pricing
 - [Menso Pro and Max — Black Friday](https://freetokens.custats.info/deals/menso-pro-max.html): Menso — kind=deal · discount: 40% off the first month of Pro or Max (new subscriptions) · price: $17.40 Pro; $41.40 Max (first month) (regular $29/month Pro; $69/month Max) · occasion=black_friday · category=ai_tool_api · ends 2026-12-10 · last_checked=2026-12-03 · source: https://menso.io/black-friday
 - [Decktopus annual plans — Black Friday](https://freetokens.custats.info/deals/decktopus-annual-plans.html): Decktopus — kind=deal · discount: 66% off annual plans · code: BF26 · occasion=black_friday · category=ai_tool_api · ends 2026-12-11 · last_checked=2026-11-28 · source: https://www.decktopus.com/pricing
@@ -1198,7 +1205,6 @@ Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, eac
 
 Upcoming hackathons on AI/ML, LLMs and agents, and developer tools, with prizes or API credits, each checked on the event's own page. A hackathon is not a free offer and is not counted among the offers above. Every event disappears after its registration deadline. All hackathons: https://freetokens.custats.info/hackathons.html.
 
-- [Anthropic x Sim Hackathon](https://luma.com/wkbxlawk): Sim and Anthropic — kind=hackathon · format=in-person (San Francisco, USA) · ends 2026-12-09 · prizes: unknown · credits: Every participant receives Claude and Sim API credits · themes: Agentic workflows · last_checked=2026-12-04 · source: https://luma.com/wkbxlawk
 - [Built for ChatGPT Hackathon](https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon): OpenAI & Cerebral Valley — kind=hackathon · format=in-person (San Francisco, unknown) · ends 2026-12-10 · prizes: Prizes include $1,000,000 in OpenAI API credits · credits: get API credits to use for your build · themes: Plugin experiences · last_checked=2026-12-04 · source: https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon
 - [AWS MSP AI Hackathon](https://aws-agentic-msp.devpost.com/): AWS — kind=hackathon · format=online · registration closes 2026-12-11 · prizes: $64,000 in prizes · credits: Entrants may request $200 in AWS Promotional Credits per AWS Partner AWS Account ID for the purpose of completing your Project for the Hackathon while supplies last. … AWS Promotional Credits expire on December 31, 2026 at 11:59pm PT. · themes: Machine Learning/AI, Productivity, Web · last_checked=2026-12-01 · source: https://aws-agentic-msp.devpost.com/rules
 - [Relate by Neo4j Hackathon](https://relate.devpost.com/): Neo4j — kind=hackathon · format=online · ends 2026-12-11 · prizes: Values are approximate U.S. retail values and total $6,197. · themes: Databases, Machine Learning/AI, Productivity · last_checked=2026-12-02 · source: https://relate.devpost.com/rules

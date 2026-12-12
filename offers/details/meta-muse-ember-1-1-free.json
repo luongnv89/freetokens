@@ -1,0 +1,29 @@
+{
+  "summary": "Meta's Muse Ember 1.1 (muse-ember-1.1) is free on Meta Model API from December 8 until 11:59pm Pacific Time on December 15, 2026. It is also free at no charge on Muse Code plans. While it is free, the model is rate limited to 150 RPM and 3,000,000 TPM, and rate limits apply per team rather than per API key. After the free window, standard rates apply: $0.07 per million input tokens, $0.35 per million output tokens, and $0.002 per million cached input tokens. Meta's blog says the free trial also applies on Google Cloud (subject to capacity), OpenCode, OpenRouter, Oracle, and Vercel, subject to the Meta Model API Terms of Service and rate limits.",
+  "claim_steps": [
+    "Get a Meta Model API account and API key, or install Muse Code",
+    "Configure an OpenAI-compatible client for Meta Model API with your API key",
+    "Set the model to muse-ember-1.1"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "title": "Pricing and rate limits - Meta Model API",
+      "text": "Muse Ember 1.1 (muse-ember-1.1) is free on Model API from December 8 until 11:59pm Pacific Time on December 15, 2026. While it's free, muse-ember-1.1 is rate limited to 150 RPM and 3,000,000 TPM."
+    },
+    {
+      "type": "link",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "title": "Build for everyday coding and agent workflows with Muse Ember 1.1",
+      "text": "Try Muse Ember 1.1 at no charge on Muse Code plans and Meta Model API accounts until 11:59pm PST on December 15 ... Regular pricing per million tokens for Muse Ember 1.1 is $0.07 for input, $0.35 for output and $0.002 for cached input"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/AIatMeta/status/2130332900449001661",
+      "author": "AI at Meta",
+      "text": "Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model. Muse Ember 1.1 pushes the intelligence-efficiency frontier even further, delivering stronger performance across agents, coding, and multimodal evaluations at roughly half the cost per task… [search snippet for this post: free through December 15, available on Muse Code and the Meta Model API]",
+      "handle": "@AIatMeta"
+    }
+  ]
+}

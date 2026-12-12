@@ -1,0 +1,13 @@
+# Hunted 2026-12-10 by offer-hunter; verified against https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints
+# (""id": "recursive/flint-v1.1:free", "name": "Recursive: Flint 1.1 (free)" — endpoint provider_name "Recursive", pricing prompt "0", completion "0", context_length 262144, max_completion_tokens 235929,…")
+# Lead: https://freemodels.surge.sh/
+title: Recursive Flint 1.1 Free (OpenRouter)
+provider: OpenRouter
+category: api_provider
+amount: Free recursive/flint-v1.1:free inference at $0 prompt and completion (262,144-token context, up to 235,929 completion tokens; ~2.5B-active / 39.8B-total MoE for coding agents); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits)
+expiry_date: null
+source_url: https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints
+verified_date: 2026-12-10
+verification: social_proof
+review_status: under-review
+signup: required

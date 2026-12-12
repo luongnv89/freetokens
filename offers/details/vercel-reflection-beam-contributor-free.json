@@ -1,0 +1,27 @@
+{
+  "summary": "Vercel AI Gateway lists Reflection's Beam 1.0 Contributor (reflection/beam-contributor) at Free input and Free output. It is a reasoning model for coding and agentic workflows with a 1,048,576-token context window and up to 131,072 output tokens. It is offered free under contributor terms, which means Reflection may use your prompts and outputs to improve its models.",
+  "claim_steps": [
+    "Create an AI Gateway API key in your Vercel account",
+    "Call the model as reflection/beam-contributor through AI Gateway"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://vercel.com/ai-gateway/models/beam-contributor",
+      "title": "Beam 1.0 Contributor",
+      "text": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows ... offered free under contributor terms ... Reflection may use prompts and outputs to improve its models."
+    },
+    {
+      "type": "link",
+      "url": "https://vercel.com/ai-gateway/models",
+      "title": "Vercel AI Gateway Supported Providers and Models",
+      "text": "reflection/beam-contributor — Free input, Free output (tag: free)"
+    },
+    {
+      "type": "link",
+      "url": "https://freemodels.surge.sh/",
+      "title": "Free AI models — checked 7 Dec 2026",
+      "text": "Glyph Cluster, Beam Contributor — Vercel AI Gateway — Listed as Free; Vercel includes $5/month of AI Gateway credits."
+    }
+  ]
+}
