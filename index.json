@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:36:39Z",
+  "generated_at": "2026-12-12T09:37:40Z",
   "count": 392,
   "active_count": 312,
   "expired_count": 80,
@@ -6228,6 +6228,38 @@
   "hackathons": [
     {
       "kind": "hackathon",
+      "slug": "santas-agenthon-2026-12",
+      "title": "1Password x Grok Bot Santa’s Agenthon",
+      "organizer": "1Password",
+      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/1password-hra2",
+      "source_url": "https://luma.com/1password-hra2",
+      "format": "in-person",
+      "location": {
+        "city": "San Francisco",
+        "country": "USA",
+        "region": "north-america"
+      },
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "registration_deadline": null,
+      "themes": [
+        "The Gift Whisperer",
+        "Where’s My Present?",
+        "The Dinner Elf",
+        "The On-Call Elf",
+        "Santa’s Security Elf",
+        "Santa’s Chief of Staff"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "$15,000 in prizes and credits across the event"
+      },
+      "verified_at": "2026-12-12"
+    },
+    {
+      "kind": "hackathon",
       "slug": "paris-ai-hackathon-2026-12",
       "title": "Paris AI Hackathon - Cybersecurity Edition",
       "organizer": "Lytvyn.AI.Foundation and L'Aventura",
@@ -6260,40 +6292,8 @@
     },
     {
       "kind": "hackathon",
-      "slug": "santas-agenthon-2026-12",
-      "title": "Santa’s Agenthon: Build Agents, Save Christmas",
-      "organizer": "1Password",
-      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
-      "existing_work_rule": "unknown",
-      "url": "https://luma.com/1password-hra2",
-      "source_url": "https://luma.com/1password-hra2",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "USA",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "registration_deadline": null,
-      "themes": [
-        "The Gift Whisperer",
-        "Where’s My Present?",
-        "The Dinner Elf",
-        "The On-Call Elf",
-        "Santa’s Security Elf",
-        "Santa’s Chief of Staff"
-      ],
-      "prizes": {
-        "lines": [],
-        "total": "$10,000 in prizes"
-      },
-      "verified_at": "2026-12-02"
-    },
-    {
-      "kind": "hackathon",
       "slug": "apart-agent-attribution-2026-12",
-      "title": "Agent Attribution Hackathon",
+      "title": "Rogue AI: Early Warning & Attribution Hackathon",
       "organizer": "Apart Research and Abarian",
       "eligibility": "Can I participate from any country? Yes. The Sprint is open globally and runs online.",
       "existing_work_rule": "Only the weekend's work is judged, and you have to clearly state what the previous work is. Every submission is screened for it. Mark any code you wrote before the sprint as preexisting in the README and the report.",
@@ -6311,12 +6311,17 @@
       ],
       "prizes": {
         "lines": [
-          "every member of a winning team receives $1,000 in Adaption credits"
+          "every member of a winning team receives $1,000 in Adaption credits",
+          "Track 1: Collect — 🥇 1st Place $2,000 · 🥈 2nd Place $1,000 · 🥉 3rd Place $500",
+          "Track 2: Simulate. Sponsored by White Circle — 🥇 1st Place $1,250 · 🥈 2nd Place $750 · 🥉 3rd Place $500",
+          "Track 3: Attribute — 🥇 1st Place: Best attribution classifier under evasion, sponsored by Redberry $1,000 · 🥈 2nd Place $600 · 🥉 3rd Place $400",
+          "Dataset bounties — Up to four bounties of $500",
+          "$5,000 team prize in onBuzz credits for the highest-rated project that used onBuzz agents …"
         ],
-        "total": "$8,000 in cash prizes to be distributed across the tracks …"
+        "total": "$10,000 in cash prizes and bounties."
       },
-      "credits": "All participants receive $500 in Adaption Platform credits",
-      "verified_at": "2026-12-04"
+      "credits": "All participants receive $500 in Adaption Platform credits … Every participant gets $50 in onBuzz starter credits",
+      "verified_at": "2026-12-12"
     },
     {
       "kind": "hackathon",
@@ -6365,19 +6370,24 @@
       "end_date": "2026-12-19",
       "registration_deadline": null,
       "themes": [
-        "Ship your app",
         "Build something with AI",
         "Find your first users in 7 days"
       ],
       "prizes": {
         "lines": [
-          "🥇 1st place: $1,000 in Nebius Token Factory credits",
-          "🥈 2nd place: $500 in Nebius Token Factory credits"
+          "🟣 Fetch.ai challenge: 1st U$1,000 · 2nd U$500",
+          "🗳️ People's Choice, presented by Fetch.ai: U$500",
+          "🟡 Linq challenge: 1st U$1,500 · 2nd U$500",
+          "🦀 Shelled AI challenge: U$700",
+          "🏆 Community Cup: 1st U$400 · 2nd U$300 · 3rd U$100",
+          "🏙️ Best of the city: U$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata",
+          "… ⚖️ Judge's prize: U$500",
+          "🔵 Nebius challenge: 1st U$1,000 · 2nd U$500 in credits …"
         ],
-        "total": "$1,500 in prizes"
+        "total": "+U$10,000 in prizes"
       },
-      "credits": "⚡ Every builder who joins gets $100 in OpenAI API credits.",
-      "verified_at": "2026-12-02"
+      "credits": "⚡ Partner perks and starter credits unlock inside app.merryshipmas.com once you pick a challenge.",
+      "verified_at": "2026-12-12"
     },
     {
       "kind": "hackathon",
@@ -6505,6 +6515,38 @@
         "total": "$25,000 in prizes"
       },
       "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "eeml-hackathon-2027-03",
+      "title": "Eastern European Machine Learning Hackathon",
+      "organizer": "EEML organising team (Google DeepMind, Mila, ANNT, University of Sarajevo)",
+      "eligibility": "The EEML Hackathon is open to everyone aged 18 or above, regardless of academic background, profession, or country of residence. … Participation in the event is subject to selection. … Registration fees 100 EUR per team member … The registration fee includes two nights at Hotel Holiday Sarajevo … and meals throughout the event.",
+      "existing_work_rule": "unknown",
+      "url": "https://www.hackathon.eeml.eu/",
+      "source_url": "https://www.hackathon.eeml.eu/",
+      "format": "in-person",
+      "location": {
+        "city": "Sarajevo",
+        "country": "Bosnia and Herzegovina",
+        "region": "europe"
+      },
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-21",
+      "registration_deadline": "2027-01-15",
+      "themes": [
+        "Where Domain Expertise Meets AI"
+      ],
+      "prizes": {
+        "lines": [
+          "€3,000 1st place",
+          "€2,000 2nd place",
+          "€1,000 3rd place"
+        ],
+        "total": "unknown"
+      },
+      "credits": "Compute: Each team will receive dedicated compute credits",
+      "verified_at": "2026-12-12"
     },
     {
       "kind": "hackathon",
