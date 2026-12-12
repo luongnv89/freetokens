@@ -1,0 +1,22 @@
+{
+  "summary": "Oracle Cloud Infrastructure's Free Tier includes a time-limited Free Trial with $300 of cloud credits valid for up to 30 days, spendable on any eligible OCI service, and a set of Always Free offers that never expire. After the trial ends the account remains active and provisioned Always Free resources stay available. Free Tier and Always Free resources are not available in US Government Cloud regions. Most users need a mobile phone number and a credit card to sign up; the card is not charged unless the account is upgraded.",
+  "claim_steps": [
+    "Sign up for an Oracle Cloud Free Tier account, choosing the home region carefully",
+    "Provide a mobile phone number and credit card for verification (not charged unless you upgrade)",
+    "Spend the $300 trial credit on eligible OCI services within 30 days; Always Free resources continue afterward"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://docs.oracle.com/iaas/Content/FreeTier/freetier.htm",
+      "title": "Oracle Cloud Infrastructure Free Tier",
+      "text": "The Free Trial provides you with $300 of cloud credits that are valid for up to 30 days. You can spend these credits on any eligible Oracle Cloud Infrastructure service. ... a set of Always Free offers that never expire. ... most users need a mobile phone number and a credit card to create an account. Your credit card will not be charged unless you upgrade your account."
+    },
+    {
+      "type": "link",
+      "url": "https://www.aicredits.space/",
+      "title": "Free credits for AI tokens, GPUs and Agentic tools",
+      "text": "GPU & Cloud: Oracle | Oracle Cloud Free Tier | $300 + Always Free. (Directory page re-checked for December 2026.)"
+    }
+  ]
+}

@@ -2,11 +2,50 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-12T01:23:13Z — 120 of 308 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-12T02:06:48Z — 121 of 312 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### v0 Free Plan — $5 One-Time Credits + 7 Messages/Day
+- Provider: Vercel
+- Category: coding
+- Amount: $5 in one-time credits for new users, plus the v0 Free plan with a 7 message/day limit (deploy apps to Vercel, Design Mode, GitHub sync)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-12 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://v0.app/pricing
+- Page: https://freetokens.custats.info/offers/vercel-v0-free-plan-5-credits.html
+- Summary: v0 by Vercel offers a Free plan with free access to v0, deploying apps to Vercel, visual editing with Design Mode and GitHub sync, limited to 7 messages per day. New users also get $5 in one-time credits.
+- Claim steps: Create a v0 account on v0.app (Free plan) | New users receive $5 in one-time credits; Free plan usage is limited to 7 messages per day
+### Oracle Cloud Free Tier — $300 Trial Credit + Always Free
+- Provider: Oracle
+- Category: api_provider
+- Amount: $300 in cloud credits valid for up to 30 days on any eligible Oracle Cloud Infrastructure service, plus Always Free resources that never expire (phone number and credit card required at signup; not charged unless you upgrade)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-12 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://docs.oracle.com/iaas/Content/FreeTier/freetier.htm
+- Page: https://freetokens.custats.info/offers/oracle-cloud-free-tier-300-trial.html
+- Summary: Oracle Cloud Infrastructure's Free Tier includes a time-limited Free Trial with $300 of cloud credits valid for up to 30 days, spendable on any eligible OCI service, and a set of Always Free offers that never expire. After the trial ends the account remains active and provisioned Always Free resources stay available. Free Tier and Always Free resources are not available in US Government Cloud regions. Most users need a mobile phone number and a credit card to sign up; the card is not charged unless the account is upgraded.
+- Claim steps: Sign up for an Oracle Cloud Free Tier account, choosing the home region carefully | Provide a mobile phone number and credit card for verification (not charged unless you upgrade) | Spend the $300 trial credit on eligible OCI services within 30 days; Always Free resources continue afterward
+### Bolt.new Free Plan — 1M Tokens per Month
+- Provider: Bolt.new
+- Category: coding
+- Amount: Free plan at $0/month with 1M tokens per month for the Bolt AI app builder, capped at 300K tokens per day; daily tokens reset at 00:00 UTC, the monthly limit resets on the 1st, and free tokens don't roll over
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-12 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://bolt.new/pricing
+- Page: https://freetokens.custats.info/offers/bolt-new-free-plan-1m-tokens.html
+- Summary: Bolt's Free plan costs $0/month and includes up to 1 million tokens a month for its AI website and app builder, with a daily usage limit of 300K tokens (about 3 prompts). Daily tokens reset each day at 00:00 UTC and the monthly limit resets on the 1st of each month at 00:00 UTC. Tokens on the free plan don't roll over.
+- Claim steps: Open https://bolt.new/pricing and choose the Free plan | Sign up for a Bolt account | Use up to 300K tokens a day and 1M tokens a month; limits reset at 00:00 UTC daily and on the 1st monthly
+### BeatAPI — DeepSeek V4.1 Flash, GLM 5.3 Flash and Hunyuan HY4 Flash Free for a Limited Time
+- Provider: BeatAPI
+- Category: api_provider
+- Amount: 3 models free for a limited time (DeepSeek V4.1 Flash, GLM 5.3 Flash, Hunyuan HY4 Flash): 1 successful free request per minute per account before the first top-up, up to 10 per minute after; the daily allowance can change and free access may be restricted or withdrawn
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-12 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://beatapi.io/
+- Page: https://freetokens.custats.info/offers/beatapi-free-flash-models.html
+- Summary: BeatAPI is a pay-as-you-go unified model API gateway (OpenAI-compatible). Its homepage lists three models as free for a limited time: DeepSeek V4.1 Flash, GLM 5.3 Flash and Hunyuan HY4 Flash. Each account gets 1 successful free request per minute before its first top-up and up to 10 per minute afterward; topping up does not switch you to a paid model. The daily allowance can change, and free access may be restricted or withdrawn. No end date is stated.
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -1145,36 +1184,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/naga-ai-free-models-plan.html
 - Summary: NagaAI's Free plan costs $0 and gives access to its zero-cost models only (the pricing page says 15+ models), with rate limits of 10 requests per minute and 100 requests per day. Paid pay-as-you-go unlocks the full catalog. API keys are created from the NagaAI dashboard.
 - Claim steps: Sign up at naga.ac via 'Get started for free' | Create an API key on the dashboard API Keys page | Call free models within 10 RPM / 100 RPD
-### Murf Startup Incubator Program
-- Provider: Murf AI
-- Category: startup_program
-- Amount: $1,500 free TTS/voice API credits for 3 months (one-time; overage $0.03/1K characters)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://murf.ai/startup-program
-- Page: https://freetokens.custats.info/offers/murf-startup-incubator-program.html
-- Summary: Murf's Startup Incubator Program gives early-stage startups $1,500 in free Murf API (TTS/voice) credits for a 3-month period, one-time only. Overage beyond the credits is charged at $0.03 per 1,000 characters. Eligibility: under 10 years since incorporation, fewer than 100 employees, a fully functioning company website, and a valid use case for the Murf API. Applications are reviewed; the page gives 1–2 days in the process section and up to one week in the application FAQ. The application is a HubSpot form. Continued usage after the three-month period requires upgrading to Pay-As-You-Go; confirm account billing before continuing. The linked form requires a work email and phone; LinkedIn is optional.
-- Claim steps: Open Apply Now at murf.ai/startup-program. Prepare your work email, phone, company website, founding year, location, headcount and product/API use case; the linked HubSpot form requires them. LinkedIn is optional. | Meet criteria: under 10 years since incorporation, fewer than 100 employees, functioning company website, valid Murf API use case (no reselling/non-compliant use). | Wait for application review: the process section says 1–2 days, while the application FAQ says within one week. On approval the credit plan is activated and $1,500 added to your account.
-### ModelRunner Open Source Program — $25–$500 One-Time API Credit
-- Provider: ModelRunner
-- Category: oss_program
-- Amount: One-time API credit for OSS maintainers: Starter $25–$50 (100–1,000 stars), Growth $75–$150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–$500 (10,000+ stars); credits expire 365 days after they are added and cannot be used with coding assistants or AI coding agents
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modelrunner.ai/oss-program
-- Page: https://freetokens.custats.info/offers/modelrunner-oss-program-credits.html
-- Summary: ModelRunner's Open Source Program gives maintainers a one-time credit of $25 to $500 for image, video, audio, 3D and language models. Tiers: Starter $25–50 (100–1,000 GitHub stars), Growth $75–150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–500 (10,000+ stars or ecosystem-critical infrastructure); stars are a first-pass signal, not the whole decision. Eligibility: primary or core maintainer; public project under an OSI-approved license; a commit within the last 3 months; one application per project from the email on your ModelRunner account; toy projects, demos and star-farmed repositories are not eligible. Credits expire 365 days after they are added, do not renew automatically, cannot be used with coding assistants or AI coding agents, and cover building, testing and demoing the integration, not a free hosted public AI service. The credit is added only after ModelRunner's integration pull request is merged, and the README badge must stay visible while the grant is active (removing it pauses the grant). A person reads every application and usually replies within 3–5 business days.
-- Claim steps: Submit the application form on the official page with your repository, your role, and where AI providers plug into the code | ModelRunner's engineers write the integration and open a pull request | Review and merge the pull request; once it merges, the credit is added to your ModelRunner account | Add the README badge and keep it visible while the grant is active
-### Modal Starter Plan — $30/month free compute credits
-- Provider: Modal
-- Category: api_provider
-- Amount: $30/month in compute credits
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-11 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modal.com/pricing
-- Page: https://freetokens.custats.info/offers/modal-starter-30-month-free-compute.html
-- Summary: Modal's Starter plan costs $0/month plus metered usage and includes $30/month in compute credits for Functions and Sandboxes CPU, memory and GPU time, with up to 3 workspace seats, 100 containers and 10 GPU concurrency. The credit recurs monthly rather than being a one-time grant. It does not cover Shared Endpoints: token usage is billed from the first request, even if included compute remains unused. Compute beyond the $30 allowance and services not covered by it are separately billed; review workspace spend limits to cap out-of-pocket charges. No fixed end date is stated for the offer. Claiming requires creating a Modal account via the Get Started flow. Modal’s billing guide requires a payment method on file to use the service. Monthly and incremental usage charges beyond credits may be charged automatically.
-- Claim steps: Go to https://modal.com/pricing and review the Starter plan ($0 + compute / month). | Click Get Started to create a Modal account and add a payment method; Modal’s billing guide requires one on file to use the service. | Create a workspace — the Starter plan includes up to 3 workspace seats. | Use the $30/month allowance for Functions or Sandboxes CPU/memory/GPU compute. Compute overage is billed; Shared Endpoints tokens are billed separately from the first request and never covered by this allowance. | Review the billing guide and set workspace spend limits before running metered workloads to cap out-of-pocket charges.
 
 ## Community offers (not verified by freetokens)
 

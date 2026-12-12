@@ -1,0 +1,13 @@
+# Unverified lead (offer-hunter): seen on X, Reddit, or the web; not confirmed on an official page.
+# Never an offer: listed on the Unverified page for 3 days after the newest post.
+slug: lightning-ai-lightning-ai-free-plan
+provider: "Lightning AI"
+title: "Lightning AI Free Plan"
+claim: "GPU & Cloud: Lightning AI | Lightning AI Free Plan | ~50 GPU hrs."
+amount_claimed: "~50 GPU hours"
+sources: [{"url": "https://www.aicredits.space/", "type": "web", "author": null, "handle": null, "date": "2026-12-11"}]
+first_seen: 2026-12-12
+last_seen: 2026-12-12
+reason: no_amount
+reason_detail: "The official pricing page shows a $0 Free plan with GPU access but no free-credit or GPU-hour amount, and the billing FAQ only says eligible free users get complimentary credits without stating how many."
+official_urls_tried: ["https://lightning.ai/pricing", "https://lightning.ai/docs/platform/overview/faq/billing.md"]
