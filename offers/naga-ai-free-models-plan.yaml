@@ -1,0 +1,13 @@
+# Hunted 2026-12-11 by offer-hunter; verified against https://naga.ac/pricing
+# ("Start free on zero-cost models, then switch to pay-as-you-go for the full catalog. Free models only. Rate limits: 10 RPM / 100 RPD")
+# Lead: https://raw.githubusercontent.com/diegosouzapw/OmniRoute/main/docs/reference/FREE_TIERS.md
+title: NagaAI Free Plan — Free Models API Access
+provider: NagaAI
+category: api_provider
+amount: $0 Free plan with API access to free models only, rate-limited to 10 requests/minute and 100 requests/day
+expiry_date: null
+source_url: https://naga.ac/pricing
+verified_date: 2026-12-11
+verification: social_proof
+review_status: under-review
+signup: required

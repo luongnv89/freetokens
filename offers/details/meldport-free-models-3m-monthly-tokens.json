@@ -1,0 +1,34 @@
+{
+  "summary": "Meldport is an API gateway offering LLM, image, video and audio models behind one API key and wallet. Eligible accounts get 3,000,000 free tokens per month, shared across eligible :free models (including DeepSeek V4.1 Flash 1017 Free, GLM 5.3 Flash Free, GPT 6 Luna Free, Hy3 Free, MiniMax M3.1 Flash Free, MiniMax M3 Free and Mistral Medium 3.5 Free). The allowance resets at the start of each calendar month, 00:00 UTC, and unused tokens do not roll over. Email verification is required; no phone verification is required. Paid models need credit top-up.",
+  "claim_steps": [
+    "Create a Meldport account",
+    "Verify your email",
+    "Use an eligible :free model; the 3,000,000 monthly free tokens apply automatically"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://meldport.com/free-models",
+      "title": "Free AI API models and shared monthly tokens | Meldport",
+      "text": "Eligible accounts get 3,000,000 free tokens per month, shared across eligible :free models. It resets at the start of each calendar month, 00:00 UTC. Unused monthly tokens do not roll over. Sign up and verify your email before using the allowance. No phone verification is required."
+    },
+    {
+      "type": "link",
+      "url": "https://meldport.com/",
+      "title": "Meldport: One API for LLM, image, video and audio models",
+      "text": "Free models run on monthly free tokens, so your first request needs no credit. Create an account, try a free model, and add credit when you need paid ones."
+    },
+    {
+      "type": "link",
+      "url": "https://meldport.com/pricing",
+      "title": "API pricing and Model Packages | Meldport",
+      "text": "Try published models at no cost before you top up."
+    },
+    {
+      "type": "link",
+      "url": "https://raw.githubusercontent.com/diegosouzapw/OmniRoute/main/docs/reference/FREE_TIERS.md",
+      "title": "OmniRoute FREE_TIERS.md",
+      "text": "Curated free-tier list lists meldport as an active recurring free provider, ~3M tokens/month."
+    }
+  ]
+}
