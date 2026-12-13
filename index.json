@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T02:36:39Z",
-  "count": 392,
-  "active_count": 312,
+  "generated_at": "2026-12-13T02:09:51Z",
+  "count": 396,
+  "active_count": 316,
   "expired_count": 80,
   "offers": [
     {
@@ -5945,6 +5945,66 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "huawei-cloud-startup-program",
+      "title": "Huawei Cloud Startup Program — Up to $150,000 Cloud Credits",
+      "provider": "Huawei Cloud",
+      "category": "startup_program",
+      "amount": "Minimum 5,000 and up to USD150,000 Huawei Cloud cash credits voucher for approved startups (established under 5 years, not listed, no more than 50% held by a listed company)",
+      "expiry_date": null,
+      "source_url": "https://www.huaweicloud.com/intl/en-us/startup/",
+      "verified_date": "2026-12-13",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "modal-for-academics",
+      "title": "Modal for Academics — Up to $20k Compute Credits",
+      "provider": "Modal",
+      "category": "student",
+      "amount": "Up to $20k in Modal compute credits for graduate students, postdocs, and professors in academic labs working on submissions to select conferences; credits last until conference submission results are finalized; undergraduates not eligible; payment method required",
+      "expiry_date": null,
+      "source_url": "https://modal.com/academics",
+      "verified_date": "2026-12-13",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "opencode-muse-ember-1-1-free",
+      "title": "Muse Ember 1.1 Free on OpenCode",
+      "provider": "OpenCode",
+      "category": "coding",
+      "amount": "Free Muse Ember 1.1 model access in the OpenCode app (model ID muse-ember-1.1-free; free input, output and cached reads; limited time; only in certain regions with its own daily request limit); not used for model training, data retained for 30 days",
+      "expiry_date": null,
+      "source_url": "https://opencode.ai/v2/docs/console/models/",
+      "verified_date": "2026-12-13",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "none",
+      "status": "active"
+    },
+    {
+      "slug": "siliconflow-xing-4-1-preview-free",
+      "title": "Xing4.1-Preview Free on SiliconFlow",
+      "provider": "SiliconFlow",
+      "category": "api_provider",
+      "amount": "Xing4.1-Preview (XingChenAGI/Xing4.1-Preview) free on the SiliconFlow API: $0.0 per M tokens for input, cached input and output",
+      "expiry_date": null,
+      "source_url": "https://www.siliconflow.com/models",
+      "verified_date": "2026-12-13",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -6226,70 +6286,6 @@
     }
   ],
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "slug": "paris-ai-hackathon-2026-12",
-      "title": "Paris AI Hackathon - Cybersecurity Edition",
-      "organizer": "Lytvyn.AI.Foundation and L'Aventura",
-      "eligibility": "AI engineers. People who build with models and agents … up to 70 places, selected. When you apply, show us one thing you've built — a repo, a product, a company.",
-      "existing_work_rule": "unknown",
-      "url": "https://luma.com/59bj0lgf",
-      "source_url": "https://luma.com/59bj0lgf",
-      "format": "in-person",
-      "location": {
-        "city": "Paris",
-        "country": "France",
-        "region": "europe"
-      },
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "registration_deadline": null,
-      "themes": [
-        "AI security",
-        "Red team",
-        "Blue team",
-        "Attack and defend"
-      ],
-      "prizes": {
-        "lines": [
-          "€10,000 to the winning team. Cash."
-        ],
-        "total": "€10,000"
-      },
-      "verified_at": "2026-12-04"
-    },
-    {
-      "kind": "hackathon",
-      "slug": "santas-agenthon-2026-12",
-      "title": "Santa’s Agenthon: Build Agents, Save Christmas",
-      "organizer": "1Password",
-      "eligibility": "Attendance at the Event is open to individuals who meet the criteria specified by the Organizer. By registering, you confirm that: ● You are at least 21 years old. …",
-      "existing_work_rule": "unknown",
-      "url": "https://luma.com/1password-hra2",
-      "source_url": "https://luma.com/1password-hra2",
-      "format": "in-person",
-      "location": {
-        "city": "San Francisco",
-        "country": "USA",
-        "region": "north-america"
-      },
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "registration_deadline": null,
-      "themes": [
-        "The Gift Whisperer",
-        "Where’s My Present?",
-        "The Dinner Elf",
-        "The On-Call Elf",
-        "Santa’s Security Elf",
-        "Santa’s Chief of Staff"
-      ],
-      "prizes": {
-        "lines": [],
-        "total": "$10,000 in prizes"
-      },
-      "verified_at": "2026-12-02"
-    },
     {
       "kind": "hackathon",
       "slug": "apart-agent-attribution-2026-12",
