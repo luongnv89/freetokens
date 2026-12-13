@@ -30,6 +30,18 @@
       "url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
       "title": "Plans and Credits | Ideogram Docs",
       "text": "New accounts without a creator badge start with zero free credits, regardless of sign-in method. ... Leading Creator gets 250, Top Creator gets 500 and Elite Creator gets 1,250 credits a week ... accounts created before November 26, 2026 at 03:30 UTC keep 30 credits a week if they were already eligible."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.ideogram.ai/organize-and-share/creator-titles",
+      "title": "Creator Titles | Ideogram Docs",
+      "text": "If you hold a creator title and are not using a subscription, you get the weekly credits below... Elite Creator 1,250 / Top Creator 500 / Leading Creator 250. Without a creator badge, only previously eligible accounts created before November 26, 2026 at 03:30 UTC keep 30 credits a week. New accounts without a badge get zero."
+    },
+    {
+      "type": "link",
+      "url": "https://ideogram.ai/features/faq/",
+      "title": "Ideogram FAQ: plans, downloads, API and content rules | Ideogram",
+      "text": "Not for new accounts. Accounts created since November 26, 2026 start without free credits; older free accounts keep a weekly allowance."
     }
   ]
 }
