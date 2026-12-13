@@ -1,0 +1,21 @@
+{
+  "summary": "SiliconFlow lists the XingChenAGI chat model Xing4.1-Preview (model ID XingChenAGI/Xing4.1-Preview, released Dec 3, 2026) at $0.0 per M tokens for input, cached input and output. The Chinese pricing page lists it under 天翼 AI with 免费 (free) input, output and cache prices. No official end date or follow-on discount is stated.",
+  "claim_steps": [
+    "Sign up for a SiliconFlow account and create an API key",
+    "Call the model XingChenAGI/Xing4.1-Preview"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.siliconflow.com/models",
+      "title": "SiliconFlow – AI Infrastructure for LLMs & Multimodal Models",
+      "text": "XingChenAGI chat Xing4.1-Preview Release on: Dec 3, 2026. Input: $ 0.0 / M Tokens Cached Input: $ 0.0 / M Tokens Output: $ 0.0 / M Tokens"
+    },
+    {
+      "type": "link",
+      "url": "https://siliconflow.cn/pricing",
+      "title": "大模型 API 价格方案 - 硅基流动 SiliconFlow",
+      "text": "天翼 AI | Xing4.1-Preview | XingChenAGI/Xing4.1-Preview | 免费 | 免费 | 免费"
+    }
+  ]
+}

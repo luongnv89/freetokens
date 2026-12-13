@@ -1,0 +1,16 @@
+{
+  "summary": "Modal for Academics grants up to $20k of Modal credits to graduate students, postdocs, and professors in academic labs working on submissions to select conferences that require compute. The amount depends on university affiliation, publication history, and project quality. Credits can be used on all compute resources including in-demand GPU types, but not on team or enterprise subscription fees. Credits last until conference submission results are finalized and cannot be reinstated. Undergraduate students are not eligible. A payment method is required so apps are not interrupted after credits run out.",
+  "claim_steps": [
+    "Open https://modal.com/academics and click Apply for Credits",
+    "Submit the application; email academics@modal.com if there is no reply within a week",
+    "Check credit status and expiration on the Modal billing page"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://modal.com/academics",
+      "title": "Modal for Academics: Compute credits for research | Modal",
+      "text": "Unlock up to $20k of credits to be used on Modal to supercharge your project. Graduate students, postdocs, and professors in academic labs who are working on submissions to select conferences. The credit amount is determined based on factors like university affiliation, publication history, and project quality."
+    }
+  ]
+}
