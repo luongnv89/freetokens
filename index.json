@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T02:37:51Z",
-  "count": 396,
-  "active_count": 316,
+  "generated_at": "2026-12-14T02:08:43Z",
+  "count": 398,
+  "active_count": 318,
   "expired_count": 80,
   "offers": [
     {
@@ -6005,6 +6005,36 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "logfare-free-standard-models",
+      "title": "Logfare — Free LLM Inference API (Standard Models)",
+      "provider": "Logfare",
+      "category": "api_provider",
+      "amount": "Free API access to Standard-tier models with fair-use limits (new accounts 500 requests/day, regular accounts 2,500 requests/day); no credit card; every request is logged",
+      "expiry_date": null,
+      "source_url": "https://logfare.ai/",
+      "verified_date": "2026-12-14",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "openrouter-lfm-3-1-7b-free",
+      "title": "LFM3-1.7B Free (OpenRouter)",
+      "provider": "OpenRouter",
+      "category": "api_provider",
+      "amount": "Free liquid/lfm-3-1.7b:free inference at $0 input and output (262,144-token context); :free limits are 20 requests/minute and 50 requests/day (1,000/day after purchasing at least 10 credits)",
+      "expiry_date": null,
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "verified_date": "2026-12-14",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -6014,21 +6044,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "duotyping-pro",
-      "title": "DuoTyping Pro — Black Friday and Cyber Monday",
-      "provider": "DuoTyping",
-      "category": "ai_tool_api",
-      "discount": "50% off your first Pro payment",
-      "regular_price": "US$9.90/month or US$89.90/year",
-      "promo_code": "BFCM2026",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-13",
-      "source_url": "https://duotyping.com/pricing",
-      "verified_date": "2026-11-30",
-      "description": "AI writing assistant that underlines, rewrites and translates text in place."
-    },
     {
       "kind": "deal",
       "slug": "hostinger-agent",
@@ -6286,34 +6301,6 @@
     }
   ],
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "slug": "apart-agent-attribution-2026-12",
-      "title": "Agent Attribution Hackathon",
-      "organizer": "Apart Research and Abarian",
-      "eligibility": "Can I participate from any country? Yes. The Sprint is open globally and runs online.",
-      "existing_work_rule": "Only the weekend's work is judged, and you have to clearly state what the previous work is. Every submission is screened for it. Mark any code you wrote before the sprint as preexisting in the README and the report.",
-      "url": "https://apartresearch.com/sprints/agent-attribution-2026",
-      "source_url": "https://apartresearch.com/sprints/agent-attribution-2026",
-      "format": "online",
-      "location": null,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-13",
-      "registration_deadline": null,
-      "themes": [
-        "Track 1: Collect",
-        "Track 2: Simulate",
-        "Track 3: Attribute"
-      ],
-      "prizes": {
-        "lines": [
-          "every member of a winning team receives $1,000 in Adaption credits"
-        ],
-        "total": "$8,000 in cash prizes to be distributed across the tracks …"
-      },
-      "credits": "All participants receive $500 in Adaption Platform credits",
-      "verified_at": "2026-12-04"
-    },
     {
       "kind": "hackathon",
       "slug": "qnx-global-hackathon",

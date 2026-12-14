@@ -1,0 +1,13 @@
+# Hunted 2026-12-14 by offer-hunter; verified against https://openrouter.ai/api/v1/models/liquid/lfm-3-1.7b:free/endpoints
+# (""name":"LiquidAI: LFM3-1.7B (free)" ... "pricing":{"prompt":"0","completion":"0","discount":0}")
+# Lead: https://www.betterclaw.io/blog/openrouter-free-models
+title: LFM3-1.7B Free (OpenRouter)
+provider: OpenRouter
+category: api_provider
+amount: Free liquid/lfm-3-1.7b:free inference at $0 input and output (262,144-token context); :free limits are 20 requests/minute and 50 requests/day (1,000/day after purchasing at least 10 credits)
+expiry_date: null
+source_url: https://openrouter.ai/liquid/lfm-3-1.7b:free
+verified_date: 2026-12-14
+verification: social_proof
+review_status: under-review
+signup: required
