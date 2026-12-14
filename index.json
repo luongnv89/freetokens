@@ -1,9 +1,24 @@
 {
-  "generated_at": "2026-12-14T02:08:43Z",
-  "count": 398,
-  "active_count": 318,
+  "generated_at": "2026-12-14T02:18:35Z",
+  "count": 397,
+  "active_count": 317,
   "expired_count": 80,
   "offers": [
+    {
+      "slug": "openrouter-lfm-3-1-7b-free",
+      "title": "LFM3-1.7B Free (OpenRouter)",
+      "provider": "OpenRouter",
+      "category": "api_provider",
+      "amount": "Free liquid/lfm-3-1.7b:free inference at $0 input and output (262,144-token context); :free limits are 20 requests/minute and 50 requests/day (1,000/day after purchasing at least 10 credits)",
+      "expiry_date": null,
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "verified_date": "2026-12-14",
+      "added_date": "2026-12-14",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "huawei-cloud-startup-program",
       "title": "Huawei Cloud Startup Program — Up to $150,000 Cloud Credits",
@@ -6005,36 +6020,6 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
-    },
-    {
-      "slug": "logfare-free-standard-models",
-      "title": "Logfare — Free LLM Inference API (Standard Models)",
-      "provider": "Logfare",
-      "category": "api_provider",
-      "amount": "Free API access to Standard-tier models with fair-use limits (new accounts 500 requests/day, regular accounts 2,500 requests/day); no credit card; every request is logged",
-      "expiry_date": null,
-      "source_url": "https://logfare.ai/",
-      "verified_date": "2026-12-14",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "openrouter-lfm-3-1-7b-free",
-      "title": "LFM3-1.7B Free (OpenRouter)",
-      "provider": "OpenRouter",
-      "category": "api_provider",
-      "amount": "Free liquid/lfm-3-1.7b:free inference at $0 input and output (262,144-token context); :free limits are 20 requests/minute and 50 requests/day (1,000/day after purchasing at least 10 credits)",
-      "expiry_date": null,
-      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
-      "verified_date": "2026-12-14",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
     }
   ],
   "always_free": [
