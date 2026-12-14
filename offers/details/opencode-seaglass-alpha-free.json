@@ -17,6 +17,12 @@
       "author": "bebu",
       "text": "A new free model just landed on OpenCode! 👀 Seaglass Alpha Free is now available on OpenCode. No announcement or model details, just a quiet release. go and try!",
       "handle": "@bebuu_ai"
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/opencode/pull/70368",
+      "title": "docs(console): deprecate Seaglass Alpha Free",
+      "text": "Seaglass Alpha Free (seaglass-alpha-free) is deprecated: registry live rev 2928 answers it with 410 ModelDeprecated (\"Model seaglass-alpha-free has been deprecated.\")."
     }
   ]
 }
