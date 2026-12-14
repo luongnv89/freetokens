@@ -23,6 +23,12 @@
       "url": "https://opencode.ai/docs/console/models/",
       "title": "Models (OpenCode docs)",
       "text": "Inkling 2 Small Free is free on OpenCode for a limited time. It's not available in the European Union, Iceland, Liechtenstein, Norway, Cuba, Iran, ..."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/opencode/pull/64940",
+      "title": "docs: deprecate Inkling 2 Small Free",
+      "text": "Inkling 2 Small Free is deprecated in the inference registry (live revision 2376) and the provider is taking it down today."
     }
   ]
 }

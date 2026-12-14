@@ -10,6 +10,12 @@
       "url": "https://opencode.ai/v2/docs/console/models/",
       "title": "Models",
       "text": "LongCat 2.5 Free is free on OpenCode for a limited time, with a limit of 100 requests per day. Its provider follows a zero-retention policy and does not use your data for model training. It's hosted in China. Pricing: LongCat 2.5 Free | Free | Free | Free | -"
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/opencode/pull/65196",
+      "title": "docs(go): add LongCat 2.5, deprecate LongCat 2.0 and LongCat 2.5 Free",
+      "text": "Adds LongCat 2.5 to OpenCode Go in place of LongCat 2.0 (same limits, hosted in China so it requires Global regions) and deprecates LongCat 2.0 and LongCat 2.5 Free across the Go page limits, the Go docs, and the Console models docs."
     }
   ]
 }
