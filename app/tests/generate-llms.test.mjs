@@ -379,3 +379,26 @@ describe("generate-llms trust qualifications (#509)", () => {
     );
   });
 });
+
+describe("generate-llms ambassador programs (#918)", () => {
+  it("carries the category and a requirements line only for ambassador offers", () => {
+    const { full } = runGenerator({
+      offers: [
+        offer(1, 0, { slug: "amb", category: "ambassador" }),
+        offer(2, 0, { slug: "plain" }),
+      ],
+    });
+    const block = (slug) => {
+      const start = full.indexOf(`/offers/${slug}.html`);
+      const head = full.lastIndexOf("\n### ", start);
+      const end = full.indexOf("\n### ", start);
+      return full.slice(head, end === -1 ? undefined : end);
+    };
+    const amb = block("amb");
+    expect(amb).toContain("- Category: ambassador");
+    expect(amb).toMatch(
+      /- Requirements: apply, get selected, then create the content or community work/,
+    );
+    expect(block("plain")).not.toContain("- Requirements:");
+  });
+});

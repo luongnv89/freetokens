@@ -17,6 +17,7 @@ import {
 } from "../lib/analytics";
 import { DISMISSED_KEY, PREFS_KEY, SAVED_KEY } from "../lib/personalState";
 import { PAGE_SIZE } from "../lib/pagination";
+import { CATEGORIES } from "../lib/offers";
 import type { Offer, OffersIndex } from "../lib/offers";
 
 const MID = "G-TESTID12345";
@@ -428,6 +429,45 @@ describe("HomePage deep link and popstate", () => {
     expect(listedSlugs()).toEqual(DEFAULT_ORDER);
     expect(screen.getByLabelText("Sort")).toHaveValue("");
   });
+});
+
+describe("HomePage category chips: icon and active state (#918)", () => {
+  // A chip whose <use> points at a symbol missing from the page sprite
+  // renders a blank gap before its label, so resolve every href in-document.
+  it.each([...CATEGORIES])(
+    "the %s chip shows a sprite icon that resolves in the page",
+    (cat) => {
+      render(<HomePage index={index} />);
+      const href = categoryChip(cat)
+        ?.querySelector("svg.tag-i use")
+        ?.getAttribute("href");
+      expect(href).toBe(`#ti-${cat}`);
+      const symbol = document.querySelector(`symbol${href}`);
+      expect(symbol, cat).not.toBeNull();
+      expect(symbol?.innerHTML.length ?? 0, cat).toBeGreaterThan(0);
+    },
+  );
+
+  it.each([...CATEGORIES])(
+    "marks the %s chip pressed on a ?category= deep link and on click",
+    (cat) => {
+      setSearch(`?category=${cat}`);
+      const { unmount } = render(<HomePage index={index} />);
+      expect(categoryChip(cat)).toHaveAttribute("aria-pressed", "true");
+      expect(
+        document.querySelectorAll('[data-ft-category][aria-pressed="true"]'),
+      ).toHaveLength(1);
+      unmount();
+
+      setSearch("");
+      render(<HomePage index={index} />);
+      fireEvent.click(categoryChip(cat));
+      expect(new URLSearchParams(window.location.search).get("category")).toBe(
+        cat,
+      );
+      expect(categoryChip(cat)).toHaveAttribute("aria-pressed", "true");
+    },
+  );
 });
 
 describe("HomePage three-dimension filters (#126)", () => {

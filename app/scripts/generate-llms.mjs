@@ -368,6 +368,12 @@ function buildFullHeader(emittedCount) {
   return lines.join("\n");
 }
 
+// Ambassador programs (#918) need an application, selection and content
+// work; the export says so in words, mirroring AMBASSADOR_NOTE in
+// src/lib/offers.ts.
+const AMBASSADOR_REQUIREMENTS =
+  "apply, get selected, then create the content or community work the program asks for (ambassador program, not a no-strings freebie)";
+
 function buildOfferBlock(offer) {
   const url = `${baseUrl}/offers/${offer.slug}.html`;
   const detail = details[offer.slug];
@@ -380,6 +386,9 @@ function buildOfferBlock(offer) {
   lines.push(`- Provider: ${offer.provider}`);
   lines.push(`- Category: ${offer.category}`);
   lines.push(`- Amount: ${offer.amount}`);
+  if (offer.category === "ambassador") {
+    lines.push(`- Requirements: ${AMBASSADOR_REQUIREMENTS}`);
+  }
   lines.push(
     `- Status: ${offer.status} — enrollment deadline: ${offer.expiry_date ?? "none (ongoing)"}`,
   );

@@ -68,6 +68,7 @@ export const CATEGORIES = [
   "image",
   "voice",
   "video",
+  "ambassador",
   "startup_program",
   "student",
   "oss_program",
@@ -82,6 +83,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   startup_program: "Startup programs",
   student: "Student",
   oss_program: "OSS program",
+  ambassador: "Ambassador",
 };
 
 // Evidence level (`verification`). The labels deliberately avoid the word
@@ -165,6 +167,21 @@ export function relativeDate(iso: string, today: string): string {
  * says so with COMMUNITY_BADGE_LABEL.
  */
 export type Community = NonNullable<Offer["community"]>;
+
+/**
+ * Ambassador programs (#918): free credits or plans (sometimes cash) given to
+ * people who apply, are selected and then create content or community work.
+ * They are a real way to get free tokens but never a no-strings freebie, so
+ * every card and detail page says so in words.
+ */
+export const AMBASSADOR_ROW_NOTE =
+  "Requires an application, selection and content work";
+export const AMBASSADOR_NOTE =
+  "Ambassador program, not a no-strings freebie: you apply, the company selects who joins, and members must create the content or community work the program asks for.";
+
+export function isAmbassador(offer: Pick<Offer, "category">): boolean {
+  return offer.category === "ambassador";
+}
 
 export const COMMUNITY_BADGE_LABEL = "Community · not verified by freetokens";
 export const COMMUNITY_BADGE_TITLE =

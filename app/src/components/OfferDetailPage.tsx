@@ -1,8 +1,10 @@
 import { useMemo } from "react";
 import {
+  AMBASSADOR_NOTE,
   CATEGORY_LABELS,
   atHandle,
   humanDate,
+  isAmbassador,
   isCommunity,
   isXPost,
   type OffersIndex,
@@ -255,6 +257,14 @@ export default function OfferDetailPage({
                 the prose for reading order, and grid placement handles the
                 visual column without reordering the document. */}
               <aside className="od-rail" aria-label="Offer summary">
+                {/* Ambassador programs (#918) need an application, selection
+                    and content work; the rail states it before the claim
+                    button so nobody mistakes one for a freebie. */}
+                {isAmbassador(offer) ? (
+                  <p className="od-ambassador" role="note">
+                    {AMBASSADOR_NOTE}
+                  </p>
+                ) : null}
                 {offer.status !== "expired" ? (
                   <p className="od-hero-cta">
                     <ClaimCta offer={offer} />

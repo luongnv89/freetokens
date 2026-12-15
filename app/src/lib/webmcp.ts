@@ -210,6 +210,7 @@ function buildTools(index: OffersIndex, navigate: Navigate): ModelContextTool[] 
           "image",
           "voice",
           "video",
+          "ambassador",
           "startup_program",
           "student",
           "oss_program",

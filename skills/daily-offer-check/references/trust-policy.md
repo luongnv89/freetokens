@@ -30,6 +30,9 @@ When sources disagree, the official information wins and the verdict follows it:
 - **expired**: explicit official evidence says this offer ended or is
   withdrawn. A 404, timeout, paywall, missing mention, or old deadline alone
   is insufficient.
+  For an ambassador program (`category: ambassador`), the official program
+  page saying applications are closed or paused, or the cohort is full, is
+  that explicit evidence (`skills/offer-updater/references/ambassador.md`).
 - **conflict**: official pages contradict each other on the same term with no
   clearly newer dated statement, or the official change is one `updates`
   cannot express (different program, provider, category, or official URL).

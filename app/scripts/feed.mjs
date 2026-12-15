@@ -35,6 +35,7 @@ const CATEGORY_LABELS = {
   startup_program: "Startup programs",
   student: "Student",
   oss_program: "OSS program",
+  ambassador: "Ambassador",
 };
 
 // html.escape(s, quote=True): & < > " and apostrophe as &#x27; (not &apos;).

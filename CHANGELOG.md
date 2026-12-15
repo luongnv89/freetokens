@@ -5,6 +5,18 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 
 ## Unreleased
 
+- **Ambassador programs (#918):** a new offer category, `ambassador`, for
+  AI companies that give free credits or plans (sometimes plus cash) to
+  people who apply, are selected and then create content or community work.
+  Each card shows an "Ambassador" tag and the line "Requires an application,
+  selection and content work"; the detail page states the requirement in its
+  summary rail; the home page gets an Ambassador filter chip
+  (`?category=ambassador`); `index.json`, the llms files and the Markdown
+  pages carry the category plus a `Requirements:` line. The offer-hunter,
+  daily-offer-check and offer-updater skills follow
+  `skills/offer-updater/references/ambassador.md`: the source is the
+  official program page, the amount quotes only what it gives, and a program
+  ends when that page closes applications.
 - **llms-full budget order (#920):** free offers get the 200KB
   `llms-full.txt` budget first; deals and then hackathons only fill the bytes
   the offers leave, so a growing events section no longer pushes free offers

@@ -63,7 +63,13 @@ const APP_ROOT = path.resolve(import.meta.dirname, "..");
 // (credits and themes no longer share the meta cell), the "Event page" link,
 // and a no-wrap deadline rail — measured 60,910 raw, so the ceiling moves to
 // 61,000.
-const PYTHON_INLINE_CSS_BYTES = 61_000;
+//
+// 2026-12-15 (#918): ambassador programs — the category hue on the badge,
+// filter chip, row spine and related card, the row's extra "apply, get
+// selected, create content" grid area (wide and narrow layouts), and the
+// detail page's requirements note — measured 61,826 raw, so the ceiling
+// moves to 62,000.
+const PYTHON_INLINE_CSS_BYTES = 62_000;
 
 function cssBytesIn(dir) {
   let total = 0;

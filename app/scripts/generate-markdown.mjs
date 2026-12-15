@@ -51,7 +51,14 @@ const CATEGORY_LABELS = {
   startup_program: "Startup programs",
   student: "Student",
   oss_program: "OSS program",
+  ambassador: "Ambassador",
 };
+
+// Ambassador programs (#918) need an application, selection and content
+// work; the export says so in words, mirroring AMBASSADOR_NOTE in
+// src/lib/offers.ts.
+const AMBASSADOR_REQUIREMENTS =
+  "apply, get selected, then create the content or community work the program asks for (ambassador program, not a no-strings freebie)";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_BASE_URL = "https://freetokens.custats.info";
@@ -202,6 +209,9 @@ function buildOfferMarkdown(offer) {
   lines.push(
     `- Category: ${CATEGORY_LABELS[offer.category] ?? offer.category} (\`${offer.category}\`)`,
   );
+  if (offer.category === "ambassador") {
+    lines.push(`- Requirements: ${AMBASSADOR_REQUIREMENTS}`);
+  }
   lines.push(
     `- Status: ${offer.status} — enrollment deadline: ${offer.expiry_date ?? "none (ongoing)"}`,
   );

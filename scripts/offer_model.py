@@ -22,6 +22,7 @@ CATEGORIES = (
     "image",
     "voice",
     "video",
+    "ambassador",
     "startup_program",
     "student",
     "oss_program",
@@ -35,6 +36,7 @@ CATEGORY_LABELS = {
     "startup_program": "Startup programs",
     "student": "Student",
     "oss_program": "OSS program",
+    "ambassador": "Ambassador",
 }
 # Absolute site origin used ONLY where syndication formats require it: RSS
 # item/channel links must be absolute per the RSS 2.0 spec (and the W3C feed
@@ -241,6 +243,8 @@ def community_entry(offer: dict) -> dict:
 # as an endorsement of the offer rather than a description of it.
 # NOTE ON `oss_program`: same rule — it is royal blue, not green, so an open
 # source listing can never be mistaken for a verified/no-sign-up claim.
+# NOTE ON `ambassador` (#918): deep raspberry, distinct from video's rose and
+# startup_program's fuchsia; never green, for the same reason.
 TAG_HUES = {
     # value: (hex, contrast-vs-white)
     "api_provider": ("#3538cd", 8.08),
@@ -251,6 +255,7 @@ TAG_HUES = {
     "startup_program": ("#a21caf", 6.33),
     "student": ("#c2410c", 5.18),
     "oss_program": ("#1e40af", 8.72),
+    "ambassador": ("#9d174d", 7.88),
     "review_verified": ("#15803d", 5.02),
     "social_proof": ("#1e3a5f", 11.50),
     "unverified": ("#5f6673", 5.78),
@@ -299,6 +304,9 @@ TAG_ICONS = {
     '<circle cx="12" cy="18" r="3"/>'
     '<path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/>'
     '<path d="M12 12v3"/>',
+    "ambassador": '<path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/>'
+    '<path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"/>'
+    '<path d="M8 6v8"/>',
     # Verification: how hard the listing was CHECKED. The glyphs form their
     # own ladder -- hearsay bubble, open question.
     "review_verified": '<circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.7 2.7L16 9.4"/>',

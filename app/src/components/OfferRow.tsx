@@ -1,10 +1,12 @@
 import {
+  AMBASSADOR_ROW_NOTE,
   CATEGORY_LABELS,
   SIGNUP_LABELS,
   SIGNUP_TITLES,
   VERIFICATION_LABELS,
   VERIFICATION_TITLES,
   humanDate,
+  isAmbassador,
   isCommunity,
   relativeDate,
   type Offer,
@@ -189,6 +191,12 @@ export function OfferRow({
           </a>
         </h2>
         <p className="r-amount">{offer.amount}</p>
+        {/* Ambassador requirements line (#918). A community row keeps its
+            own grid (its badge already says it is unverified), so the line
+            and its grid area apply to regular listings only. */}
+        {isAmbassador(offer) && !community ? (
+          <p className="r-ambassador">{AMBASSADOR_ROW_NOTE}</p>
+        ) : null}
         {community ? (
           <CommunityRowLine community={community} title={offer.title} />
         ) : null}

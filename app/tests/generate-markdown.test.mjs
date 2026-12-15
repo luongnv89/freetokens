@@ -314,3 +314,22 @@ describe("markdown twin category labels", () => {
     }
   });
 });
+
+describe("markdown twin ambassador programs (#918)", () => {
+  it("labels the category Ambassador and states the requirements", () => {
+    const { distDir, read } = runGenerator({
+      offers: [
+        offer(1, { category: "ambassador" }),
+        offer(2, { category: "coding" }),
+      ],
+    });
+    try {
+      const twin = read("offers/test-offer-1.md");
+      expect(twin).toContain("- Category: Ambassador (`ambassador`)");
+      expect(twin).toMatch(/- Requirements: apply, get selected, then create/);
+      expect(read("offers/test-offer-2.md")).not.toContain("- Requirements:");
+    } finally {
+      rmSync(path.dirname(distDir), { recursive: true, force: true });
+    }
+  });
+});

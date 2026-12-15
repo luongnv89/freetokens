@@ -98,6 +98,7 @@ Use that same `$today` for the branch name, `--today` flags, issue input, and PR
 - **scope gate** — `scripts/check_scope.py` exits 0: the diff touches only existing offer YAMLs (safe-write fields), reference traces (append or refresh), and the three generated artifacts.
 - **clean** — an `/issue-pr-review` round whose summary is its *Clean PR* block (`◆ PR Review: #<pr> (pass N — clean)`, `Result: PASS`) and whose round gate committed nothing; `head` is then the PR's `headRefOid`.
 - **empty-diff exception** — zero writes ⇒ no issue, no PR. Report instead; optionally comment on an open issue whose title contains `stale content`.
+- **ambassador program** — `category: ambassador` (#918). Re-check it on its official program page; it is **expired** when that page closes applications (closed, paused, cohort full), live while the page still offers a live apply step (`references/trust-policy.md`, `skills/offer-updater/references/ambassador.md`).
 - **fail-soft** — one dead URL or crashed worker does not abort the catalog. Mark that slug **unverifiable** and continue.
 
 ## Step Completion Reports

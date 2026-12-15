@@ -39,6 +39,10 @@ const TAG_TO_LUCIDE = {
     icon: "git-fork",
     note: "fork glyph for open source programs; hand-drawn python set uses the same three-node fork",
   },
+  ambassador: {
+    icon: "megaphone",
+    note: "megaphone for ambassador programs (apply, get selected, create content); hand-drawn python set uses the same megaphone",
+  },
   review_verified: {
     icon: "circle-check",
     note: "same circle+check seal as the former hand_verified tag",

@@ -236,6 +236,24 @@ describe("search_offers tool", () => {
     ]);
   });
 
+  it("advertises the ambassador category (#918)", async () => {
+    const registerTool = stubModelContext("document");
+    registerWebMcpTools(index);
+    const tool = registeredTools(registerTool).find(
+      (t) => t.name === "search_offers",
+    )!;
+    const schema = tool.inputSchema as {
+      properties: { category: { enum: string[] } };
+    };
+    expect(schema.properties.category.enum).toContain("ambassador");
+  });
+
+  it("keeps an ambassador filter in the applied state (#918)", async () => {
+    const result = await run({ category: "ambassador" });
+    expect(result.applied_state).toEqual({ category: "ambassador" });
+    expect(result.results_url).toContain("category=ambassador");
+  });
+
   it("keeps an oss_program filter in the applied state", async () => {
     const result = await run({ category: "oss_program" });
     expect(result.applied_state).toEqual({ category: "oss_program" });
@@ -256,7 +274,7 @@ describe("search_offers tool", () => {
   });
 
   it("drops values the URL-state whitelist would reject", async () => {
-    const result = await run({ category: "student", sort: "bogus" });
+    const result = await run({ category: "bogus_category", sort: "bogus" });
     expect(result.applied_state).toEqual({});
     expect(result.total).toBe(2);
   });

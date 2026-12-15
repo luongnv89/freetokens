@@ -1,6 +1,7 @@
 // Parity with scripts/build.py ftParseState / ftSerializeState.
 // Whitelist-only: unknown params are dropped, matching the analytics
 // privacy stance of never persisting arbitrary query strings.
+import { CATEGORIES } from "./offers";
 
 // `amount` was removed (#508): the catalog carries dollars, tokens, credits,
 // characters, minutes and requests in one free-text field, so any single
@@ -37,16 +38,10 @@ export type UrlState = {
   page: number;
 };
 
+// The category whitelist is the chip list itself (#918): a hand-kept copy
+// drifted and dropped `student`, so ?category=student never pressed its chip.
 const VALID: Record<FilterDimension, readonly string[]> = {
-  category: [
-    "api_provider",
-    "coding",
-    "image",
-    "voice",
-    "video",
-    "startup_program",
-    "oss_program",
-  ],
+  category: CATEGORIES,
   verification: ["social_proof", "unverified"],
   signup: ["none", "required"],
 };

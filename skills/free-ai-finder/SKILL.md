@@ -39,7 +39,7 @@ Pick the first row that matches.
 - **need profile**: `categories` (from `api_provider`, `coding`, `image`,
   `voice`, `video`), 2–6 specific `keywords`, the stated `constraints`
   (no card, region, commercial use), `eligible` (`student`, `startup`,
-  `oss`), and `promo_slots`.
+  `oss`, `ambassador`), and `promo_slots`.
 - **catalog**: freetokens.custats.info, read by `scripts/catalog_match.py`.
 - **official source**, **web find**, and the catalog trust labels: defined in
   `references/trust-rules.md`.
@@ -47,7 +47,8 @@ Pick the first row that matches.
   discounted paid price with its regular price and end date.
 - **card state**: `no-card`, `card`, or `unknown`, from official or catalog
   text only.
-- **gated**: student, startup, and open-source programs.
+- **gated**: student, startup, and open-source programs, and ambassador
+  programs (apply, get selected, create content).
 - **checkpoint**: the user's reply after one claim step.
 - **secret-safe**: never ask for, accept, or repeat passwords, card numbers,
   one-time codes, or API keys.
@@ -82,7 +83,8 @@ python3 "<skill-dir>/scripts/catalog_match.py" --categories voice \
   --keywords "tts,text-to-speech,speech-to-text,transcription" --max 15
 ```
 
-Add `--eligible student` (or `startup`, `oss`) only when the user said so.
+Add `--eligible student` (or `startup`, `oss`) only when the user said so,
+and `--eligible ambassador` only when they will apply and create content.
 Then:
 
 1. Drop each match that does not fit the need (a TTS-only offer for a
