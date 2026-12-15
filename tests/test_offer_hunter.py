@@ -134,6 +134,47 @@ class OfferHunterTests(unittest.TestCase):
                 self.assertIn('value floor', doc['rejected'][0]['reason'])
                 self.assertIn(reason, doc['rejected'][0]['reason'])
 
+    def test_ambassador_vague_phrases_rejected(self):
+        for benefit in ('tokens of appreciation', 'membership in our private community',
+                        'pro tips', 'we plan meetups'):
+            with self.subTest(benefit=benefit):
+                doc = self.shortlist([self.ambassador(benefit, f'Ambassadors get {benefit}.')])
+                self.assertEqual(doc['selected'], [])
+                self.assertIn('no concrete benefit', doc['rejected'][0]['reason'])
+
+    def test_ambassador_one_word_benefit_rejected(self):
+        for benefit in ('credits', 'Stipend'):
+            with self.subTest(benefit=benefit):
+                doc = self.shortlist([self.ambassador(benefit, f'Ambassadors get {benefit}.')])
+                self.assertEqual(doc['selected'], [])
+                self.assertIn('single word', doc['rejected'][0]['reason'])
+
+    def test_ambassador_benefit_matches_whole_words_only(self):
+        doc = self.shortlist([self.ambassador('API credits and Pro',
+                                              'Ambassadors get API credits and Program access.')])
+        self.assertEqual(doc['selected'], [])
+        self.assertIn('not quoted verbatim', doc['rejected'][0]['reason'])
+        doc = self.shortlist([self.ambassador('api credits and PRO plan',
+                                              'Ambassadors get API credits and\n Pro plan access.')])
+        self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
+
+    def test_catalog_ambassador_benefits_pass(self):
+        # Benefit sentences quoted in offers/*ambassador*.yaml headers.
+        quotes = {
+            'capy': ('A free Capy Max plan', 'A free Capy Max plan on one Capy organization.'),
+            'firecrawl': ('250,000 credits / month', 'Ambassador 250,000 credits / month'),
+            'heygen': ('complimentary HeyGen generative credits',
+                       'Be award complimentary HeyGen generative credits to create more videos.'),
+            'kimi': ('Receive Kimi API credits',
+                     'Receive Kimi API credits, ambassador resources, and community support.'),
+            'mistral': ('free API credits on Studio',
+                        'Free credits: Mistral Ambassadors will receive free API credits on Studio.'),
+        }
+        for name, (benefit, page) in quotes.items():
+            with self.subTest(offer=name):
+                doc = self.shortlist([self.ambassador(benefit, page)])
+                self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
+
     def test_ambassador_benefit_must_come_from_the_official_site(self):
         lead = self.ambassador('a free Pro plan and API credits', 'Apply to become an ambassador.')
         lead['references'].append({'url': 'https://blog.other.example/nova', 'title': 'Blog',

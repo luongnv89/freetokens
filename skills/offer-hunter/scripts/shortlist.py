@@ -26,9 +26,15 @@ SCORE_CAP = 1000
 LEAD_TYPES = ('x', 'reddit', 'link')
 OFFER_KEYS = ('title', 'provider', 'category', 'amount', 'expiry_date', 'source_url', 'signup')
 FLOOR = f'below the value floor (${MIN_USD} or {MIN_TOKENS:,} tokens per month-equivalent)'
-# An ambassador program's quoted benefit must name one of these; "perks" alone does not.
-CONCRETE_BENEFIT = re.compile(r'\b(credits?|tokens?|plans?|subscriptions?|memberships?|api|'
-                              r'stipends?|compute|gpus?|pro)\b', re.IGNORECASE)
+# An ambassador program's quoted benefit must name one of these phrases (full list:
+# references/trust-and-value.md); "perks", "pro tips" or "tokens of appreciation" do not.
+CONCRETE_BENEFIT = re.compile(
+    r'\bcredits?\b'  # API/free/AI/GPU credits, "250,000 credits", or plain credits
+    r'|\b(?:free|pro|max|core)\s+plans?\b'
+    r'|\bsubscriptions?\b'  # monthly, annual or plain
+    r'|\bapi\s+access\b'
+    r'|\b(?:gpu|compute)\s+hours?\b'
+    r'|\bstipends?\b', re.IGNORECASE)
 
 
 class Bad(Exception):
@@ -123,9 +129,9 @@ def squash(value):
 def floor_rejection(record, offer):
     """Reason an offer under the floor is rejected, or None for an exempt ambassador program.
 
-    `category: ambassador` is exempt when `value.benefit` names a concrete benefit
-    (credits, tokens, a plan, API access, a stipend) quoted verbatim from a
-    reference on the source_url site (#928).
+    `category: ambassador` is exempt when `value.benefit` is a multi-word phrase
+    naming a concrete benefit (CONCRETE_BENEFIT) and appears as a whole phrase,
+    case and whitespace aside, in a reference on the source_url site (#928).
     """
     if offer['category'] != 'ambassador':
         return FLOOR
@@ -134,10 +140,13 @@ def floor_rejection(record, offer):
         return f'{FLOOR}; an ambassador program needs value.benefit quoted from its official page'
     if not CONCRETE_BENEFIT.search(benefit):
         return (f'{FLOOR}; value.benefit names no concrete benefit '
-                '(credits, tokens, a plan, API access or a stipend)')
+                '(credits, a free or paid plan, a subscription, API access or a stipend)')
+    if len(squash(benefit).split()) < 2:
+        return f'{FLOOR}; value.benefit is a single word; quote the whole benefit phrase'
     official = [record['quote']] + [ref['text'] for ref in record['references']
                                     if site(ref['url']) == site(offer['source_url'])]
-    if not any(squash(benefit) in squash(page) for page in official):
+    phrase = re.compile(r'(?<!\w)' + re.escape(squash(benefit)) + r'(?!\w)', re.IGNORECASE)
+    if not any(phrase.search(squash(page)) for page in official):
         return f'{FLOOR}; value.benefit is not quoted verbatim from an official page'
     return None
 
