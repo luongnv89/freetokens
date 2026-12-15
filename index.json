@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T10:13:51Z",
-  "count": 398,
-  "active_count": 310,
+  "generated_at": "2026-12-15T10:27:01Z",
+  "count": 399,
+  "active_count": 311,
   "expired_count": 88,
   "offers": [
     {
@@ -6035,6 +6035,21 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "grok-for-builders",
+      "title": "Grok for Builders — Free Grok Ultra for Developers and OSS Maintainers",
+      "provider": "SpaceX Super Intelligence (Grok)",
+      "category": "oss_program",
+      "amount": "Grok Ultra subscription (listed at $200/month) for accepted developers and open-source maintainers building with Grok, plus early access to new features and a direct line to the Grok team; application required, duration not stated; API usage is billed separately",
+      "expiry_date": null,
+      "source_url": "https://grok.com/builders",
+      "verified_date": "2026-12-15",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "verified",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
