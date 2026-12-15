@@ -23,6 +23,12 @@
       "url": "https://www.requesty.ai/free-models",
       "title": "Free AI Models & Free LLM API: Run LLMs Free for Coding | Requesty",
       "text": "A free AI API with 200 requests per day: run free LLMs for coding, chat and agents. ... You get 200 requests per day at no cost, with no credit card required."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.requesty.ai/features/free-models.md",
+      "title": "Free Models",
+      "text": "nvidia/nemotron-3-super-120b-a12b Free; poolside/laguna-m.1 Free; google/gemma-4-31b-it Free; mistral/leanstral-1-5 Free. New organizations 200 requests per day, 20 requests per minute; Paying organizations 1,000 / 60."
     }
   ]
 }
