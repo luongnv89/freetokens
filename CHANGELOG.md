@@ -5,6 +5,14 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 
 ## Unreleased
 
+- **llms-full budget order (#920):** free offers get the 200KB
+  `llms-full.txt` budget first; deals and then hackathons only fill the bytes
+  the offers leave, so a growing events section no longer pushes free offers
+  out. A trimmed section says "This export shows N of M …", and a section
+  that does not fit is left out (`llms.txt` still lists every deal and
+  hackathon, and the footer links both pages). A hackathon whose prize
+  `total` is `unknown` now shows its quoted per-place prize lines in the llms
+  files instead of "prizes: unknown".
 - **Hackathons (#848):** a separate `hackathon` kind for upcoming AI/ML,
   LLM/agent and developer-tools hackathons with prizes or API credits.
   Events are `hackathons/<slug>.yaml` files (schema
