@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:54:13Z",
+  "generated_at": "2026-12-15T18:25:06Z",
   "count": 406,
   "active_count": 318,
   "expired_count": 88,
@@ -6235,6 +6235,19 @@
     },
     {
       "kind": "deal",
+      "slug": "notchlive-pro",
+      "title": "NotchLive Pro — Year-end sale",
+      "provider": "NotchLive",
+      "category": "ai_tool_api",
+      "discount": "20% off NotchLive Pro",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-17",
+      "source_url": "https://notchlive.app/pricing",
+      "verified_date": "2026-12-15",
+      "description": "Private live captions, dictation, translation and transcripts for Mac, shown in the notch. The sale ends on 17 December 2026, 17:00 UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "synthesia-yearly-plans",
       "title": "Synthesia Pro and Team — Holiday Season",
       "provider": "Synthesia",
@@ -6246,6 +6259,21 @@
       "source_url": "https://www.synthesia.io/pricing",
       "verified_date": "2026-12-15",
       "description": "AI video platform with lifelike AI avatars. For new customers and users upgrading from the starter tier, not current paid subscribers. Ends 21 Dec 2026, 10:00 GMT."
+    },
+    {
+      "kind": "deal",
+      "slug": "ave-pro-lifetime",
+      "title": "AVE Pro Lifetime — Year-end sale",
+      "provider": "AVE",
+      "category": "ai_tool_api",
+      "discount": "Save 30% on AVE Pro Lifetime",
+      "regular_price": "$99 once",
+      "deal_price": "$69.30 once",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-24",
+      "source_url": "https://www.aivideoeditor.app/pro/",
+      "verified_date": "2026-12-15",
+      "description": "AI video editor for Mac. The sale covers the Pro Lifetime licence only; the page's countdown ends on 24 December 2026, 17:00 UTC."
     },
     {
       "kind": "deal",
@@ -6275,6 +6303,21 @@
       "source_url": "https://ulazai.com/christmas-deal/",
       "verified_date": "2026-12-15",
       "description": "AI image, video and music studio. The discount is applied at checkout. The page prints no year for 24 December."
+    },
+    {
+      "kind": "deal",
+      "slug": "evoto-annual-plans",
+      "title": "Evoto annual plans — Christmas",
+      "provider": "Evoto",
+      "category": "ai_tool_api",
+      "discount": "15% to 20% off the first year of annual plans",
+      "regular_price": "139€/year (Basic Plan-1600)",
+      "deal_price": "111€ first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://www.evoto.ai/pricing",
+      "verified_date": "2026-12-15",
+      "description": "AI portrait retouching and color correction for Mac and Windows. Starter Plan-800 shows 15% off and Basic plans 20% off the first year; eligible plans also get Christmas and Winter editing assets. Prices shown vary by region."
     },
     {
       "kind": "deal",
@@ -6425,6 +6468,19 @@
     },
     {
       "kind": "deal",
+      "slug": "happywan-annual-plans",
+      "title": "HappyWan annual plans — Holiday Special",
+      "provider": "HappyWan",
+      "category": "ai_tool_api",
+      "discount": "50% off every annual plan",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://happy-wan.tv/pricing",
+      "verified_date": "2026-12-15",
+      "description": "AI video generation with credit-based plans. The holiday price applies to annual billing; Pro annual also gets 30% bonus credits. Ends December 31, 2026, 23:59 PT."
+    },
+    {
+      "kind": "deal",
       "slug": "ibm-bob-annual",
       "title": "IBM Bob annual subscriptions — 20% off",
       "provider": "IBM",
@@ -6435,6 +6491,21 @@
       "source_url": "https://www.ibm.com/products/ai-coding-agent/pricing",
       "verified_date": "2026-12-15",
       "description": "IBM Bob is IBM's AI coding agent. The page shows no annual list price for the discount."
+    },
+    {
+      "kind": "deal",
+      "slug": "massed-compute-rtx-pro-6000",
+      "title": "RTX PRO 6000 GPU instances — Christmas and New Year",
+      "provider": "Massed Compute",
+      "category": "agent_compute",
+      "discount": "$1.99 per GPU per hour on 4x and 8x RTX PRO 6000 Blackwell",
+      "deal_price": "$1.99 per GPU per hour",
+      "promo_code": "RTXP6K-YE26",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://massedcompute.com/rtx-pro-6000-year-end/",
+      "verified_date": "2026-12-15",
+      "description": "On-demand 4x and 8x RTX PRO 6000 Blackwell GPU instances, billed hourly with no contract. Enter the code before you deploy; it works on new deployments through 23:59 UTC on December 31, 2026, while supplies last."
     },
     {
       "kind": "deal",
@@ -6494,6 +6565,32 @@
     },
     {
       "kind": "deal",
+      "slug": "synthesys-plans",
+      "title": "Synthesys plans — Christmas sale",
+      "provider": "Synthesys",
+      "category": "ai_tool_api",
+      "discount": "25% off your first year (yearly) or first 3 months (monthly)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.synthesys.io/pricing/",
+      "verified_date": "2026-12-15",
+      "description": "AI video, avatar and voice tools for UGC-style ads. The discount is applied at checkout; ends Thursday 31 December, 23:59 UK time."
+    },
+    {
+      "kind": "deal",
+      "slug": "voicemaker-yearly-plans",
+      "title": "Voicemaker yearly Creator and Pro — Year-End Sale",
+      "provider": "Voicemaker",
+      "category": "ai_tool_api",
+      "discount": "20% off yearly Creator and Pro plans",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://voicemaker.in/pricing",
+      "verified_date": "2026-12-15",
+      "description": "AI text-to-speech. The year-end coupon covers the yearly Creator and Pro plans paid by card."
+    },
+    {
+      "kind": "deal",
       "slug": "voxwrite-lifetime-saas",
       "title": "VoxWrite lifetime and subscription — Black Friday",
       "provider": "VoxWrite",
@@ -6549,6 +6646,22 @@
       "expiry_date": "2027-01-01",
       "source_url": "https://fluentmac.app/",
       "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
+      "slug": "avclabs-video-enhancer-ai",
+      "title": "AVCLabs Video Enhancer AI — Christmas Special",
+      "provider": "AVCLabs",
+      "category": "ai_tool_api",
+      "discount": "Save up to $150",
+      "regular_price": "$299.90 lifetime",
+      "deal_price": "$149.90 lifetime",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date (\"Time Limited Offer\"); the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.avclabs.com/hot-deals/",
+      "verified_date": "2026-12-15",
+      "description": "AI video upscaler and enhancer for Windows and Mac. The Christmas price is on the lifetime licence; the page also discounts the AVCLabs AI Suite bundle."
     },
     {
       "kind": "deal",
@@ -6623,6 +6736,36 @@
       "source_url": "https://skylum.com/",
       "verified_date": "2026-12-15",
       "description": "AI photo editor for desktop, web and mobile with generative and AI masking tools. Prices shown vary by region."
+    },
+    {
+      "kind": "deal",
+      "slug": "unifab-all-in-one",
+      "title": "UniFab All-In-One — Christmas Sale",
+      "provider": "UniFab",
+      "category": "ai_tool_api",
+      "discount": "36% off All-In-One, plus up to $20 off with a gift box coupon",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.unifab.ai/promotion.htm",
+      "verified_date": "2026-12-15",
+      "description": "UniFab All-In-One, a 30-in-1 AI video enhancer suite (upscaling, denoising, frame interpolation) for desktop."
+    },
+    {
+      "kind": "deal",
+      "slug": "voiceleap-standard",
+      "title": "VoiceLeap Standard — Holiday sale",
+      "provider": "VoiceLeap",
+      "category": "ai_tool_api",
+      "discount": "25% off VoiceLeap",
+      "regular_price": "$29/year",
+      "deal_price": "$21.75/year",
+      "promo_code": "HOLIDAY_26",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "source_url": "https://voiceleap.ai/pricing",
+      "verified_date": "2026-12-15",
+      "description": "AI voice translation for Mac. The code covers Standard annual ($29 to $21.75 a year) and Standard Lifetime ($49 to $36.75 once); the sale stops at 00:00 UTC on 3 January."
     },
     {
       "kind": "deal",

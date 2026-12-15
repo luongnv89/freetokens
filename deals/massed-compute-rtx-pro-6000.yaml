@@ -1,0 +1,12 @@
+# Verified 2026-12-15 against https://massedcompute.com/rtx-pro-6000-year-end/ ("RTX PRO 6000 year-end offer · Through Dec 31, 23:59 UTC" / "Rent 4x and 8x RTX PRO 6000 Blackwell at $1.99 per GPU per hour with code RTXP6K-YE26.")
+title: RTX PRO 6000 GPU instances — Christmas and New Year
+provider: Massed Compute
+category: agent_compute
+discount: $1.99 per GPU per hour on 4x and 8x RTX PRO 6000 Blackwell
+deal_price: $1.99 per GPU per hour
+promo_code: RTXP6K-YE26
+occasion: christmas_new_year
+expiry_date: 2026-12-31
+source_url: https://massedcompute.com/rtx-pro-6000-year-end/
+verified_date: 2026-12-15
+description: On-demand 4x and 8x RTX PRO 6000 Blackwell GPU instances, billed hourly with no contract. Enter the code before you deploy; it works on new deployments through 23:59 UTC on December 31, 2026, while supplies last.
