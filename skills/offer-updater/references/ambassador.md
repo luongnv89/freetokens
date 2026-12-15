@@ -37,9 +37,15 @@ whose price is the content work.
   figure when the page gives one), plan, cash. Leave out every benefit the
   page does not state, even when a post claims it. When the value varies by
   tier, say which tier a new member gets.
-- The offer-hunter's value floor still applies to its own picks: a program
-  whose page names no figure cannot be measured, so only a curator adds it
-  (with this skill).
+- **Value floor exemption (#928).** Ambassador programs are exempt from the
+  offer-hunter's value floor ($5 or 100,000 tokens per month-equivalent) and
+  from any floor in the daily check, when the official page states a
+  **concrete benefit** quoted verbatim, even with no dollar or token figure;
+  the full list of accepted benefit phrases is in
+  `skills/offer-hunter/references/trust-and-value.md` → *Ambassador
+  exemption*. Vague text such as "perks" or "rewards" is not a benefit: such
+  a program is not published. The hunter records the quote in
+  `value.benefit`.
 - `signup: required`. `expiry_date` is the stated application deadline, or
   `null` for rolling applications.
 - The YAML header quotes the page sentences behind each benefit and the

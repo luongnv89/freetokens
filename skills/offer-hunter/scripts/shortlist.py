@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Check verifier coverage, apply the value floor, dedupe, rank, and cap.
 
+Ambassador programs that quote a concrete benefit are exempt from the floor.
+
 Reads the candidates, the verdicts, and the catalog snapshot. Prints the
 shortlist JSON to stdout and a one-line summary to stderr. Nothing is
 written. Exit 1: some verdict records are malformed (ids named, retryable).
@@ -8,6 +10,7 @@ Exit 2: fatal input error (bad flags or unreadable files); stop.
 """
 import argparse
 import json
+import re
 import sys
 
 from common import (CATEGORY_SET, SLUG, OfferError, UPDATABLE, die, iso_date, load_json,
@@ -22,6 +25,18 @@ TOKENS_PER_USD = MIN_TOKENS / MIN_USD
 SCORE_CAP = 1000
 LEAD_TYPES = ('x', 'reddit', 'link')
 OFFER_KEYS = ('title', 'provider', 'category', 'amount', 'expiry_date', 'source_url', 'signup')
+FLOOR = f'below the value floor (${MIN_USD} or {MIN_TOKENS:,} tokens per month-equivalent)'
+# An ambassador program's quoted benefit must name one of these phrases (full list:
+# references/trust-and-value.md); "perks", "pro tips" or "tokens of appreciation" do not.
+CONCRETE_BENEFIT = re.compile(
+    r'\bcredits\b'  # plural only: "no credit card", "credit to creators" are not benefits
+    r'|\b(?:free|pro|max|core|full)\s+(?:(?!to\b)\w+\s+)?plans?\b'  # "Full Higgsfield plan"
+    r'|\bfree\s+(?:\w+\s+){0,2}subscriptions?\b'  # "free Pro subscription"
+    r'|\b(?:monthly|annual|yearly|\d+[- ](?:month|year))\s+subscriptions?\b'
+    r'|\bsubscriptions?\s+for\s+(?:\w+\s+)?(?:months?|years?)\b'  # "subscription for 3 months"
+    r'|\bapi\s+access\b'
+    r'|\b(?:gpu|compute)\s+hours?\b'
+    r'|\bstipends?\b', re.IGNORECASE)
 
 
 class Bad(Exception):
@@ -96,6 +111,7 @@ def value_score(value):
     if not isinstance(value.get('unlimited'), bool):
         raise Bad('value.unlimited must be true or false')
     text(value.get('basis'), 'value.basis', 300)
+    text(value.get('benefit'), 'value.benefit', 300, required=False)
     usd, tokens = value.get('usd'), value.get('tokens')
     for name, number in (('usd', usd), ('tokens', tokens)):
         if number is not None and (isinstance(number, bool) or not isinstance(number, (int, float)) or number < 0):
@@ -106,6 +122,35 @@ def value_score(value):
     usd_eq, tokens_eq = (usd or 0) * factor, (tokens or 0) * factor
     passes = usd_eq >= MIN_USD or tokens_eq >= MIN_TOKENS
     return round(min(SCORE_CAP, max(usd_eq, tokens_eq / TOKENS_PER_USD)), 2), passes
+
+
+def squash(value):
+    return ' '.join(value.split())
+
+
+def floor_rejection(record, offer):
+    """Reason an offer under the floor is rejected, or None for an exempt ambassador program.
+
+    `category: ambassador` is exempt when `value.benefit` is a multi-word phrase
+    naming a concrete benefit (CONCRETE_BENEFIT) and appears as a whole phrase,
+    case and whitespace aside, in a reference on the source_url site (#928).
+    """
+    if offer['category'] != 'ambassador':
+        return FLOOR
+    benefit = record['value'].get('benefit')
+    if benefit is None:
+        return f'{FLOOR}; an ambassador program needs value.benefit quoted from its official page'
+    if not CONCRETE_BENEFIT.search(benefit):
+        return (f'{FLOOR}; value.benefit names no concrete benefit '
+                '(full list: references/trust-and-value.md, Ambassador exemption)')
+    if len(squash(benefit).split()) < 2:
+        return f'{FLOOR}; value.benefit is a single word; quote the whole benefit phrase'
+    official = [record['quote']] + [ref['text'] for ref in record['references']
+                                    if site(ref['url']) == site(offer['source_url'])]
+    phrase = re.compile(r'(?<!\w)' + re.escape(squash(benefit)) + r'(?!\w)', re.IGNORECASE)
+    if not any(phrase.search(squash(page)) for page in official):
+        return f'{FLOOR}; value.benefit is not quoted verbatim from an official page'
+    return None
 
 
 def evaluate(record, catalog, pending, today, categories):
@@ -176,7 +221,9 @@ def evaluate(record, catalog, pending, today, categories):
     if categories and merged['category'] not in categories:
         return None, f'category {merged["category"]} is outside the requested focus'
     if not passes:
-        return None, f'below the value floor (${MIN_USD} or {MIN_TOKENS:,} tokens per month-equivalent)'
+        reason = floor_rejection(record, merged)
+        if reason:
+            return None, reason
     return {
         'id': record['id'], 'label': record['label'], 'action': action, 'slug': slug,
         'offer': full, 'changes': changes, 'score': score,

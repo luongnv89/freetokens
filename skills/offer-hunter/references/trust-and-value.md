@@ -60,9 +60,46 @@ Fill `value` from the official quote only:
 | `period` | `one_time`, `year`, `month`, `week`, or `day` — how often the allowance renews. `shortlist.py` converts to a month-equivalent (`year` ÷ 12, `week` × 4, `day` × 30). |
 | `unlimited` | `true` only when the official page says use is free without a token or dollar cap (rate limits allowed), e.g. a model free for a launch week. |
 | `basis` | One sentence quoting where the numbers come from. |
+| `benefit` | Optional; ambassador programs only (below). The page's own words for what members get, copied verbatim, ≤300 chars; else `null`. |
 
 When both `usd` and `tokens` are `null` and `unlimited` is `false`, the
 offer is below the floor: it cannot be measured.
+
+### Ambassador exemption (#928)
+
+An ambassador program (`category: ambassador`) often states real benefits
+(plan access, API credits, event stipends) with no dollar or token figure.
+It is **exempt from the floor** when `value.benefit` holds a concrete
+benefit quoted **verbatim** from the official page. `shortlist.py` accepts
+it only when:
+
+- `value.benefit` is a phrase of two or more words (never a lone keyword
+  such as "credits" or "Pro") that names one of these concrete benefits —
+  this is the **full list**; other docs point here:
+  - credits, plural: "API credits", "free credits", "AI credits", "GPU
+    credits", "250,000 credits", or plain "credits" inside the phrase;
+  - a plan: "free plan", "Pro plan", "Max plan", "Core plan", "Full plan",
+    with at most one brand word before "plan" ("Full Higgsfield plan",
+    "free Capy plan");
+  - a free or time-bound subscription: "free subscription", "free Pro
+    subscription", "monthly", "annual", "yearly", "12-month" or "1 year
+    subscription", "subscription for 3 months";
+  - "API access";
+  - compute time: "GPU hours", "compute hours";
+  - a stipend.
+- Vague text is rejected even when it shares a word: "exclusive perks",
+  "rewards", "tokens of appreciation", "membership in our private
+  community", "pro tips", "we plan meetups", "free to plan meetups",
+  singular "credit" ("no credit card required", "credit to creators",
+  "credit-based rewards"), and a bare "subscription" ("no subscription
+  needed", "paid subscription required");
+- the benefit appears as a whole phrase (word boundaries, case and
+  whitespace aside: "Pro" never matches "Program") in `quote` or in a
+  `references` excerpt on the `source_url` site.
+
+Otherwise the program is rejected as below the floor, with the reason named.
+Every other category keeps the floor, even with a `benefit`. An exempt
+program with no figure scores 0, so it ranks below measured offers.
 
 Ranking (in `shortlist.py`): score = the larger of month-equivalent dollars
 and month-equivalent tokens ÷ 20,000 (so $5 ≈ 100k tokens), capped at

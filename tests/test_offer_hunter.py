@@ -102,6 +102,105 @@ class OfferHunterTests(unittest.TestCase):
         self.assertEqual(doc['selected'], [])
         self.assertIn('value floor', doc['rejected'][0]['reason'])
 
+    def ambassador(self, benefit, page_text='Selected ambassadors get a free Pro plan and API credits.'):
+        lead = copy.deepcopy(LIVE_NEW)
+        lead['offer'].update(title='Nova Ambassador Program', category='ambassador',
+                             amount='Free Pro plan and API credits for selected ambassadors',
+                             source_url='https://nova.example/ambassadors')
+        lead.update(slug='nova-ambassador-program', evidence_url='https://nova.example/ambassadors',
+                    quote=page_text,
+                    references=[{'url': 'https://nova.example/ambassadors', 'title': 'Ambassadors',
+                                 'text': page_text}])
+        lead['value'] = {'usd': None, 'tokens': None, 'period': 'one_time', 'unlimited': False,
+                         'basis': 'Program page names no figure', 'benefit': benefit}
+        return lead
+
+    def test_ambassador_with_quoted_benefit_skips_floor(self):
+        doc = self.shortlist([self.ambassador('a free Pro plan and API credits')])
+        self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
+
+    def test_ambassador_without_quoted_benefit_rejected(self):
+        cases = {
+            'missing': (None, 'needs value.benefit'),
+            'vague': ('exclusive perks', 'no concrete benefit'),
+            'paraphrased': ('free Pro subscription', 'not quoted verbatim'),
+        }
+        for name, (benefit, reason) in cases.items():
+            with self.subTest(name=name):
+                page = 'Selected ambassadors get exclusive perks.' if name == 'vague' else None
+                lead = self.ambassador(benefit, page) if page else self.ambassador(benefit)
+                doc = self.shortlist([lead])
+                self.assertEqual(doc['selected'], [])
+                self.assertIn('value floor', doc['rejected'][0]['reason'])
+                self.assertIn(reason, doc['rejected'][0]['reason'])
+
+    def test_ambassador_vague_phrases_rejected(self):
+        for benefit in ('tokens of appreciation', 'membership in our private community',
+                        'pro tips', 'we plan meetups', 'free to plan meetups',
+                        'no credit card required', 'credit to creators', 'credit-based rewards',
+                        'no subscription needed', 'paid subscription required'):
+            with self.subTest(benefit=benefit):
+                doc = self.shortlist([self.ambassador(benefit, f'Ambassadors get {benefit}.')])
+                self.assertEqual(doc['selected'], [])
+                self.assertIn('no concrete benefit', doc['rejected'][0]['reason'])
+
+    def test_ambassador_concrete_plan_and_subscription_pass(self):
+        for benefit in ('Full Higgsfield plan, renewed every month', 'a free ChatGPT Plus subscription',
+                        'a 12-month subscription', 'Pro subscription for 3 months'):
+            with self.subTest(benefit=benefit):
+                doc = self.shortlist([self.ambassador(benefit, f'Ambassadors get {benefit}.')])
+                self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
+
+    def test_ambassador_one_word_benefit_rejected(self):
+        for benefit in ('credits', 'Stipend'):
+            with self.subTest(benefit=benefit):
+                doc = self.shortlist([self.ambassador(benefit, f'Ambassadors get {benefit}.')])
+                self.assertEqual(doc['selected'], [])
+                self.assertIn('single word', doc['rejected'][0]['reason'])
+
+    def test_ambassador_benefit_matches_whole_words_only(self):
+        doc = self.shortlist([self.ambassador('API credits and Pro',
+                                              'Ambassadors get API credits and Program access.')])
+        self.assertEqual(doc['selected'], [])
+        self.assertIn('not quoted verbatim', doc['rejected'][0]['reason'])
+        doc = self.shortlist([self.ambassador('api credits and PRO plan',
+                                              'Ambassadors get API credits and\n Pro plan access.')])
+        self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
+
+    def test_catalog_ambassador_benefits_pass(self):
+        # Benefit sentences quoted in offers/*ambassador*.yaml headers.
+        quotes = {
+            'capy': ('A free Capy Max plan', 'A free Capy Max plan on one Capy organization.'),
+            'firecrawl': ('250,000 credits / month', 'Ambassador 250,000 credits / month'),
+            'heygen': ('complimentary HeyGen generative credits',
+                       'Be award complimentary HeyGen generative credits to create more videos.'),
+            'kimi': ('Receive Kimi API credits',
+                     'Receive Kimi API credits, ambassador resources, and community support.'),
+            'mistral': ('free API credits on Studio',
+                        'Free credits: Mistral Ambassadors will receive free API credits on Studio.'),
+        }
+        for name, (benefit, page) in quotes.items():
+            with self.subTest(offer=name):
+                doc = self.shortlist([self.ambassador(benefit, page)])
+                self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
+
+    def test_ambassador_benefit_must_come_from_the_official_site(self):
+        lead = self.ambassador('a free Pro plan and API credits', 'Apply to become an ambassador.')
+        lead['references'].append({'url': 'https://blog.other.example/nova', 'title': 'Blog',
+                                   'text': 'Selected ambassadors get a free Pro plan and API credits.'})
+        doc = self.shortlist([lead])
+        self.assertIn('not quoted verbatim', doc['rejected'][0]['reason'])
+
+    def test_non_ambassador_keeps_floor_even_with_benefit(self):
+        small = copy.deepcopy(LIVE_NEW)
+        small['quote'] = small['references'][0]['text'] = 'New accounts get a free Pro plan.'
+        small['value'] = {'usd': None, 'tokens': None, 'period': 'one_time', 'unlimited': False,
+                          'basis': 'No figure', 'benefit': 'a free Pro plan'}
+        doc = self.shortlist([small])
+        self.assertEqual(doc['selected'], [])
+        self.assertEqual(doc['rejected'][0]['reason'],
+                         'below the value floor ($5 or 100,000 tokens per month-equivalent)')
+
     def test_daily_allowance_counts_as_month(self):
         daily = copy.deepcopy(LIVE_NEW)
         daily['value'] = {'usd': None, 'tokens': 10_000, 'period': 'day', 'unlimited': False,

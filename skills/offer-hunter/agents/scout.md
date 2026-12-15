@@ -21,7 +21,10 @@ Read before your first search:
   same amount. Keep it when the lead claims different terms (bigger amount,
   new end date, a new model): that may be an **update**.
 - Skip leads that are clearly below the value floor: less than $5 in credit
-  and less than 100,000 tokens per month-equivalent.
+  and less than 100,000 tokens per month-equivalent. An ambassador program
+  (apply, get selected, create content) is exempt: keep it when it names a
+  concrete benefit even with no figure; skip it when it names only "perks"
+  (full list: `references/trust-and-value.md` → *Ambassador exemption*).
 - Skip referral links, giveaways run by individuals, paid-plan discounts,
   and "free trial" offers that need a credit card charge to claim anything.
 - Prefer leads dated inside the lead window. Keep an older lead only when

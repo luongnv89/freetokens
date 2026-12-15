@@ -53,7 +53,7 @@ return `unverifiable` with the error in `reason`.
     "signup": "required"
   },
   "value": {"usd": 25, "tokens": null, "period": "one_time", "unlimited": false,
-            "basis": "Pricing page: new accounts get $25 in API credits"},
+            "basis": "Pricing page: new accounts get $25 in API credits", "benefit": null},
   "evidence_url": "https://provider.example/pricing",
   "quote": "New accounts get $25 in API credits.",
   "references": [
