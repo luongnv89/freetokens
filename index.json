@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:25:06Z",
+  "generated_at": "2026-12-15T18:33:47Z",
   "count": 406,
   "active_count": 318,
   "expired_count": 88,
@@ -6380,6 +6380,19 @@
     },
     {
       "kind": "deal",
+      "slug": "unifab-all-in-one",
+      "title": "UniFab All-In-One — Christmas Sale",
+      "provider": "UniFab",
+      "category": "ai_tool_api",
+      "discount": "36% off All-In-One, plus up to $20 off with a gift box coupon",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-30",
+      "source_url": "https://www.unifab.ai/promotion.htm",
+      "verified_date": "2026-12-15",
+      "description": "UniFab All-In-One, a 30-in-1 AI video enhancer suite (upscaling, denoising, frame interpolation) for desktop."
+    },
+    {
+      "kind": "deal",
       "slug": "aiarty-lifetime-licenses",
       "title": "Aiarty lifetime licenses — Christmas Sale",
       "provider": "Aiarty",
@@ -6736,20 +6749,6 @@
       "source_url": "https://skylum.com/",
       "verified_date": "2026-12-15",
       "description": "AI photo editor for desktop, web and mobile with generative and AI masking tools. Prices shown vary by region."
-    },
-    {
-      "kind": "deal",
-      "slug": "unifab-all-in-one",
-      "title": "UniFab All-In-One — Christmas Sale",
-      "provider": "UniFab",
-      "category": "ai_tool_api",
-      "discount": "36% off All-In-One, plus up to $20 off with a gift box coupon",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://www.unifab.ai/promotion.htm",
-      "verified_date": "2026-12-15",
-      "description": "UniFab All-In-One, a 30-in-1 AI video enhancer suite (upscaling, denoising, frame interpolation) for desktop."
     },
     {
       "kind": "deal",
