@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-15T12:24:15Z — 131 of 318 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-15T15:54:13Z — 131 of 318 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -1004,16 +1004,16 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-iceman-free.html
 - Summary: OpenCode's models page lists Iceman Free (model ID iceman-free) as available for a limited time, priced free input, output and cached reads. Iceman Free: During its free period, collected data is retained and used to improve the model. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
 - Claim steps: Open OpenCode and run /models | Select Iceman Free (opencode/iceman-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### DeepSeek V4.1 Flash Free on OpenCode
+### DeepSeek V4.1 Flash 1214 Free on OpenCode
 - Provider: OpenCode
 - Category: coding
-- Amount: Free DeepSeek V4.1 Flash (1017 update) in the OpenCode app (free input, output and cached reads; limited time)
+- Amount: Free DeepSeek V4.1 Flash (1214 update) in the OpenCode app (free input, output and cached reads; limited time)
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-15 — review_status=under-review · verification=social_proof · signup=none
 - Source: https://opencode.ai/v2/docs/console/models/
 - Page: https://freetokens.custats.info/offers/opencode-deepseek-v4-1-flash-free.html
-- Summary: OpenCode made DeepSeek V4.1 Flash free on 2026-10-15 and updated it to DeepSeek's 1017 release on 2026-10-19, keeping the same model ID. OpenCode's Console docs list DeepSeek V4.1 Flash Free (deepseek-v4.1-flash-free) with free input, output and cached reads for a limited time. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-19 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed. No end date is stated. Per OpenCode's docs, its provider follows a zero-retention policy and does not use your data for model training. The paid DeepSeek V4.1 Flash (deepseek-v4.1-flash, $0.30/$1.20 per 1M input/output tokens) and its OpenCode Go plan listing are separate, so pick the Free variant.
-- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select DeepSeek V4.1 Flash Free (opencode/deepseek-v4.1-flash-free), not the paid DeepSeek V4.1 Flash. Existing setups pick up the 1017 update automatically; OpenCode says no changes are needed. | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-19), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | The free period is limited-time; use the exact -free model ID rather than the separately priced paid variant.
+- Summary: OpenCode made DeepSeek V4.1 Flash free on 2026-10-15, updated it to DeepSeek's 1017 release on 2026-10-19, and on 2026-12-15 announced that "DeepSeek V4.1 Flash 1214 is now free in OpenCode." OpenCode Zen's model API lists the same model ID, deepseek-v4.1-flash-free, as "DeepSeek V4.1 Flash 1214 Free" (release date 2026-12-14; "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"), with input, cache-read and output prices all 0 and a 200,000-token context. OpenCode's Console docs say "DeepSeek V4.1 Flash Free is free on OpenCode for a limited time" and list free input, output and cached reads; no end date is stated. The free tier works only inside the OpenCode app: the Inference API docs say "Free-tier chat models are only available from within OpenCode; other clients receive HTTP 403, even with an API key." No in-app request was tested, and whether the app needs an account is unconfirmed. Per OpenCode's docs, its provider follows a zero-retention policy and does not use your data for model training. The paid DeepSeek V4.1 Flash (deepseek-v4.1-flash, listed at $0.12 input / $0.48 output, 60% off) and its OpenCode Go plan listing are separate, so pick the Free variant.
+- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select DeepSeek V4.1 Flash Free (opencode/deepseek-v4.1-flash-free), not the paid DeepSeek V4.1 Flash. OpenCode's model API serves the 1214 update under this same model ID. | Direct API calls to the free model from outside OpenCode are rejected: the Inference API docs say other clients receive HTTP 403, even with an API key. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | The free period is limited-time; use the exact -free model ID rather than the separately priced paid variant.
 ### Big Pickle Free on OpenCode
 - Provider: OpenCode
 - Category: coding
@@ -1295,11 +1295,7 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-## Deals (discounts on paid plans, not free)
-
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 38 deals: free offers get the 200KB llms-full budget first.
-
-- [AtAt One — Black Friday](https://freetokens.custats.info/deals/atat-one.html): AtAt — kind=deal · discount: $39 first year (yearly) or $89 lifetime · price: $39 first year (regular $59/year) · occasion=black_friday · category=ai_tool_api · ends 2026-12-15 · last_checked=2026-11-28 · source: https://atatapp.com/black-friday
+This export omits all 38 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
 
 
 This export omits all 16 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
