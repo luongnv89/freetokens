@@ -1,3 +1,14 @@
+# Verified 2026-12-15 against https://opencode.ai/v2/docs/console/models/
+# ("DeepSeek V4.1 Flash Free is free on OpenCode for a limited time."
+# Pricing table: "| DeepSeek V4.1 Flash Free | Free | Free | Free | - |"; no end date or other time limit stated.)
+# OpenCode Zen model API https://opencode.ai/zen/v1/models (2026-12-15): id "deepseek-v4.1-flash-free",
+# name "DeepSeek V4.1 Flash 1214 Free", canonical_id "deepseek/deepseek-v4.1-flash-1214",
+# release_date "2026-12-14", cost input 0, cache read 0, output 0; no end date or expiry field.
+# Updated by @opencode 2026-12-15: https://x.com/opencode/status/2132808706794668426
+# ("DeepSeek V4.1 Flash 1214 is now free in OpenCode").
+# Inference API docs (2026-12-15): "Free-tier chat models are only available from within OpenCode;
+# other clients receive HTTP 403, even with an API key."
+# History:
 # Verified 2026-10-20 against https://opencode.ai/v2/docs/console/models/
 # ("DeepSeek V4.1 Flash Free is free on OpenCode for a limited time."
 # Pricing table: "DeepSeek V4.1 Flash Free | Free | Free | Free | -"; model id deepseek-v4.1-flash-free.)
@@ -10,10 +21,10 @@
 # API response used. No official end date stated.
 # 2026-10-24: conflict resolved — the Inference API docs now say "Free-tier chat models are only
 # available from within OpenCode; other clients receive HTTP 403, even with an API key."
-title: DeepSeek V4.1 Flash Free on OpenCode
+title: DeepSeek V4.1 Flash 1214 Free on OpenCode
 provider: OpenCode
 category: coding
-amount: Free DeepSeek V4.1 Flash (1017 update) in the OpenCode app (free input, output and cached reads; limited time)
+amount: Free DeepSeek V4.1 Flash (1214 update) in the OpenCode app (free input, output and cached reads; limited time)
 expiry_date: null
 source_url: https://opencode.ai/v2/docs/console/models/
 verified_date: 2026-12-15
