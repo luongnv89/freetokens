@@ -1,9 +1,9 @@
 {
-  "summary": "OpenCode made DeepSeek V4.1 Flash free on 2026-10-15 and updated it to DeepSeek's 1017 release on 2026-10-19, keeping the same model ID. OpenCode's Console docs list DeepSeek V4.1 Flash Free (deepseek-v4.1-flash-free) with free input, output and cached reads for a limited time. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-19 was rejected with \"OpenCode's free tier can only be used from within OpenCode,\" although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed. No end date is stated. Per OpenCode's docs, its provider follows a zero-retention policy and does not use your data for model training. The paid DeepSeek V4.1 Flash (deepseek-v4.1-flash, $0.30/$1.20 per 1M input/output tokens) and its OpenCode Go plan listing are separate, so pick the Free variant.",
+  "summary": "OpenCode made DeepSeek V4.1 Flash free on 2026-10-15, updated it to DeepSeek's 1017 release on 2026-10-19, and on 2026-12-15 announced that \"DeepSeek V4.1 Flash 1214 is now free in OpenCode.\" OpenCode Zen's model API lists the same model ID, deepseek-v4.1-flash-free, as \"DeepSeek V4.1 Flash 1214 Free\" (release date 2026-12-14; \"December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building\"), with input, cache-read and output prices all 0 and a 200,000-token context. OpenCode's Console docs say \"DeepSeek V4.1 Flash Free is free on OpenCode for a limited time\" and list free input, output and cached reads; no end date is stated. The free tier works only inside the OpenCode app: the Inference API docs say \"Free-tier chat models are only available from within OpenCode; other clients receive HTTP 403, even with an API key.\" No in-app request was tested, and whether the app needs an account is unconfirmed. Per OpenCode's docs, its provider follows a zero-retention policy and does not use your data for model training. The paid DeepSeek V4.1 Flash (deepseek-v4.1-flash, listed at $0.12 input / $0.48 output, 60% off) and its OpenCode Go plan listing are separate, so pick the Free variant.",
   "claim_steps": [
     "Install the OpenCode app from https://opencode.ai.",
-    "Run /models and select DeepSeek V4.1 Flash Free (opencode/deepseek-v4.1-flash-free), not the paid DeepSeek V4.1 Flash. Existing setups pick up the 1017 update automatically; OpenCode says no changes are needed.",
-    "Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-19), despite older wording in the Inference API docs.",
+    "Run /models and select DeepSeek V4.1 Flash Free (opencode/deepseek-v4.1-flash-free), not the paid DeepSeek V4.1 Flash. OpenCode's model API serves the 1214 update under this same model ID.",
+    "Direct API calls to the free model from outside OpenCode are rejected: the Inference API docs say other clients receive HTTP 403, even with an API key.",
     "Whether the in-app free tier needs an OpenCode account or billing details was not tested.",
     "The free period is limited-time; use the exact -free model ID rather than the separately priced paid variant."
   ],
@@ -12,13 +12,26 @@
       "type": "link",
       "url": "https://opencode.ai/v2/docs/console/models/",
       "title": "Models | OpenCode",
-      "text": "DeepSeek V4.1 Flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training. Pricing: DeepSeek V4.1 Flash Free | Free | Free | Free | -"
+      "text": "DeepSeek V4.1 Flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training. Pricing: | DeepSeek V4.1 Flash Free | Free | Free | Free | - |"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/opencode/status/2132808706794668426",
+      "author": "OpenCode",
+      "handle": "@opencode",
+      "text": "DeepSeek V4.1 Flash 1214 is now free in OpenCode"
+    },
+    {
+      "type": "link",
+      "url": "https://opencode.ai/zen/v1/models",
+      "title": "OpenCode Zen models API",
+      "text": "id: \"deepseek-v4.1-flash-free\", name: \"DeepSeek V4.1 Flash 1214 Free\", canonical_id: \"deepseek/deepseek-v4.1-flash-1214\", release_date: \"2026-12-14\"; input, cache-read and output cost: 0"
     },
     {
       "type": "link",
       "url": "https://opencode.ai/v2/docs/console/api/inference/",
       "title": "Inference API | OpenCode",
-      "text": "Paid models require the header; free chat models can be called without it. (A keyless call on 2026-10-19 returned HTTP 403 FreeTierError: \"OpenCode's free tier can only be used from within OpenCode.\")"
+      "text": "Paid models require the header. Free-tier chat models are only available from within OpenCode; other clients receive HTTP 403, even with an API key."
     },
     {
       "type": "x",
