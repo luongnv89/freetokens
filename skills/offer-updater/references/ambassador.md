@@ -40,12 +40,12 @@ whose price is the content work.
 - **Value floor exemption (#928).** Ambassador programs are exempt from the
   offer-hunter's value floor ($5 or 100,000 tokens per month-equivalent) and
   from any floor in the daily check, when the official page states a
-  **concrete benefit** — credits, tokens, a plan, API access, a stipend —
-  quoted verbatim, even with no dollar or token figure. Vague text such as
-  "perks" or "rewards" is not a benefit: such a program is not published.
-  The hunter records the quote in `value.benefit`
-  (`skills/offer-hunter/references/trust-and-value.md` → *Ambassador
-  exemption*).
+  **concrete benefit** quoted verbatim, even with no dollar or token figure;
+  the full list of accepted benefit phrases is in
+  `skills/offer-hunter/references/trust-and-value.md` → *Ambassador
+  exemption*. Vague text such as "perks" or "rewards" is not a benefit: such
+  a program is not published. The hunter records the quote in
+  `value.benefit`.
 - `signup: required`. `expiry_date` is the stated application deadline, or
   `null` for rolling applications.
 - The YAML header quotes the page sentences behind each benefit and the

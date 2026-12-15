@@ -60,7 +60,6 @@ Fill `value` from the official quote only:
 | `period` | `one_time`, `year`, `month`, `week`, or `day` — how often the allowance renews. `shortlist.py` converts to a month-equivalent (`year` ÷ 12, `week` × 4, `day` × 30). |
 | `unlimited` | `true` only when the official page says use is free without a token or dollar cap (rate limits allowed), e.g. a model free for a launch week. |
 | `basis` | One sentence quoting where the numbers come from. |
-
 | `benefit` | Optional; ambassador programs only (below). The page's own words for what members get, copied verbatim, ≤300 chars; else `null`. |
 
 When both `usd` and `tokens` are `null` and `unlimited` is `false`, the
@@ -74,11 +73,23 @@ It is **exempt from the floor** when `value.benefit` holds a concrete
 benefit quoted **verbatim** from the official page. `shortlist.py` accepts
 it only when:
 
-- `value.benefit` names credits, tokens, a plan, subscription or
-  membership, API access, compute/GPU, a Pro tier, or a stipend — vague text
-  such as "exclusive perks" or "rewards" is rejected;
-- the same words (whitespace aside) appear in `quote` or in a `references`
-  excerpt on the `source_url` site.
+- `value.benefit` is a phrase of two or more words (never a lone keyword
+  such as "credits" or "Pro") that names one of these concrete benefits —
+  this is the **full list**; other docs point here:
+  - credits: "API credits", "free credits", "AI credits", "GPU credits",
+    "250,000 credits", or plain "credits" inside the phrase;
+  - a plan: "free plan", "Pro plan", "Max plan", "Core plan";
+  - a subscription: "monthly subscription", "annual subscription", or plain
+    "subscription";
+  - "API access";
+  - compute time: "GPU hours", "compute hours";
+  - a stipend.
+- Vague text is rejected even when it shares a word: "exclusive perks",
+  "rewards", "tokens of appreciation", "membership in our private
+  community", "pro tips", "we plan meetups";
+- the benefit appears as a whole phrase (word boundaries, case and
+  whitespace aside: "Pro" never matches "Program") in `quote` or in a
+  `references` excerpt on the `source_url` site.
 
 Otherwise the program is rejected as below the floor, with the reason named.
 Every other category keeps the floor, even with a `benefit`. An exempt

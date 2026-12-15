@@ -67,10 +67,10 @@ TinyFish and Lightpanda are optional (`references/web-tools.md`).
   company's own domain, quote only the benefits that page states, and skip
   it when the page has closed applications (`skills/offer-updater/references/ambassador.md`).
   It is exempt from the value floor (#928) when `value.benefit` quotes,
-  verbatim from the official page, a concrete benefit: credits, tokens, a
-  plan, API access or a stipend. Vague text such as "perks" is not enough;
-  with no such quote the program stays below the floor and is skipped
-  (`references/trust-and-value.md` → *Value*).
+  verbatim from the official page, a concrete benefit — the full list of
+  accepted benefit phrases is in `references/trust-and-value.md` →
+  *Ambassador exemption*. Vague text such as "perks" is not enough; with no
+  such quote the program stays below the floor and is skipped.
 - **shortlist**: `scripts/shortlist.py` output, at most `$max` ranked
   offers. Nothing outside it is written.
 - **unverified lead**: an `unverifiable` candidate kept in

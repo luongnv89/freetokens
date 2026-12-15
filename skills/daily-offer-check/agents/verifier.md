@@ -68,8 +68,11 @@ the remaining offers. Return exactly one verdict per input slug.
 An ambassador program (`category: ambassador`) is expired when its official
 program page closes applications; a page with a live apply step is live.
 It is exempt from the value floor: no dollar or token figure is fine while
-the page still states the concrete benefit (credits, a plan, API access, a
-stipend) the listing quotes; quote that sentence.
+the page still states a concrete benefit (full list:
+`skills/offer-hunter/references/trust-and-value.md` → *Ambassador
+exemption*); quote that sentence. A reworded but still concrete benefit is
+live, with an `amount` update when the listing no longer matches; only
+vague perks left is a conflict.
 
 ## Output
 Return only a JSON array (no markdown), using exactly these seven keys:

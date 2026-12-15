@@ -27,21 +27,23 @@ When sources disagree, the official information wins and the verdict follows it:
   listing → `updates` is `{}`. The official page states a different title,
   amount, expiry date, or sign-up requirement → the official values go in
   `updates` (below).
+  Ambassador programs are exempt from the offer-hunter's value floor (#928):
+  never flag or downgrade one because its page names no dollar or token
+  figure. One stays **live** while its page states a concrete benefit
+  (full list: `skills/offer-hunter/references/trust-and-value.md` →
+  *Ambassador exemption*), even when reworded since the listing; put the
+  page's wording in an `amount` update when the listing no longer matches.
 - **expired**: explicit official evidence says this offer ended or is
   withdrawn. A 404, timeout, paywall, missing mention, or old deadline alone
   is insufficient.
   For an ambassador program (`category: ambassador`), the official program
   page saying applications are closed or paused, or the cohort is full, is
   that explicit evidence (`skills/offer-updater/references/ambassador.md`).
-  Ambassador programs are exempt from the offer-hunter's value floor (#928):
-  never flag or downgrade one because its page names no dollar or token
-  figure. It stays **live** while the page still states, verbatim, a concrete
-  benefit (credits, tokens, a plan, API access, a stipend); when the page now
-  names only vague perks, report **conflict** so a curator decides.
 - **conflict**: official pages contradict each other on the same term with no
   clearly newer dated statement, or the official change is one `updates`
-  cannot express (different program, provider, category, or official URL).
-  Explain; no write.
+  cannot express (different program, provider, category, or official URL),
+  or an ambassador program whose page now names only vague perks and no
+  concrete benefit, so a curator decides. Explain; no write.
 - **unverifiable**: no current official evidence (corroboration only, bot
   wall, tool failure). Record the concrete reason; do not invent quotes.
 
