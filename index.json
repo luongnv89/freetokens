@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:38:26Z",
+  "generated_at": "2026-12-15T10:57:44Z",
   "count": 399,
   "active_count": 311,
   "expired_count": 88,
@@ -6359,6 +6359,20 @@
       "source_url": "https://musicfy.lol/pricing",
       "verified_date": "2026-12-15",
       "description": "AI music generator with custom AI voices and voice-to-instrument conversion."
+    },
+    {
+      "kind": "deal",
+      "slug": "ofox-december-model-api",
+      "title": "Ofox December GPT and Gemini 4 API sale",
+      "provider": "Ofox",
+      "category": "ai_tool_api",
+      "discount": "15% off eligible API rates",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-01",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://ofox.ai/promo/gpt-api-december-2026",
+      "verified_date": "2026-12-15",
+      "description": "Covers eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and Argon. For GPT-6.2 Sol, a million text output tokens cost $8.50 during the sale, down from $10. The same eligible rates continue through the December 16–31 holiday phase (UTC+8)."
     },
     {
       "kind": "deal",
