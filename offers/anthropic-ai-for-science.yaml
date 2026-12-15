@@ -5,10 +5,21 @@
 # Aug 2026 news also: "you can apply to our AI for Science program for up to
 # $50,000 in credits per project"
 # Monthly review: first Monday of each month.
+# Rechecked 2026-12-15 (#919): two official pages state different maximum awards.
+# https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program
+# (dated March 16, 2026): "If successful, we will apply up to $20,000 in API credits to
+# your account for a 6-month period."
+# https://www.anthropic.com/news/expanding-support-for-scientists (Aug 27, 2026):
+# "apply to our AI for Science program for up to $50,000 in credits per project."
+# https://docs.google.com/forms/d/e/1FAIpQLSfwDGfVg2lHJ0cc0oF_ilEnjvr_r4_paYi7VLlr5cLNXASdvA/viewform?usp=header
+# (application form, fetched 2026-12-15): "The AI for Science program offers extra usage credits,
+# which can be used across all Claude.ai tools, including Claude Science. The maximum award for
+# the AI for Science program is $50,000 in credits." So the $50,000 is Claude.ai extra-usage
+# credit; the Help Center's $20,000 is API credit.
 title: Anthropic AI for Science
 provider: Anthropic
 category: api_provider
-amount: "Conflicting official terms: Help Center offers up to $20,000 API credits for 6 months; current application offers up to $50,000 Claude.ai extra-usage credits, including Claude Science; confirm applicable award"
+amount: "Up to $50,000 in Claude.ai extra-usage credits (usable across Claude.ai tools, including Claude Science) per the application form and Aug 27, 2026 announcement; the Help Center lists up to $20,000 in API credits for 6 months"
 expiry_date: null
 source_url: https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program
 verified_date: 2026-12-15

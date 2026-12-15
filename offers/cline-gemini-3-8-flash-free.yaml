@@ -4,13 +4,17 @@
 # "Cline periodically offers free model promotions that let you try select models
 # at no cost, up to a limited usage quota." No fixed end date published, so
 # expiry_date is null (rotating promotion, not permanent).
+# Ended: rechecked 2026-12-15 (#919), https://api.cline.bot/api/v1/ai/cline/recommended-models
+# lists only cline-free/nemotron-3.5-super-vl and nvidia/nemotron-3.5-lightning-free under
+# `free`. Gemini 3.8 Flash is in none of its arrays.
+# No end date was published, so expiry_date is the day of the check.
 title: Gemini 3.8 Flash Free in Cline
 provider: Cline
 category: coding
 amount: Free Gemini 3.8 Flash model access (1M context), rate limited
-expiry_date: null
+expiry_date: 2026-12-15
 source_url: https://x.com/cline/status/2103165327815450815
-verified_date: 2026-12-07
+verified_date: 2026-12-15
 verification: social_proof
 review_status: to-be-verified
 signup: required
