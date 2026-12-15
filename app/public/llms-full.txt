@@ -2,11 +2,21 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-14T02:39:46Z — 125 of 317 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-15T02:10:19Z — 124 of 310 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Sail Research Free Plan — $5 Monthly Credits
+- Provider: Sail Research
+- Category: api_provider
+- Amount: $5 in free credits every month on the Free plan, usable for anything on Sail (pay-per-token open-model inference)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-15 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://sailresearch.com/support
+- Page: https://freetokens.custats.info/offers/sail-research-free-monthly-credits.html
+- Summary: Sail Research offers a pay-per-token API for open models and fine-tunes. Every account gets $5 in free monthly credits for anything on Sail; the support page says the $5 is refreshed every month on the Free plan. Paid plans are Pro ($250/month) and custom Enterprise.
+- Claim steps: Sign up for a Sail Research account | Generate an API key | Send OpenAI- or Anthropic-compatible requests; the $5 monthly Free-plan credit applies
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -775,16 +785,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/openrouter-respan-span-01-lite-free.html
 - Summary: Respan's Span-01 Lite is a behavior-scoring model released 2026-09-26: for each plain-language behavior you define it returns the probability the behavior is present in a conversation span, suited to high-volume evaluation and monitoring. The respan/span-01-lite:free endpoint is $0 and rate-limited. It runs at https://openrouter.ai/api/alpha/decisions, not chat completions. The OpenRouter SDK requires serverURL https://openrouter.ai for this path. Follow the Respan-specific state schema rather than copying Jev examples unchanged.
 - Claim steps: Create an OpenRouter account and API key at openrouter.ai/settings/keys. | POST model respan/span-01-lite:free to https://openrouter.ai/api/alpha/decisions, not chat completions. For the OpenRouter SDK, set serverURL to https://openrouter.ai before alpha.decisions.create; follow the model-specific state schema. | Free endpoint is rate-limited; pricing shows $0 for prompt and completion tokens.
-### Particle-1 Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free particle-ai/particle-1:free inference at $0 prompt and completion (1,048,576-token context, up to 943,718 completion tokens; agentic coding model)
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/api/v1/models/particle-ai/particle-1:free/endpoints
-- Page: https://freetokens.custats.info/offers/openrouter-particle-1-free.html
-- Summary: Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. OpenRouter lists the free variant (created 2026-10-28) served by Particle AI at $0 prompt and completion, with a 1,048,576-token context and up to 131,072 completion tokens.
-- Claim steps: Create an OpenRouter account and API key | Call the model ID particle-ai/particle-1:free through the OpenRouter API
 ### Nemotron 3 Ultra Free (OpenRouter)
 - Provider: OpenRouter
 - Category: api_provider
@@ -835,16 +835,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/openrouter-nemotron-3-5-embed-free.html
 - Summary: NVIDIA's Nemotron 3.5 Embed 8B and Embed 1B, both added to OpenRouter on October 21, 2026, have free variants: nvidia/nemotron-3.5-embed-8b:free and nvidia/nemotron-3.5-embed-1b:free. Each is served by Nvidia at $0 for prompt and completion, with a 32,768-token context. OpenRouter describes both as multimodal embedding models from NVIDIA for multilingual retrieval over text and document page images such as tables, charts and infographics. Queries are text. Standard OpenRouter free-model rate limits apply.
 - Claim steps: Create an OpenRouter account and API key | Call the embeddings API with model nvidia/nemotron-3.5-embed-8b:free or nvidia/nemotron-3.5-embed-1b:free
-### Ling 3.2 Flash Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free inclusionai/ling-3.2-flash:free inference at $0 prompt and completion (1,048,576-token context, up to 262,144 completion tokens; text + image input)
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/api/v1/models/inclusionai/ling-3.2-flash:free/endpoints
-- Page: https://freetokens.custats.info/offers/openrouter-ling-3-2-flash-free.html
-- Summary: Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input. OpenRouter lists the free variant (created 2026-11-13) served by Ant Digital at $0 prompt and completion, with a 1,048,576-token context and up to 262,144 completion tokens.
-- Claim steps: Create an OpenRouter account and API key | Call the model ID inclusionai/ling-3.2-flash:free through the OpenRouter API
 ### LFM3-1.7B Free (OpenRouter)
 - Provider: OpenRouter
 - Category: api_provider
@@ -914,26 +904,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Source: https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints
 - Page: https://freetokens.custats.info/offers/openrouter-flint-v1-1-free.html
 - Summary: OpenRouter serves Recursive's Flint 1.1 as the free model ID recursive/flint-v1.1:free at $0 prompt and completion, with a 262,144-token context and up to 235,929 completion tokens. Flint 1.1 is an open-weight mixture-of-experts model (about 2.5B active of 39.8B total parameters) built for coding agents. OpenRouter's :free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased.
-### Recursive Flint Free on OpenRouter
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free recursive/flint-v1.0:free inference at $0 prompt and completion (262K context; 40B-total / 2.5B-active MoE for coding agents)
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/api/v1/models/recursive/flint-v1.0:free/endpoints
-- Page: https://freetokens.custats.info/offers/openrouter-flint-v1-0-free.html
-- Summary: OpenRouter lists Recursive: Flint (free), recursive/flint-v1.0:free, served by Recursive at $0 for prompt and completion tokens with a 262,144-token context and up to 235,929 completion tokens. Flint is an open-weight mixture-of-experts model from Recursive with about 2.5B active of 40B total parameters, built for coding agents. No end date is published.
-- Claim steps: Create an OpenRouter account and API key | Call the model recursive/flint-v1.0:free
-### ERNIE-5.5-Flash-Preview Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free baidu/ernie-5.5-flash-preview:free inference at $0 prompt and completion (1,024,000-token context, up to 921,600 completion tokens; text input)
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/api/v1/models/baidu/ernie-5.5-flash-preview:free/endpoints
-- Page: https://freetokens.custats.info/offers/openrouter-ernie-5-5-flash-preview-free.html
-- Summary: ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with improvements in coding, agentic capabilities, knowledge work, and deep research. OpenRouter lists the free variant (created 2026-11-10) served by Baidu at $0 prompt and completion, with a 1,024,000-token context and up to 921,600 completion tokens; text input only.
-- Claim steps: Create an OpenRouter account and API key | Call the model ID baidu/ernie-5.5-flash-preview:free through the OpenRouter API
 ### OpenHands Cloud OSS Credit Program — $100 to $500 Cloud Credits for Maintainers
 - Provider: OpenHands
 - Category: oss_program
@@ -964,26 +934,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-subq-savant-1-4-free.html
 - Summary: OpenCode's console models page lists SubQ Savant 1.4 Free (model id subq-savant-1.4-free), free on OpenCode for a limited time with its own daily request limit and free input, output and cached-read pricing. It is not used for model training, but requests are retained and may be reviewed by the provider to detect misuse. Free-tier chat models are only available from within OpenCode.
 - Claim steps: Open the OpenCode app | Select the SubQ Savant 1.4 Free model (subq-savant-1.4-free)
-### Seaglass Alpha Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Seaglass Alpha stealth model access in the OpenCode app (free input, output and cached reads; limited time); collected data is retained and used to improve the model
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-seaglass-alpha-free.html
-- Summary: OpenCode's console models page lists Seaglass Alpha Free (model ID seaglass-alpha-free), a stealth model that is free on OpenCode for a limited time, with free input, output and cached reads. The team is using the free period to collect feedback and improve the model; during the free period, collected data is retained and used to improve the model. OpenCode states all its models are hosted in the US and EU. No end date is stated.
-- Claim steps: Open OpenCode and pick the Seaglass Alpha Free model (seaglass-alpha-free) | Use it while the limited-time free period lasts; collected data is retained and used to improve the model
-### Nemotron 3 Ultra Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free NVIDIA Nemotron 3 Ultra model access in the OpenCode app (free input, output and cached reads; limited time; NVIDIA free endpoint, trial use only, do not submit personal or confidential data; use is logged)
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-nemotron-3-ultra-free.html
-- Summary: OpenCode's models page lists Nemotron 3 Ultra Free (model ID nemotron-3-ultra-free) as available for a limited time, priced free input, output and cached reads. Nemotron 3 Ultra Free (NVIDIA free endpoints): Trial use only — do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Nemotron 3 Ultra Free (opencode/nemotron-3-ultra-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
 ### Nemotron 3.5 Super VL Free on OpenCode
 - Provider: OpenCode
 - Category: coding
@@ -1024,16 +974,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-mimo-v2-6-flash-free.html
 - Summary: MiMo-V2.6-Flash Free remains listed on OpenCode Console (formerly Zen) for a limited time. Current Console documentation lists model mimo-v2.6-flash-free at Free/Free/Free, and it appears in the live model catalog. The historical September 21 one-week announcement does not establish a current campaign end date. During the free period, collected data may be used to improve the model. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-21 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed.
 - Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select MiMo-V2.6-Flash Free (opencode/mimo-v2.6-flash-free) while it is listed. | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-21), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | During the limited-time free period, collected data may be used to improve the model. Avoid sensitive inputs and check pricing before use.
-### LongCat 2.5 Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free LongCat 2.5 model access on OpenCode (free input, output and cached reads; limited time; 100 requests per day; hosted in China, prompts not used for training or retained)
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-longcat-2-5-free.html
-- Summary: OpenCode lists LongCat 2.5 Free (model ID longcat-2.5-free, endpoint https://opencode.ai/inference/openai/v1/chat/completions) as free for a limited time with a limit of 100 requests per day. Input, output and cached reads are priced Free. The model is hosted in China; its provider follows a zero-retention policy and does not use data for model training. No end date is published.
-- Claim steps: Open OpenCode and choose the LongCat 2.5 Free model (model ID longcat-2.5-free) | Use it within the limit of 100 requests per day while the limited-time free period lasts
 ### Jev 1.13 Free on OpenCode
 - Provider: OpenCode
 - Category: coding
@@ -1044,16 +984,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-jev-1-13-free.html
 - Summary: OpenCode's models page lists Jev 1.13 Free (model ID jev-1.13-free) as available for a limited time, priced free input and output. Use `jev-1.13-free` instead of `jev-1.13` to use the limited-time free model. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
 - Claim steps: Open OpenCode and run /models | Select Jev 1.13 Free (opencode/jev-1.13-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### Inkling 2 Small Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Inkling 2 Small model access in the OpenCode app (free input, output and cached reads; limited time; not available in the EU, Iceland, Liechtenstein, Norway, Cuba, Iran, North Korea, Russia, Ukraine or Venezuela); provider retains data and may use it for model training
-- Status: active — enrollment deadline: 2026-12-14
-- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-inkling-2-small-free.html
-- Summary: OpenCode's models page lists Inkling 2 Small Free (model ID inkling-2-small-free) as available for a limited time, priced free input, output and cached reads. Its provider retains your data and may use it for model training. It's not available in the European Union, Iceland, Liechtenstein, Norway, Cuba, Iran, North Korea, Russia, Ukraine, or Venezuela. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Inkling 2 Small Free (opencode/inkling-2-small-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
 ### Iceman Free on OpenCode
 - Provider: OpenCode
 - Category: coding
@@ -1224,6 +1154,66 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/neuralspeak-free-plan.html
 - Summary: NeuralSpeak's Free plan is $0/month with 500 NST (NeuralSpeak Tokens) included — roughly 40 minutes of voice or about 1,000 text exchanges — plus 1 service and 2 API keys, with STT/LLM/TTS orchestration, RAG, structured outputs, and analytics. No credit card required.
 - Claim steps: Sign up for the Free plan at neuralspeak.ai (/register or 'Start free'). | No credit card stated for the Free plan; once signed in, create a service and get API keys from the dashboard.
+### Nebius for Startups (NVIDIA Inception) — $5,000 Introductory Credits
+- Provider: Nebius
+- Category: startup_program
+- Amount: $5,000 in introductory credits plus up to $150,000 in compute savings for NVIDIA Inception members accepted to Nebius for Startups (currently limited to AI-native startups with $5M+ raised; applications are waitlisted, acceptance not guaranteed)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://nebius.com/nebius-nvidia-inception-credit-offering
+- Page: https://freetokens.custats.info/offers/nebius-startups-nvidia-inception-credits.html
+- Summary: Nebius for Startups offer for NVIDIA Inception members: $5,000 in introductory credits for training or inference on Nebius on demand, plus up to $150,000 in compute savings. Due to demand, selection is temporarily limited to AI-native startups with $5M+ in venture backing, with preference for startups backed by Nebius's partner VC firms. All applications go to a waitlist, acceptance is not guaranteed, and applicants should use a company email address.
+- Claim steps: Be an NVIDIA Inception member | Apply on the Nebius Inception offering page using a company email address | Wait for waitlist review and acceptance
+### Nebius AI Builder Program — $25 Token Factory + $25 Tavily Credits
+- Provider: Nebius
+- Category: startup_program
+- Amount: $25 Nebius Token Factory + $25 Tavily promo credits after registration and email verification (expire 90 days after issuance); marketing cites $400+ total in partner credits/discounts
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://nebius.com/builders-terms-and-conditions
+- Page: https://freetokens.custats.info/offers/nebius-ai-builder-program.html
+- Summary: The Nebius AI Builder Program is a free membership layer for AI builders. After completing the registration form and verifying your email (double opt-in), members receive promotional credit codes for USD $25 in Nebius Token Factory credits and USD $25 in Tavily partner credits; both expire 90 days from issuance. Programme credits cannot be used for production workloads, large-scale commercial deployment, or revenue-generating activity beyond prototyping and experimentation. Nebius marketing cites $400+ in total credits and discounts across partners (LangChain, Toloka, and more), plus member-rate $1 certifications, office hours, and community benefits. One account per verified email; disposable email domains are blocked and corporate/educational addresses preferred. Distinct from the existing $1 Nebius Token Factory trial credit.
+- Claim steps: Complete the Builder Program registration form (name, email, company or university, role, country, what you are building) and accept the program terms. | Verify your email via the double opt-in message — membership activates only after verification. | Redeem the issued promo codes: $25 for Nebius Token Factory and $25 for Tavily. Credits expire 90 days from issuance. | Use Programme credits for prototyping and experimentation, not production workloads, large-scale commercial deployment, or revenue-generating activity beyond that scope.
+### NagaAI Free Plan — Free Models API Access
+- Provider: NagaAI
+- Category: api_provider
+- Amount: $0 Free plan with API access to free models only, rate-limited to 10 requests/minute and 100 requests/day
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://naga.ac/pricing
+- Page: https://freetokens.custats.info/offers/naga-ai-free-models-plan.html
+- Summary: NagaAI's Free plan costs $0 and gives access to its zero-cost models only (the pricing page says 15+ models), with rate limits of 10 requests per minute and 100 requests per day. Paid pay-as-you-go unlocks the full catalog. API keys are created from the NagaAI dashboard.
+- Claim steps: Sign up at naga.ac via 'Get started for free' | Create an API key on the dashboard API Keys page | Call free models within 10 RPM / 100 RPD
+### Murf Startup Incubator Program
+- Provider: Murf AI
+- Category: startup_program
+- Amount: $1,500 free TTS/voice API credits for 3 months (one-time; overage $0.03/1K characters)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://murf.ai/startup-program
+- Page: https://freetokens.custats.info/offers/murf-startup-incubator-program.html
+- Summary: Murf's Startup Incubator Program gives early-stage startups $1,500 in free Murf API (TTS/voice) credits for a 3-month period, one-time only. Overage beyond the credits is charged at $0.03 per 1,000 characters. Eligibility: under 10 years since incorporation, fewer than 100 employees, a fully functioning company website, and a valid use case for the Murf API. Applications are reviewed; the page gives 1–2 days in the process section and up to one week in the application FAQ. The application is a HubSpot form. Continued usage after the three-month period requires upgrading to Pay-As-You-Go; confirm account billing before continuing. The linked form requires a work email and phone; LinkedIn is optional.
+- Claim steps: Open Apply Now at murf.ai/startup-program. Prepare your work email, phone, company website, founding year, location, headcount and product/API use case; the linked HubSpot form requires them. LinkedIn is optional. | Meet criteria: under 10 years since incorporation, fewer than 100 employees, functioning company website, valid Murf API use case (no reselling/non-compliant use). | Wait for application review: the process section says 1–2 days, while the application FAQ says within one week. On approval the credit plan is activated and $1,500 added to your account.
+### ModelRunner Open Source Program — $25–$500 One-Time API Credit
+- Provider: ModelRunner
+- Category: oss_program
+- Amount: One-time API credit for OSS maintainers: Starter $25–$50 (100–1,000 stars), Growth $75–$150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–$500 (10,000+ stars); credits expire 365 days after they are added and cannot be used with coding assistants or AI coding agents
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://modelrunner.ai/oss-program
+- Page: https://freetokens.custats.info/offers/modelrunner-oss-program-credits.html
+- Summary: ModelRunner's Open Source Program gives maintainers a one-time credit of $25 to $500 for image, video, audio, 3D and language models. Tiers: Starter $25–50 (100–1,000 GitHub stars), Growth $75–150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–500 (10,000+ stars or ecosystem-critical infrastructure); stars are a first-pass signal, not the whole decision. Eligibility: primary or core maintainer; public project under an OSI-approved license; a commit within the last 3 months; one application per project from the email on your ModelRunner account; toy projects, demos and star-farmed repositories are not eligible. Credits expire 365 days after they are added, do not renew automatically, cannot be used with coding assistants or AI coding agents, and cover building, testing and demoing the integration, not a free hosted public AI service. The credit is added only after ModelRunner's integration pull request is merged, and the README badge must stay visible while the grant is active (removing it pauses the grant). A person reads every application and usually replies within 3–5 business days.
+- Claim steps: Submit the application form on the official page with your repository, your role, and where AI providers plug into the code | ModelRunner's engineers write the integration and open a pull request | Review and merge the pull request; once it merges, the credit is added to your ModelRunner account | Add the README badge and keep it visible while the grant is active
+### ModelBridge Free Tier
+- Provider: ModelBridge
+- Category: api_provider
+- Amount: 500K tokens/month free + 500K welcome bonus; OpenAI-compatible API gateway for Chinese LLMs (DeepSeek, Qwen, GLM, Kimi)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-14 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://aibridge-api.com/pricing.html
+- Page: https://freetokens.custats.info/offers/modelbridge-free-tier.html
+- Summary: ModelBridge (aibridge-api.com) free tier: 500,000 tokens per month at $0 plus a one-time 500K welcome bonus, all models included. OpenAI-compatible gateway focused on Chinese LLMs (DeepSeek, Qwen, GLM, Kimi/Moonshot) on Hong Kong nodes.
+- Claim steps: Create a free account on aibridge-api.com — no credit card for the free tier. | Use the OpenAI-compatible API endpoint with your ModelBridge key.
 
 ## Community offers (not verified by freetokens)
 
@@ -1238,9 +1228,6 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html.
 
-- [Hostinger Agent — Black Friday](https://freetokens.custats.info/deals/hostinger-agent.html): Hostinger — kind=deal · discount: 30% off Hostinger Agent · price: $6.99/month (regular $9.99/month) · occasion=black_friday · category=ai_subscription · ends 2026-12-14 · last_checked=2026-12-02 · source: https://www.hostinger.com/black-friday
-- [Hostinger managed OpenClaw — Cyber Week](https://freetokens.custats.info/deals/hostinger-managed-openclaw.html): Hostinger — kind=deal · discount: Up to 77% off managed OpenClaw plans on a 24-month term · price: $4.99/mo (APP 1) (regular $14.99/mo (APP 1)) · occasion=cyber_monday · category=agent_compute · ends 2026-12-14 · last_checked=2026-12-02 · source: https://www.hostinger.com/managed-openclaw
-- [Hostinger VPS — Black Friday](https://freetokens.custats.info/deals/hostinger-vps.html): Hostinger — kind=deal · discount: Up to 70% off VPS plans on a 24-month term · price: $12.99/mo (KVM 4) (regular $42.99/mo (KVM 4)) · occasion=black_friday · category=agent_compute · ends 2026-12-14 · last_checked=2026-11-27 · source: https://www.hostinger.com/black-friday-vps-deals
 - [AtAt One — Black Friday](https://freetokens.custats.info/deals/atat-one.html): AtAt — kind=deal · discount: $39 first year (yearly) or $89 lifetime · price: $39 first year (regular $59/year) · occasion=black_friday · category=ai_tool_api · ends 2026-12-15 · last_checked=2026-11-28 · source: https://atatapp.com/black-friday
 - [ElevenLabs Starter — first month for $1](https://freetokens.custats.info/deals/elevenlabs-starter-first-month.html): ElevenLabs — kind=deal · discount: First month of Starter for $1 · price: $1 first month (regular $6 per month) · occasion=other · category=ai_tool_api · ends 2026-12-15 · last_checked=2026-12-01 · source: https://elevenlabs.io/pricing
 - [Kveeky plans — Black Friday](https://freetokens.custats.info/deals/kveeky-plans.html): Kveeky — kind=deal · discount: 35% off your first payment on any plan · code: BF2026 · occasion=black_friday · category=ai_tool_api · ends 2026-12-15 · last_checked=2026-11-28 · source: https://kveeky.com/pricing/
