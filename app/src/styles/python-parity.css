@@ -1005,13 +1005,18 @@ a:focus-visible {
 }
 
 .breadcrumbs-list li {
+  display: flex;
+  align-items: baseline;
   min-width: 0;
   max-width: 100%;
   overflow-wrap: anywhere;
 }
 
+/* A flex item of its own, so a wrapping crumb hangs beside its separator
+   instead of leaving the glyph alone at a line end (#930). Colour comes from
+   the shared separator rule above. */
 .breadcrumbs-separator {
-  color: var(--hairline);
+  flex: none;
   margin-right: 0.55rem;
 }
 
@@ -1522,9 +1527,9 @@ a:focus-visible {
 }
 
 /* Below the fold-point the rail cannot hold a fixed column: 11.5rem of it
-   would leave under 8rem for the title at 320 px. It becomes a single
-   inline line under the content — status · checked · Save · Hide ·
-   Details — left-aligned like everything above it. */
+   would leave under 8rem for the title at 320 px. It becomes inline lines
+   under the content — status · checked, then Save Hide Details —
+   left-aligned like everything above it. */
 @media (max-width: 48rem) {
   .card {
     grid-template-columns: minmax(0, 1fr);
@@ -1540,27 +1545,24 @@ a:focus-visible {
     text-align: left;
     margin-top: 0.2rem;
   }
+  /* Save · Hide · Details wrap as one group onto the next line when the
+     facts leave no room (#930): Details stays visible on phones, and no
+     separator is left dangling at a line end. */
   .r-actions {
     display: inline-flex;
     flex-wrap: nowrap;
-    margin: 0 0 0 0.5rem;
+    margin: 0;
   }
-  .r-actions::before {
-    content: "·";
-    align-self: center;
-    margin-right: 0.15rem;
-  }
-  /* The five-part line still wrapped at 375 px, so the tertiary action
-     steps out on phones — the title itself is the link to the detail
-     page, and Details stays in the rail again at 48rem and up. */
-  .r-details {
-    display: none;
+  /* The gap before the actions hangs off the last fact, not the actions:
+     beside them it reads as a clear break; once they wrap it sits at the
+     line end, so the wrapped group stays flush left. */
+  .r-vfd {
+    margin-inline-end: 0.6rem;
   }
 }
 
-/* Touch: the secondary controls need their own comfortable target. Scoped
-   above the fold-point — under it the pill is not rendered at all. */
-@media (pointer: coarse) and (min-width: 48rem) {
+/* Touch: the row's detail pill needs its own comfortable target. */
+@media (pointer: coarse) {
   .r-details {
     display: inline-flex;
     align-items: center;
@@ -1719,99 +1721,20 @@ a:focus-visible {
     max-width: none;
   }
 
-  /* Category chips share the sort pill's row and scroll inside what is
-     left of it; the Saved chip is one small pill, so it sits at its own
-     width on the same row rather than paying for a scroll lane of its
-     own. */
-  .toolbar > .chips {
-    flex: 1 1 6rem;
-    width: auto;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: thin;
-    scrollbar-color: var(--hairline-strong) transparent;
-    /* Keyboard scroll-into-view parks the focused chip inside the crisp
-       zone instead of at the faded edge. */
-    scroll-padding-inline: 0.5rem;
-    margin-inline: -0.15rem;
-    padding: 0.1rem 0.15rem 0.2rem;
+  /* Category chips get their own full-width row and wrap (#930). The
+     old sideways-scrolling lane showed "All" and half of "API providers"
+     at 390 px; a fade alone did not make the other eight discoverable. */
+  .toolbar > .field-sort + .chips {
+    flex: 1 1 100%;
   }
 
-  .toolbar > .chips + .chips {
-    flex: 0 0 auto;
-    overflow: visible;
-    margin-inline: 0;
-    padding: 0;
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-
-  .toolbar > .chips::-webkit-scrollbar {
-    height: 0.3rem;
-  }
-
-  .toolbar > .chips::-webkit-scrollbar-thumb {
-    background: var(--hairline-strong);
-    border-radius: 999px;
-  }
-
-  .toolbar > .chips::-webkit-scrollbar-track {
-    background: transparent;
-  }
-
-  .toolbar > .chips > * {
-    flex: 0 0 auto;
-  }
-
-  /* The row already scrolled; nothing said so. A chip clipped flat by the
-     viewport edge reads as a layout bug, so the right edge fades out to
-     announce there is more, and the fade is removed once the rail is
-     scrolled to its end. The thin scrollbar above backs the fade up for
-     pointer users; mask only, no extra element. Keyboard focus drops the
-     mask for the whole rail: the old rule cleared it only for the last
-     chip, which left a mid-strip focus ring under the fade. */
-  .toolbar > .chips {
-    -webkit-mask-image: linear-gradient(
-      to right,
-      #000 calc(100% - 2.2rem),
-      transparent
-    );
-    mask-image: linear-gradient(
-      to right,
-      #000 calc(100% - 2.2rem),
-      transparent
-    );
-  }
-
-  .toolbar > .chips:has(> :focus-visible) {
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-
-  /* "Removed once the rail is scrolled to its end" is not readable from the
-     DOM in plain CSS, so where scroll-driven animations exist the fade width
-     follows the rail's own scroll position: full 2.2rem at the start,
-     opaque at the end, so the last label is never clipped there. The static
-     fade above stays the fallback elsewhere. */
-  @supports (animation-timeline: scroll()) {
-    .toolbar > .chips:not(:has(> :focus-visible)) {
-      animation: chip-rail-fade linear both;
-      animation-timeline: scroll(self inline);
-    }
-  }
-
-  @keyframes chip-rail-fade {
-    from {
-      mask-image: linear-gradient(
-        to right,
-        #000 calc(100% - 2.2rem),
-        transparent
-      );
-    }
-    to {
-      mask-image: linear-gradient(to right, #000 100%, transparent);
-    }
+  /* Slimmer side padding packs the ten categories into three rows at
+     390 px instead of four; height keeps the 44px coarse-pointer floor and
+     min-width lifts "All" to a 44px-wide target too. */
+  .toolbar .chip {
+    padding-inline: 0.55rem;
+    min-width: 44px;
+    justify-content: center;
   }
 }
 
@@ -2835,8 +2758,33 @@ button:focus-visible {
   border-bottom: 1px solid var(--hairline);
 }
 
-.od-statusline .sep {
-  color: var(--hairline);
+/* Separators are drawn in the column gap left of every item but the first
+   (#930). The item that starts a wrapped line has its separator out at the
+   row's left edge, where the clip-path cuts it off; the negative insets keep
+   focus rings on the other sides. */
+.od-status-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.9rem;
+  clip-path: inset(-0.5rem -0.5rem -0.5rem -0.3rem);
+}
+
+.od-status-item {
+  position: relative;
+}
+
+.od-status-item + .od-status-item::before {
+  content: "·";
+  content: "·" / "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -0.9rem;
+  width: 0.9rem;
+  display: grid;
+  place-items: center;
+  color: color-mix(in srgb, var(--ink) 32%, var(--paper));
 }
 
 /* Section labels: the shared eyebrow style — small sans caps over the
@@ -3384,10 +3332,6 @@ figure.proof-screenshot {
   color: var(--gray);
 }
 
-.custats-banner__sep {
-  color: var(--hairline);
-}
-
 .custats-banner strong {
   color: var(--ink);
   font-weight: 600;
@@ -3398,7 +3342,8 @@ figure.proof-screenshot {
   text-decoration: underline;
   text-decoration-color: var(--hairline);
   text-underline-offset: 3px;
-  overflow-wrap: anywhere;
+  /* A domain moves to the next line whole, never as "free-" / "llm-…". */
+  white-space: nowrap;
   transition: color 0.15s ease;
 }
 
@@ -3518,13 +3463,6 @@ figure.proof-screenshot {
 }
 [data-page="deals"] .chips {
   margin: 0 0 1rem;
-}
-/* Phones hide the Details pill (the title is the link); a deal row has no
-   Save / Hide, so its actions slot would show only its "·" separator. */
-@media (max-width: 48rem) {
-  .deal-card .r-actions {
-    display: none;
-  }
 }
 
 /* ---- Hackathons (#848) --------------------------------------------------- */

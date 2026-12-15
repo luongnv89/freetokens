@@ -84,6 +84,8 @@ export function DealRow({
               {relativeDate(deal.verified_date, buildDay)}
             </time>
           </span>
+          {/* A breaking space: on phones the actions wrap as one group (#930). */}
+          {" "}
           <span className="r-actions">
             <a
               className="r-details"

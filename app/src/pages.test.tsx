@@ -378,11 +378,73 @@ describe("archive layout at 320 px (#129)", () => {
   });
 
   it("styles the row detail link as a real tap target on coarse pointers", () => {
-    // Scoped above the 48rem fold-point: under it the pill is hidden so the
-    // inline rail stays one line (the title is the detail link there).
+    // Every width (#930): phones show the Details pill too now.
     expect(css).toMatch(
-      /@media \(pointer: coarse\) and \(min-width: 48rem\) \{[\s\S]*?\.r-details \{[^}]*min-height:\s*44px/,
+      /@media \(pointer: coarse\) \{\s*\.r-details \{[^}]*min-height:\s*44px/,
     );
+  });
+
+  it("keeps Details on phone rows and wraps the actions as one group (#930)", () => {
+    const phone = css
+      .match(/@media \(max-width: 48rem\) \{[\s\S]*?\n\}/g)
+      ?.find((block) => /\.card \{[^}]*grid-template-columns/.test(block));
+    expect(phone).toBeDefined();
+    expect(phone).not.toMatch(/\.r-details \{[^}]*display:\s*none/);
+    expect(phone).not.toMatch(/\.r-actions::before/);
+    expect(phone).toMatch(/\.r-actions \{[^}]*display:\s*inline-flex/);
+    // The gap before the actions trails the facts, so a wrapped group
+    // starts flush left with no indent and no dot.
+    expect(phone).toMatch(/\.r-vfd \{[^}]*margin-inline-end:\s*0?\.\d+rem/);
+    expect(phone).toMatch(/\.r-actions \{[^}]*margin:\s*0;/);
+    expect(phone).not.toMatch(/\.r-actions \{[^}]*margin-(inline-start|left)/);
+    expect(css).not.toMatch(/\.deal-card \.r-actions \{[^}]*display:\s*none/);
+  });
+
+  it("wraps the category chips on phones instead of a hidden scroll lane (#930)", () => {
+    expect(css).not.toMatch(/\.toolbar > \.chips \{[^}]*overflow-x:\s*auto/);
+    expect(css).not.toMatch(/\.toolbar > \.chips \{[^}]*flex-wrap:\s*nowrap/);
+    expect(css).toMatch(
+      /\.toolbar > \.field-sort \+ \.chips \{[^}]*flex:\s*1 1 100%/,
+    );
+    // Slimmer phone chips (three rows at 390 px) keep a 44px-wide floor.
+    expect(css).toMatch(/\.toolbar \.chip \{[^}]*min-width:\s*44px/);
+  });
+
+  it("never breaks a sibling-product domain mid-word (#930)", () => {
+    expect(css).toMatch(/\.custats-banner a \{[^}]*white-space:\s*nowrap/);
+    expect(css).not.toMatch(/\.custats-banner a \{[^}]*overflow-wrap:\s*anywhere/);
+  });
+
+  it("paints breadcrumb separators at the shared readable ink and keeps them with their crumb (#930)", () => {
+    expect(css).not.toMatch(
+      /\.breadcrumbs-separator \{[^}]*color:\s*var\(--hairline\)/,
+    );
+    expect(css).toMatch(/\.breadcrumbs-list li \{[^}]*display:\s*flex/);
+    expect(css).toMatch(/\.breadcrumbs-separator \{[^}]*flex:\s*none/);
+  });
+
+  it("draws status-line separators only between items, clipping a line-start one (#930)", () => {
+    expect(css).toMatch(
+      /\.od-status-item \+ \.od-status-item::before \{[^}]*content:\s*"·" \/ ""/,
+    );
+    // The separator fills the column gap to the item's left; the left clip
+    // inset must sit inside that gap and short of its centre, so a
+    // line-start dot is cut while the item's own box is not.
+    const items = css.match(/\.od-status-items \{[^}]*\}/)?.[0] ?? "";
+    const gap = Number(items.match(/gap:\s*[\d.]+rem\s+([\d.]+)rem/)?.[1]);
+    const clipLeft = Number(
+      items.match(/clip-path:\s*inset\([^)]*\s-?([\d.]+)rem\)/)?.[1],
+    );
+    const sep =
+      css.match(/\.od-status-item \+ \.od-status-item::before \{[^}]*\}/)?.[0] ??
+      "";
+    expect(gap).toBeGreaterThan(0);
+    expect(sep).toMatch(new RegExp(`left:\\s*-${gap}rem`));
+    expect(sep).toMatch(new RegExp(`width:\\s*${gap}rem`));
+    expect(clipLeft).toBeGreaterThan(0);
+    expect(clipLeft).toBeLessThan(gap / 2);
+    expect(sep).not.toMatch(/inset-block/);
+    expect(css).not.toMatch(/\.od-statusline \.sep/);
   });
 
   it("styles the row apply-prompt link as a tap target on coarse pointers", () => {
