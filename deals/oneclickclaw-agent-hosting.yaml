@@ -1,13 +1,13 @@
-# Verified 2026-12-01 against https://oneclickclaw.io/news/black-friday-2026-openclaw-hermes-agent-hosting-deal ("the first month of a hosted OpenClaw or Hermes Agent server now starts at €9.99" / Starter "€14.99 | €9.99" / "runs until 10:00 Athens time on Tuesday the 1st of December 2026")
-title: OneClickClaw hosted agent servers — Black Friday
+# Verified 2026-12-15 against https://oneclickclaw.io/news/cheap-openclaw-hosting ("The OneClickClaw Christmas Sale is on: the first month of a monthly plan starts at €9.99, until the 6th of January 2027." / Starter "€9.99 €14.99" / "The code CHRISTMAS2026 is applied automatically at checkout.")
+title: OneClickClaw hosted agent servers — Christmas
 provider: OneClickClaw
 category: agent_compute
-discount: At least 30% off the first month of a hosted agent server
+discount: First month of a monthly plan from €9.99
 regular_price: €14.99/month (Starter)
 deal_price: €9.99 first month (Starter)
-occasion: black_friday
-start_date: 2026-11-10
-expiry_date: 2026-12-01
-source_url: https://oneclickclaw.io/news/black-friday-2026-openclaw-hermes-agent-hosting-deal
-verified_date: 2026-12-01
-description: Hosted servers for OpenClaw or Hermes Agent AI agents. No code needed; the sale closes at 10:00 Athens time (08:00 UTC) on 1 December.
+promo_code: CHRISTMAS2026
+occasion: christmas_new_year
+expiry_date: 2027-01-06
+source_url: https://oneclickclaw.io/news/cheap-openclaw-hosting
+verified_date: 2026-12-15
+description: Hosted servers for OpenClaw or Hermes Agent AI agents. Monthly plans only; the code is applied automatically at checkout. First month €17.99 on Hobbyist (then €25.99) and €34.99 on Pro (then €49.99).

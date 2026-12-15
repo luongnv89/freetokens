@@ -22,6 +22,12 @@
       "url": "https://freemodels.surge.sh/",
       "title": "Free AI models — checked 7 Dec 2026",
       "text": "Glyph Cluster, Beam Contributor — Vercel AI Gateway — Listed as Free; Vercel includes $5/month of AI Gateway credits."
+    },
+    {
+      "type": "link",
+      "url": "https://vercel.com/ai-gateway/models/reflection/beam-contributor",
+      "title": "Beam 1.0 Contributor API, Pricing & Playground | Vercel AI Gateway",
+      "text": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models. ... model : 'reflection/beam-contributor'"
     }
   ]
 }

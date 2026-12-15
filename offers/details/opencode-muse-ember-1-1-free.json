@@ -1,0 +1,20 @@
+{
+  "summary": "OpenCode lists Muse Ember 1.1 Free (model ID muse-ember-1.1-free) on its console models page with Free input, output and cached-read pricing. It is free on OpenCode for a limited time, only available in certain regions, and has its own daily request limit. It is not used for model training; data is retained for 30 days. The paid Muse Ember 1.0 is listed separately at $0.10 input / $0.50 output per 1M tokens (up to 200K tokens).",
+  "claim_steps": [
+    "Open OpenCode and select the model muse-ember-1.1-free (Muse Ember 1.1 Free)"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://opencode.ai/v2/docs/console/models/",
+      "title": "Console models",
+      "text": "Muse Ember 1.1 Free is free on OpenCode for a limited time. It's only available in certain regions and has its own daily request limit. Muse Ember 1.1 Free: Not used for model training. Data is retained for 30 days."
+    },
+    {
+      "type": "link",
+      "url": "https://opencode.ai/docs/console/models/",
+      "title": "Console models | OpenCode",
+      "text": "Muse Ember 1.1 Free is free on OpenCode for a limited time. It’s only available in certain regions and has its own daily request limit."
+    }
+  ]
+}

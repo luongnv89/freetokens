@@ -23,6 +23,12 @@
       "url": "https://opencode.ai/docs/console/models/",
       "title": "Models (OpenCode docs)",
       "text": "Nemotron 3 Ultra Free is available on OpenCode for a limited time. Trial use only — do not submit personal or confidential data."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/opencode/pull/64465",
+      "title": "docs(console): drop retired models and list xAI as a ZDR exception",
+      "text": "Removes Nemotron 3 Ultra Free from the endpoints, pricing, free-model and privacy sections"
     }
   ]
 }

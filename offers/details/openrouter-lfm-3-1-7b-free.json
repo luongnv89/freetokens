@@ -1,0 +1,33 @@
+{
+  "summary": "LiquidAI's LFM3-1.7B is listed on OpenRouter as a free variant (liquid/lfm-3-1.7b:free), served by Liquid at $0 per prompt and completion token, with a 262,144-token context and up to 8,192 completion tokens. Free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased. OpenRouter notes prompts and outputs may be retained and used by the provider.",
+  "claim_steps": [
+    "Create an OpenRouter account and an API key",
+    "Call the model id liquid/lfm-3-1.7b:free via the OpenRouter API"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "title": "OpenRouter APIs — LiquidAI: LFM3-1.7B (free) (liquid/lfm-3-1.7b)",
+      "text": "LiquidAI: LFM3-1.7B (free)"
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/api/v1/models/liquid/lfm-3-1.7b:free/endpoints",
+      "title": "LiquidAI: LFM3-1.7B (free)",
+      "text": "\"name\":\"LiquidAI: LFM3-1.7B (free)\" ... \"pricing\":{\"prompt\":\"0\",\"completion\":\"0\",\"discount\":0}; provider Liquid; context_length 262144; max_completion_tokens 8192"
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/docs/api-reference/limits",
+      "title": "API Rate Limits | OpenRouter",
+      "text": "Less than 10 | 20 | 50. At least 10 | 20 | 1000. On free variants, purchase at least 10 credits to raise your daily limit."
+    },
+    {
+      "type": "link",
+      "url": "https://www.betterclaw.io/blog/openrouter-free-models",
+      "title": "OpenRouter Free Models (Dec 2026): List, Limits, Picks",
+      "text": "Free models on OpenRouter (checked December 7-8, 2026) include LFM 3 1.7B (LiquidAI). Free variants allow 20 requests a minute and 50 a day, or 1,000 a day after buying at least 10 credits."
+    }
+  ]
+}
