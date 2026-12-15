@@ -1553,6 +1553,12 @@ a:focus-visible {
     flex-wrap: nowrap;
     margin: 0;
   }
+  /* The gap before the actions hangs off the last fact, not the actions:
+     beside them it reads as a clear break; once they wrap it sits at the
+     line end, so the wrapped group stays flush left. */
+  .r-vfd {
+    margin-inline-end: 0.6rem;
+  }
 }
 
 /* Touch: the row's detail pill needs its own comfortable target. */
@@ -1720,6 +1726,15 @@ a:focus-visible {
      at 390 px; a fade alone did not make the other eight discoverable. */
   .toolbar > .field-sort + .chips {
     flex: 1 1 100%;
+  }
+
+  /* Slimmer side padding packs the ten categories into three rows at
+     390 px instead of four; height keeps the 44px coarse-pointer floor and
+     min-width lifts "All" to a 44px-wide target too. */
+  .toolbar .chip {
+    padding-inline: 0.55rem;
+    min-width: 44px;
+    justify-content: center;
   }
 }
 
@@ -2763,7 +2778,8 @@ button:focus-visible {
   content: "·";
   content: "·" / "";
   position: absolute;
-  inset-block: 0;
+  top: 0;
+  bottom: 0;
   left: -0.9rem;
   width: 0.9rem;
   display: grid;

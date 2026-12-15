@@ -385,13 +385,18 @@ describe("archive layout at 320 px (#129)", () => {
   });
 
   it("keeps Details on phone rows and wraps the actions as one group (#930)", () => {
-    const phone = css.match(
-      /\/\* Below the fold-point the rail[\s\S]*?@media \(max-width: 48rem\) \{[\s\S]*?\n\}/,
-    )?.[0];
+    const phone = css
+      .match(/@media \(max-width: 48rem\) \{[\s\S]*?\n\}/g)
+      ?.find((block) => /\.card \{[^}]*grid-template-columns/.test(block));
     expect(phone).toBeDefined();
     expect(phone).not.toMatch(/\.r-details \{[^}]*display:\s*none/);
     expect(phone).not.toMatch(/\.r-actions::before/);
     expect(phone).toMatch(/\.r-actions \{[^}]*display:\s*inline-flex/);
+    // The gap before the actions trails the facts, so a wrapped group
+    // starts flush left with no indent and no dot.
+    expect(phone).toMatch(/\.r-vfd \{[^}]*margin-inline-end:\s*0?\.\d+rem/);
+    expect(phone).toMatch(/\.r-actions \{[^}]*margin:\s*0;/);
+    expect(phone).not.toMatch(/\.r-actions \{[^}]*margin-(inline-start|left)/);
     expect(css).not.toMatch(/\.deal-card \.r-actions \{[^}]*display:\s*none/);
   });
 
@@ -401,6 +406,8 @@ describe("archive layout at 320 px (#129)", () => {
     expect(css).toMatch(
       /\.toolbar > \.field-sort \+ \.chips \{[^}]*flex:\s*1 1 100%/,
     );
+    // Slimmer phone chips (three rows at 390 px) keep a 44px-wide floor.
+    expect(css).toMatch(/\.toolbar \.chip \{[^}]*min-width:\s*44px/);
   });
 
   it("never breaks a sibling-product domain mid-word (#930)", () => {
@@ -420,7 +427,23 @@ describe("archive layout at 320 px (#129)", () => {
     expect(css).toMatch(
       /\.od-status-item \+ \.od-status-item::before \{[^}]*content:\s*"·" \/ ""/,
     );
-    expect(css).toMatch(/\.od-status-items \{[^}]*clip-path:\s*inset\(/);
+    // The separator fills the column gap to the item's left; the left clip
+    // inset must sit inside that gap and short of its centre, so a
+    // line-start dot is cut while the item's own box is not.
+    const items = css.match(/\.od-status-items \{[^}]*\}/)?.[0] ?? "";
+    const gap = Number(items.match(/gap:\s*[\d.]+rem\s+([\d.]+)rem/)?.[1]);
+    const clipLeft = Number(
+      items.match(/clip-path:\s*inset\([^)]*\s-?([\d.]+)rem\)/)?.[1],
+    );
+    const sep =
+      css.match(/\.od-status-item \+ \.od-status-item::before \{[^}]*\}/)?.[0] ??
+      "";
+    expect(gap).toBeGreaterThan(0);
+    expect(sep).toMatch(new RegExp(`left:\\s*-${gap}rem`));
+    expect(sep).toMatch(new RegExp(`width:\\s*${gap}rem`));
+    expect(clipLeft).toBeGreaterThan(0);
+    expect(clipLeft).toBeLessThan(gap / 2);
+    expect(sep).not.toMatch(/inset-block/);
     expect(css).not.toMatch(/\.od-statusline \.sep/);
   });
 
