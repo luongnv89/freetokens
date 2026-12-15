@@ -165,6 +165,22 @@ class CatalogMatchTests(unittest.TestCase):
         self.assertIn("voice-startup-grant", [m["slug"] for m in eligible["matches"]])
         self.assertEqual(eligible["gated"], [])
 
+    def test_ambassador_programs_are_gated_until_the_user_opts_in(self):
+        line = (f"- [Scrape Ambassadors]({SITE}/scrape-ambassadors.md): ScrapeCo — "
+                "250,000 credits / month for selected ambassadors (ambassador) · "
+                "review_status=under-review · verification=social_proof · "
+                "signup=required · last_checked=2026-11-05")
+        self.index.write_text(INDEX_MD.replace("## Trust labels", line + "\n\n## Trust labels"),
+                              encoding="utf-8")
+        data = self.run_fixture("--categories", "api_provider", "--keywords", "scraping,scrape")
+        self.assertEqual([g["slug"] for g in data["gated"]], ["scrape-ambassadors"])
+        self.assertEqual(data["gated"][0]["gate"], "ambassador")
+        self.assertNotIn("scrape-ambassadors", [m["slug"] for m in data["matches"]])
+        opted = self.run_fixture("--categories", "api_provider", "--keywords", "scraping,scrape",
+                                 "--eligible", "ambassador")
+        self.assertIn("scrape-ambassadors", [m["slug"] for m in opted["matches"]])
+        self.assertEqual(opted["gated"], [])
+
     def test_escaped_title_and_section_bounds(self):
         data = self.run_fixture("--categories", "voice", "--keywords", "tts")
         titles = {m["slug"]: m["title"] for m in data["matches"]}

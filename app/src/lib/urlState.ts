@@ -44,6 +44,7 @@ const VALID: Record<FilterDimension, readonly string[]> = {
     "image",
     "voice",
     "video",
+    "ambassador",
     "startup_program",
     "oss_program",
   ],

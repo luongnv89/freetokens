@@ -153,6 +153,81 @@ class OssProgramCategoryTests(unittest.TestCase):
         self.assertNotIn("fill=", glyph)
 
 
+class AmbassadorCategoryTests(unittest.TestCase):
+    """`ambassador` (#918): apply, get selected, create content."""
+
+    CLAIM_HUES = OssProgramCategoryTests.CLAIM_HUES
+
+    @property
+    def build(self):
+        return validate_offers.build
+
+    @staticmethod
+    def _contrast_vs_white(hex_value):
+        def channel(c):
+            c = int(c, 16) / 255
+            return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
+
+        r, g, b = (channel(hex_value[i : i + 2]) for i in (1, 3, 5))
+        lum = 0.2126 * r + 0.7152 * g + 0.0722 * b
+        return 1.05 / (lum + 0.05)
+
+    def test_registered_with_its_label(self):
+        self.assertIn("ambassador", self.build.CATEGORIES)
+        self.assertEqual(self.build.CATEGORY_LABELS["ambassador"], "Ambassador")
+
+    def test_both_json_schemas_accept_the_category(self):
+        for name, pointer in (
+            ("offer.schema.json", ("properties", "category", "enum")),
+            ("offers-index.schema.json", None),
+        ):
+            schema = json.loads((REPO / "schemas" / name).read_text("utf-8"))
+            if pointer:
+                enum = schema
+                for key in pointer:
+                    enum = enum[key]
+            else:
+                text = json.dumps(schema)
+                enum = json.loads(
+                    re.search(r'"enum": (\[[^\]]*"oss_program"[^\]]*\])', text).group(1)
+                )
+            self.assertEqual(list(enum), list(self.build.CATEGORIES), name)
+
+    def test_offer_with_ambassador_category_validates(self):
+        parsed = self.build.parse_offer_text(
+            offer_text(category="ambassador"), "amb.yaml"
+        )
+        offer = self.build.validate_offer(parsed, "amb.yaml")
+        self.assertEqual(offer["category"], "ambassador")
+
+    def test_plural_misspelling_is_rejected_naming_the_field(self):
+        parsed = self.build.parse_offer_text(
+            offer_text(category="ambassadors"), "amb.yaml"
+        )
+        with self.assertRaises(self.build.OfferError) as ctx:
+            self.build.validate_offer(parsed, "amb.yaml")
+        self.assertIn("category", str(ctx.exception))
+        self.assertIn("ambassador", str(ctx.exception))
+
+    def test_hue_clears_aa_matches_its_recorded_ratio_and_is_unique(self):
+        hues = self.build.TAG_HUES
+        hex_value, ratio = hues["ambassador"]
+        self.assertRegex(hex_value, r"^#[0-9a-f]{6}$")
+        measured = self._contrast_vs_white(hex_value)
+        self.assertGreaterEqual(measured, 4.5)
+        self.assertAlmostEqual(measured, ratio, places=1)
+        category_hues = [hues[c][0] for c in self.build.CATEGORIES]
+        self.assertEqual(len(category_hues), len(set(category_hues)))
+        for claim in self.CLAIM_HUES:
+            self.assertNotEqual(hex_value, hues[claim][0])
+
+    def test_glyph_ships_with_the_other_tag_icons(self):
+        glyph = self.build.TAG_ICONS.get("ambassador", "")
+        self.assertTrue(glyph.startswith("<path"))
+        self.assertNotIn("stroke=", glyph)
+        self.assertNotIn("fill=", glyph)
+
+
 class ValidateDirTests(unittest.TestCase):
     def _write(self, tmp, name, text):
         offers_dir = os.path.join(tmp, "offers")

@@ -50,6 +50,7 @@ const CATEGORIES = [
   "image",
   "voice",
   "video",
+  "ambassador",
   "startup_program",
   "student",
   "oss_program",

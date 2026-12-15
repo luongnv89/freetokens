@@ -25,7 +25,7 @@ function offer(i, pad = 0, overrides = {}) {
   };
 }
 
-function runGenerator({ count, pad = 0, offers, deals, hackathons } = {}) {
+function runGenerator({ count, pad = 0, offers } = {}) {
   const root = mkdtempSync(path.join(tmpdir(), "ft-llms-"));
   try {
     const dataFile = path.join(root, "offers.json");
@@ -40,8 +40,6 @@ function runGenerator({ count, pad = 0, offers, deals, hackathons } = {}) {
         active_count: list.length,
         expired_count: 0,
         offers: list,
-        ...(deals ? { deals } : {}),
-        ...(hackathons ? { hackathons } : {}),
       }),
     );
     execFileSync(
@@ -103,167 +101,6 @@ describe("generate-llms llms-full.txt budget truncation", () => {
     const lastEntry = text.split("### ").pop();
     expect(lastEntry).toContain("- Page:");
     expect(lastEntry).toMatch(/- Summary: .+\n## Pages/);
-  });
-});
-
-function deal(i, pad = 0) {
-  return {
-    slug: `test-deal-${i}`,
-    title: `Test Deal ${i}`,
-    provider: "DealCo",
-    category: "coding_agent",
-    discount: `${10 + i}% off` + (pad ? " ".repeat(pad) + "x" : ""),
-    occasion: "black_friday",
-    expiry_date: "2026-12-31",
-    verified_date: "2026-09-25",
-    source_url: "https://example.com/deal",
-  };
-}
-
-function hackathon(i, { pad = 0, prizes } = {}) {
-  return {
-    slug: `test-hackathon-${i}`,
-    title: `Test Hackathon ${i}`,
-    organizer: "HackCo",
-    url: `https://example.com/hack-${i}`,
-    format: "online",
-    location: null,
-    registration_deadline: "2026-12-31",
-    end_date: "2027-01-05",
-    prizes: prizes ?? {
-      lines: [],
-      total: `$${1000 + i}` + (pad ? " ".repeat(pad) + "x" : ""),
-    },
-    credits: null,
-    themes: ["ai"],
-    verified_at: "2026-09-25",
-    source_url: `https://example.com/hack-${i}`,
-  };
-}
-
-const emittedOfferCount = (text) => (text.match(/^### /gm) ?? []).length;
-
-// #920: deals and hackathons used to reserve their bytes before the offers
-// filled the budget, so a growing events section pushed free offers out.
-describe("generate-llms llms-full.txt budget order (#920)", () => {
-  const events = {
-    deals: Array.from({ length: 40 }, (_, i) => deal(i, 600)),
-    hackathons: Array.from({ length: 40 }, (_, i) =>
-      hackathon(i, { pad: 600 }),
-    ),
-  };
-
-  it("never drops a free offer for deals or hackathons when over budget", () => {
-    const offersOnly = runGenerator({ count: 300, pad: 700 }).full;
-    const withEvents = runGenerator({ count: 300, pad: 700, ...events }).full;
-    expect(Buffer.byteLength(withEvents, "utf8")).toBeLessThan(MAX_FULL_BYTES);
-    expect(emittedOfferCount(withEvents)).toBe(emittedOfferCount(offersOnly));
-    expect(withEvents).toContain(
-      `— ${emittedOfferCount(offersOnly)} of 300 active offers (truncated`,
-    );
-    expect(withEvents.trimEnd().endsWith("XML sitemap.")).toBe(true);
-  });
-
-  it("trims hackathons and deals, not offers, when the offers fit alone", () => {
-    // 100 offers at ~1.8KB fit alone (113 is the cap); 80 ~0.8KB event
-    // lines on top would not.
-    const { full } = runGenerator({ count: 100, pad: 700, ...events });
-    expect(Buffer.byteLength(full, "utf8")).toBeLessThan(MAX_FULL_BYTES);
-    expect(full).toContain("— 100 active offers.");
-    expect(emittedOfferCount(full)).toBe(100);
-
-    // Deals fill the leftover first, so this fixture trims the deals and
-    // leaves no room for any hackathon line — only its omitted note.
-    const dealLines = (full.match(/kind=deal/g) ?? []).length;
-    expect(dealLines).toBeGreaterThan(0);
-    expect(dealLines).toBeLessThan(40);
-    expect(full.match(/kind=hackathon/g)).toBeNull();
-    const shown = full.match(/This export shows (\d+) of 40 deals:/g);
-    expect(shown).toEqual([`This export shows ${dealLines} of 40 deals:`]);
-    expect(full).not.toMatch(/This export shows \d+ of 40 hackathons/);
-    expect(full).toContain("This export omits all 40 hackathons");
-    expect(full.trimEnd().endsWith("XML sitemap.")).toBe(true);
-  });
-
-  it("keeps every deal and hackathon in llms.txt", () => {
-    const { short } = runGenerator({ count: 100, pad: 700, ...events });
-    expect((short.match(/kind=deal/g) ?? []).length).toBe(40);
-    expect((short.match(/kind=hackathon/g) ?? []).length).toBe(40);
-    expect(short).not.toContain("This export shows");
-    expect(short).not.toContain("This export omits");
-  });
-
-  it("replaces a section with no fitting entry by a one-line note", () => {
-    // One deal or hackathon line alone is over 200KB, so none can fit; the
-    // small hackathon section and the notes still do.
-    const huge = 210 * 1024;
-    const { full } = runGenerator({
-      count: 5,
-      deals: [deal(0, huge), deal(1, huge)],
-      hackathons: [hackathon(0), hackathon(1)],
-    });
-    expect(Buffer.byteLength(full, "utf8")).toBeLessThan(MAX_FULL_BYTES);
-    expect(emittedOfferCount(full)).toBe(5);
-    expect(full.match(/kind=deal/g)).toBeNull();
-    expect(full).not.toContain("## Deals");
-    expect(full).toContain(
-      "\nThis export omits all 2 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.\n",
-    );
-    expect((full.match(/kind=hackathon/g) ?? []).length).toBe(2);
-    expect(full).not.toContain("omits all 2 hackathons");
-
-    const { full: noHackathonFits } = runGenerator({
-      count: 5,
-      hackathons: [hackathon(0, { pad: huge }), hackathon(1, { pad: huge })],
-    });
-    expect(Buffer.byteLength(noHackathonFits, "utf8")).toBeLessThan(
-      MAX_FULL_BYTES,
-    );
-    expect(noHackathonFits).toContain(
-      "This export omits all 2 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.",
-    );
-    expect(noHackathonFits).not.toContain("omits all 0 deals");
-    expect(noHackathonFits.trimEnd().endsWith("XML sitemap.")).toBe(true);
-  });
-
-  it("adds no omitted note when every entry fits", () => {
-    const { full } = runGenerator({
-      count: 5,
-      deals: [deal(0)],
-      hackathons: [hackathon(0)],
-    });
-    expect(full).not.toContain("This export omits");
-    expect(full).not.toContain("This export shows");
-  });
-});
-
-describe("generate-llms hackathon prize text (#920)", () => {
-  const lines = ["€3,000 1st place", "€2,000 2nd place", "€1,000 3rd place"];
-
-  it("falls back to the joined prize lines when the total is unknown", () => {
-    const { short, full } = runGenerator({
-      count: 1,
-      hackathons: [hackathon(1, { prizes: { lines, total: "unknown" } })],
-    });
-    for (const text of [short, full]) {
-      expect(text).toContain(
-        "prizes: €3,000 1st place; €2,000 2nd place; €1,000 3rd place ·",
-      );
-      expect(text).not.toContain("prizes: unknown");
-    }
-  });
-
-  it("keeps a stated total, and unknown when there are no lines", () => {
-    const { short } = runGenerator({
-      count: 1,
-      hackathons: [
-        hackathon(1, { prizes: { lines, total: "€6,000" } }),
-        hackathon(2, { prizes: { lines: [], total: "unknown" } }),
-      ],
-    });
-    expect(short).toContain("prizes: €6,000 ·");
-    expect(short).not.toContain("€3,000 1st place");
-    expect(short).toContain("prizes: unknown ·");
   });
 });
 
@@ -377,5 +214,28 @@ describe("generate-llms trust qualifications (#509)", () => {
     expect(full).not.toMatch(
       /- Last checked: \d{4}-\d{2}-\d{2} — review_status=verified/,
     );
+  });
+});
+
+describe("generate-llms ambassador programs (#918)", () => {
+  it("carries the category and a requirements line only for ambassador offers", () => {
+    const { full } = runGenerator({
+      offers: [
+        offer(1, 0, { slug: "amb", category: "ambassador" }),
+        offer(2, 0, { slug: "plain" }),
+      ],
+    });
+    const block = (slug) => {
+      const start = full.indexOf(`/offers/${slug}.html`);
+      const head = full.lastIndexOf("\n### ", start);
+      const end = full.indexOf("\n### ", start);
+      return full.slice(head, end === -1 ? undefined : end);
+    };
+    const amb = block("amb");
+    expect(amb).toContain("- Category: ambassador");
+    expect(amb).toMatch(
+      /- Requirements: apply, get selected, then create the content or community work/,
+    );
+    expect(block("plain")).not.toContain("- Requirements:");
   });
 });

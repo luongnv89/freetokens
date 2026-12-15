@@ -37,7 +37,14 @@ MAX_DETAIL_BYTES = 300_000
 MAX_SUMMARY = 500
 
 NEED_CATEGORIES = ("api_provider", "coding", "image", "voice", "video")
-GATES = {"startup_program": "startup", "student": "student", "oss_program": "oss"}
+# Ambassador programs (#918) need an application, selection and content
+# work, so they are gated like the eligibility programs.
+GATES = {
+    "startup_program": "startup",
+    "student": "student",
+    "oss_program": "oss",
+    "ambassador": "ambassador",
+}
 ALL_CATEGORIES = NEED_CATEGORIES + tuple(GATES)
 # Words that match almost every offer and so carry no signal.
 STOPWORDS = {
@@ -429,13 +436,13 @@ def main(argv=None) -> int:
         return fail(
             f"unknown category {', '.join(repr(c) for c in bad)} in --categories",
             "use one or more of " + ", ".join(NEED_CATEGORIES)
-            + "; student, startup and open-source programs go in --eligible",
+            + "; student, startup, open-source and ambassador programs go in --eligible",
         )
     eligible = split_list(args.eligible)
     bad = [e for e in eligible if e not in GATES.values()]
     if bad:
         return fail(f"unknown value {', '.join(repr(e) for e in bad)} in --eligible",
-                    "use one or more of student, startup, oss, or leave it empty")
+                    "use one or more of student, startup, oss, ambassador, or leave it empty")
     raw_keywords = split_list(args.keywords)
     keywords = [k for k in dict.fromkeys(raw_keywords) if k not in STOPWORDS]
     warnings = []

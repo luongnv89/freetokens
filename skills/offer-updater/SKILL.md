@@ -63,7 +63,7 @@ for anyone else.
 |-----------------|-----------------------------------------------------------------------|
 | `title`         | Human-readable offer name (non-empty).                                |
 | `provider`      | Company/product granting the credit (non-empty).                      |
-| `category`      | Exactly one of: `api_provider`, `coding`, `image`, `voice`, `video`, `startup_program`, `student`, `oss_program`. |
+| `category`      | Exactly one of: `api_provider`, `coding`, `image`, `voice`, `video`, `startup_program`, `student`, `oss_program`, `ambassador`. |
 | `amount`        | Free value in human terms, e.g. `$300 in credits` (non-empty).        |
 | `expiry_date`   | `YYYY-MM-DD` the offer stops being claimable, or explicit `null` if ongoing. |
 | `source_url`    | Official provider page describing the offer (`http(s)://`); an early offer uses its strongest post. |
@@ -76,6 +76,12 @@ Community offers add `listing_type: community` and their own optional
 fields (`community_subtype`, `added_by`, `shared_by_*`, `promo_code`,
 `codes_available`, `entries_close`, `timezone_note`) — see
 `references/community.md`. Regular offers never carry them.
+
+Ambassador programs (`category: ambassador`, #918) — free credits or a plan
+for people who apply, get selected and create content — follow
+`references/ambassador.md`: the source is the official program page, the
+amount quotes only what that page gives, `signup: required`, and the claim
+steps say apply, get selected, deliver the content.
 
 ## Pipeline
 
@@ -215,7 +221,7 @@ offer (an early offer uses the header and values in
 # Known conflict: <url> says "<quote>"   (only when an official page lost a tie-break)
 title: ...
 provider: ...
-category: ...            # api_provider | coding | image | voice | video | startup_program | student | oss_program
+category: ...            # api_provider | coding | image | voice | video | startup_program | student | oss_program | ambassador
 amount: ...
 expiry_date: null        # or YYYY-MM-DD
 source_url: https://...
@@ -321,6 +327,9 @@ Social-post and early-lane edge cases (official or look-alike accounts,
 post screenshots without a URL, unsafe claim paths, disagreeing posts, an
 official page appearing later, "official only") are listed in
 `references/early-lane.md` → *Edge cases*.
+
+An ambassador program whose official page has closed applications is not
+published (`references/ambassador.md` → *When it ends*).
 
 ## Final report and checks
 

@@ -65,6 +65,8 @@ title, amount, expiry, and sign-up terms, not merely whether a homepage loads.
 Never run downloaded code or log in. Tool failure, blocked access, missing
 proof, or unavailable web tools means unverifiable, not expired. Continue with
 the remaining offers. Return exactly one verdict per input slug.
+An ambassador program (`category: ambassador`) is expired when its official
+program page closes applications; a page with a live apply step is live.
 
 ## Output
 Return only a JSON array (no markdown), using exactly these seven keys:

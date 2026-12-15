@@ -60,6 +60,14 @@ TinyFish and Lightpanda are optional (`references/web-tools.md`).
   published value comes from one.
 - **value floor**: at least $5 in credit or 100,000 tokens per
   month-equivalent, or unlimited use. Offers below it are ignored.
+- **ambassador program**: free credits or a plan (sometimes cash) for
+  people who apply, are selected and create content —
+  `category: ambassador`. Verify it on the official program page on the
+  company's own domain, quote only the benefits that page states, and skip
+  it when the page has closed applications (`skills/offer-updater/references/ambassador.md`).
+  It must still clear the value floor with a figure its page states; a
+  program whose page names no amount cannot be measured, so the hunter
+  skips it and a curator adds it with offer-updater.
 - **shortlist**: `scripts/shortlist.py` output, at most `$max` ranked
   offers. Nothing outside it is written.
 - **unverified lead**: an `unverifiable` candidate kept in

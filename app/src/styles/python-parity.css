@@ -65,6 +65,7 @@
   --t-startup_program: var(--color-tag-startup-program);
   --t-student: var(--color-tag-student);
   --t-oss_program: var(--color-tag-oss-program);
+  --t-ambassador: var(--color-tag-ambassador);
   --t-review-verified: var(--color-tag-review-verified);
   --t-social_proof: var(--color-tag-social-proof);
   --t-unverified: var(--color-tag-unverified);
@@ -388,6 +389,9 @@ h1 {
 }
 .badge-category-oss_program {
   --tag-hue: var(--t-oss_program);
+}
+.badge-category-ambassador {
+  --tag-hue: var(--t-ambassador);
 }
 .badge-verification-social_proof {
   --tag-hue: var(--t-social_proof);
@@ -1110,6 +1114,9 @@ a:focus-visible {
 .grid > li[data-category="oss_program"] {
   --row-hue: var(--t-oss_program);
 }
+.grid > li[data-category="ambassador"] {
+  --row-hue: var(--t-ambassador);
+}
 
 /* The rank counter is hidden, not removed: a CSS counter skips
    `display: none` rows, so keeping the node keeps the machinery intact for
@@ -1282,6 +1289,29 @@ a:focus-visible {
     "amount    rail"
     "community rail"
     "meta      rail";
+}
+/* Ambassador row line (#918): apply, get selected, create content. */
+.card[data-category="ambassador"]:not([data-listing-type]) {
+  grid-template-areas:
+    "eyebrow    rail"
+    "title      rail"
+    "amount     rail"
+    "ambassador rail"
+    "meta       rail";
+}
+.r-ambassador {
+  grid-area: ambassador;
+}
+.r-ambassador,
+.od-ambassador {
+  margin: 0.2rem 0;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--t-ambassador) var(--tag-text-mix), var(--tag-text-base));
+}
+.od-ambassador {
+  margin: 0 0 1rem;
+  font-size: 0.82rem;
 }
 .r-community {
   grid-area: community;
@@ -1502,6 +1532,9 @@ a:focus-visible {
   }
   .card[data-listing-type="community"] {
     grid-template-areas: "eyebrow" "title" "amount" "community" "meta" "rail";
+  }
+  .card[data-category="ambassador"]:not([data-listing-type]) {
+    grid-template-areas: "eyebrow" "title" "amount" "ambassador" "meta" "rail";
   }
   .row-rail {
     text-align: left;
@@ -1862,6 +1895,9 @@ a:focus-visible {
 }
 .chip-category-oss_program {
   --tag-hue: var(--t-oss_program);
+}
+.chip-category-ambassador {
+  --tag-hue: var(--t-ambassador);
 }
 
 .results-status {
@@ -2633,6 +2669,9 @@ button:focus-visible {
 }
 .od-related-card[data-category="oss_program"] {
   --row-hue: var(--t-oss_program);
+}
+.od-related-card[data-category="ambassador"] {
+  --row-hue: var(--t-ambassador);
 }
 
 @media (hover: hover) and (pointer: fine) {

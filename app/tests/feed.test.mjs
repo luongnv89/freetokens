@@ -226,3 +226,14 @@ describe("category label vocabulary in the feed", () => {
     expect(description).not.toContain("oss_program");
   });
 });
+
+describe("ambassador category label in the feed (#918)", () => {
+  it("names the ambassador category Ambassador", () => {
+    const xmlText = buildFeed(
+      indexFor([offer("amb", { category: "ambassador" })]),
+    );
+    const description = parseRss(xmlText).querySelector("item > description")
+      .textContent;
+    expect(description).toContain("— Ambassador ·");
+  });
+});

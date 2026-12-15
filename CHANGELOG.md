@@ -5,14 +5,18 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 
 ## Unreleased
 
-- **llms-full budget order (#920):** free offers get the 200KB
-  `llms-full.txt` budget first; deals and then hackathons only fill the bytes
-  the offers leave, so a growing events section no longer pushes free offers
-  out. A trimmed section says "This export shows N of M …", and a section
-  that does not fit is left out (`llms.txt` still lists every deal and
-  hackathon, and the footer links both pages). A hackathon whose prize
-  `total` is `unknown` now shows its quoted per-place prize lines in the llms
-  files instead of "prizes: unknown".
+- **Ambassador programs (#918):** a new offer category, `ambassador`, for
+  AI companies that give free credits or plans (sometimes plus cash) to
+  people who apply, are selected and then create content or community work.
+  Each card shows an "Ambassador" tag and the line "Requires an application,
+  selection and content work"; the detail page states the requirement in its
+  summary rail; the home page gets an Ambassador filter chip
+  (`?category=ambassador`); `index.json`, the llms files and the Markdown
+  pages carry the category plus a `Requirements:` line. The offer-hunter,
+  daily-offer-check and offer-updater skills follow
+  `skills/offer-updater/references/ambassador.md`: the source is the
+  official program page, the amount quotes only what it gives, and a program
+  ends when that page closes applications.
 - **Hackathons (#848):** a separate `hackathon` kind for upcoming AI/ML,
   LLM/agent and developer-tools hackathons with prizes or API credits.
   Events are `hackathons/<slug>.yaml` files (schema

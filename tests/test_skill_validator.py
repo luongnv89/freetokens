@@ -127,8 +127,8 @@ class HelperCliTests(unittest.TestCase):
             self.assertEqual(code, 1)
             self.assertIn("category", err)
             self.assertIn(
-                "api_provider|coding|image|voice|video|startup_program|"
-                "student|oss_program",
+                "api_provider|coding|image|voice|video|ambassador|"
+                "startup_program|student|oss_program",
                 err,
             )
 

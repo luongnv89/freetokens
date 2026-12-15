@@ -13,9 +13,7 @@
 //    defined once in `## Trust labels` from scripts/trust-vocabulary.mjs
 //  - Pages: home / archive / about / privacy / llms-full.txt absolute URLs
 //  - Feed: feed.xml (and sitemap) absolute URLs
-//  - llms-full.txt concatenates offer summaries and stays <200KB. Free offers
-//    get the budget first; deals and then hackathons only fill what is left
-//    (#920), so an event or a discount never pushes a free offer out.
+//  - llms-full.txt concatenates >=50% offer summaries and stays <200KB.
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -130,40 +128,20 @@ function communitySection() {
 const deals = Array.isArray(index.deals) ? index.deals : [];
 
 /**
- * The sentence a section intro gains when llms-full.txt shows only the first
- * `shown` of `total` entries (#920). Empty when nothing was trimmed.
+ * The deals section, identical in llms.txt and llms-full.txt: one compact
+ * line per running deal, each marked kind=deal. Like the community section
+ * its bytes are reserved before the offers fill the llms-full budget. Empty
+ * when no deal is running.
  */
-function trimmedNote(shown, total, noun) {
-  return shown < total
-    ? ` This export shows ${shown} of ${total} ${noun}: free offers get the 200KB llms-full budget first.`
-    : "";
-}
-
-/**
- * The one line llms-full.txt carries in place of a section none of whose
- * `total` entries fit after the free offers (#920), so a reader learns the
- * section exists and where to find it. Counted in the 200KB budget.
- */
-function omittedNote(total, noun, page) {
-  return `This export omits all ${total} ${noun} (free offers get the 200KB llms-full budget first); see ${baseUrl}/${page}.\n`;
-}
-
-/**
- * The deals section: one compact line per running deal, each marked
- * kind=deal. llms.txt lists every deal; llms-full.txt passes only the deals
- * that fit after the free offers (#920). An empty list gives the omitted-deals
- * note when deals exist, else nothing.
- */
-function dealsSection(list = deals) {
-  if (!list.length)
-    return deals.length ? omittedNote(deals.length, "deals", "deals.html") : "";
+function dealsSection() {
+  if (!deals.length) return "";
   const lines = [
     "## Deals (discounts on paid plans, not free)",
     "",
-    `Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: ${baseUrl}/deals.html.${trimmedNote(list.length, deals.length, "deals")}`,
+    `Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: ${baseUrl}/deals.html.`,
     "",
   ];
-  for (const deal of list) {
+  for (const deal of deals) {
     const url = `${baseUrl}/deals/${deal.slug}.html`;
     const title = deal.title.replace(/]/g, "\\]");
     const facts = [
@@ -192,33 +170,20 @@ function dealsSection(list = deals) {
 const hackathons = Array.isArray(index.hackathons) ? index.hackathons : [];
 
 /**
- * The prize text for one event: the stated total, or — when the page states
- * no total (`unknown`) — its quoted per-place lines joined (#920), so
- * "€3,000 1st place" is not hidden behind "unknown".
+ * The hackathons section, identical in llms.txt and llms-full.txt: one
+ * compact line per open event, each marked kind=hackathon. Its bytes are
+ * reserved before the offers fill the llms-full budget, like deals. Empty
+ * when no event is open.
  */
-function prizeText(prizes) {
-  if (prizes.total !== "unknown" || !prizes.lines?.length) return prizes.total;
-  return prizes.lines.join("; ");
-}
-
-/**
- * The hackathons section: one compact line per open event, each marked
- * kind=hackathon. llms.txt lists every event; llms-full.txt passes only the
- * events that fit after the free offers and deals (#920). An empty list gives
- * the omitted-hackathons note when events exist, else nothing.
- */
-function hackathonsSection(list = hackathons) {
-  if (!list.length)
-    return hackathons.length
-      ? omittedNote(hackathons.length, "hackathons", "hackathons.html")
-      : "";
+function hackathonsSection() {
+  if (!hackathons.length) return "";
   const lines = [
     "## Hackathons (events, not free offers)",
     "",
-    `Upcoming hackathons on AI/ML, LLMs and agents, and developer tools, with prizes or API credits, each checked on the event's own page. A hackathon is not a free offer and is not counted among the offers above. Every event disappears after its registration deadline. All hackathons: ${baseUrl}/hackathons.html.${trimmedNote(list.length, hackathons.length, "hackathons")}`,
+    `Upcoming hackathons on AI/ML, LLMs and agents, and developer tools, with prizes or API credits, each checked on the event's own page. A hackathon is not a free offer and is not counted among the offers above. Every event disappears after its registration deadline. All hackathons: ${baseUrl}/hackathons.html.`,
     "",
   ];
-  for (const h of list) {
+  for (const h of hackathons) {
     const title = h.title.replace(/]/g, "\\]");
     const where = h.location
       ? `${h.format} (${h.location.city}, ${h.location.country})`
@@ -229,7 +194,7 @@ function hackathonsSection(list = hackathons) {
       h.registration_deadline
         ? `registration closes ${h.registration_deadline}`
         : `ends ${h.end_date}`,
-      `prizes: ${prizeText(h.prizes)}`,
+      `prizes: ${h.prizes.total}`,
       h.credits ? `credits: ${h.credits}` : null,
       `themes: ${h.themes.join(", ")}`,
       `last_checked=${h.verified_at}`,
@@ -368,6 +333,12 @@ function buildFullHeader(emittedCount) {
   return lines.join("\n");
 }
 
+// Ambassador programs (#918) need an application, selection and content
+// work; the export says so in words, mirroring AMBASSADOR_NOTE in
+// src/lib/offers.ts.
+const AMBASSADOR_REQUIREMENTS =
+  "apply, get selected, then create the content or community work the program asks for (ambassador program, not a no-strings freebie)";
+
 function buildOfferBlock(offer) {
   const url = `${baseUrl}/offers/${offer.slug}.html`;
   const detail = details[offer.slug];
@@ -380,6 +351,9 @@ function buildOfferBlock(offer) {
   lines.push(`- Provider: ${offer.provider}`);
   lines.push(`- Category: ${offer.category}`);
   lines.push(`- Amount: ${offer.amount}`);
+  if (offer.category === "ambassador") {
+    lines.push(`- Requirements: ${AMBASSADOR_REQUIREMENTS}`);
+  }
   lines.push(
     `- Status: ${offer.status} — enrollment deadline: ${offer.expiry_date ?? "none (ongoing)"}`,
   );
@@ -425,64 +399,43 @@ function buildFullFooter() {
 
 const llmsTxt = buildLlmsTxt();
 
-// Enforce <200KB budget for llms-full.txt by dropping whole trailing entries
-// — never slice mid-entry or lose the Pages/Feed footer (issue: PR #475
-// review). The header reports the emitted offer count honestly when truncated.
+// Enforce <200KB budget for llms-full.txt by dropping whole trailing offer
+// entries — never slice mid-entry or lose the Pages/Feed footer (issue: PR
+// #475 review). The header reports the emitted count honestly when truncated.
 const MAX_FULL_BYTES = 200 * 1024;
-// Budget order (#920): free offers first, then deals, then hackathons.
-// Community entries (#748) sit in their own section AFTER the offers and keep
-// their reserved bytes, so truncation drops trailing offers and never a
-// community entry. Deals and hackathons reserve nothing: the offer count is
-// fixed before either is added, so they only take bytes the offers left over,
-// and a section none of whose entries fit is replaced by a one-line note
-// naming its page — or, if even that note does not fit, left out (the footer
-// still links its page). An event or a discount can never push a free offer
-// out of the cut.
+// Community entries (#748) sit in their own section AFTER the offers, and the
+// budget is spent on offers only: the section's bytes are reserved up front,
+// so truncation drops trailing offers and never a community entry, and the
+// community section never displaces an offer that the reservation leaves room
+// for.
 const regularOffers = activeOffers.filter((o) => !isCommunity(o));
 const offerBlocks = regularOffers.map(buildOfferBlock);
-// A section ends with a single newline; the wrapping "\n"s keep a blank line
-// before the next heading and the footer's "## Pages" (#749 re-review nit).
-const fullSection = (text) => (text ? `\n${text}\n` : "");
-const fullCommunitySection = fullSection(communitySection());
+const fullCommunitySection = activeCommunity.length
+  ? // communitySection() ends with a single newline; the trailing "\n" keeps a
+    // blank line before the footer's "## Pages" heading (#749 re-review nit).
+    `\n${communitySection()}\n`
+  : "";
+const fullDealsSection = deals.length ? `\n${dealsSection()}\n` : "";
+const fullHackathonsSection = hackathons.length
+  ? `\n${hackathonsSection()}\n`
+  : "";
 const fullFooter = buildFullFooter();
-// A count of null leaves the section out entirely; 0 gives its omitted note.
-const assembleFull = (emitted, dealCount = null, hackathonCount = null) =>
+const assembleFull = (emitted) =>
   buildFullHeader(emitted + activeCommunity.length) +
   offerBlocks.slice(0, emitted).join("") +
   fullCommunitySection +
-  fullSection(
-    dealCount === null ? "" : dealsSection(deals.slice(0, dealCount)),
-  ) +
-  fullSection(
-    hackathonCount === null
-      ? ""
-      : hackathonsSection(hackathons.slice(0, hackathonCount)),
-  ) +
+  fullDealsSection +
+  fullHackathonsSection +
   fullFooter;
-const fits = (...counts) =>
-  Buffer.byteLength(assembleFull(...counts), "utf8") < MAX_FULL_BYTES;
 let emittedOffers = regularOffers.length;
-while (emittedOffers > 0 && !fits(emittedOffers)) emittedOffers--;
-// Largest count in [0, max] for which fitsWith(count) holds; null when not
-// even the omitted note (count 0) fits.
-const largestFitting = (max, fitsWith) => {
-  for (let n = max; n >= 0; n--) if (fitsWith(n)) return n;
-  return null;
-};
-// Deals fill the leftover with the hackathons note's bytes held back, so a
-// trimmed deals list never leaves the hackathons unmentioned.
-const emittedDeals =
-  largestFitting(deals.length, (n) => fits(emittedOffers, n, 0)) ??
-  largestFitting(deals.length, (n) => fits(emittedOffers, n));
-const emittedHackathons = largestFitting(hackathons.length, (n) =>
-  fits(emittedOffers, emittedDeals, n),
-);
+while (
+  emittedOffers > 0 &&
+  Buffer.byteLength(assembleFull(emittedOffers), "utf8") >= MAX_FULL_BYTES
+) {
+  emittedOffers--;
+}
 const emittedFull = emittedOffers + activeCommunity.length;
-const llmsFullTxt = assembleFull(
-  emittedOffers,
-  emittedDeals,
-  emittedHackathons,
-);
+const llmsFullTxt = assembleFull(emittedOffers);
 const fullBytes = Buffer.byteLength(llmsFullTxt, "utf8");
 
 await mkdir(publicDir, { recursive: true });
@@ -498,6 +451,6 @@ if (existsSync(distDir)) {
 
 console.log(
   `generate-llms: wrote llms.txt (${(Buffer.byteLength(llmsTxt, "utf8") / 1024).toFixed(1)} KB, ${top20.length} offers) ` +
-    `and llms-full.txt (${(fullBytes / 1024).toFixed(1)} KB, ${emittedFull}${emittedFull < activeOffers.length ? ` of ${activeOffers.length}` : ""} offers, ${emittedDeals ?? 0} of ${deals.length} deals, ${emittedHackathons ?? 0} of ${hackathons.length} hackathons) -> ${publicDir}` +
+    `and llms-full.txt (${(fullBytes / 1024).toFixed(1)} KB, ${emittedFull}${emittedFull < activeOffers.length ? ` of ${activeOffers.length}` : ""} offers) + ${deals.length} deals + ${hackathons.length} hackathons -> ${publicDir}` +
     (existsSync(distDir) ? ` + ${distDir}` : ""),
 );

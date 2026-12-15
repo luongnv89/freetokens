@@ -93,6 +93,7 @@ const HUE_TOKENS = [
   "--color-tag-startup-program",
   "--color-tag-student",
   "--color-tag-oss-program",
+  "--color-tag-ambassador",
   "--color-tag-review-verified",
   "--color-tag-social-proof",
   "--color-tag-unverified",
