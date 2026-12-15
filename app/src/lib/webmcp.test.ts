@@ -274,7 +274,7 @@ describe("search_offers tool", () => {
   });
 
   it("drops values the URL-state whitelist would reject", async () => {
-    const result = await run({ category: "student", sort: "bogus" });
+    const result = await run({ category: "bogus_category", sort: "bogus" });
     expect(result.applied_state).toEqual({});
     expect(result.total).toBe(2);
   });

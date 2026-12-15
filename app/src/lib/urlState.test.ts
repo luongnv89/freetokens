@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { emptyState, normalizeSort, parseState, serializeState } from "./urlState";
+import { CATEGORIES } from "./offers";
 
 const FULL =
   "?q=foo&sort=expiring&category=coding&verification=social_proof&signup=required";
@@ -88,6 +89,13 @@ describe("parseState / serializeState", () => {
     expect(serializeState(state)).toBe("category=oss_program");
     expect(parseState(`?${serializeState(state)}`)).toEqual(state);
   });
+
+  it.each([...CATEGORIES])(
+    "accepts every chip category, here %s, in ?category= (#918)",
+    (cat) => {
+      expect(parseState(`?category=${cat}`).category).toBe(cat);
+    },
+  );
 });
 
 describe("page param (#548)", () => {
