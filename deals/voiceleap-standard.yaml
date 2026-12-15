@@ -1,0 +1,13 @@
+# Verified 2026-12-15 against https://voiceleap.ai/pricing (holiday-sale.js on that page: "Holiday sale: 25% off VoiceLeap with code HOLIDAY_26. Ends January 3."; SALE_END = '2027-01-03T00:00:00Z', so the last full day is 2 Jan UTC)
+title: VoiceLeap Standard — Holiday sale
+provider: VoiceLeap
+category: ai_tool_api
+discount: 25% off VoiceLeap
+regular_price: $29/year
+deal_price: $21.75/year
+promo_code: HOLIDAY_26
+occasion: christmas_new_year
+expiry_date: 2027-01-02
+source_url: https://voiceleap.ai/pricing
+verified_date: 2026-12-15
+description: AI voice translation for Mac. The code covers Standard annual ($29 to $21.75 a year) and Standard Lifetime ($49 to $36.75 once); the sale stops at 00:00 UTC on 3 January.
