@@ -1,4 +1,4 @@
-# Verified 2026-12-02 against https://luma.com/26pn0mh3 via https://api.lu.ma/url?url=26pn0mh3 (source_url; "$1,500 in prizes", "🥇 1st place: $1,000 in Nebius Token Factory credits", "⚡ Every builder who joins gets $100 in OpenAI API credits."; "This is the online edition. Saturday 12 to Saturday 19 December, from anywhere.", "7 days online to ship, until Saturday 19 December, 23:59 PT"; no registration deadline or existing-work rule stated)
+# Verified 2026-12-12 against https://luma.com/26pn0mh3 via https://api.lu.ma/url?url=26pn0mh3 (source_url; the Luma event name now reads "Merry Shipmas | +U$10,000 in prizes | Online" and the body says "This is the online edition.", so the title is kept; hosts NERDCONF, Nebius Developer Community, Fractal NYC and Fetch.ai Innovation Lab, "NERDCONF runs hackathons in San Francisco and around the world"; prizes changed from "$1,500 in prizes" in Nebius credits to "PRIZES 🏆 +U$10,000 in prizes" with ten lines in this order: Fetch.ai challenge, People's Choice, Linq challenge, Shelled AI challenge, Community Cup, Best of the city, "🔓 Open build: U$5", Judge's prize, Nebius challenge, "🚀 Founder Institute: a spot in a 2027 AI Agentic Accelerator cohort, about U$1,500 in value" — the schema allows 8 lines, so Open build and Founder Institute are cut and marked "…"; the "$100 in OpenAI API credits" line is gone, replaced by "⚡ Partner perks and starter credits unlock inside app.merryshipmas.com once you pick a challenge."; "Saturday 12 to Saturday 19 December, from anywhere.", "Then 7 days online to ship, until Saturday 19 December, 23:59 PT"; themes from "what will you ship before Christmas? Find your first users in 7 days. Meet other builders, build something with AI"; no registration deadline or existing-work rule stated)
 title: "Merry Shipmas · Online"
 organizer: "NERDCONF"
 url: https://luma.com/26pn0mh3
@@ -7,10 +7,10 @@ location: null
 start_date: 2026-12-12
 end_date: 2026-12-19
 registration_deadline: null
-themes: ["Ship your app", "Build something with AI", "Find your first users in 7 days"]
-prizes: {"lines": ["🥇 1st place: $1,000 in Nebius Token Factory credits", "🥈 2nd place: $500 in Nebius Token Factory credits"], "total": "$1,500 in prizes"}
-credits: "⚡ Every builder who joins gets $100 in OpenAI API credits."
+themes: ["Build something with AI", "Find your first users in 7 days"]
+prizes: {"lines": ["🟣 Fetch.ai challenge: 1st U$1,000 · 2nd U$500", "🗳️ People's Choice, presented by Fetch.ai: U$500", "🟡 Linq challenge: 1st U$1,500 · 2nd U$500", "🦀 Shelled AI challenge: U$700", "🏆 Community Cup: 1st U$400 · 2nd U$300 · 3rd U$100", "🏙️ Best of the city: U$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata", "… ⚖️ Judge's prize: U$500", "🔵 Nebius challenge: 1st U$1,000 · 2nd U$500 in credits …"], "total": "+U$10,000 in prizes"}
+credits: "⚡ Partner perks and starter credits unlock inside app.merryshipmas.com once you pick a challenge."
 eligibility: "This is the online edition. Saturday 12 to Saturday 19 December, from anywhere."
 existing_work_rule: "unknown"
 source_url: https://luma.com/26pn0mh3
-verified_at: 2026-12-02
+verified_at: 2026-12-12

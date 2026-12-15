@@ -1,99 +1,9 @@
 {
-  "generated_at": "2026-12-15T02:49:34Z",
+  "generated_at": "2026-12-15T09:49:07Z",
   "count": 398,
   "active_count": 310,
   "expired_count": 88,
   "offers": [
-    {
-      "slug": "sail-research-free-monthly-credits",
-      "title": "Sail Research Free Plan — $5 Monthly Credits",
-      "provider": "Sail Research",
-      "category": "api_provider",
-      "amount": "$5 in free credits every month on the Free plan, usable for anything on Sail (pay-per-token open-model inference)",
-      "expiry_date": null,
-      "source_url": "https://sailresearch.com/support",
-      "verified_date": "2026-12-15",
-      "added_date": "2026-12-15",
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "openrouter-lfm-3-1-7b-free",
-      "title": "LFM3-1.7B Free (OpenRouter)",
-      "provider": "OpenRouter",
-      "category": "api_provider",
-      "amount": "Free liquid/lfm-3-1.7b:free inference at $0 input and output (262,144-token context); :free limits are 20 requests/minute and 50 requests/day (1,000/day after purchasing at least 10 credits)",
-      "expiry_date": null,
-      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
-      "verified_date": "2026-12-15",
-      "added_date": "2026-12-14",
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "huawei-cloud-startup-program",
-      "title": "Huawei Cloud Startup Program — Up to $150,000 Cloud Credits",
-      "provider": "Huawei Cloud",
-      "category": "startup_program",
-      "amount": "Minimum 5,000 and up to USD150,000 Huawei Cloud cash credits voucher for approved startups (established under 5 years, not listed, no more than 50% held by a listed company)",
-      "expiry_date": null,
-      "source_url": "https://www.huaweicloud.com/intl/en-us/startup/",
-      "verified_date": "2026-12-15",
-      "added_date": "2026-12-13",
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "modal-for-academics",
-      "title": "Modal for Academics — Up to $20k Compute Credits",
-      "provider": "Modal",
-      "category": "student",
-      "amount": "Up to $20k in Modal compute credits for graduate students, postdocs, and professors in academic labs working on submissions to select conferences; credits last until conference submission results are finalized; undergraduates not eligible; payment method required",
-      "expiry_date": null,
-      "source_url": "https://modal.com/academics",
-      "verified_date": "2026-12-15",
-      "added_date": "2026-12-13",
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "opencode-muse-ember-1-1-free",
-      "title": "Muse Ember 1.1 Free on OpenCode",
-      "provider": "OpenCode",
-      "category": "coding",
-      "amount": "Free Muse Ember 1.1 model access in the OpenCode app (model ID muse-ember-1.1-free; free input, output and cached reads; limited time; only in certain regions with its own daily request limit); not used for model training, data retained for 30 days",
-      "expiry_date": null,
-      "source_url": "https://opencode.ai/v2/docs/console/models/",
-      "verified_date": "2026-12-15",
-      "added_date": "2026-12-13",
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "none",
-      "status": "active"
-    },
-    {
-      "slug": "siliconflow-xing-4-1-preview-free",
-      "title": "Xing4.1-Preview Free on SiliconFlow",
-      "provider": "SiliconFlow",
-      "category": "api_provider",
-      "amount": "Xing4.1-Preview (XingChenAGI/Xing4.1-Preview) free on the SiliconFlow API: $0.0 per M tokens for input, cached input and output",
-      "expiry_date": null,
-      "source_url": "https://www.siliconflow.com/models",
-      "verified_date": "2026-12-15",
-      "added_date": "2026-12-13",
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
     {
       "slug": "beatapi-free-flash-models",
       "title": "BeatAPI — DeepSeek V4.1 Flash, GLM 5.3 Flash and Hunyuan HY4 Flash Free for a Limited Time",
@@ -6035,6 +5945,96 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "huawei-cloud-startup-program",
+      "title": "Huawei Cloud Startup Program — Up to $150,000 Cloud Credits",
+      "provider": "Huawei Cloud",
+      "category": "startup_program",
+      "amount": "Minimum 5,000 and up to USD150,000 Huawei Cloud cash credits voucher for approved startups (established under 5 years, not listed, no more than 50% held by a listed company)",
+      "expiry_date": null,
+      "source_url": "https://www.huaweicloud.com/intl/en-us/startup/",
+      "verified_date": "2026-12-15",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "modal-for-academics",
+      "title": "Modal for Academics — Up to $20k Compute Credits",
+      "provider": "Modal",
+      "category": "student",
+      "amount": "Up to $20k in Modal compute credits for graduate students, postdocs, and professors in academic labs working on submissions to select conferences; credits last until conference submission results are finalized; undergraduates not eligible; payment method required",
+      "expiry_date": null,
+      "source_url": "https://modal.com/academics",
+      "verified_date": "2026-12-15",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "opencode-muse-ember-1-1-free",
+      "title": "Muse Ember 1.1 Free on OpenCode",
+      "provider": "OpenCode",
+      "category": "coding",
+      "amount": "Free Muse Ember 1.1 model access in the OpenCode app (model ID muse-ember-1.1-free; free input, output and cached reads; limited time; only in certain regions with its own daily request limit); not used for model training, data retained for 30 days",
+      "expiry_date": null,
+      "source_url": "https://opencode.ai/v2/docs/console/models/",
+      "verified_date": "2026-12-15",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "none",
+      "status": "active"
+    },
+    {
+      "slug": "openrouter-lfm-3-1-7b-free",
+      "title": "LFM3-1.7B Free (OpenRouter)",
+      "provider": "OpenRouter",
+      "category": "api_provider",
+      "amount": "Free liquid/lfm-3-1.7b:free inference at $0 input and output (262,144-token context); :free limits are 20 requests/minute and 50 requests/day (1,000/day after purchasing at least 10 credits)",
+      "expiry_date": null,
+      "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "verified_date": "2026-12-15",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "sail-research-free-monthly-credits",
+      "title": "Sail Research Free Plan — $5 Monthly Credits",
+      "provider": "Sail Research",
+      "category": "api_provider",
+      "amount": "$5 in free credits every month on the Free plan, usable for anything on Sail (pay-per-token open-model inference)",
+      "expiry_date": null,
+      "source_url": "https://sailresearch.com/support",
+      "verified_date": "2026-12-15",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "siliconflow-xing-4-1-preview-free",
+      "title": "Xing4.1-Preview Free on SiliconFlow",
+      "provider": "SiliconFlow",
+      "category": "api_provider",
+      "amount": "Xing4.1-Preview (XingChenAGI/Xing4.1-Preview) free on the SiliconFlow API: $0.0 per M tokens for input, cached input and output",
+      "expiry_date": null,
+      "source_url": "https://www.siliconflow.com/models",
+      "verified_date": "2026-12-15",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -6431,19 +6431,24 @@
       "end_date": "2026-12-19",
       "registration_deadline": null,
       "themes": [
-        "Ship your app",
         "Build something with AI",
         "Find your first users in 7 days"
       ],
       "prizes": {
         "lines": [
-          "🥇 1st place: $1,000 in Nebius Token Factory credits",
-          "🥈 2nd place: $500 in Nebius Token Factory credits"
+          "🟣 Fetch.ai challenge: 1st U$1,000 · 2nd U$500",
+          "🗳️ People's Choice, presented by Fetch.ai: U$500",
+          "🟡 Linq challenge: 1st U$1,500 · 2nd U$500",
+          "🦀 Shelled AI challenge: U$700",
+          "🏆 Community Cup: 1st U$400 · 2nd U$300 · 3rd U$100",
+          "🏙️ Best of the city: U$200 each in San Francisco, New York, London, Bengaluru and Mar del Plata",
+          "… ⚖️ Judge's prize: U$500",
+          "🔵 Nebius challenge: 1st U$1,000 · 2nd U$500 in credits …"
         ],
-        "total": "$1,500 in prizes"
+        "total": "+U$10,000 in prizes"
       },
-      "credits": "⚡ Every builder who joins gets $100 in OpenAI API credits.",
-      "verified_at": "2026-12-02"
+      "credits": "⚡ Partner perks and starter credits unlock inside app.merryshipmas.com once you pick a challenge.",
+      "verified_at": "2026-12-12"
     },
     {
       "kind": "hackathon",
@@ -6571,6 +6576,38 @@
         "total": "$25,000 in prizes"
       },
       "verified_at": "2026-12-01"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "eeml-hackathon-2027-03",
+      "title": "Eastern European Machine Learning Hackathon",
+      "organizer": "EEML organising team (Google DeepMind, Mila, ANNT, University of Sarajevo)",
+      "eligibility": "The EEML Hackathon is open to everyone aged 18 or above, regardless of academic background, profession, or country of residence. … Participation in the event is subject to selection. … Registration fees 100 EUR per team member … The registration fee includes two nights at Hotel Holiday Sarajevo … and meals throughout the event.",
+      "existing_work_rule": "unknown",
+      "url": "https://www.hackathon.eeml.eu/",
+      "source_url": "https://www.hackathon.eeml.eu/",
+      "format": "in-person",
+      "location": {
+        "city": "Sarajevo",
+        "country": "Bosnia and Herzegovina",
+        "region": "europe"
+      },
+      "start_date": "2027-03-19",
+      "end_date": "2027-03-21",
+      "registration_deadline": "2027-01-15",
+      "themes": [
+        "Where Domain Expertise Meets AI"
+      ],
+      "prizes": {
+        "lines": [
+          "€3,000 1st place",
+          "€2,000 2nd place",
+          "€1,000 3rd place"
+        ],
+        "total": "unknown"
+      },
+      "credits": "Compute: Each team will receive dedicated compute credits",
+      "verified_at": "2026-12-12"
     },
     {
       "kind": "hackathon",
