@@ -33,6 +33,11 @@ When sources disagree, the official information wins and the verdict follows it:
   For an ambassador program (`category: ambassador`), the official program
   page saying applications are closed or paused, or the cohort is full, is
   that explicit evidence (`skills/offer-updater/references/ambassador.md`).
+  Ambassador programs are exempt from the offer-hunter's value floor (#928):
+  never flag or downgrade one because its page names no dollar or token
+  figure. It stays **live** while the page still states, verbatim, a concrete
+  benefit (credits, tokens, a plan, API access, a stipend); when the page now
+  names only vague perks, report **conflict** so a curator decides.
 - **conflict**: official pages contradict each other on the same term with no
   clearly newer dated statement, or the official change is one `updates`
   cannot express (different program, provider, category, or official URL).

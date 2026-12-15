@@ -61,8 +61,28 @@ Fill `value` from the official quote only:
 | `unlimited` | `true` only when the official page says use is free without a token or dollar cap (rate limits allowed), e.g. a model free for a launch week. |
 | `basis` | One sentence quoting where the numbers come from. |
 
+| `benefit` | Optional; ambassador programs only (below). The page's own words for what members get, copied verbatim, ≤300 chars; else `null`. |
+
 When both `usd` and `tokens` are `null` and `unlimited` is `false`, the
 offer is below the floor: it cannot be measured.
+
+### Ambassador exemption (#928)
+
+An ambassador program (`category: ambassador`) often states real benefits
+(plan access, API credits, event stipends) with no dollar or token figure.
+It is **exempt from the floor** when `value.benefit` holds a concrete
+benefit quoted **verbatim** from the official page. `shortlist.py` accepts
+it only when:
+
+- `value.benefit` names credits, tokens, a plan, subscription or
+  membership, API access, compute/GPU, a Pro tier, or a stipend — vague text
+  such as "exclusive perks" or "rewards" is rejected;
+- the same words (whitespace aside) appear in `quote` or in a `references`
+  excerpt on the `source_url` site.
+
+Otherwise the program is rejected as below the floor, with the reason named.
+Every other category keeps the floor, even with a `benefit`. An exempt
+program with no figure scores 0, so it ranks below measured offers.
 
 Ranking (in `shortlist.py`): score = the larger of month-equivalent dollars
 and month-equivalent tokens ÷ 20,000 (so $5 ≈ 100k tokens), capped at
