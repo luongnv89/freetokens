@@ -102,6 +102,55 @@ class OfferHunterTests(unittest.TestCase):
         self.assertEqual(doc['selected'], [])
         self.assertIn('value floor', doc['rejected'][0]['reason'])
 
+    def ambassador(self, benefit, page_text='Selected ambassadors get a free Pro plan and API credits.'):
+        lead = copy.deepcopy(LIVE_NEW)
+        lead['offer'].update(title='Nova Ambassador Program', category='ambassador',
+                             amount='Free Pro plan and API credits for selected ambassadors',
+                             source_url='https://nova.example/ambassadors')
+        lead.update(slug='nova-ambassador-program', evidence_url='https://nova.example/ambassadors',
+                    quote=page_text,
+                    references=[{'url': 'https://nova.example/ambassadors', 'title': 'Ambassadors',
+                                 'text': page_text}])
+        lead['value'] = {'usd': None, 'tokens': None, 'period': 'one_time', 'unlimited': False,
+                         'basis': 'Program page names no figure', 'benefit': benefit}
+        return lead
+
+    def test_ambassador_with_quoted_benefit_skips_floor(self):
+        doc = self.shortlist([self.ambassador('a free Pro plan and API credits')])
+        self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
+
+    def test_ambassador_without_quoted_benefit_rejected(self):
+        cases = {
+            'missing': (None, 'needs value.benefit'),
+            'vague': ('exclusive perks', 'no concrete benefit'),
+            'paraphrased': ('free Pro subscription', 'not quoted verbatim'),
+        }
+        for name, (benefit, reason) in cases.items():
+            with self.subTest(name=name):
+                page = 'Selected ambassadors get exclusive perks.' if name == 'vague' else None
+                lead = self.ambassador(benefit, page) if page else self.ambassador(benefit)
+                doc = self.shortlist([lead])
+                self.assertEqual(doc['selected'], [])
+                self.assertIn('value floor', doc['rejected'][0]['reason'])
+                self.assertIn(reason, doc['rejected'][0]['reason'])
+
+    def test_ambassador_benefit_must_come_from_the_official_site(self):
+        lead = self.ambassador('a free Pro plan and API credits', 'Apply to become an ambassador.')
+        lead['references'].append({'url': 'https://blog.other.example/nova', 'title': 'Blog',
+                                   'text': 'Selected ambassadors get a free Pro plan and API credits.'})
+        doc = self.shortlist([lead])
+        self.assertIn('not quoted verbatim', doc['rejected'][0]['reason'])
+
+    def test_non_ambassador_keeps_floor_even_with_benefit(self):
+        small = copy.deepcopy(LIVE_NEW)
+        small['quote'] = small['references'][0]['text'] = 'New accounts get a free Pro plan.'
+        small['value'] = {'usd': None, 'tokens': None, 'period': 'one_time', 'unlimited': False,
+                          'basis': 'No figure', 'benefit': 'a free Pro plan'}
+        doc = self.shortlist([small])
+        self.assertEqual(doc['selected'], [])
+        self.assertEqual(doc['rejected'][0]['reason'],
+                         'below the value floor ($5 or 100,000 tokens per month-equivalent)')
+
     def test_daily_allowance_counts_as_month(self):
         daily = copy.deepcopy(LIVE_NEW)
         daily['value'] = {'usd': None, 'tokens': 10_000, 'period': 'day', 'unlimited': False,
