@@ -29,9 +29,11 @@ FLOOR = f'below the value floor (${MIN_USD} or {MIN_TOKENS:,} tokens per month-e
 # An ambassador program's quoted benefit must name one of these phrases (full list:
 # references/trust-and-value.md); "perks", "pro tips" or "tokens of appreciation" do not.
 CONCRETE_BENEFIT = re.compile(
-    r'\bcredits?\b'  # API/free/AI/GPU credits, "250,000 credits", or plain credits
-    r'|\b(?:free|pro|max|core)\s+plans?\b'
-    r'|\bsubscriptions?\b'  # monthly, annual or plain
+    r'\bcredits\b'  # plural only: "no credit card", "credit to creators" are not benefits
+    r'|\b(?:free|pro|max|core|full)\s+(?:(?!to\b)\w+\s+)?plans?\b'  # "Full Higgsfield plan"
+    r'|\bfree\s+(?:\w+\s+){0,2}subscriptions?\b'  # "free Pro subscription"
+    r'|\b(?:monthly|annual|yearly|\d+[- ](?:month|year))\s+subscriptions?\b'
+    r'|\bsubscriptions?\s+for\s+(?:\w+\s+)?(?:months?|years?)\b'  # "subscription for 3 months"
     r'|\bapi\s+access\b'
     r'|\b(?:gpu|compute)\s+hours?\b'
     r'|\bstipends?\b', re.IGNORECASE)
@@ -140,7 +142,7 @@ def floor_rejection(record, offer):
         return f'{FLOOR}; an ambassador program needs value.benefit quoted from its official page'
     if not CONCRETE_BENEFIT.search(benefit):
         return (f'{FLOOR}; value.benefit names no concrete benefit '
-                '(credits, a free or paid plan, a subscription, API access or a stipend)')
+                '(full list: references/trust-and-value.md, Ambassador exemption)')
     if len(squash(benefit).split()) < 2:
         return f'{FLOOR}; value.benefit is a single word; quote the whole benefit phrase'
     official = [record['quote']] + [ref['text'] for ref in record['references']

@@ -65,10 +65,11 @@ Rules:
 - An offer's `expiry_date` is its **enrollment deadline** — the last date to
   claim — not how long the credits stay valid. When a provider states how long
   claimed credits last, that term lives in `amount`.
-- An `ambassador` offer's `amount` may name a benefit with no dollar or token
-  figure (a free plan, API credits, an event stipend) when it quotes the
-  official program page. Such offers are exempt from the offer-hunter's value
-  floor (#928); vague text such as "perks" is never an amount.
+- An `ambassador` offer's `amount` may name a concrete benefit with no dollar
+  or token figure when it quotes the official program page (full list:
+  `skills/offer-hunter/references/trust-and-value.md` → *Ambassador
+  exemption*). Such offers are exempt from the offer-hunter's value floor
+  (#928); vague text such as "perks" is never an amount.
 
 ## Conventions
 

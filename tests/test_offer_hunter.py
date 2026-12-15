@@ -136,11 +136,20 @@ class OfferHunterTests(unittest.TestCase):
 
     def test_ambassador_vague_phrases_rejected(self):
         for benefit in ('tokens of appreciation', 'membership in our private community',
-                        'pro tips', 'we plan meetups'):
+                        'pro tips', 'we plan meetups', 'free to plan meetups',
+                        'no credit card required', 'credit to creators', 'credit-based rewards',
+                        'no subscription needed', 'paid subscription required'):
             with self.subTest(benefit=benefit):
                 doc = self.shortlist([self.ambassador(benefit, f'Ambassadors get {benefit}.')])
                 self.assertEqual(doc['selected'], [])
                 self.assertIn('no concrete benefit', doc['rejected'][0]['reason'])
+
+    def test_ambassador_concrete_plan_and_subscription_pass(self):
+        for benefit in ('Full Higgsfield plan, renewed every month', 'a free ChatGPT Plus subscription',
+                        'a 12-month subscription', 'Pro subscription for 3 months'):
+            with self.subTest(benefit=benefit):
+                doc = self.shortlist([self.ambassador(benefit, f'Ambassadors get {benefit}.')])
+                self.assertEqual([e['slug'] for e in doc['selected']], ['nova-ambassador-program'])
 
     def test_ambassador_one_word_benefit_rejected(self):
         for benefit in ('credits', 'Stipend'):
