@@ -1,13 +1,12 @@
-# Verified 2026-11-27 against https://claudekit.app/pricing ("Your first year of Pro annual for $20 ($1.67/month) instead of $28") and https://claudekit.app/black-friday FAQ ("December 2, 2026 at 07:59 UTC (December 1 at 11:59 PM Pacific).")
-title: ClaudeKit Pro annual — Black Friday
+# Verified 2026-12-15 against https://claudekit.app/pricing ("Holiday price · ends Dec 31 (UTC)" / "Your first year of Pro annual for $20 ( $1.67 /month) instead of $28 Then $28 /year, cancel anytime.")
+title: ClaudeKit Pro annual — Christmas and New Year
 provider: ClaudeKit
 category: ai_tool_api
 discount: First year of Pro annual for $20 instead of $28
 regular_price: $28/year
 deal_price: $20 first year
-occasion: black_friday
-expiry_date: 2026-12-01
-expiry_note: Ends 1 Dec 2026, 11:59 PM Pacific (2 Dec, 07:59 UTC).
-source_url: https://claudekit.app/black-friday
-verified_date: 2026-11-27
-description: Chrome extension for Claude.ai (not affiliated with Anthropic). No code needed; the price applies when you pick yearly in the extension. Renews at $28/year.
+occasion: christmas_new_year
+expiry_date: 2026-12-31
+source_url: https://claudekit.app/pricing
+verified_date: 2026-12-15
+description: Chrome extension for Claude.ai (not affiliated with Anthropic) that shows your Claude usage limits live. No code needed; $20 is applied at checkout when you choose annual in the extension. Renews at $28/year.
