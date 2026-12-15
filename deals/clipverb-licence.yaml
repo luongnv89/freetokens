@@ -1,0 +1,11 @@
+# Verified 2026-12-15 against https://clipverb.app/ ("New Year sale: 50% off until 10 January." / "Use code NY50 at checkout.")
+title: Clipverb licence — New Year sale
+provider: Clipverb
+category: ai_tool_api
+discount: 50% off
+promo_code: NY50
+occasion: christmas_new_year
+expiry_date: 2027-01-10
+source_url: https://clipverb.app/
+verified_date: 2026-12-15
+description: Turns a video link into a Markdown note in a folder you choose, from the video's captions or an AI summary using your own API key or a local model. One-time purchase, no subscription.

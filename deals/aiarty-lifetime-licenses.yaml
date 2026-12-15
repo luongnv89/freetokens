@@ -1,13 +1,10 @@
-# Verified 2026-12-02 against https://www.aiarty.com/store.htm ("Aiarty Black Friday Sale 2026 | Up to 51% Off Bundles & Single Apps" / Image Tool Bundle "51% OFF" / Image Enhancer "$109 $155 Lifetime License", no end date stated)
-title: Aiarty lifetime licenses — Black Friday
+# Verified 2026-12-15 against https://www.aiarty.com/store.htm ("Aiarty Christmas Sale 2026 | Up to 51% Off Bundles & Single Apps" / "Your Last Chance for Christmas Savings!"). No sentence states the end; the page's own countdown is set to "Dec 31, 2026 20:00:00", so 31 Dec is used.
+title: Aiarty lifetime licenses — Christmas Sale
 provider: Aiarty
 category: ai_tool_api
 discount: Up to 51% off bundles and single apps
-regular_price: $155 one-time (Image Enhancer)
-deal_price: $109 one-time (Image Enhancer)
-occasion: black_friday
-expiry_date: 2026-12-03
-expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+occasion: christmas_new_year
+expiry_date: 2026-12-31
 source_url: https://www.aiarty.com/store.htm
-verified_date: 2026-12-02
-description: AI image and video enhancers with lifetime licences. Video Enhancer is $149 (was $235).
+verified_date: 2026-12-15
+description: AI image and video enhancers and image matting, sold as lifetime licences.
