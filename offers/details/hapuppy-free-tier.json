@@ -1,16 +1,16 @@
 {
-  "summary": "Official Hapuppy sources conflict. The terms still describe a one-time 200K-credit signup bonus for basic models at 10 RPM. Current quickstart, Credits & Pricing and FAQ instead say there is no free tier or free credits and direct users to purchase a one-time pack; those docs list 100 RPM and require Discord account binding. The current documented OpenAI-compatible API base is https://api.hapuppy.com/v1. Do not assume a new account will receive free credits until Hapuppy resolves these conflicting terms. No signup or purchase was performed.",
+  "summary": "Hapuppy's official pages conflict, so this grant is unconfirmed. The terms (last updated March 11, 2026) say the Free tier includes a one-time 200K credit sign-up bonus for basic models at 10 RPM that does not reset daily, and the pricing FAQ says free users get 200K credits on sign-up. The docs say the opposite: Credits & Pricing says there are no subscriptions, plans or free credits, and the FAQ says there is no free tier and that model access requires a paid account. The docs list 100 RPM for every account and require binding a Discord account before the API accepts requests. Do not assume a new account will receive free credits.",
   "claim_steps": [
-    "Read both https://hapuppy.com/en/terms and https://docs.hapuppy.com/guides/credits; they conflict on whether signup includes any free credit. Confirm with Hapuppy before relying on the 200K grant.",
-    "Current onboarding docs require binding a Discord account and purchasing a credit pack before generating a usable API key; this does not verify a free signup path.",
-    "If independently eligible and using the API, use the currently documented base https://api.hapuppy.com/v1. Do not assume the old beta endpoint or a free balance remains available."
+    "Read https://hapuppy.com/en/terms and https://hapuppy.com/en/pricing (200K one-time sign-up credits) against https://docs.hapuppy.com/guides/credits (no free credits); confirm with Hapuppy before relying on the grant.",
+    "Per the docs FAQ, bind your account to a Discord account first; without it the API rejects your requests.",
+    "The docs say model access requires a paid account, so a free sign-up may not be enough to call models."
   ],
   "social_proof": [
     {
       "type": "link",
       "url": "https://hapuppy.com/en/terms",
       "title": "Terms of Service · Hapuppy",
-      "text": "The Free tier includes a one-time 200K credit sign-up bonus that does not reset daily. ... Free tier: $0, 10 RPM, Basic models. The Free tier's sign-up credits are a one-time grant and are not refilled."
+      "text": "| Free | $0 | 200K (one-time) | 10 | Basic models | ... The Free tier includes a one-time 200K credit sign-up bonus that does not reset daily. The Free tier's sign-up credits are a one-time grant and are not refilled."
     },
     {
       "type": "link",
@@ -21,14 +21,20 @@
     {
       "type": "link",
       "url": "https://docs.hapuppy.com/guides/faq.md",
-      "title": "Official offer conditions and claim requirements",
-      "text": "There is no free tier and no subscription, and any paid account can call every model."
+      "title": "FAQ — Hapuppy docs",
+      "text": "There is no free tier and no subscription, and any paid account can call every model. ... model access requires a paid account. ... Without this binding the API will reject your requests."
     },
     {
       "type": "link",
       "url": "https://hapuppy.com/en/pricing",
       "title": "Hapuppy · One API Key for Every AI Model",
       "text": "Free users get 200K credits on sign-up."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.hapuppy.com/guides/credits",
+      "title": "Credits & Pricing — Hapuppy docs",
+      "text": "There are no subscriptions, plans, or free credits. Buy any pack and your account can call every model. Every account gets 100 RPM (requests per minute)."
     }
   ]
 }

@@ -1,11 +1,16 @@
 # Verified 2026-09-11 against https://www.baseten.co/startup-program/
 # ("Up to $25,000 in credits for Dedicated Inference or Training"; "Up to $2,500 in credits for Model APIs")
+# Repointed 2026-12-15 (#919): https://www.baseten.co/startup-program/ returns 404.
+# Verified 2026-12-15 against https://www.baseten.co/talk-to-us/startup-program/
+# ("Up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs.")
+# https://www.baseten.co/startup-program-legal-disclaimers/: "Credits granted as part of
+# the Baseten startup program should be used within 6 months of their grant date".
 title: Baseten AI Startup Program — up to $27.5K
 provider: Baseten
 category: startup_program
 amount: "Up to $25,000 for Dedicated Deployments or Training plus up to $2,500 for Model APIs; awarded credits expire six months from grant"
 expiry_date: null
-source_url: https://www.baseten.co/startup-program/
+source_url: https://www.baseten.co/talk-to-us/startup-program/
 verified_date: 2026-12-15
 verification: social_proof
 review_status: "to-be-verified"

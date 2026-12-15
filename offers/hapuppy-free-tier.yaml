@@ -4,13 +4,21 @@
 # not reset daily." Free tier: $0, 10 RPM, basic models; 105+ models total
 # on one-time paid packs. Note: the submission's "100K daily" claim is
 # contradicted by the ToS — corrected to official terms.)
+# Conflict rechecked 2026-12-15 (#919); kept live and flagged unconfirmed.
+# For the grant: https://hapuppy.com/en/terms ("The Free tier includes a one-time 200K
+# credit sign-up bonus that does not reset daily."; "| Free | $0 | 200K (one-time) | 10 |
+# Basic models |") and https://hapuppy.com/en/pricing FAQ ("Free users get 200K credits
+# on sign-up.").
+# Against it: https://docs.hapuppy.com/guides/credits ("There are no subscriptions,
+# plans, or free credits.") and https://docs.hapuppy.com/guides/faq.md ("There is no
+# free tier and no subscription").
 title: Hapuppy Free Tier
 provider: Hapuppy
 category: api_provider
-amount: "Unconfirmed: terms still advertise a one-time 200K-credit signup bonus (basic models, 10 RPM), but current docs say there is no free tier or free credits; confirm eligibility before relying on a grant"
+amount: "200K one-time sign-up credits (basic models, 10 RPM) per the terms and pricing FAQ; unconfirmed: the docs say there is no free tier or free credits (rechecked 2026-12-15)"
 expiry_date: null
 source_url: https://hapuppy.com/en/terms
-verified_date: 2026-12-12
+verified_date: 2026-12-15
 verification: social_proof
 review_status: "to-be-verified"
 signup: required

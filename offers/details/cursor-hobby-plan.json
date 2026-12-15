@@ -1,17 +1,27 @@
 {
-  "summary": "Cursor currently lists a $0/month Free plan with limited Agent and Chat requests. Usage is a shared AI pool across Cursor and Grok that refreshes weekly; no fixed Free quota is published on the pricing page. Cloud agents/automations and third-party model access are not included in Free. Higher plans unlock additional features; third-party model usage is billed separately.",
+  "summary": "Cursor is now Grok Build: Grok's November 30, 2026 announcement says Cursor becomes the Grok Build desktop app, and cursor.com/pricing now redirects to grok.com/pricing. Grok's pricing page lists a Free plan at $0/month with limited Chat requests and limited Grok Build agent requests. The page does not publish the size of those limits; its FAQ says every tier shares one pool of AI usage across Grok and that the allowance refreshes weekly. Paid plans start with Plus at $8/month; on Premium and higher, third-party models in Grok Build are billed separately.",
   "claim_steps": [
-    "Go to https://cursor.com/pricing and select Get started under the Free ($0/month) plan.",
-    "Download and install the Cursor editor.",
-    "Sign in with a free account.",
-    "Use Agent and Chat within the shared free allowance; check usage in settings. Paid plans add features as well as larger allowances, and third-party model usage is billed separately."
+    "Go to https://grok.com/pricing and choose the Free plan ($0/month).",
+    "Use Chat and Grok Build agent requests within the Free plan's limits; the pricing page lists both only as Limited."
   ],
   "social_proof": [
     {
       "type": "link",
+      "url": "https://grok.com/pricing",
+      "title": "Pricing | Grok",
+      "text": "Free $0/month. Limited Chat requests. Limited Grok Build agent requests. Post, reply, and follow. FAQ: \"Every tier includes one pool of AI usage shared across Grok: Chat, Image & Video, Voice, Build, and Bot. Higher tiers include larger pools, and usage costs vary by product. Your allowance refreshes weekly, so one heavy day never wipes out your whole month.\""
+    },
+    {
+      "type": "link",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "title": "Cursor is now Grok Build | Grok",
+      "text": "Cursor becomes the Grok Build desktop app, with improved performance and new features to help teams collaborate."
+    },
+    {
+      "type": "link",
       "url": "https://cursor.com/pricing",
-      "title": "Cursor · Pricing",
-      "text": "Free $0 /month. Limited agent requests. Limited Chat requests. Your allowance refreshes weekly, so one heavy day never wipes out your whole month."
+      "title": "Cursor pricing — now redirects to Grok",
+      "text": "Rechecked 2026-12-15: https://cursor.com/pricing answers 308 Permanent Redirect to https://grok.com/pricing."
     }
   ]
 }
