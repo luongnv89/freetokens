@@ -1,15 +1,15 @@
 {
-  "summary": "cto.new is a platform for starting or growing a company by chatting with an AI team, including a website and app builder. Its Free plan is listed as free forever with free frontier AI models, unlimited AI businesses and agent chats, and free API and MCP integrations, with no credit card or API keys required. Premium starts from $20 with at least 5x usage and premium models.",
+  "summary": "cto.new now redirects to co.new (cto.new/pricing answers 308 Permanent Redirect to co.new/pricing). co.new is an AI business builder from Engine Labs: you start or grow a company by chatting with an AI team. Its Free plan is $0 forever with frontier AI models, an AI team that builds your business, co cloud included, 1 published site on a subdomain you choose, and API and MCP integrations. No credit card or API keys are required. The Free plan is supported by ads and has usage limits; co.new also uses anonymised usage data to improve the models it runs on. Unlimited businesses now belong to the paid Pro plan ($20 per month), not the Free plan.",
   "claim_steps": [
-    "Go to cto.new",
-    "Start for free; no credit card or API keys are required"
+    "Go to https://co.new/pricing and start on the Free plan ($0 forever); no credit card or API keys are required.",
+    "Chat with your AI team to build your business; the Free plan has usage limits and ads, and lets you publish one site at a subdomain you pick."
   ],
   "social_proof": [
     {
       "type": "link",
       "url": "https://cto.new/pricing",
-      "title": "cto.new | Pricing",
-      "text": "Free forever. Frontier AI models: Free. AI Businesses: Unlimited. Agent chats: Unlimited. API and MCP Integrations: Free. No credit card or API keys required. Go Premium from $20."
+      "title": "cto.new pricing — now redirects to co.new",
+      "text": "Rechecked 2026-12-15: https://cto.new/pricing answers 308 Permanent Redirect to https://co.new/pricing."
     },
     {
       "type": "link",
@@ -21,7 +21,13 @@
       "type": "link",
       "url": "https://co.new/pricing",
       "title": "Pricing | co.new",
-      "text": "Free forever Frontier AI models Free AI Businesses Unlimited Agent chats Unlimited API and MCP Integrations Free Go free forever No credit card or API keys required. ... co.new is an AI platform from Engine Labs"
+      "text": "Free $0forever. Start a business with AI. No credit card or API keys required. Frontier AI models; An AI team that builds your business; co cloud included; 1 published site; Choose custom subdomain; API and MCP integrations; Supported by ads. Pro $20per month: ... Unlimited businesses"
+    },
+    {
+      "type": "link",
+      "url": "https://co.new/",
+      "title": "co.new | AI Business Builder: Build and Run Your Business",
+      "text": "Free to start. No credit card or API keys required. ... On the Free plan there are usage limits and ads, and you can publish one site at a subdomain you pick."
     }
   ]
 }

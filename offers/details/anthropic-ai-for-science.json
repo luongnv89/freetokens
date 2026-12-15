@@ -1,31 +1,28 @@
 {
-  "summary": "Anthropic's AI for Science program supports high-impact scientific research, but its official sources conflict and the applicable award needs confirmation. The Help Center dated March 16, 2026 describes up to $20,000 in API-only credits for six months, explicitly excluding the Claude web app. The current linked public application instead describes up to $50,000 in extra-usage credits across all Claude.ai tools, including Claude Science, and requires a Claude account and Claude.ai organization ID. It encourages approximately six-month project timelines, which does not establish credit validity for that route. The August 27, 2026 announcement also cites up to $50,000 per project and says any researcher may apply; the current form describes qualified nonprofit/academic researchers unless specified otherwise. Acceptance is discretionary, with monthly reviews (the Help Center specifies the first Monday). All projects need PI approval; the form asks for the PI's academic/organization email for selected-project approval and asks the Claude.ai account type only for credit distribution, not eligibility. Submit only non-confidential, non-proprietary project information and agree to the form's terms. Confirm award amount, API versus Claude.ai scope, eligibility and validity with aiforscience@anthropic.com before relying on either route. No policy-change date or signup deadline is established. Distinct from the Claude Team plan for scientists seating promotion.",
+  "summary": "Anthropic's AI for Science program gives credits to researchers working on high-impact scientific projects, but two official pages state different maximum awards. The Help Center article (dated March 16, 2026) says successful applicants get up to $20,000 in API credits for a 6-month period, for API use only and not the Claude web app, for researchers in academia and nonprofit organizations. Anthropic's August 27, 2026 announcement says you can apply for up to $50,000 in credits per project and that any researcher is eligible to apply. The application form describes credits for qualified nonprofit and academic researchers, unless specified otherwise. Submissions are evaluated monthly (the Help Center says the first Monday of each month). Acceptance is not guaranteed; confirm the award amount and scope with Anthropic before relying on either figure.",
   "claim_steps": [
-    "Read both the Help Center and current application: the former says up to $20,000 API credits for six months; the latter says up to $50,000 Claude.ai extra-usage credits, including Claude Science. Ask aiforscience@anthropic.com which terms apply.",
-    "Open the current application: https://docs.google.com/forms/d/e/1FAIpQLSfwDGfVg2lHJ0cc0oF_ilEnjvr_r4_paYi7VLlr5cLNXASdvA/viewform?usp=header and select Standard AI for Science program. The form focuses on qualified nonprofit/academic researchers; approval is not guaranteed.",
-    "Have a Claude account and provide the required Claude.ai organization ID from account settings. The form asks your account type for credit distribution only; it explicitly says this does not affect project eligibility.",
-    "Obtain PI approval for the project. The form asks for your PI's academic/organization email (your own if you are the PI) and says selected projects require the PI to acknowledge and approve by email; the email field itself is not marked required.",
-    "Provide organization/profile links, team credentials, project proposal, expected impact, Claude workflow, requested credit budget and biosecurity details. Do not submit confidential or proprietary information; acceptance of the form's terms is required.",
-    "Wait for monthly review; the Help Center specifies the first Monday and says unapproved submissions receive no individual response. Before using an award, confirm its amount, product scope and validity rather than assuming both conflicting offers apply."
+    "Read both official pages: the Help Center says up to $20,000 in API credits for 6 months; the August 27, 2026 announcement says up to $50,000 in credits per project.",
+    "Complete the application form linked from the Help Center: https://docs.google.com/forms/d/e/1FAIpQLSfwDGfVg2lHJ0cc0oF_ilEnjvr_r4_paYi7VLlr5cLNXASdvA/viewform?usp=header",
+    "Wait for the monthly review (the Help Center says the first Monday of each month), and confirm the award amount and whether it covers the API or the Claude web app before relying on it."
   ],
   "social_proof": [
     {
       "type": "link",
       "url": "https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program",
-      "title": "AI for Science Help Center — API terms conflict with current application",
+      "title": "AI for Science Help Center — up to $20,000 in API credits",
       "text": "If successful, we will apply up to $20,000 in API credits to your account for a 6-month period. Note that these credits are for API use and do not apply to the Claude web app. We evaluate submissions on the first Monday of each month."
     },
     {
       "type": "link",
       "url": "https://www.anthropic.com/news/expanding-support-for-scientists",
       "title": "Expanding our support for scientists",
-      "text": "you can apply to our AI for Science program for up to $50,000 in credits per project. Any researcher is eligible to apply. For now, researchers working in biology and chemistry will still be limited to our Opus-class models. Claude Fable models will continue to block professional biology and drug development queries because of their potential dual-use risks."
+      "text": "apply to our AI for Science program for up to $50,000 in credits per project. Any researcher is eligible to apply."
     },
     {
       "type": "link",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfwDGfVg2lHJ0cc0oF_ilEnjvr_r4_paYi7VLlr5cLNXASdvA/viewform?usp=header",
-      "title": "Current public AI for Science application — conflicting Claude.ai terms",
-      "text": "Note: The AI for Science program offers extra usage credits, which can be used across all Claude.ai tools, including Claude Science. The maximum award for the AI for Science program is $50,000 in credits."
+      "title": "AI for Science application form",
+      "text": "This program provides free credits for our standard model suite. The AI for Science program offers credits to qualified nonprofit and academic researchers, unless specified otherwise. We evaluate submissions monthly."
     },
     {
       "type": "link",

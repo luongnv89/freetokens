@@ -1,23 +1,16 @@
 {
-  "summary": "Baseten's AI Startup Program offers accepted, net-new, VC-funded AI-first early-stage startups up to $25,000 in credits for Dedicated Deployments or Training and up to $2,500 for Model APIs. Eligibility is selective: the program targets Seed-to-Series-A startups operating for less than five years, and applicants must not have previously received Baseten credits. Linked legal terms say awarded credits expire six months after grant. The company domain must not have been on a paid Baseten Service plan from 31 days before application through the benefit-request date. IPO/acquired companies, educational/government/nonprofit entities, personal blogs/content, dev shops, consultancies/agencies, crypto mining and non-compliant token distribution are excluded. The form requires business email, company website, funding/age details and use-case answers. Its Pre-Seed and No Funding choices are not proof of approval outside the marketing criteria; confirm such cases with Baseten.",
+  "summary": "Baseten's startup program offers accepted startups up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs. Acceptance is at Baseten's discretion. The company domain must not have been on a paid Baseten Service plan from 31 days before applying through the day the benefit is requested. Baseten does not accept companies that have IPO'd or been acquired, educational institutions, government entities, nonprofits, personal blogs or content, dev shops, consultancies or agencies, cryptocurrency mining companies, or companies distributing tokens contrary to regulatory guidance in their jurisdiction. Credits apply to Baseten Inference and Training Services and expire if not used within 6 months of their grant date.",
   "claim_steps": [
-    "Check AI-first/VC-funded, Seed-to-Series-A and under-five-year marketing criteria, net-new status and no previous Baseten credits. The form also has Pre-Seed/No Funding options; confirm exceptions rather than assuming eligibility.",
-    "Read https://www.baseten.com/startup-program-legal-disclaimers for entity exclusions and the company-domain paid-plan restriction from 31 days before applying through the benefit-request date.",
-    "Apply through the linked program form with business email, company website, founding-age/funding details and product/use-case answers. Acceptance and award amounts are discretionary.",
-    "If approved, confirm credit scope and account billing, and use awarded credits within six months of grant; unused credits expire."
+    "Read https://www.baseten.co/startup-program-legal-disclaimers/ for the excluded company types and the rule that your company domain must not have been on a paid Baseten plan from 31 days before applying through the benefit-request date.",
+    "Apply with the form on https://www.baseten.co/talk-to-us/startup-program/. Acceptance and award amounts are at Baseten's discretion.",
+    "If accepted, use the credits on Baseten Inference and Training Services within 6 months of their grant date; unused credits expire."
   ],
   "social_proof": [
     {
       "type": "link",
-      "url": "https://www.baseten.co/startup-program/",
-      "title": "AI Startup Program | Baseten",
-      "text": "The AI startup program was designed to support early stage AI-first and VC funded startups. Up to $25,000 in credits for Dedicated Inference or Training; up to $2,500 in credits for Model APIs."
-    },
-    {
-      "type": "link",
       "url": "https://www.baseten.co/talk-to-us/startup-program/",
       "title": "Startup program",
-      "text": "If you are accepted into the program, you will get direct access to Baseten's platform and free credits. Up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs."
+      "text": "Join Baseten for Startups. If you are accepted into the program, you will get direct access to Baseten's platform and free credits. Up to $25,000 for Dedicated Deployments or Training and up to $2,500 for Model APIs."
     },
     {
       "type": "link",
@@ -30,6 +23,12 @@
       "url": "https://www.baseten.co/startup-program-legal-disclaimers/",
       "title": "Startup Program legal disclaimers",
       "text": "Credits granted as part of the Baseten startup program should be used within 6 months of their grant date and will expire if not consumed after 6 months."
+    },
+    {
+      "type": "link",
+      "url": "https://www.baseten.co/startup-program/",
+      "title": "Former startup program page — 404",
+      "text": "Rechecked 2026-12-15: https://www.baseten.co/startup-program/ returns 404 Not Found; the program now lives at https://www.baseten.co/talk-to-us/startup-program/."
     }
   ]
 }

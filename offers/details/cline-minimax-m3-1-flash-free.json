@@ -1,6 +1,7 @@
 {
-  "summary": "Cline announced on October 19, 2026 that MiniMax M3.1 Flash is free in Cline, and on October 20 its live recommendation feed listed cline-free/minimax-m3.1-flash under free models. On October 23 the model was no longer in that free list, and the OpenRouter and OpenCode free periods for the same model ended October 22; Cline has not announced an end, so check the model selector before relying on it. Per Cline's docs, free model promotions rotate on a limited-time basis, need a Cline account, run up to a limited usage quota, and work only in the Cline IDE extension and CLI, not through the Cline API. Free model usage may be used to help improve model performance and quality. The quota size is not published. No end date is stated.",
+  "summary": "Cline announced on October 19, 2026 that MiniMax M3.1 Flash is free in Cline, and on October 20 its live recommendation feed listed cline-free/minimax-m3.1-flash under free models. On October 23 the model was no longer in that free list, and the OpenRouter and OpenCode free periods for the same model ended October 22; Cline has not announced an end, so check the model selector before relying on it. Per Cline's docs, free model promotions rotate on a limited-time basis, need a Cline account, run up to a limited usage quota, and work only in the Cline IDE extension and CLI, not through the Cline API. Free model usage may be used to help improve model performance and quality. The quota size is not published. Ended December 15, 2026: Cline's official free-model list no longer includes MiniMax M3.1 Flash; it is listed only under the paid ClinePass ($9.99/month).",
   "claim_steps": [
+    "Ended December 15, 2026: Cline's official free-model list no longer includes MiniMax M3.1 Flash; it is listed only under the paid ClinePass ($9.99/month). The steps below describe how it was claimed.",
     "Install the Cline CLI (npm i -g cline) or the desktop app (https://cline.bot/desktop), and sign in with a Cline account.",
     "In the Cline (usage-billing) provider, pick MiniMax M3.1 Flash tagged FREE in the model selector.",
     "Use it in the IDE extension or CLI only; free usage is not available through the Cline API and stops at the free quota.",
@@ -17,8 +18,8 @@
     {
       "type": "link",
       "url": "https://api.cline.bot/api/v1/ai/cline/recommended-models",
-      "title": "Cline recommended-models feed",
-      "text": "free: {\"id\": \"cline-free/minimax-m3.1-flash\", \"name\": \"Minimax M3.1 Flash\", \"description\": \"Next-generation Flash model\"} (checked 2026-10-20)"
+      "title": "Cline recommended models — December 15, 2026 check",
+      "text": "free: cline-free/nemotron-3.5-super-vl, nvidia/nemotron-3.5-lightning-free. clinePass: cline-pass/deepseek-v4-pro, cline-pass/deepseek-v4.1-flash-1017, cline-pass/glm-5.3, cline-pass/glm-5.3-flash, cline-pass/kimi-k3.1-pro, cline-pass/kimi-k3, cline-pass/qwen3.8-max, cline-pass/minimax-m3.1-flash."
     },
     {
       "type": "link",

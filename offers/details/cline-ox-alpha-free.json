@@ -1,6 +1,7 @@
 {
-  "summary": "Cline's historical August 26, 2026 announcement says GLM-5.3 Flash (formerly Ox Alpha) is free. In the recommendation feed checked October 14, 2026, GLM-5.3 Flash is absent from the free list and appears under ClinePass instead; that listing alone does not establish free access. Confirm a FREE tag in the signed-in IDE/CLI selector before relying on this offer. Feed absence does not prove withdrawal, and current claimability remains unconfirmed. Free promotions rotate, have limited quotas and work only in the Cline IDE extension and CLI, not the API. Free usage may be used to improve model performance and quality. Null expiry means no announced end date, not permanent availability.",
+  "summary": "Cline's historical August 26, 2026 announcement says GLM-5.3 Flash (formerly Ox Alpha) is free. In the recommendation feed checked October 14, 2026, GLM-5.3 Flash is absent from the free list and appears under ClinePass instead; that listing alone does not establish free access. Confirm a FREE tag in the signed-in IDE/CLI selector before relying on this offer. Feed absence does not prove withdrawal, and current claimability remains unconfirmed. Free promotions rotate, have limited quotas and work only in the Cline IDE extension and CLI, not the API. Free usage may be used to improve model performance and quality. Ended December 15, 2026: Cline's official free-model list no longer includes GLM-5.3 Flash; it is listed only under the paid ClinePass ($9.99/month).",
   "claim_steps": [
+    "Ended December 15, 2026: Cline's official free-model list no longer includes GLM-5.3 Flash; it is listed only under the paid ClinePass ($9.99/month). The steps below describe how it was claimed.",
     "Install the Cline CLI if needed: npm i -g cline.",
     "Open the model picker with /models; in the current CLI, go to /settings, select Cline as the provider, and browse available free models.",
     "Confirm GLM-5.3 Flash (Ox Alpha) has a FREE tag in the signed-in Cline (usage-billing) selector. The October 14, 2026 feed omits it from the free list and lists cline-pass/glm-5.3-flash instead; ClinePass presence alone does not prove free access. Authenticated confirmation is still needed.",
@@ -42,8 +43,8 @@
     {
       "type": "link",
       "url": "https://api.cline.bot/api/v1/ai/cline/recommended-models",
-      "title": "Cline recommended models — October 14, 2026 snapshot",
-      "text": "The free array contains Step 5 Preview, MiMo V2.6 Flash, Muse Spark 1.3 Contributor and Solar Mini 4, not GLM-5.3 Flash. The clinePass array contains cline-pass/glm-5.3-flash. This feed snapshot is not an authenticated free-access test."
+      "title": "Cline recommended models — December 15, 2026 check",
+      "text": "free: cline-free/nemotron-3.5-super-vl, nvidia/nemotron-3.5-lightning-free. clinePass: cline-pass/deepseek-v4-pro, cline-pass/deepseek-v4.1-flash-1017, cline-pass/glm-5.3, cline-pass/glm-5.3-flash, cline-pass/kimi-k3.1-pro, cline-pass/kimi-k3, cline-pass/qwen3.8-max, cline-pass/minimax-m3.1-flash."
     },
     {
       "type": "link",
