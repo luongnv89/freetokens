@@ -35,6 +35,7 @@ import { SiteHeader } from "./SiteHeader";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { StructuredData } from "./StructuredData";
 import { TrustLegend } from "./TrustLegend";
+import { StatusLine } from "./StatusLine";
 
 function relatedOffers(index: OffersIndex, current: Offer, limit = 4): Offer[] {
   const sameCategory = index.offers.filter(
@@ -203,7 +204,7 @@ export default function OfferDetailPage({
                     </p>
                   )}
                 </div>
-                <p className="od-statusline mono">
+                <StatusLine>
                   {offer.status === "expired" ? (
                     <span className="status">ended</span>
                   ) : offer.expiry_date ? (
@@ -218,35 +219,22 @@ export default function OfferDetailPage({
                       <span className="dot" aria-hidden="true"></span>ongoing
                     </span>
                   )}
-                  <span className="sep" aria-hidden="true">
-                    &middot;
-                  </span>
                   <SignupBadge offer={offer} hrefPrefix="../" />
-                  <span className="sep" aria-hidden="true">
-                    &middot;
-                  </span>
                   {/* Community listings (#748) show the community badge as
                       their only trust label: no evidence level, no review
                       status — freetokens checks neither. */}
-                  {community ? (
-                    <CommunityBadge />
-                  ) : (
-                    <>
-                      <VerificationBadge offer={offer} hrefPrefix="../" />
-                      <span className="sep" aria-hidden="true">
-                        &middot;
-                      </span>
-                      <ReviewStatusBadge offer={offer} />
-                    </>
+                  {community ? <CommunityBadge /> : null}
+                  {community ? null : (
+                    <VerificationBadge offer={offer} hrefPrefix="../" />
                   )}
-                  <span className="sep" aria-hidden="true">
-                    &middot;
-                  </span>
-                  {community ? "added" : "checked"}{" "}
-                  <time dateTime={offer.verified_date}>
-                    {humanDate(offer.verified_date)}
-                  </time>
-                </p>
+                  {community ? null : <ReviewStatusBadge offer={offer} />}
+                  <>
+                    {community ? "added" : "checked"}{" "}
+                    <time dateTime={offer.verified_date}>
+                      {humanDate(offer.verified_date)}
+                    </time>
+                  </>
+                </StatusLine>
               </div>
               {/* The rail. On a wide screen it sits beside the prose and sticks
                 to the viewport, so the facts and the claim button are readable

@@ -13,6 +13,7 @@ import { IconSprite } from "./OfferRow";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
 import { StructuredData } from "./StructuredData";
+import { StatusLine } from "./StatusLine";
 
 /** Other running deals in the loader's order: featured first, then soonest-ending. */
 function OtherDeals({ current, deals }: { current: Deal; deals: Deal[] }) {
@@ -96,25 +97,21 @@ export default function DealDetailPage({
                 <div className="od-hero-metrics">
                   <DiscountBadge discount={deal.discount} />
                 </div>
-                <p className="od-statusline mono">
+                <StatusLine>
                   <span className="status deal-ends">
                     ends{" "}
                     <time dateTime={deal.expiry_date}>
                       {humanDate(deal.expiry_date)}
                     </time>
                   </span>
-                  <span className="sep" aria-hidden="true">
-                    &middot;
-                  </span>
                   {OCCASION_LABELS[deal.occasion]}
-                  <span className="sep" aria-hidden="true">
-                    &middot;
-                  </span>
-                  checked{" "}
-                  <time dateTime={deal.verified_date}>
-                    {humanDate(deal.verified_date)}
-                  </time>
-                </p>
+                  <>
+                    checked{" "}
+                    <time dateTime={deal.verified_date}>
+                      {humanDate(deal.verified_date)}
+                    </time>
+                  </>
+                </StatusLine>
               </div>
               <aside className="od-rail" aria-label="Deal summary">
                 <a

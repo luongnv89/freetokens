@@ -275,6 +275,8 @@ export function OfferRow({
               <span className="ft-stat-label">views</span>
             </span>
           )}
+          {/* A breaking space: on phones the actions wrap as one group (#930). */}
+          {" "}
           <span className="r-actions">
             {onToggleSave && (
               <button

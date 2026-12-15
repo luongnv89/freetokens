@@ -12,6 +12,7 @@ import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
 import { StructuredData } from "./StructuredData";
 import { LEAD_SOURCE_REL, LeadBanner } from "./UnverifiedPage";
+import { StatusLine } from "./StatusLine";
 
 /** Other current leads, newest post first (the loader's order). */
 function OtherLeads({ current, leads }: { current: Lead; leads: Lead[] }) {
@@ -91,23 +92,19 @@ export default function LeadDetailPage({
               </header>
               <div className="od-hero">
                 <div className="od-hero-metrics" />
-                <p className="od-statusline mono">
+                <StatusLine>
                   <span className="status">
                     posted{" "}
                     <time dateTime={lead.posted}>{humanDate(lead.posted)}</time>
                   </span>
-                  <span className="sep" aria-hidden="true">
-                    &middot;
-                  </span>
                   {REASON_LABELS[lead.reason]}
-                  <span className="sep" aria-hidden="true">
-                    &middot;
-                  </span>
-                  checked{" "}
-                  <time dateTime={lead.last_seen}>
-                    {humanDate(lead.last_seen)}
-                  </time>
-                </p>
+                  <>
+                    checked{" "}
+                    <time dateTime={lead.last_seen}>
+                      {humanDate(lead.last_seen)}
+                    </time>
+                  </>
+                </StatusLine>
               </div>
               <aside className="od-rail" aria-label="Lead summary">
                 <LeadBanner single />
