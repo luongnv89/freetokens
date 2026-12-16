@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-16T02:09:00Z",
+  "generated_at": "2026-12-16T02:44:17Z",
   "count": 408,
   "active_count": 315,
   "expired_count": 93,
   "offers": [
+    {
+      "slug": "google-gemini-decision-2-free-tier",
+      "title": "Gemini Decision 2 — Free on the Gemini API Free Tier",
+      "provider": "Google Gemini",
+      "category": "api_provider",
+      "amount": "Gemini Decision 2 (gemini-decision-2) input free of charge on the Gemini API Free Tier (multimodal yes/no, choice and score evaluations; 0 output tokens). Paid tier: $0.10 per 1M input tokens.",
+      "expiry_date": null,
+      "source_url": "https://aistudio.google.com/docs/pricing",
+      "verified_date": "2026-12-16",
+      "added_date": "2026-12-16",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "uncensoredlabs-qwen4-35b-a3b-abliterated-free",
+      "title": "UncensoredLabs — Free Qwen4 35B A3B Abliterated (Limited Time)",
+      "provider": "UncensoredLabs",
+      "category": "api_provider",
+      "amount": "Limited-time free access to Qwen4 35B A3B Abliterated at a $0 balance or via the qwen4-35b-a3b-abliterated:free model ID (10 RPM, 2 concurrent, 256K context, 32K max output)",
+      "expiry_date": null,
+      "source_url": "https://uncensoredlabs.dev/models",
+      "verified_date": "2026-12-16",
+      "added_date": "2026-12-16",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "capy-ambassador-program",
       "title": "Capy Ambassador Program — Free Capy Max Plan",
@@ -6155,36 +6185,6 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
-    },
-    {
-      "slug": "google-gemini-decision-2-free-tier",
-      "title": "Gemini Decision 2 — Free on the Gemini API Free Tier",
-      "provider": "Google Gemini",
-      "category": "api_provider",
-      "amount": "Gemini Decision 2 (gemini-decision-2) input free of charge on the Gemini API Free Tier (multimodal yes/no, choice and score evaluations; 0 output tokens). Paid tier: $0.10 per 1M input tokens.",
-      "expiry_date": null,
-      "source_url": "https://aistudio.google.com/docs/pricing",
-      "verified_date": "2026-12-16",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "uncensoredlabs-qwen4-35b-a3b-abliterated-free",
-      "title": "UncensoredLabs — Free Qwen4 35B A3B Abliterated (Limited Time)",
-      "provider": "UncensoredLabs",
-      "category": "api_provider",
-      "amount": "Limited-time free access to Qwen4 35B A3B Abliterated at a $0 balance or via the qwen4-35b-a3b-abliterated:free model ID (10 RPM, 2 concurrent, 256K context, 32K max output)",
-      "expiry_date": null,
-      "source_url": "https://uncensoredlabs.dev/models",
-      "verified_date": "2026-12-16",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
     }
   ],
   "always_free": [
@@ -6217,6 +6217,22 @@
       "source_url": "https://notchlive.app/pricing",
       "verified_date": "2026-12-15",
       "description": "Private live captions, dictation, translation and transcripts for Mac, shown in the notch. The sale ends on 17 December 2026, 17:00 UTC."
+    },
+    {
+      "kind": "deal",
+      "slug": "together-ai-h100-reservations",
+      "title": "Together AI H100 cluster reservations — 5% off",
+      "provider": "Together AI",
+      "category": "agent_compute",
+      "discount": "Save 5% on H100 reservations of 31–90 days",
+      "regular_price": "$3.45 per GPU-hour",
+      "deal_price": "$3.28 per GPU-hour",
+      "occasion": "other",
+      "start_date": "2026-12-10",
+      "expiry_date": "2026-12-19",
+      "source_url": "https://www.together.ai/pricing",
+      "verified_date": "2026-12-16",
+      "description": "GPU cloud and inference platform. The promo rate covers new 31–90 day H100 cluster reservations starting 10–19 December 2026 (PT), applies for the whole reservation, and cannot be combined with custom or contract pricing."
     },
     {
       "kind": "deal",
@@ -6375,6 +6391,22 @@
       "source_url": "https://www.aiarty.com/store.htm",
       "verified_date": "2026-12-15",
       "description": "AI image and video enhancers and image matting, sold as lifetime licences."
+    },
+    {
+      "kind": "deal",
+      "slug": "atlas-cloud-model-api",
+      "title": "Atlas Cloud model APIs — $1M AI Giveback",
+      "provider": "Atlas Cloud",
+      "category": "ai_tool_api",
+      "discount": "25% to 50% off selected model APIs (Nano Banana 3 50% off)",
+      "regular_price": "$0.0490/image (Nano Banana 3)",
+      "deal_price": "$0.0245/image (Nano Banana 3)",
+      "occasion": "other",
+      "start_date": "2026-12-01",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.atlascloud.ai/giveback",
+      "verified_date": "2026-12-16",
+      "description": "Pay-as-you-go API reseller for Seedance, Kling, Seedream, GPT Image and Nano Banana 3. Cuts are measured against Atlas's own price before 1 December; per-model cuts range from 25% (Seedance 2.5) to 50% (Nano Banana 3)."
     },
     {
       "kind": "deal",
@@ -6537,6 +6569,51 @@
     },
     {
       "kind": "deal",
+      "slug": "openclaw-direct-annual-hosting",
+      "title": "OpenClaw.Direct annual hosting — Black Friday",
+      "provider": "OpenClaw.Direct",
+      "category": "agent_compute",
+      "discount": "30% off the first annual term of Basic, Advanced or Turbo",
+      "promo_code": "BFCM30",
+      "occasion": "black_friday",
+      "start_date": "2026-11-24",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://openclaw.direct/blog/black-friday-2026-openclaw-hermes-hosting-deal",
+      "verified_date": "2026-12-16",
+      "description": "Managed hosting for OpenClaw or Hermes AI agents (provisioning, updates, backups, monitoring). Annual plans only; model usage is billed separately."
+    },
+    {
+      "kind": "deal",
+      "slug": "orbysystems-plus-premium",
+      "title": "OrbySystems Plus and Premium — Holiday offer",
+      "provider": "OrbySystems",
+      "category": "ai_tool_api",
+      "discount": "50% off Plus and Premium",
+      "promo_code": "Holiday2026",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://orbysystems.ai/offers",
+      "verified_date": "2026-12-16",
+      "description": "Private finance AI that runs on your own laptop and answers questions about spending, investments and retirement from your statements. Plus and Premium (US only) are one-time licences; prices are shown at checkout, before tax."
+    },
+    {
+      "kind": "deal",
+      "slug": "replicate-kling-image-4",
+      "title": "Kling Image 4.0 on Replicate — 70% off in December",
+      "provider": "Replicate",
+      "category": "ai_tool_api",
+      "discount": "70% off Kling Image 4.0 through December 31",
+      "regular_price": "$0.063 per image (2K)",
+      "deal_price": "$0.0189 per image (2K)",
+      "occasion": "other",
+      "start_date": "2026-12-01",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://replicate.com/kwaivgi/kling-v4-image",
+      "verified_date": "2026-12-16",
+      "description": "Pay-per-use API for running AI models. Kling Image 4.0 (text and reference-image generation up to 8K) is cut at every resolution: 4K $0.0282 instead of $0.094, 8K $0.0471 instead of $0.157."
+    },
+    {
+      "kind": "deal",
       "slug": "supacv-pro-career",
       "title": "SupaCV Pro and Career — Year-end sale",
       "provider": "SupaCV",
@@ -6560,6 +6637,20 @@
       "source_url": "https://www.synthesys.io/pricing/",
       "verified_date": "2026-12-15",
       "description": "AI video, avatar and voice tools for UGC-style ads. The discount is applied at checkout; ends Thursday 31 December, 23:59 UK time."
+    },
+    {
+      "kind": "deal",
+      "slug": "taskade-yearly-plans",
+      "title": "Taskade yearly plans — 30% off the first year",
+      "provider": "Taskade",
+      "category": "ai_tool_api",
+      "discount": "30% off the first year of a yearly plan (new subscribers)",
+      "promo_code": "CYBER",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.taskade.com/pricing",
+      "verified_date": "2026-12-16",
+      "description": "AI workspace (Taskade Genesis) that builds apps, agents and automations from a prompt, with tasks and notes. The code applies to yearly plans for new subscribers only."
     },
     {
       "kind": "deal",
@@ -6634,6 +6725,22 @@
     },
     {
       "kind": "deal",
+      "slug": "recall-plus",
+      "title": "Recall Plus — 30% off the first payment",
+      "provider": "Recall",
+      "category": "ai_tool_api",
+      "discount": "30% off Plus, first payment only",
+      "regular_price": "$120/year",
+      "deal_price": "$84 first year",
+      "promo_code": "HIGHLIGHT30",
+      "occasion": "other",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://www.getrecall.ai/pricing",
+      "verified_date": "2026-12-16",
+      "description": "AI knowledge base that summarizes and organizes saved articles, videos and PDFs and lets you chat with them. The code works on monthly or yearly Plus plans; the page says \"Valid until January 1\"."
+    },
+    {
+      "kind": "deal",
       "slug": "avclabs-video-enhancer-ai",
       "title": "AVCLabs Video Enhancer AI — Christmas Special",
       "provider": "AVCLabs",
@@ -6675,6 +6782,20 @@
       "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
       "source_url": "https://www.hitpaw.com/sales-promotion.html",
       "verified_date": "2026-12-15"
+    },
+    {
+      "kind": "deal",
+      "slug": "musicful-annual-plans",
+      "title": "Musicful annual plans — Christmas sale",
+      "provider": "Musicful",
+      "category": "ai_tool_api",
+      "discount": "Up to 70% off annual plans",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page shows only a countdown and names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.musicful.ai/pricing/",
+      "verified_date": "2026-12-16",
+      "description": "AI music generator for songs, covers, music videos and lyric videos. Plan prices load at checkout."
     },
     {
       "kind": "deal",

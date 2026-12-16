@@ -1,0 +1,13 @@
+# Verified 2026-12-16 against https://www.atlascloud.ai/giveback ("Official APIs, 30–50% below our regular price. Same models, same resolution." / "Nano Banana 3 OFFICIAL from $0.0245 /image $0.0490/image 50% off." / "Seedance 2.5 OFFICIAL $0.2858 /s $0.3810/s 25% off." / "Promotional prices valid Dec 1 – Dec 31, 2026")
+title: Atlas Cloud model APIs — $1M AI Giveback
+provider: Atlas Cloud
+category: ai_tool_api
+discount: 25% to 50% off selected model APIs (Nano Banana 3 50% off)
+regular_price: $0.0490/image (Nano Banana 3)
+deal_price: $0.0245/image (Nano Banana 3)
+occasion: other
+start_date: 2026-12-01
+expiry_date: 2026-12-31
+source_url: https://www.atlascloud.ai/giveback
+verified_date: 2026-12-16
+description: Pay-as-you-go API reseller for Seedance, Kling, Seedream, GPT Image and Nano Banana 3. Cuts are measured against Atlas's own price before 1 December; per-model cuts range from 25% (Seedance 2.5) to 50% (Nano Banana 3).
