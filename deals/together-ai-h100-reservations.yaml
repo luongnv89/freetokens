@@ -1,0 +1,13 @@
+# Verified 2026-12-16 against https://www.together.ai/pricing ("Limited offer Save 5% on H100 reservations Reserve for 31–90 days at $3.28 per GPU-hour (normally $3.45) for clusters starting by December 19.*" / "*Promotion valid for new 31–90 day H100 reservations starting 12/10–12/19/2026 (PT).")
+title: Together AI H100 cluster reservations — 5% off
+provider: Together AI
+category: agent_compute
+discount: Save 5% on H100 reservations of 31–90 days
+regular_price: $3.45 per GPU-hour
+deal_price: $3.28 per GPU-hour
+occasion: other
+start_date: 2026-12-10
+expiry_date: 2026-12-19
+source_url: https://www.together.ai/pricing
+verified_date: 2026-12-16
+description: GPU cloud and inference platform. The promo rate covers new 31–90 day H100 cluster reservations starting 10–19 December 2026 (PT), applies for the whole reservation, and cannot be combined with custom or contract pricing.
