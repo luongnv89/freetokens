@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T18:33:47Z",
-  "count": 406,
-  "active_count": 318,
-  "expired_count": 88,
+  "generated_at": "2026-12-16T02:09:00Z",
+  "count": 408,
+  "active_count": 315,
+  "expired_count": 93,
   "offers": [
     {
       "slug": "capy-ambassador-program",
@@ -302,7 +302,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "naga-ai-free-models-plan",
@@ -362,7 +362,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "plugsky-free-plan",
@@ -2284,7 +2284,7 @@
       "verification": "social_proof",
       "review_status": "to-be-verified",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "cohere-north-mini-code-free-api",
@@ -3169,7 +3169,7 @@
       "verification": "social_proof",
       "review_status": "to-be-verified",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "claude-code-cloud-sessions-credit",
@@ -5899,7 +5899,7 @@
       "verification": "social_proof",
       "review_status": "to-be-verified",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "cloudflare-workers-ai-free-tier",
@@ -6155,6 +6155,36 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "google-gemini-decision-2-free-tier",
+      "title": "Gemini Decision 2 — Free on the Gemini API Free Tier",
+      "provider": "Google Gemini",
+      "category": "api_provider",
+      "amount": "Gemini Decision 2 (gemini-decision-2) input free of charge on the Gemini API Free Tier (multimodal yes/no, choice and score evaluations; 0 output tokens). Paid tier: $0.10 per 1M input tokens.",
+      "expiry_date": null,
+      "source_url": "https://aistudio.google.com/docs/pricing",
+      "verified_date": "2026-12-16",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "uncensoredlabs-qwen4-35b-a3b-abliterated-free",
+      "title": "UncensoredLabs — Free Qwen4 35B A3B Abliterated (Limited Time)",
+      "provider": "UncensoredLabs",
+      "category": "api_provider",
+      "amount": "Limited-time free access to Qwen4 35B A3B Abliterated at a $0 balance or via the qwen4-35b-a3b-abliterated:free model ID (10 RPM, 2 concurrent, 256K context, 32K max output)",
+      "expiry_date": null,
+      "source_url": "https://uncensoredlabs.dev/models",
+      "verified_date": "2026-12-16",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -6162,64 +6192,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "atat-one",
-      "title": "AtAt One — Black Friday",
-      "provider": "AtAt",
-      "category": "ai_tool_api",
-      "discount": "$39 first year (yearly) or $89 lifetime",
-      "regular_price": "$59/year",
-      "deal_price": "$39 first year",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-15",
-      "source_url": "https://atatapp.com/black-friday",
-      "verified_date": "2026-11-28",
-      "description": "Mac app that calls an AI from any text field with @@. No code needed. Monthly stays $9 a month and is not part of the sale; Lifetime is $89 once, regularly $169."
-    },
-    {
-      "kind": "deal",
-      "slug": "kveeky-plans",
-      "title": "Kveeky plans — Black Friday",
-      "provider": "Kveeky",
-      "category": "ai_tool_api",
-      "discount": "35% off your first payment on any plan",
-      "promo_code": "BF2026",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-15",
-      "source_url": "https://kveeky.com/pricing/",
-      "verified_date": "2026-11-28",
-      "description": "AI voiceover and text-to-speech with voice cloning. First payment only."
-    },
-    {
-      "kind": "deal",
-      "slug": "logicballs-plans",
-      "title": "LogicBalls plans — Black Friday",
-      "provider": "LogicBalls",
-      "category": "ai_tool_api",
-      "discount": "50% off",
-      "promo_code": "BF2026",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-15",
-      "source_url": "https://logicballs.com/blog/black-friday-deals",
-      "verified_date": "2026-11-28",
-      "description": "AI writing and research workspace. Plans renew automatically; refunds on request within the first 7 days."
-    },
-    {
-      "kind": "deal",
-      "slug": "wovo-pro",
-      "title": "Wovo Pro — Black Friday",
-      "provider": "Wovo",
-      "category": "ai_tool_api",
-      "discount": "50% off Pro, kept for as long as you stay subscribed",
-      "regular_price": "$12/month",
-      "deal_price": "$6/month",
-      "occasion": "black_friday",
-      "expiry_date": "2026-12-15",
-      "source_url": "https://wovo.one/",
-      "verified_date": "2026-11-27",
-      "description": "Remote MCP server that connects Claude, ChatGPT, Cursor and other agents to your own computers. Pro covers up to 5 computers; yearly is shown as $72 billed once a year."
-    },
     {
       "kind": "deal",
       "slug": "invideo-ai-plans",
@@ -6859,38 +6831,6 @@
     }
   ],
   "hackathons": [
-    {
-      "kind": "hackathon",
-      "slug": "qnx-global-hackathon",
-      "title": "QNX Global Hackathon",
-      "organizer": "QNX",
-      "eligibility": "Individuals who are at least 18 years or older at the time of entry … The Hackathon IS NOT open to: Individuals who are residents of … (including, but not limited to, Brazil, Russia, Crimea, Cuba, Iran, and North Korea …)",
-      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant between November 2, 2026 and December 15, 2026, or, if the Entrant’s Project existed prior to the Hackathon Submission Period (November 2, 2026), must have been significantly updated after the start of the Hackathon Submission Period. …",
-      "url": "https://qnx.devpost.com/",
-      "source_url": "https://qnx.devpost.com/rules",
-      "format": "online",
-      "location": null,
-      "start_date": "2026-11-02",
-      "end_date": "2026-12-15",
-      "registration_deadline": "2026-12-15",
-      "themes": [
-        "IoT",
-        "Machine Learning/AI",
-        "Open Ended"
-      ],
-      "prizes": {
-        "lines": [
-          "Grand Prize — $10,000 USD — Code the Future Podcast episode — Coffee chat with John Wall (QNX CEO) — 1",
-          "Best of Robotics & Medical — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
-          "Best of Automotive & Mobility — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
-          "Best of Low-level Software — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
-          "Best of Developer Tooling & Host Tools — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1",
-          "Best of Open-Source Contribution & Ports — $4,000 USD — Coffee chat with QNX Senior Executive Team Member — 1"
-        ],
-        "total": "$50,000+ in prizes"
-      },
-      "verified_at": "2026-12-01"
-    },
     {
       "kind": "hackathon",
       "slug": "merry-shipmas-online-2026-12",
