@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-16T03:11:25Z — 132 of 315 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-16T03:27:55Z — 132 of 315 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -173,8 +173,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-16 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://vercel.com/changelog/reflection-ai-beam-now-available-on-ai-gateway-for-free
 - Page: https://freetokens.custats.info/offers/vercel-reflection-beam-free.html
-- Summary: Vercel's AI Gateway offers Reflection AI's Beam 1.0, formerly the stealth model stealth/cat-jam, free for a limited time during its launch period when Reflection AI serves the request. Beam is an open-weight (Apache 2.0) reasoning model for coding and agentic work, with 501B total and 23B active parameters, a 1M-token context, up to 131K output tokens, tool calling and structured outputs. Use reflection/beam-free, which stops serving when the offer ends, so it cannot turn into a bill. reflection/beam is also free when routed to Reflection, but switches to paid pricing when the offer ends, and other providers serving it bill at their own rates. Use is subject to Reflection's terms and privacy policy; Vercel's live endpoint data marks Reflection as neither zero-data-retention nor no-training, so avoid sensitive inputs. No end date is stated. Whether a payment method is needed to create an AI Gateway key was not tested.
-- Claim steps: Create a Vercel account and an AI Gateway API key. | Call model reflection/beam-free through the AI SDK, Chat Completions, Responses or Anthropic Messages API, or a coding agent connected to AI Gateway (npx vercel ai-gateway setup for Claude Code, Codex or Hermes). | Prefer reflection/beam-free: it stops serving when the free period ends instead of billing. If you use reflection/beam, pin provider reflection with only in the gateway provider options, and expect paid pricing after the launch period. | Reflection's terms and privacy policy apply; its endpoint is not marked zero-data-retention or no-training, so avoid sensitive code or data.
+- Summary: Vercel's AI Gateway offered Reflection AI's Beam 1.0, formerly the stealth model stealth/cat-jam, free for a limited time during its launch period when Reflection AI served the request. That free period has ended: Vercel's Beam 1.0 page now says Beam 1.0 is not part of the AI Gateway free tier and needs purchased AI Gateway Credits, from $0.13 per 1M input tokens and $0.40 per 1M output tokens, and the reflection/beam-free model no longer exists. Beam is an open-weight (Apache 2.0) reasoning model for coding and agentic work, with 501B total and 23B active parameters, a 1M-token context, up to 131K output tokens, tool calling and structured outputs. Use is subject to Reflection's terms and privacy policy; Vercel's live endpoint data marks Reflection as neither zero-data-retention nor no-training, so avoid sensitive inputs.
+- Claim steps: Create a Vercel account and an AI Gateway API key. | Call model reflection/beam through the AI SDK, Chat Completions, Responses or Anthropic Messages API, or a coding agent connected to AI Gateway (npx vercel ai-gateway setup for Claude Code, Codex or Hermes); reflection/beam-free no longer exists. | The free launch period has ended: Beam 1.0 is not part of the AI Gateway free tier and needs purchased AI Gateway Credits, from $0.13 per 1M input tokens and $0.40 per 1M output tokens. | Reflection's terms and privacy policy apply; its endpoint is not marked zero-data-retention or no-training, so avoid sensitive code or data.
 ### Beam 1.0 Contributor Free (Vercel AI Gateway)
 - Provider: Vercel
 - Category: api_provider
@@ -483,7 +483,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-16 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://www.sensenova.cn/token-plan
 - Page: https://freetokens.custats.info/offers/sensenova-token-plan-free-beta.html
-- Summary: SenseNova's Token Plan page lists a Free · 公测 (public beta) plan at ¥0 per month, labelled 限时放量 (time-limited expanded volume). It covers SenseNova 6.8 Flash Lite and SenseNova U1 Fast, supports up to 20 API keys, and the page says the plan is completely free during the public beta while paid tiers are coming soon. No quota, rate limit, or end date is published.
+- Summary: SenseNova's Token Plan page lists a Free · 公测 (public beta) plan at ¥0 per month, labelled 限时放量 (time-limited expanded volume). It covers SenseNova 6.9 Flash and SenseNova U1.6 Lite, supports up to 20 API keys, and the page says the plan is completely free during the public beta while paid tiers are coming soon. No quota, rate limit, or end date is published.
 - Claim steps: Open the SenseNova Token Plan page | Click 立即开始 on the Free · 公测 plan to go to the console API keys page | Sign in or register and create an API key
 ### SCNet MaaS New-User Pack — 10M GLM-5.3-Flash Tokens
 - Provider: SCNet
@@ -523,8 +523,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-16 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://sailresearch.com/support
 - Page: https://freetokens.custats.info/offers/sail-research-free-monthly-credits.html
-- Summary: Sail Research offers a pay-per-token API for open models and fine-tunes. Every account gets $5 in free monthly credits for anything on Sail; the support page says the $5 is refreshed every month on the Free plan. Paid plans are Pro ($250/month) and custom Enterprise.
-- Claim steps: Sign up for a Sail Research account | Generate an API key | Send OpenAI- or Anthropic-compatible requests; the $5 monthly Free-plan credit applies
+- Summary: Sail Research offers a pay-per-token API for open models and fine-tunes. Every account gets $5 in free monthly credits for anything on Sail; the support page says the $5 is refreshed every month on the Starter plan. Paid plans are Pro ($250/month) and custom Enterprise.
+- Claim steps: Sign up for a Sail Research account | Generate an API key | Send OpenAI- or Anthropic-compatible requests; the $5 monthly Starter-plan credit applies
 ### Runway Free Plan
 - Provider: Runway
 - Category: video
