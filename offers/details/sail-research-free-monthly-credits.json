@@ -1,9 +1,9 @@
 {
-  "summary": "Sail Research offers a pay-per-token API for open models and fine-tunes. Every account gets $5 in free monthly credits for anything on Sail; the support page says the $5 is refreshed every month on the Free plan. Paid plans are Pro ($250/month) and custom Enterprise.",
+  "summary": "Sail Research offers a pay-per-token API for open models and fine-tunes. Every account gets $5 in free monthly credits for anything on Sail; the support page says the $5 is refreshed every month on the Starter plan. Paid plans are Pro ($250/month) and custom Enterprise.",
   "claim_steps": [
     "Sign up for a Sail Research account",
     "Generate an API key",
-    "Send OpenAI- or Anthropic-compatible requests; the $5 monthly Free-plan credit applies"
+    "Send OpenAI- or Anthropic-compatible requests; the $5 monthly Starter-plan credit applies"
   ],
   "social_proof": [
     {
@@ -34,7 +34,13 @@
       "type": "link",
       "url": "https://www.sailresearch.com/support",
       "title": "Support | Sail Research",
-      "text": "Usage-based, pay-per-token, and extremely competitive, with $5 in free credits refreshed every month on the Free plan."
+      "text": "Usage-based, pay-per-token, and extremely competitive, with $5 in free credits refreshed every month on the Starter plan."
+    },
+    {
+      "type": "link",
+      "url": "https://www.sailresearch.com/pricing",
+      "title": "Pricing | Sail Research",
+      "text": "Starter $0 + compute / month For independent developers and small teams looking to spin up in seconds $5 / month in free credits"
     }
   ]
 }
