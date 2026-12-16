@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:27:55Z",
+  "generated_at": "2026-12-16T18:12:06Z",
   "count": 408,
   "active_count": 315,
   "expired_count": 93,
@@ -6294,6 +6294,21 @@
     },
     {
       "kind": "deal",
+      "slug": "cyberlink-promeo",
+      "title": "Promeo — Holiday Sale",
+      "provider": "CyberLink",
+      "category": "ai_tool_api",
+      "discount": "25% off Promeo",
+      "regular_price": "$6.67/mo",
+      "deal_price": "$5.00/mo",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://www.cyberlink.com/store/index.html",
+      "verified_date": "2026-12-16",
+      "description": "AI design and marketing studio for Windows that turns product photos into ads and campaigns. The same page shows 25% off PowerDirector 365 and PhotoDirector 365 until 25 December."
+    },
+    {
+      "kind": "deal",
       "slug": "evoto-annual-plans",
       "title": "Evoto annual plans — Christmas",
       "provider": "Evoto",
@@ -6350,6 +6365,19 @@
       "source_url": "https://vid.ai/",
       "verified_date": "2026-12-15",
       "description": "AI video generation for YouTube and short-form content. New customers only; the code is already applied and the usual price follows. The page prints no year for Dec 26."
+    },
+    {
+      "kind": "deal",
+      "slug": "wondershare-filmora-premium-yearly",
+      "title": "Filmora Premium Yearly Plan — Christmas Sale",
+      "provider": "Wondershare",
+      "category": "ai_tool_api",
+      "discount": "Up to 64% off the Premium Yearly Plan",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://filmora.wondershare.com/sales-promotion.html",
+      "verified_date": "2026-12-16",
+      "description": "AI video editor for Windows and macOS. The yearly bundles include monthly Filmora AI credits and creative assets; the page shows several bundle prices, so none is listed here."
     },
     {
       "kind": "deal",
@@ -6842,6 +6870,22 @@
       "source_url": "https://skylum.com/",
       "verified_date": "2026-12-15",
       "description": "AI photo editor for desktop, web and mobile with generative and AI masking tools. Prices shown vary by region."
+    },
+    {
+      "kind": "deal",
+      "slug": "vinaa-lifetime-licence",
+      "title": "Vinaa Lifetime — Holiday Sale",
+      "provider": "Vinaa",
+      "category": "ai_subscription",
+      "discount": "40% off Vinaa Lifetime",
+      "regular_price": "$99 (1 Mac)",
+      "deal_price": "$59.40 (1 Mac)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.vinaa.ai/pricing",
+      "verified_date": "2026-12-16",
+      "description": "Native AI chat app for Mac that works with your own API keys, your ChatGPT or Claude plan, or local models. Lifetime includes all future updates; 2 and 3 Mac licences are also 40% off."
     },
     {
       "kind": "deal",
