@@ -1,0 +1,29 @@
+{
+  "summary": "UncensoredLabs offers Qwen4 35B A3B Abliterated free for a limited time. Use it at a $0 balance or through the qwen4-35b-a3b-abliterated:free model ID. The free route allows 10 requests per minute, 2 concurrent requests, a 256K context and 32K max output. With prepaid credits, the base model ID bills the paid priority lane (1M context, higher RPM). The API is OpenAI-compatible, and you sign up with an email or an anonymous 16-digit account key.",
+  "claim_steps": [
+    "Sign up at uncensoredlabs.dev with an email or an anonymous 16-digit account key",
+    "Create an API key",
+    "Call the model qwen4-35b-a3b-abliterated:free (or the base ID at a $0 balance)"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://uncensoredlabs.dev/models",
+      "title": "Model catalog & pricing — UncensoredLabs",
+      "text": "Qwen4 35B A3B Abliterated — Free tier. Limited time: Free at $0 balance or via qwen4-35b-a3b-abliterated:free (10 RPM · 2 concurrent · 256K context · 32K max output). Using the base ID with prepaid credits bills the priority lane (1M context, higher RPM)."
+    },
+    {
+      "type": "link",
+      "url": "https://uncensoredlabs.dev",
+      "title": "Uncensored AI API & Chat — DeepSeek, GLM, Kimi & MiniMax | UncensoredLabs",
+      "text": "Sign up with an email or generate an anonymous 16-digit account key. No subscription required."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/uncensoredlabs0",
+      "author": "UncensoredLabs",
+      "text": "Search-result summary of the account's Dec 11 post (status URL not surfaced): limited-time free offer for a Qwen4 35B A3B Abliterated model; no daily request cap but rate-limited to 10 RPM and 2 concurrent requests, 256K context window; sign-up requires a verified email but no card.",
+      "handle": "@uncensoredlabs0"
+    }
+  ]
+}
