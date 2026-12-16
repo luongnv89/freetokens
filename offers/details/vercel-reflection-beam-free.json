@@ -24,6 +24,12 @@
       "url": "https://ai-gateway.vercel.sh/v1/models/reflection/beam-free/endpoints",
       "title": "AI Gateway endpoints: reflection/beam-free",
       "text": "One endpoint, provider reflection, prompt 0 / completion 0 / cache read 0, context 1,048,576, max completion 131,072, tags include free and open-weights; has_zdr false, has_no_training false (checked 2026-10-20)."
+    },
+    {
+      "type": "link",
+      "url": "https://vercel.com/ai-gateway/models/reflection/beam",
+      "title": "Beam 1.0 API, Pricing & Playground | Vercel AI Gateway",
+      "text": "Is Beam 1.0 free to use? No. Beam 1.0 is not part of the AI Gateway free tier, so it needs purchased AI Gateway Credits. It costs from $0.13 per 1M input tokens and $0.40 per 1M output tokens. ... Reflection ... $0.13 /M $0.40 /M ... Free Credit: No"
     }
   ]
 }

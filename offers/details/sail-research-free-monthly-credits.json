@@ -34,7 +34,13 @@
       "type": "link",
       "url": "https://www.sailresearch.com/support",
       "title": "Support | Sail Research",
-      "text": "Usage-based, pay-per-token, and extremely competitive, with $5 in free credits refreshed every month on the Free plan."
+      "text": "Usage-based, pay-per-token, and extremely competitive, with $5 in free credits refreshed every month on the Starter plan."
+    },
+    {
+      "type": "link",
+      "url": "https://www.sailresearch.com/pricing",
+      "title": "Pricing | Sail Research",
+      "text": "Starter $0 + compute / month For independent developers and small teams looking to spin up in seconds $5 / month in free credits"
     }
   ]
 }
