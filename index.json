@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:20:00Z",
+  "generated_at": "2026-12-17T10:10:35Z",
   "count": 411,
   "active_count": 316,
   "expired_count": 95,
@@ -7217,7 +7217,7 @@
       "title": "Dark Factory Hackathon",
       "organizer": "Starfield Labs",
       "eligibility": "Teams of 1-6, fully online, free to join.",
-      "existing_work_rule": "Design your band before kick-off. The run you submit starts at kick-off. Open-source libraries, models and your own earlier tools are fine; say what you reused.",
+      "existing_work_rule": "Try seats, mandates and whole bands as much as you like. The run you submit happens in a fresh room and a fresh result repository, with any saved agent memory empty. … Open-source libraries, models and your own earlier tools are fine; say what you reused.",
       "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
       "source_url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
       "format": "online",
@@ -7241,7 +7241,7 @@
         ],
         "total": "$3,500 total prize pool"
       },
-      "verified_at": "2026-12-01"
+      "verified_at": "2026-12-17"
     },
     {
       "kind": "hackathon",
@@ -7321,9 +7321,9 @@
       "end_date": "2027-01-12",
       "registration_deadline": "2027-01-12",
       "themes": [
-        "Databases",
-        "Gaming",
-        "Machine Learning/AI"
+        "VALORANT Tactical Scouting",
+        "League of Legends Macro Scouting",
+        "Event Mini Game"
       ],
       "prizes": {
         "lines": [
@@ -7332,11 +7332,42 @@
           "Best of Category 2 (LoL): League of Legends Macro Scouting & Draft Management System — $6,000 (USD) Cash",
           "Runner-up Category 2 (LoL): League of Legends Macro Scouting & Draft Management System — $2,000 (USD) Cash",
           "Best of Category 3 (Event Mini Game) — $6,000 (USD) Cash",
+          "Runner-up of Category 3 (Event Mini Game) — $2,000 (USD) Cash",
           "Bonus Prize: Best AI-Powered Workflow Story — $1,000 in cash — 1 winner"
         ],
         "total": "$25,000 in prizes"
       },
-      "verified_at": "2026-12-01"
+      "verified_at": "2026-12-17"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "aws-amplify-your-ideas-2026-12",
+      "title": "Amplify Your Ideas",
+      "organizer": "AWS",
+      "eligibility": "Participants must be at least 18 years of age and have a builder.aws.com profile to be eligible to participate in the Competition. Excludes individuals living in Afghanistan, Argentina, Australia, Brazil, … Russia, Cuba, Iran, North Korea, Belarus, … and the United Arab Emirates. … employees of Amazon and its subsidiaries and affiliates (including AWS) … are not eligible to participate.",
+      "existing_work_rule": "Create an original application that has not been previously published.",
+      "url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas",
+      "source_url": "https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-07",
+      "end_date": "2027-01-15",
+      "registration_deadline": null,
+      "themes": [
+        "Workplace efficiency",
+        "Daily life enhancement",
+        "Commercial potential",
+        "Social good",
+        "Personal expression"
+      ],
+      "prizes": {
+        "lines": [
+          "Category Champion — 5 (one per category) — Cash: $15,000 each — AWS Promotional Credits: $5,000 each",
+          "Category Runner-up — 5 (one per category) — Cash: $5,000 each — AWS Promotional Credits: $5,000 each"
+        ],
+        "total": "$100,000 cash plus $50,000 in AWS Promotional Credits"
+      },
+      "verified_at": "2026-12-17"
     },
     {
       "kind": "hackathon",
@@ -7424,9 +7455,7 @@
       "end_date": "2027-01-21",
       "registration_deadline": null,
       "themes": [
-        "Production-grade agent",
-        "Memory and retrieval",
-        "Security and governance"
+        "Production-grade agent"
       ],
       "prizes": {
         "lines": [
@@ -7434,7 +7463,7 @@
         ],
         "total": "$10K prize pool"
       },
-      "verified_at": "2026-12-04"
+      "verified_at": "2026-12-17"
     },
     {
       "kind": "hackathon",
@@ -7491,11 +7520,13 @@
       ],
       "prizes": {
         "lines": [
-          "Grand prize — PS5 Pro + GTA VI — for every member of the winning team — 1 prize"
+          "Loot drop: PS5 Pro + GTA VI + ElevenLabs Pro for every member of the winning team",
+          "Best Project Built with ElevenLabs — Special prize · from ElevenLabs — 3 months ElevenLabs Scale — Every team member · … $897 value each, with 1.8M credits a month."
         ],
         "total": "unknown"
       },
-      "verified_at": "2026-12-02"
+      "credits": "100 free codes 1 month free ElevenLabs Creator ($22 a month, 131k credits) to use while building at the hackathon. … To raise your chances to get one of the 100 codes: Apply here",
+      "verified_at": "2026-12-17"
     },
     {
       "kind": "hackathon",
@@ -7503,7 +7534,7 @@
       "title": "Build with AI - PICO Space Program",
       "organizer": "XR Bootcamp",
       "eligibility": "Individuals who are at least eighteen (18) years old and the age of majority where they reside, and who are legal residents of the United States, Canada (excluding Quebec), a member state of the European Union or European Economic Area, the United Kingdom, Switzerland or Türkiye, Albania, … or Ukraine",
-      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant during the Submission Period or, if the Entrant’s Project existed before the Submission Period, (a) ported to the PICO Platform from a mobile or another XR platform, or (b) if it is already a PICO app, significantly updated, with the port or update built after the start of the Hackathon Submission Period.",
+      "existing_work_rule": "Projects must be either newly created by the Entrant during the Submission Period or, if the Entrant’s Project existed before the Submission Period, (a) ported … or (b) … significantly updated … the Best and Runner-Up prizes in the Best Native Spatial SDK Track Submission and the Best Unity Track Submission are open only to Projects newly created during the Submission Period …",
       "url": "https://pico-space-program.devpost.com/",
       "source_url": "https://pico-space-program.devpost.com/rules",
       "format": "online",
@@ -7512,24 +7543,23 @@
       "end_date": "2027-02-01",
       "registration_deadline": "2027-02-01",
       "themes": [
-        "AR/VR",
-        "Machine Learning/AI",
-        "Web"
+        "Native Spatial SDK Track",
+        "Unity Track"
       ],
       "prizes": {
         "lines": [
-          "Best Android Track Submission — $10,000 (USD) — 1",
-          "Runner-Up: Best Android Track Submission — $5,000 (USD) — 1",
-          "Honorable Mentions: Best Android Track Submission (3rd–10th place) — $1,000 (USD) — 8",
+          "Best Native Spatial SDK Track Submission — $10,000 (USD) — 1",
+          "Runner-Up: Best Native Spatial SDK Track Submission — $5,000 (USD) — 1",
+          "Honorable Mentions: Best Native Spatial SDK Track Submission (3rd–10th place) — $1,000 (USD) — 8",
           "Best Unity Track Submission — $5,000 (USD) — 1",
           "Runner-Up: Best Unity Track Submission — $2,000 (USD) — 1",
           "Honorable Mentions: Best Unity Track Submission (3rd–10th place) — $1,000 (USD) — 8",
           "Best Use of Frontier Models — $1,500 (USD) — 1",
           "Runner-Up: Best Use of Frontier Models — $1,000 (USD) — 1"
         ],
-        "total": "Total value of all prizes: $51,000 (USD)."
+        "total": "Total value of all prizes: $65,000 (USD)."
       },
-      "verified_at": "2026-12-04"
+      "verified_at": "2026-12-17"
     },
     {
       "kind": "hackathon",
