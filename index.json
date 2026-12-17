@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:20:00Z",
+  "generated_at": "2026-12-17T10:07:58Z",
   "count": 411,
   "active_count": 316,
   "expired_count": 95,
@@ -6545,6 +6545,21 @@
     },
     {
       "kind": "deal",
+      "slug": "black-forest-labs-flux-3-1-image",
+      "title": "FLUX 3.1 Image API — 25% off",
+      "provider": "Black Forest Labs",
+      "category": "ai_tool_api",
+      "discount": "25% off FLUX 3.1 Image Fast and Image Quality per-image prices",
+      "regular_price": "$0.015/img (Image Fast, 1K)",
+      "deal_price": "$0.01125/img (Image Fast, 1K)",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://bfl.ai/pricing",
+      "verified_date": "2026-12-17",
+      "description": "Image generation API pricing per image; Image Quality 1K is $0.0225/img instead of $0.03/img. A separate cut from the FLUX 3.1 Video API deal."
+    },
+    {
+      "kind": "deal",
       "slug": "claudekit-pro-annual",
       "title": "ClaudeKit Pro annual — Christmas and New Year",
       "provider": "ClaudeKit",
@@ -6816,6 +6831,19 @@
     },
     {
       "kind": "deal",
+      "slug": "tencent-cloud-hy4-api",
+      "title": "Hy4 model API — 50% off",
+      "provider": "Tencent Cloud",
+      "category": "ai_tool_api",
+      "discount": "Hy4 model inference fees settled at 50% of the list price",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.tencentcloud.com/document/product/1300/78937",
+      "verified_date": "2026-12-17",
+      "description": "Tencent's Hy4 model on TokenHub. The discount applies only to usage incurred during the period, which ends 23:59:59 Beijing time on 31 Dec; list prices apply again afterwards."
+    },
+    {
+      "kind": "deal",
       "slug": "voicemaker-yearly-plans",
       "title": "Voicemaker yearly Creator and Pro — Year-End Sale",
       "provider": "Voicemaker",
@@ -6931,6 +6959,21 @@
       "source_url": "https://www.clipto.com/sales-promotion",
       "verified_date": "2026-12-15",
       "description": "AI transcription, recording, summaries and video downloads. The monthly plan is $9.99 for the first month."
+    },
+    {
+      "kind": "deal",
+      "slug": "flexclip-annual-plans",
+      "title": "FlexClip annual plans — Christmas sale",
+      "provider": "FlexClip",
+      "category": "ai_tool_api",
+      "discount": "30% off annual plans",
+      "promo_code": "FCXMAS30",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.flexclip.com/",
+      "verified_date": "2026-12-17",
+      "description": "Online video maker with AI tools (AI video generator, AI text to speech, AI script, AI auto subtitles). The code applies at checkout on annual plans."
     },
     {
       "kind": "deal",
@@ -7052,6 +7095,22 @@
       "source_url": "https://voiceleap.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI voice translation for Mac. The code covers Standard annual ($29 to $21.75 a year) and Standard Lifetime ($49 to $36.75 once); the sale stops at 00:00 UTC on 3 January."
+    },
+    {
+      "kind": "deal",
+      "slug": "you-com-inference-router-deepseek",
+      "title": "DeepSeek V4.1 Flash 1214 on You.com Inference Router — 60% off",
+      "provider": "You.com",
+      "category": "ai_tool_api",
+      "discount": "60% off DeepSeek V4.1 Flash 1214 on the Inference Router",
+      "regular_price": "$0.30 input / $1.20 output per 1M tokens",
+      "deal_price": "$0.12 input / $0.48 output per 1M tokens",
+      "occasion": "other",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page says \"Limited time\" but names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://you.com/pricing/inference-router",
+      "verified_date": "2026-12-17",
+      "description": "You.com's model routing API. The pricing page also lists Kimi K3.1 Pro and GLM 5.3 Flash at 40% off, without a stated time limit."
     },
     {
       "kind": "deal",

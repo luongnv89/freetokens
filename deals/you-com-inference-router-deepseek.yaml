@@ -1,0 +1,13 @@
+# Verified 2026-12-17 against https://you.com/pricing/inference-router ("Limited time" / "Save 60% on the latest DeepSeek V4.1 Flash 1214 with the You.com Inference Router." / DeepSeek V4.1 Flash 1214 "60% off", input "Was $0.3000, now $0.1200", output "Was $1.2000, now $0.4800"). No end date is stated, so the window end is used.
+title: DeepSeek V4.1 Flash 1214 on You.com Inference Router — 60% off
+provider: You.com
+category: ai_tool_api
+discount: 60% off DeepSeek V4.1 Flash 1214 on the Inference Router
+regular_price: $0.30 input / $1.20 output per 1M tokens
+deal_price: $0.12 input / $0.48 output per 1M tokens
+occasion: other
+expiry_date: 2027-01-02
+expiry_note: The page says "Limited time" but names no end date; the Christmas and New Year window end (2 Jan) is used.
+source_url: https://you.com/pricing/inference-router
+verified_date: 2026-12-17
+description: You.com's model routing API. The pricing page also lists Kimi K3.1 Pro and GLM 5.3 Flash at 40% off, without a stated time limit.
