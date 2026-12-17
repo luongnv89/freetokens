@@ -1,0 +1,22 @@
+{
+  "summary": "Entrim runs open-source models through an OpenAI-compatible API. New users get $10 in free credits to compare quality, latency and cost on their own workload.",
+  "claim_steps": [
+    "Open the Entrim LLM inference page and choose \"Start free - $10 in credits\"",
+    "Sign up for an Entrim account",
+    "Use the $10 credit through the OpenAI-compatible API"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://entrim.ai/llm-inference/",
+      "title": "LLM Inference API | Serverless Open-Source Models on Entrim.ai",
+      "text": "New users get $10 in free credits. Compare quality, latency, and cost on your own workload with $10 free credit. Start free - $10 in credits"
+    },
+    {
+      "type": "link",
+      "url": "https://inferencehub.org/best/free-llm-apis",
+      "title": "Free LLM APIs 2026: 32 Providers With Free Credits",
+      "text": "Entrim: \"$10 of free credits\" for new accounts. (Directory page updated December 17, 2026.)"
+    }
+  ]
+}

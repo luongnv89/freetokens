@@ -1,0 +1,23 @@
+{
+  "summary": "xKiro is a gateway serving third-party models through OpenAI- and Anthropic-compatible APIs. Accounts get a free daily token allowance on the free models in the xKiro catalog (46 models are free with an account). Verifying on Telegram doubles the daily allowance from 500,000 to 1,000,000 tokens a day for as long as the account is kept, and adds a one-time 30,000,000-token bonus valid for 30 days, spent only after the day's allowance runs out. One bonus per account; accounts verified before the offer get the higher allowance but not the bonus. No card or deposit required; no end date announced.",
+  "claim_steps": [
+    "Create an xKiro account (no card for the Free plan)",
+    "Open the dashboard and the Telegram verification card",
+    "Start the Telegram bot and send the code back",
+    "Use the free models through the xKiro API"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://xkiro.com/deals/verify-telegram-get-30m-free-tokens",
+      "title": "Verify on Telegram — 30,000,000 bonus tokens and double the daily free allowance on xKiro | xKiro",
+      "text": "your free daily allowance doubles from 500,000 to 1,000,000 tokens a day ... you receive a one-time bonus of 30,000,000 tokens, which is valid for 30 days from the moment you verify ... neither requires a card or a deposit."
+    },
+    {
+      "type": "link",
+      "url": "https://xkiro.com/deals",
+      "title": "AI model deals and free models | xKiro",
+      "text": "Verify on Telegram: 1,000,000 free tokens every day, permanently ... a one-time 30,000,000-token bonus to use within 30 days. 46 models are free with an account."
+    }
+  ]
+}
