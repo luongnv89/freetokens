@@ -1,0 +1,23 @@
+{
+  "summary": "OpenAI's Researcher Access Program offers subsidized API access for research on responsible AI deployment, risk mitigation and societal impact. Researchers can apply for up to $1,000 of API credits, valid for 12 months on any publicly available model; credits cannot be extended or renewed. OpenAI encourages early-stage researchers in API-supported countries, especially those with limited financial and institutional resources. Applications are reviewed in March, June, September and December.",
+  "claim_steps": [
+    "Open the Researcher Access Program application page on openai.com",
+    "Review OpenAI's sharing and publication policy and Usage Policies",
+    "Click Apply and submit the application describing your research question and planned use of OpenAI products",
+    "Wait for the quarterly review (March, June, September, December); credits arrive 4–6 weeks after a decision"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://openai.com/form/researcher-access-program/",
+      "title": "Researcher Access Program application | OpenAI",
+      "text": "Researchers can apply for up to $1,000 of OpenAI API credits to support their work. Credits are valid for a period of 12 months and they can be applied towards any of our publicly available models. We encourage applications from early stage researchers in countries supported by our API. Applications are reviewed once every 3 months (in March, June, September, and December)."
+    },
+    {
+      "type": "link",
+      "url": "https://www.onewavehq.com/free-ai-credits",
+      "title": "Free AI Credits (December 2026): Claude, OpenAI, Gemini, More",
+      "text": "OpenAI Researcher Access Program: Up to $1,000 API credit, valid 12 months. Early-stage researchers in API-supported countries on responsible AI or AI risk. Reviews in March, June, September, December."
+    }
+  ]
+}

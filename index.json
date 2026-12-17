@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T18:12:06Z",
-  "count": 408,
-  "active_count": 315,
-  "expired_count": 93,
+  "generated_at": "2026-12-17T02:08:32Z",
+  "count": 411,
+  "active_count": 316,
+  "expired_count": 95,
   "offers": [
     {
       "slug": "google-gemini-decision-2-free-tier",
@@ -797,7 +797,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "aws-free-tier-200-credits",
@@ -2329,7 +2329,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "cline-minimax-m3-1-flash-free",
@@ -6185,6 +6185,51 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "entrim-10-free-credits",
+      "title": "Entrim — $10 Free LLM Inference Credits",
+      "provider": "Entrim",
+      "category": "api_provider",
+      "amount": "$10 in free credits for new users on the OpenAI-compatible LLM inference API",
+      "expiry_date": null,
+      "source_url": "https://entrim.ai/llm-inference/",
+      "verified_date": "2026-12-17",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "openai-researcher-access-program",
+      "title": "OpenAI Researcher Access Program — Up to $1,000 API Credits",
+      "provider": "OpenAI",
+      "category": "api_provider",
+      "amount": "Up to $1,000 in OpenAI API credits for approved research projects (responsible AI, risk, societal impact); valid 12 months, not extendable; early-stage researchers in API-supported countries; applications reviewed quarterly (March, June, September, December)",
+      "expiry_date": null,
+      "source_url": "https://openai.com/form/researcher-access-program/",
+      "verified_date": "2026-12-17",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "xkiro-free-plan-daily-tokens",
+      "title": "xKiro Free Plan — Up to 1M Free Tokens a Day",
+      "provider": "xKiro",
+      "category": "api_provider",
+      "amount": "500,000 free tokens a day on the free models with an account; 1,000,000 a day plus a one-time 30,000,000-token bonus (valid 30 days) after Telegram verification",
+      "expiry_date": null,
+      "source_url": "https://xkiro.com/deals/verify-telegram-get-30m-free-tokens",
+      "verified_date": "2026-12-17",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
