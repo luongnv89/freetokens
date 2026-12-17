@@ -1,0 +1,13 @@
+# Verified 2026-12-17 against https://geeps.app/pricing ("Geeps Plus Holiday sale One-time purchase $12.99 $9.99")
+title: Geeps Plus — Holiday sale
+provider: Geeps
+category: ai_subscription
+discount: Holiday sale price on the Geeps Plus one-time purchase
+regular_price: $12.99 one-time
+deal_price: $9.99 one-time
+occasion: christmas_new_year
+expiry_date: 2027-01-02
+expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+source_url: https://geeps.app/pricing
+verified_date: 2026-12-17
+description: AI chat app that uses your own API keys (OpenAI, Anthropic, Google, OpenRouter and compatible APIs). Plus unlocks image generation, attachments, search tools and unlimited MCP servers; AI provider usage is billed separately.
