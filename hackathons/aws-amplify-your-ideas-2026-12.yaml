@@ -1,0 +1,15 @@
+# Verified 2026-12-17 against https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas (source_url, fetched with curl; "Live Amplify Your Ideas", "December 7, 2026 · 5:00 PM PST – January 15, 2027 · 11:59 PM PST", "Online", "compete for a share of a $100,000 cash prize pool"; prize lines are the two rows of its "Prizes:" table (Tier / Winning projects / Cash / AWS Promotional Credits) in page order; total from its "Awards" box; themes are its five "App categories"; no registration deadline stated) and its Rules tab https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas?tab=rules, fetched through the r.jina.ai reader (eligibility quoted from "ELIGIBILITY:"; existing-work rule quoted from the Submission Requirements; "From December 7, 2026, at 5:00 p.m. PT to January 15, 2027, at 11:59 p.m. PT ("Submission Period")")
+title: "Amplify Your Ideas"
+organizer: "AWS"
+url: https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas
+format: online
+location: null
+start_date: 2026-12-07
+end_date: 2027-01-15
+registration_deadline: null
+themes: ["Workplace efficiency", "Daily life enhancement", "Commercial potential", "Social good", "Personal expression"]
+prizes: {"lines": ["Category Champion — 5 (one per category) — Cash: $15,000 each — AWS Promotional Credits: $5,000 each", "Category Runner-up — 5 (one per category) — Cash: $5,000 each — AWS Promotional Credits: $5,000 each"], "total": "$100,000 cash plus $50,000 in AWS Promotional Credits"}
+eligibility: "Participants must be at least 18 years of age and have a builder.aws.com profile to be eligible to participate in the Competition. Excludes individuals living in Afghanistan, Argentina, Australia, Brazil, … Russia, Cuba, Iran, North Korea, Belarus, … and the United Arab Emirates. … employees of Amazon and its subsidiaries and affiliates (including AWS) … are not eligible to participate."
+existing_work_rule: "Create an original application that has not been previously published."
+source_url: https://builder.aws.com/build/hackathons/f6996585-e410-3e91-911c-cffaf779e7ae/amplify-your-ideas
+verified_at: 2026-12-17

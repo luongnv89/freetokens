@@ -1,4 +1,4 @@
-# Verified 2026-12-02 against https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon (source_url; "Grand prize PS5 Pro + GTA VI for every member of the winning team 1 prize"; "Kick-off Nov 30, 2026", "Registration and submissions close Jan 31, 2027, 23:59 GMT+1"; no prize total stated)
+# Verified 2026-12-17 against https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon (source_url; prize lines from its Prizes section in page order: "Loot drop: PS5 Pro + GTA VI + ElevenLabs Pro for every member of the winning team" (the winning team now also gets "3 months ElevenLabs Pro … $297 value each") and the new "Best Project Built with ElevenLabs" special prize; credits quoted from its "100 free ElevenLabs Creator codes for AI Game Jam builders" section, which states no application deadline; "Kick-off Nov 30, 2026", "Registration and submissions close Jan 31, 2027, 23:59 GMT+1"; no prize total stated)
 title: "Ultimate AI Game Hackathon"
 organizer: "Starfield Labs"
 url: https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon
@@ -8,8 +8,9 @@ start_date: 2026-11-30
 end_date: 2027-01-31
 registration_deadline: 2027-01-31
 themes: ["Build your ultimate AI game", "World design", "Game mechanics", "Controls", "Characters"]
-prizes: {"lines": ["Grand prize — PS5 Pro + GTA VI — for every member of the winning team — 1 prize"], "total": "unknown"}
+prizes: {"lines": ["Loot drop: PS5 Pro + GTA VI + ElevenLabs Pro for every member of the winning team", "Best Project Built with ElevenLabs — Special prize · from ElevenLabs — 3 months ElevenLabs Scale — Every team member · … $897 value each, with 1.8M credits a month."], "total": "unknown"}
+credits: "ElevenLabs is giving 100 free Creator plan codes to use while building at the hackathon. Each code is worth $22/month and gives you 131,000 credits a month …"
 eligibility: "Anyone 18 or older. Starfield Labs staff can join but can't win prizes."
 existing_work_rule: "The game must be new and built for this hackathon. Engines, libraries, models and your own earlier tools are fine; say what you reused."
 source_url: https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon
-verified_at: 2026-12-02
+verified_at: 2026-12-17
