@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:07:58Z",
+  "generated_at": "2026-12-17T18:09:43Z",
   "count": 411,
   "active_count": 316,
   "expired_count": 95,
@@ -6606,6 +6606,21 @@
     },
     {
       "kind": "deal",
+      "slug": "cutfac-licenses",
+      "title": "Cutfac one-time licenses — year-end sale",
+      "provider": "Cutfac",
+      "category": "ai_tool_api",
+      "discount": "40% off one-time licenses, applied automatically",
+      "regular_price": "$49 one-time",
+      "deal_price": "$29.40 one-time",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://cutfac.com/pricing",
+      "verified_date": "2026-12-17",
+      "description": "Mac app that makes short-form videos with your coding agent (Claude Code, Codex or OpenCode). One-time licenses end Dec 31 (KST); subscriptions start Jan 1."
+    },
+    {
+      "kind": "deal",
       "slug": "exemplary-ai-plans",
       "title": "Exemplary AI paid plans — Christmas sale",
       "provider": "Exemplary AI",
@@ -6772,6 +6787,21 @@
       "source_url": "https://orbysystems.ai/offers",
       "verified_date": "2026-12-16",
       "description": "Private finance AI that runs on your own laptop and answers questions about spending, investments and retirement from your statements. Plus and Premium (US only) are one-time licences; prices are shown at checkout, before tax."
+    },
+    {
+      "kind": "deal",
+      "slug": "orwellix-lifetime",
+      "title": "Orwellix lifetime — Holiday Lifetime Deal",
+      "provider": "Orwellix",
+      "category": "ai_tool_api",
+      "discount": "Lifetime plan for $249 once (Premium is $468 a year)",
+      "deal_price": "$249 once",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "expiry_note": "Ends December 31, 2026 at 11:59 pm Eastern Time, or once 300 deals are sold, whichever comes first.",
+      "source_url": "https://orwellix.com/lifetime-deal",
+      "verified_date": "2026-12-17",
+      "description": "AI writing editor with grammar, readability and plagiarism checks and an AI Writing Agent; the lifetime plan includes 1,000 AI credits a month. One deal per account."
     },
     {
       "kind": "deal",
@@ -6962,6 +6992,22 @@
     },
     {
       "kind": "deal",
+      "slug": "clipy-pro-annual",
+      "title": "Clipy Pro Annual — Holiday sale",
+      "provider": "Clipy",
+      "category": "coding_agent",
+      "discount": "Pro Annual for $49 instead of $72 (first year)",
+      "regular_price": "$72/year",
+      "deal_price": "$49 first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page says only 'Ends soon' with no date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://clipy.online/pricing",
+      "verified_date": "2026-12-17",
+      "description": "Screen recorder whose share links give coding agents a transcript, summary and key moments. First year only, then $72."
+    },
+    {
+      "kind": "deal",
       "slug": "flexclip-annual-plans",
       "title": "FlexClip annual plans — Christmas sale",
       "provider": "FlexClip",
@@ -7141,6 +7187,23 @@
       "source_url": "https://www.yomu.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI academic writing assistant for papers and essays."
+    },
+    {
+      "kind": "deal",
+      "slug": "perch-mac-licence",
+      "title": "Perch Mac licence — Missed Black Friday",
+      "provider": "Perch",
+      "category": "coding_agent",
+      "discount": "Licence for $20.30 instead of $29 with code MISSEDBF30",
+      "regular_price": "$29 one-time",
+      "deal_price": "$20.30 one-time",
+      "promo_code": "MISSEDBF30",
+      "occasion": "other",
+      "start_date": "2026-12-02",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://perch.run/",
+      "verified_date": "2026-12-17",
+      "description": "Mac menu bar app that watches Claude Code, Codex, Cursor and other coding-agent sessions. Perch Pro (iPhone subscription) is excluded from the code."
     },
     {
       "kind": "deal",
