@@ -1,0 +1,12 @@
+# Verified 2026-12-18 against https://www.audionotes.app/pricing ("Holiday sale Pro $69 /year $129 Ends Dec 31" / "Pro: USD 29.99/month, billed monthly, or USD 129.99/year, billed annually."; banner deadline 1798790400000 = 2027-01-01 08:00 UTC, i.e. 31 Dec Pacific)
+title: Audionotes Pro yearly — Holiday sale
+provider: Audionotes
+category: ai_tool_api
+discount: Pro for $69 for the first year
+regular_price: $129.99/year
+deal_price: $69 first year
+occasion: christmas_new_year
+expiry_date: 2026-12-31
+source_url: https://www.audionotes.app/pricing
+verified_date: 2026-12-18
+description: AI note taker that turns voice notes, audio and video into transcripts and summaries.

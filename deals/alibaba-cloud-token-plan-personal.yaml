@@ -1,0 +1,12 @@
+# Verified 2026-12-18 against https://help.aliyun.com/en/model-studio/token-plan-personal-overview ("Pricing 39 CNY/month Limited-time new-user price 19.5 CNY/month 79 CNY/month Limited-time new-user price 39.5 CNY/month" / "The limited-time new-user price is available until 00:00:00 on January 1, 2027 (UTC+8)")
+title: Alibaba Cloud Token Plan Personal Edition — new-user price
+provider: Alibaba Cloud
+category: ai_tool_api
+discount: Limited-time new-user price on Lite and Essential
+regular_price: Lite 39 CNY/month
+deal_price: Lite 19.5 CNY/month
+occasion: other
+expiry_date: 2026-12-31
+source_url: https://help.aliyun.com/en/model-studio/token-plan-personal-overview
+verified_date: 2026-12-18
+description: Model Studio subscription for coding agents (Claude Code, Qwen Code and similar). Essential is 39.5 CNY instead of 79 CNY a month; only for users who never bought a Token Plan Personal Edition.

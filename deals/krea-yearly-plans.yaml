@@ -1,0 +1,12 @@
+# Verified 2026-12-18 against https://www.krea.ai/christmas ("Christmas Sale Up to 70% off yearly plans" / "Max is 70% off, Pro 50% off and Business 40% off, billed yearly. Basic isn't part of the sale." / countdown "Ends in 01 Days 12 Hours", page data sale deadline 1797721200000 = 2026-12-19 23:00 UTC, phase "christmas")
+title: Krea yearly plans — Christmas Sale
+provider: Krea
+category: ai_tool_api
+discount: Up to 70% off yearly plans (Max 70%, Pro 50%, Business 40%)
+regular_price: Pro $42/month, billed yearly
+deal_price: Pro $21/month, billed yearly
+occasion: christmas_new_year
+expiry_date: 2026-12-19
+source_url: https://www.krea.ai/christmas
+verified_date: 2026-12-18
+description: AI image and video generation platform. The sale covers Pro, Max and Business billed yearly (Max $28 instead of $94 a month); Basic is not included.

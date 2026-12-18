@@ -1,0 +1,11 @@
+# Verified 2026-12-18 against https://fal.ai/models/alibaba/happy-wan/image-to-video ("Limited-time offer: Get 50% off this endpoint until January 14, 2027 at 00:00 UTC." / "$0.05 at 480p, $0.10 at 720p, and $0.20 at 1080p")
+title: HappyWan video on fal — 50% off
+provider: fal
+category: ai_tool_api
+discount: 50% off the HappyWan endpoints
+regular_price: $0.10 per second (720p)
+occasion: other
+expiry_date: 2027-01-13
+source_url: https://fal.ai/models/alibaba/happy-wan/image-to-video
+verified_date: 2026-12-18
+description: Pay-per-use generative media API. The HappyWan (Wan 4.0) video endpoints are cut until 14 Jan 2027 at 00:00 UTC, so 13 Jan is the last full day.
