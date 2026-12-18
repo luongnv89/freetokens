@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T18:09:43Z",
+  "generated_at": "2026-12-18T02:06:50Z",
   "count": 411,
-  "active_count": 316,
-  "expired_count": 95,
+  "active_count": 314,
+  "expired_count": 97,
   "offers": [
     {
       "slug": "entrim-10-free-credits",
@@ -287,7 +287,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "beatapi-free-flash-models",
@@ -527,7 +527,7 @@
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "microsoft-azure-grant-for-nonprofits",
@@ -6237,32 +6237,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "invideo-ai-plans",
-      "title": "InVideo AI plans — Christmas sale",
-      "provider": "InVideo",
-      "category": "ai_tool_api",
-      "discount": "Up to 75% off (annual plans)",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-17",
-      "source_url": "https://invideo.io/pricing",
-      "verified_date": "2026-12-15",
-      "description": "AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off."
-    },
-    {
-      "kind": "deal",
-      "slug": "notchlive-pro",
-      "title": "NotchLive Pro — Year-end sale",
-      "provider": "NotchLive",
-      "category": "ai_tool_api",
-      "discount": "20% off NotchLive Pro",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-17",
-      "source_url": "https://notchlive.app/pricing",
-      "verified_date": "2026-12-15",
-      "description": "Private live captions, dictation, translation and transcripts for Mac, shown in the notch. The sale ends on 17 December 2026, 17:00 UTC."
-    },
     {
       "kind": "deal",
       "slug": "together-ai-h100-reservations",
