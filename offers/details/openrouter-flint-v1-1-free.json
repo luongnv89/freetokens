@@ -24,6 +24,12 @@
       "url": "https://freemodels.surge.sh/",
       "title": "Free AI models — checked 7 Dec 2026",
       "text": "Recursive Flint 1.1 — OpenRouter (:free) — 20/min, 50/day (1,000/day after 10 credits purchased); no end date."
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/docs/api_reference/limits",
+      "title": "API Credit & Rate Limits - Handle 402 and 429 Errors",
+      "text": "Credits purchased (all time) Requests per minute Requests per day Less than 10 20 50 At least 10 20 1000"
     }
   ]
 }

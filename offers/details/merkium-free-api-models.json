@@ -9,13 +9,13 @@
       "type": "link",
       "url": "https://www.merkium.nl/docs/pricing",
       "title": "API docs: Pricing | Merkium",
-      "text": "The current Merkium models are free to use through the API, permanently. Free, with no charge per request or per token. 30 requests per minute per API key (one request every two seconds)."
+      "text": "Charon and Neptune are free. Ceres is $0.20 per 1M input tokens and $1 per 1M output tokens. Proximus is $2 per 1M input tokens and $10 per 1M output tokens. ... Credit card Not required. ... Rate limit 30 requests per minute per API key (one request every two seconds). ... charon-1.2 Free charon-1.2-rp Free ceres-1.2 $0.20 per 1M input, $1 per 1M output neptune-1.1 Free proximus-preview $2 per 1M input, $10 per 1M output"
     },
     {
       "type": "link",
       "url": "https://www.merkium.nl",
       "title": "Merkium",
-      "text": "ganymede-1.1, pluto-1.2-flash, pluto-1.2-pro, ceres-1.0, ceres-1.0-pro, pluto-1.1-flash, pluto-1.1-pro are free permanently, in Merkium chat and through the API. Future models may be paid. No credit card required. API keys are free and created in the Console at chat.merkium.nl; no credit card."
+      "text": "Dec 10, 2026 Introducing Charon 1.2 Our new fast general model, built from scratch. A million token context, thinking you control, and a dedicated variant for roleplay. ... Ask, write and build with Charon, Neptune and Proximus."
     },
     {
       "type": "link",
