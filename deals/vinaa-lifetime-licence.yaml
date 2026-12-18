@@ -1,4 +1,4 @@
-# Verified 2026-12-16 against https://www.vinaa.ai/pricing ("Holiday Sale 40% off Vinaa Lifetime" / "1 Mac $99 $ 59.40" / "2 Macs $129 $ 77.40" / "3 Macs $159 $ 95.40"). No end date is stated.
+# Verified 2026-12-18 against https://www.vinaa.ai/pricing ("Holiday Sale 40% off Vinaa Lifetime" / "1 Mac $99 $ 59.40" / "2 Macs $129 $ 77.40" / "3 Macs $159 $ 95.40"). The visible page names no end date; the page's own sale code ends it at 2027-01-01T00:00:00Z (data-ends="2027-01-01T00:00:00Z"; after that "A build from the sale still served after it ends shows regular prices."), so 31 Dec is used.
 title: Vinaa Lifetime — Holiday Sale
 provider: Vinaa
 category: ai_subscription
@@ -6,8 +6,7 @@ discount: 40% off Vinaa Lifetime
 regular_price: $99 (1 Mac)
 deal_price: $59.40 (1 Mac)
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2026-12-31
 source_url: https://www.vinaa.ai/pricing
-verified_date: 2026-12-16
+verified_date: 2026-12-18
 description: Native AI chat app for Mac that works with your own API keys, your ChatGPT or Claude plan, or local models. Lifetime includes all future updates; 2 and 3 Mac licences are also 40% off.
