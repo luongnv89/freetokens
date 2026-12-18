@@ -1,16 +1,16 @@
 {
-  "summary": "Requesty's Free tier gives access to listed models at $0 through the same OpenAI-compatible gateway (NVIDIA Nemotron 3 Ultra/Super/Nano, Poolside Laguna, Google Gemma 4, Mistral Leanstral, and a Nemotron content-safety model). New organizations get 200 requests per day and 20 RPM across all free models combined; paying organizations get 1,000/day and 60 RPM. No credit card. Docs say these models are free for now and any pricing change will be announced in the changelog.",
+  "summary": "Requesty's Free tier gives access to listed models at $0 through the same OpenAI-compatible gateway (Google Gemma 4 and NVIDIA Nemotron models). New organizations get 200 requests per day and 20 RPM across all free models combined; paying organizations get 1,000/day and 60 RPM. No credit card. Docs say these models are free for now and any pricing change will be announced in the changelog.",
   "claim_steps": [
     "Create a Requesty account at requesty.ai/pricing (no credit card required).",
-    "Create an API key and call router.requesty.ai/v1 with a listed free model id (for example nvidia/nemotron-3-super-120b-a12b).",
+    "Create an API key and call router.requesty.ai/v1 with a listed free model id (for example nvidia/nemotron-3-ultra-550b-a55b).",
     "Stay within the org-wide free-model limits: 200 requests/day and 20 RPM until the org is paying."
   ],
   "social_proof": [
     {
       "type": "link",
       "url": "https://www.requesty.ai/pricing",
-      "title": "Pricing: Free Tier & Pay-As-You-Go LLM Gateway | Requesty",
-      "text": "The full platform, on free models. Access to all free models. 200 requests per day. No credit card required. Start free with 200 requests a day, or pay as you go for 5% on model cost."
+      "title": "Requesty pricing",
+      "text": "Access to all free models. 200 requests per day. No credit card required."
     },
     {
       "type": "link",
@@ -28,7 +28,7 @@
       "type": "link",
       "url": "https://docs.requesty.ai/features/free-models.md",
       "title": "Free Models",
-      "text": "nvidia/nemotron-3-super-120b-a12b Free; poolside/laguna-m.1 Free; google/gemma-4-31b-it Free; mistral/leanstral-1-5 Free. New organizations 200 requests per day, 20 requests per minute; Paying organizations 1,000 / 60."
+      "text": "Last checked against the live catalog on December 17, 2026. Each model below is priced at $0 for input and output ... google/gemma-4-31b-it | nvidia/nemotron-3-ultra-550b-a55b | nvidia/nemotron-3.5-lightning-30b-a3b | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning ... New organizations | 200 | 20 ... Paying organizations | 1,000 | 60"
     }
   ]
 }

@@ -28,6 +28,12 @@
       "url": "https://www.betterclaw.io/blog/openrouter-free-models",
       "title": "OpenRouter Free Models (Dec 2026): List, Limits, Picks",
       "text": "Free models on OpenRouter (checked December 7-8, 2026) include LFM 3 1.7B (LiquidAI). Free variants allow 20 requests a minute and 50 a day, or 1,000 a day after buying at least 10 credits."
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/docs/api_reference/limits",
+      "title": "API Credit & Rate Limits - Handle 402 and 429 Errors",
+      "text": "Credits purchased (all time) Requests per minute Requests per day Less than 10 20 50 At least 10 20 1000"
     }
   ]
 }
