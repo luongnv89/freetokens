@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:47:54Z",
+  "generated_at": "2026-12-18T02:59:53Z",
   "count": 411,
   "active_count": 314,
   "expired_count": 97,
@@ -4807,21 +4807,6 @@
       "status": "active"
     },
     {
-      "slug": "ocean-network-inference-6-free-h200-hours",
-      "title": "Ocean Network Inference — First 6 H200 Hours Free",
-      "provider": "Ocean Network",
-      "category": "api_provider",
-      "amount": "6 complimentary hours of H200 inference (launch promo; OpenAI-compatible endpoints, curated models, templates) — unconfirmed, the official inference page no longer mentions it (rechecked 2026-11-15)",
-      "expiry_date": "2026-12-18",
-      "source_url": "https://oncompute.ai/blog/ocean-network-inference-is-on-your-first-6-hours-are-on-us",
-      "verified_date": "2026-12-18",
-      "added_date": "2026-09-12",
-      "verification": "social_proof",
-      "review_status": "to-be-verified",
-      "signup": "required",
-      "status": "active"
-    },
-    {
       "slug": "stability-ai-25-free-credits",
       "title": "Stability AI — 25 Free API Credits",
       "provider": "Stability AI",
@@ -4890,6 +4875,21 @@
       "expiry_date": null,
       "source_url": "https://docs.voyageai.com/docs/pricing",
       "verified_date": "2026-12-18",
+      "added_date": "2026-09-12",
+      "verification": "social_proof",
+      "review_status": "to-be-verified",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "ocean-network-inference-6-free-h200-hours",
+      "title": "Ocean Network Inference — First 6 H200 Hours Free",
+      "provider": "Ocean Network",
+      "category": "api_provider",
+      "amount": "6 complimentary hours of H200 inference (launch promo; OpenAI-compatible endpoints, curated models, templates) — unconfirmed, the official inference page no longer mentions it (rechecked 2026-11-15)",
+      "expiry_date": null,
+      "source_url": "https://oncompute.ai/blog/ocean-network-inference-is-on-your-first-6-hours-are-on-us",
+      "verified_date": "2026-12-17",
       "added_date": "2026-09-12",
       "verification": "social_proof",
       "review_status": "to-be-verified",

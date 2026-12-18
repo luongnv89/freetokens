@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-18T02:47:54Z — 132 of 314 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-18T02:59:53Z — 131 of 314 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -633,8 +633,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-18 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://www.requesty.ai/pricing
 - Page: https://freetokens.custats.info/offers/requesty-free-models.html
-- Summary: Requesty's Free tier gives access to listed models at $0 through the same OpenAI-compatible gateway (NVIDIA Nemotron 3 Ultra/Super/Nano, Poolside Laguna, Google Gemma 4, Mistral Leanstral, and a Nemotron content-safety model). New organizations get 200 requests per day and 20 RPM across all free models combined; paying organizations get 1,000/day and 60 RPM. No credit card. Docs say these models are free for now and any pricing change will be announced in the changelog.
-- Claim steps: Create a Requesty account at requesty.ai/pricing (no credit card required). | Create an API key and call router.requesty.ai/v1 with a listed free model id (for example nvidia/nemotron-3-super-120b-a12b). | Stay within the org-wide free-model limits: 200 requests/day and 20 RPM until the org is paying.
+- Summary: Requesty's Free tier gives access to listed models at $0 through the same OpenAI-compatible gateway (Google Gemma 4 and NVIDIA Nemotron models). New organizations get 200 requests per day and 20 RPM across all free models combined; paying organizations get 1,000/day and 60 RPM. No credit card. Docs say these models are free for now and any pricing change will be announced in the changelog.
+- Claim steps: Create a Requesty account at requesty.ai/pricing (no credit card required). | Create an API key and call router.requesty.ai/v1 with a listed free model id (for example nvidia/nemotron-3-ultra-550b-a55b). | Stay within the org-wide free-model limits: 200 requests/day and 20 RPM until the org is paying.
 ### Try for Free: run featured Replicate models at no cost
 - Provider: Replicate
 - Category: api_provider
@@ -1134,16 +1134,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/ona-for-open-source.html
 - Summary: Ona for Open Source gives maintainers and core contributors of active, well-established open-source projects up to $200 per month in Ona credits. The amount granted depends on the degree of the applicant's open-source contributions. Applicants submit a form with their GitHub profile and the repositories they maintain or contribute to; most applications are processed within a few days. No end date is stated.
 - Claim steps: Open the Ona for Open Source page and start the application | Provide your GitHub profile and the repositories you maintain or contribute to | Wait for review (most applications are processed within a few days)
-### Ocean Network Inference — First 6 H200 Hours Free
-- Provider: Ocean Network
-- Category: api_provider
-- Amount: 6 complimentary hours of H200 inference (launch promo; OpenAI-compatible endpoints, curated models, templates) — unconfirmed, the official inference page no longer mentions it (rechecked 2026-11-15)
-- Status: active — enrollment deadline: 2026-12-18
-- Last checked: 2026-12-18 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://oncompute.ai/blog/ocean-network-inference-is-on-your-first-6-hours-are-on-us
-- Page: https://freetokens.custats.info/offers/ocean-network-inference-6-free-h200-hours.html
-- Summary: Ocean Network (oncompute.ai) launched its Inference product on September 10, 2026 and is giving away 6 hours of H200 inference in complimentary tokens to mark the launch. Inference runs OpenAI-compatible models from Hugging Face Hub on dedicated node-operator GPUs with per-hour pricing shown before launch (H200 listed at $2.16/hr). Requires a funded wallet on Base — either an external wallet or the built-in Smart Wallet with email/social login and fiat on-ramp.
-- Claim steps: Open the official launch announcement and follow “Claim yours here” to https://dashboard.oncompute.ai/grant/details. | Log in using an external wallet or the Smart Wallet; the grant-details page requires an authenticated account. | Confirm that the six-hour H200 grant is available to your account and read its conditions before booking a session. Private eligibility and caps have not been tested; the public announcement states no global end date. | Then open https://dashboard.oncompute.ai/inference and select a curated/custom model, service or template. The published runtime flow uses a funded wallet on Base; do not assume the grant removes every funding requirement.
 ### NVIDIA NIM Free Trial (Developer Program)
 - Provider: NVIDIA
 - Category: api_provider
@@ -1302,6 +1292,19 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Mistral Vibe Pro free for 1 month — code MISTRALVIBE (Europe)](https://freetokens.custats.info/offers/mistral-vibe-pro-mistralvibe-code.html): Mistral AI — One month of Vibe Pro free with code MISTRALVIBE (builders in Europe) · community promo_code — not verified by freetokens · shared by @MistralAI (Mistral AI) on 2026-11-23: https://x.com/MistralAI/status/2124905610386780451 · code: MISTRALVIBE · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-23
 - [Devin Bots giveaway — pitch Poke for up to $10,000 in credits](https://freetokens.custats.info/offers/devin-bots-poke-giveaway.html): Cognition (Devin) — up to $10,000 per account (10,000 accounts) · community giveaway — not verified by freetokens · shared by @walden_yan (Walden) on 2026-11-18: https://x.com/walden_yan/status/2123163580778635579 · 10000 codes · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
+
+
+## Deals (discounts on paid plans, not free)
+
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 4 of 75 deals: free offers get the 200KB llms-full budget first.
+
+- [Together AI H100 cluster reservations — 5% off](https://freetokens.custats.info/deals/together-ai-h100-reservations.html): Together AI — kind=deal · discount: Save 5% on H100 reservations of 31–90 days · price: $3.28 per GPU-hour (regular $3.45 per GPU-hour) · occasion=other · category=agent_compute · ends 2026-12-19 · last_checked=2026-12-16 · source: https://www.together.ai/pricing
+- [InVideo AI plans — Christmas sale](https://freetokens.custats.info/deals/invideo-ai-plans.html): InVideo — kind=deal · discount: Up to 75% off (annual plans) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-20 · last_checked=2026-12-18 · source: https://invideo.io/pricing
+- [Picsart Ultra annual — Holiday Sale](https://freetokens.custats.info/deals/picsart-ultra-annual.html): Picsart — kind=deal · discount: 50% off the first year of Ultra annual · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-21 · last_checked=2026-12-18 · source: https://picsart.com/holiday-sale-terms/
+- [Synthesia Pro and Team — Holiday Season](https://freetokens.custats.info/deals/synthesia-yearly-plans.html): Synthesia — kind=deal · discount: Pro from $19, or Team from $29 · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-21 · last_checked=2026-12-15 · source: https://www.synthesia.io/pricing
+
+
+This export omits all 15 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
 
 ## Pages
 
