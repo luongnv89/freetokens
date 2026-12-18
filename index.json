@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:18:07Z",
+  "generated_at": "2026-12-18T18:06:13Z",
   "count": 411,
   "active_count": 314,
   "expired_count": 97,
@@ -7064,6 +7064,22 @@
       "source_url": "https://www.tencentcloud.com/document/product/1300/78937",
       "verified_date": "2026-12-17",
       "description": "Tencent's Hy4 model on TokenHub. The discount applies only to usage incurred during the period, which ends 23:59:59 Beijing time on 31 Dec; list prices apply again afterwards."
+    },
+    {
+      "kind": "deal",
+      "slug": "vidglory-pro-deep",
+      "title": "VidGlory Pro and Deep — Christmas",
+      "provider": "VidGlory",
+      "category": "ai_tool_api",
+      "discount": "40% off Pro and Deep plans, monthly or annual",
+      "regular_price": "$589.90/year (Pro annual)",
+      "deal_price": "$353.94/year (Pro annual)",
+      "promo_code": "CHRISTMAS40",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://vidglory.com/christmas-deals",
+      "verified_date": "2026-12-18",
+      "description": "Credit-based AI image and video generator. Monthly billing gets 40% off the first 2 months; Deep annual is $707.94 instead of $1,179.90. Limited to the first 1,000 redemptions and not combinable with first-month intro offers."
     },
     {
       "kind": "deal",
