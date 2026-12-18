@@ -1,12 +1,12 @@
-# Verified 2026-12-02 against https://crispvideo.app/ ("Crisp Pro: Black Friday sale: $9.99 once through December 2. Then $29." / "AI video enhancer for Mac and PC, offline")
-title: Crisp Video Pro — Black Friday
+# Verified 2026-12-18 against https://crispvideo.app/ ("Crisp Pro: 50% off, $14.50 until December 31, paid once." / "Buy Crisp Pro , $29 once , 50% off, $14.50 until December 31"; page sale script: ["HOLIDAY",1796545004000,1798779599000] = until 2027-01-01 04:59:59 UTC)
+title: Crisp Video Pro — 50% off until 31 December
 provider: Crisp Video
 category: ai_tool_api
-discount: Pro for $9.99 once instead of $29
+discount: 50% off Pro, paid once
 regular_price: $29 one-time
-deal_price: $9.99 one-time
-occasion: black_friday
-expiry_date: 2026-12-02
+deal_price: $14.50 one-time
+occasion: other
+expiry_date: 2026-12-31
 source_url: https://crispvideo.app/
-verified_date: 2026-12-02
-description: Offline AI video enhancer for Mac and PC (restore, denoise, 4K upscale), made by Kerr & Company. Ends 2 Dec.
+verified_date: 2026-12-18
+description: Offline AI video enhancer for Mac and PC (restore, denoise, 4K upscale), made by Kerr & Company. AI upscaling needs Vulkan graphics.

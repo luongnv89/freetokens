@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:59:53Z",
+  "generated_at": "2026-12-18T10:18:07Z",
   "count": 411,
   "active_count": 314,
   "expired_count": 97,
@@ -6239,6 +6239,21 @@
   "deals": [
     {
       "kind": "deal",
+      "slug": "krea-yearly-plans",
+      "title": "Krea yearly plans — Christmas Sale",
+      "provider": "Krea",
+      "category": "ai_tool_api",
+      "discount": "Up to 70% off yearly plans (Max 70%, Pro 50%, Business 40%)",
+      "regular_price": "Pro $42/month, billed yearly",
+      "deal_price": "Pro $21/month, billed yearly",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-19",
+      "source_url": "https://www.krea.ai/christmas",
+      "verified_date": "2026-12-18",
+      "description": "AI image and video generation platform. The sale covers Pro, Max and Business billed yearly (Max $28 instead of $94 a month); Basic is not included."
+    },
+    {
+      "kind": "deal",
       "slug": "together-ai-h100-reservations",
       "title": "Together AI H100 cluster reservations — 5% off",
       "provider": "Together AI",
@@ -6368,6 +6383,20 @@
     },
     {
       "kind": "deal",
+      "slug": "budgetpixel-plans",
+      "title": "BudgetPixel plans — Christmas Sale",
+      "provider": "BudgetPixel",
+      "category": "ai_tool_api",
+      "discount": "30% off any plan (first month, or first year on yearly billing)",
+      "promo_code": "XMAS30",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://budgetpixel.com/pricing",
+      "verified_date": "2026-12-18",
+      "description": "AI image, video and music generator with credit-based pricing. Credit packs are 10% off with code PACKS10 during the same sale."
+    },
+    {
+      "kind": "deal",
       "slug": "cyberlink-promeo",
       "title": "Promeo — Holiday Sale",
       "provider": "CyberLink",
@@ -6459,6 +6488,37 @@
     },
     {
       "kind": "deal",
+      "slug": "gemini-music-monthly-plans",
+      "title": "Gemini Music Basic and Pro monthly — Christmas",
+      "provider": "Gemini Music",
+      "category": "ai_tool_api",
+      "discount": "30% off your first month (Basic or Pro monthly)",
+      "regular_price": "Basic $14.99/month",
+      "deal_price": "Basic $10.49 first month",
+      "promo_code": "CHRISTMAS30",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-26",
+      "source_url": "https://geminimusic.studio/pricing",
+      "verified_date": "2026-12-18",
+      "description": "AI song generator at geminimusic.studio (an independent service, not Google Gemini). First-time paying customers only; Pro is $31.49 for the first month instead of $44.99."
+    },
+    {
+      "kind": "deal",
+      "slug": "tripo-ai-annual-plans",
+      "title": "Tripo Studio annual plans — Christmas Creator Sale",
+      "provider": "Tripo AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off annual plans",
+      "regular_price": "Team $110.00/month per seat",
+      "deal_price": "Team $49.50/month per seat",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-26",
+      "source_url": "https://www.tripo3d.ai/pricing",
+      "verified_date": "2026-12-18",
+      "description": "AI 3D model generator that turns text and images into 3D assets. Team is billed annually at $1782.00 a year; the sale ends 26 Dec at 06:00 UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "vid-ai-plans",
       "title": "Vid.AI Starter, Plus and Pro — Christmas",
       "provider": "Vid.AI",
@@ -6485,6 +6545,21 @@
       "source_url": "https://filmora.wondershare.com/sales-promotion.html",
       "verified_date": "2026-12-16",
       "description": "AI video editor for Windows and macOS. The yearly bundles include monthly Filmora AI credits and creative assets; the page shows several bundle prices, so none is listed here."
+    },
+    {
+      "kind": "deal",
+      "slug": "audjust-ai-plans",
+      "title": "Audjust AI plans — Christmas 2026",
+      "provider": "Audjust AI",
+      "category": "ai_tool_api",
+      "discount": "30% off the first year (annual) or 20% off the first month (monthly)",
+      "regular_price": "Lite $120/year",
+      "deal_price": "Lite $84 first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-28",
+      "source_url": "https://audjust.ai/pricing",
+      "verified_date": "2026-12-18",
+      "description": "AI audio tool for music generation, editing, looping and song extension. Pro is $210 for the first year instead of $300; applied automatically."
     },
     {
       "kind": "deal",
@@ -6529,6 +6604,21 @@
     },
     {
       "kind": "deal",
+      "slug": "alibaba-cloud-token-plan-personal",
+      "title": "Alibaba Cloud Token Plan Personal Edition — new-user price",
+      "provider": "Alibaba Cloud",
+      "category": "ai_tool_api",
+      "discount": "Limited-time new-user price on Lite and Essential",
+      "regular_price": "Lite 39 CNY/month",
+      "deal_price": "Lite 19.5 CNY/month",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://help.aliyun.com/en/model-studio/token-plan-personal-overview",
+      "verified_date": "2026-12-18",
+      "description": "Model Studio subscription for coding agents (Claude Code, Qwen Code and similar). Essential is 39.5 CNY instead of 79 CNY a month; only for users who never bought a Token Plan Personal Edition."
+    },
+    {
+      "kind": "deal",
       "slug": "atlas-cloud-model-api",
       "title": "Atlas Cloud model APIs — $1M AI Giveback",
       "provider": "Atlas Cloud",
@@ -6542,6 +6632,21 @@
       "source_url": "https://www.atlascloud.ai/giveback",
       "verified_date": "2026-12-16",
       "description": "Pay-as-you-go API reseller for Seedance, Kling, Seedream, GPT Image and Nano Banana 3. Cuts are measured against Atlas's own price before 1 December; per-model cuts range from 25% (Seedance 2.5) to 50% (Nano Banana 3)."
+    },
+    {
+      "kind": "deal",
+      "slug": "audionotes-pro-yearly",
+      "title": "Audionotes Pro yearly — Holiday sale",
+      "provider": "Audionotes",
+      "category": "ai_tool_api",
+      "discount": "Pro for $69 for the first year",
+      "regular_price": "$129.99/year",
+      "deal_price": "$69 first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.audionotes.app/pricing",
+      "verified_date": "2026-12-18",
+      "description": "AI note taker that turns voice notes, audio and video into transcripts and summaries."
     },
     {
       "kind": "deal",
@@ -6617,6 +6722,21 @@
       "source_url": "https://creatify.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI video ad generator with AI avatars. New subscriptions only; renews at the same price."
+    },
+    {
+      "kind": "deal",
+      "slug": "crisp-video-pro",
+      "title": "Crisp Video Pro — 50% off until 31 December",
+      "provider": "Crisp Video",
+      "category": "ai_tool_api",
+      "discount": "50% off Pro, paid once",
+      "regular_price": "$29 one-time",
+      "deal_price": "$14.50 one-time",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://crispvideo.app/",
+      "verified_date": "2026-12-18",
+      "description": "Offline AI video enhancer for Mac and PC (restore, denoise, 4K upscale), made by Kerr & Company. AI upscaling needs Vulkan graphics."
     },
     {
       "kind": "deal",
@@ -6835,6 +6955,20 @@
     },
     {
       "kind": "deal",
+      "slug": "outlier-pro",
+      "title": "Outlier Pro — 50% off until 31 December",
+      "provider": "Outlier",
+      "category": "ai_tool_api",
+      "discount": "50% off Pro",
+      "deal_price": "$19.50 one-time",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://outlier.host/",
+      "verified_date": "2026-12-18",
+      "description": "Local AI chat app and offline coding assistant for Apple Silicon Macs (M1 or newer, macOS 15 or later). The licence covers up to 3 Macs."
+    },
+    {
+      "kind": "deal",
       "slug": "replicate-kling-image-4",
       "title": "Kling Image 4.0 on Replicate — 70% off in December",
       "provider": "Replicate",
@@ -6848,6 +6982,35 @@
       "source_url": "https://replicate.com/kwaivgi/kling-v4-image",
       "verified_date": "2026-12-16",
       "description": "Pay-per-use API for running AI models. Kling Image 4.0 (text and reference-image generation up to 8K) is cut at every resolution: 4K $0.0282 instead of $0.094, 8K $0.0471 instead of $0.157."
+    },
+    {
+      "kind": "deal",
+      "slug": "runware-minimax-h3-video",
+      "title": "MiniMax H3 Highspeed and Lite on Runware — 50% off",
+      "provider": "Runware",
+      "category": "ai_tool_api",
+      "discount": "50% off H3 Highspeed and H3 Lite generations",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://runware.ai/minimax-h3",
+      "verified_date": "2026-12-18",
+      "description": "Pay-per-use AI media generation API. The cut covers MiniMax H3 Highspeed and H3 Lite video generation only."
+    },
+    {
+      "kind": "deal",
+      "slug": "shotnamer-pro",
+      "title": "Shotnamer Pro — Christmas code",
+      "provider": "Shotnamer",
+      "category": "ai_tool_api",
+      "discount": "Pro for $9.99 once instead of $19.99",
+      "regular_price": "$19.99 one-time",
+      "deal_price": "$9.99 one-time",
+      "promo_code": "SHOTNAMERXMAS",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://shotnamer.com/",
+      "verified_date": "2026-12-18",
+      "description": "Mac app that names screenshots by their content with on-device Apple Intelligence. Redeem the code in the app (Settings › Pro › Redeem Code); US price shown."
     },
     {
       "kind": "deal",
@@ -7251,6 +7414,20 @@
     },
     {
       "kind": "deal",
+      "slug": "hyper3d-rodin-plans",
+      "title": "Hyper3D Rodin plans — Christmas",
+      "provider": "Hyper3D",
+      "category": "ai_tool_api",
+      "discount": "50% off, gift included",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-15",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://hyper3d.ai/pricing",
+      "verified_date": "2026-12-18",
+      "description": "Rodin AI text- and image-to-3D generator. The page does not list which plans and billing periods get the 50%."
+    },
+    {
+      "kind": "deal",
       "slug": "clipverb-licence",
       "title": "Clipverb licence — New Year sale",
       "provider": "Clipverb",
@@ -7309,6 +7486,20 @@
       "source_url": "https://edimakor.hitpaw.com/sales-promotion.html",
       "verified_date": "2026-12-15",
       "description": "AI video editor with 30+ AI image, audio and video tools. The same sale lists AI credit packs at up to 67% off."
+    },
+    {
+      "kind": "deal",
+      "slug": "fal-happywan-video",
+      "title": "HappyWan video on fal — 50% off",
+      "provider": "fal",
+      "category": "ai_tool_api",
+      "discount": "50% off the HappyWan endpoints",
+      "regular_price": "$0.10 per second (720p)",
+      "occasion": "other",
+      "expiry_date": "2027-01-13",
+      "source_url": "https://fal.ai/models/alibaba/happy-wan/image-to-video",
+      "verified_date": "2026-12-18",
+      "description": "Pay-per-use generative media API. The HappyWan (Wan 4.0) video endpoints are cut until 14 Jan 2027 at 00:00 UTC, so 13 Jan is the last full day."
     },
     {
       "kind": "deal",
