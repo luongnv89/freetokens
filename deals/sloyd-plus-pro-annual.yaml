@@ -1,0 +1,12 @@
+# Verified 2026-12-19 against https://www.sloyd.ai/pricing ("Holiday Sale: up to 40% off annual plans No coupon needed. Ends Jan 1." / Plus "$15/mo $10/mo, billed yearly Billed yearly — $120 today" / Pro "Holiday Sale · 40% off $50/mo $30/mo, billed yearly Billed yearly — $360 today"). The plan cards also print "ends Dec 1", a date already past; the header and page data (annualSales endsAt 1798844400 = 2027-01-01 23:00 UTC) give 1 Jan.
+title: Sloyd Plus and Pro annual — Holiday Sale
+provider: Sloyd
+category: ai_tool_api
+discount: Up to 40% off annual plans (Plus 33% off, Pro 40% off)
+regular_price: $50/mo (Pro)
+deal_price: $30/mo billed yearly, $360 (Pro)
+occasion: christmas_new_year
+expiry_date: 2027-01-01
+source_url: https://www.sloyd.ai/pricing
+verified_date: 2026-12-19
+description: AI 3D model generator. Plus is $10/mo billed yearly ($120) instead of $15/mo; no coupon needed.
