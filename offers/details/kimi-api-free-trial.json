@@ -1,9 +1,9 @@
 {
-  "summary": "Kimi API grants newly registered users an RMB 15 voucher, valid for 3 months from issue and applied automatically to API usage before any top-up balance. Eligibility requires registering with a mainland China mobile number.",
+  "summary": "Kimi API offers an RMB 15 voucher to registered users on the China platform (platform.kimi.com) who have completed individual or enterprise verification. The voucher can be claimed after completing your first top-up — it is not granted automatically upon registration or verification alone — and is valid for 3 months from the date of issue.",
   "claim_steps": [
-    "Register on the Kimi platform with a mainland China mobile number.",
-    "The RMB 15 voucher is granted automatically — no manual activation; it deducts before your top-up balance.",
-    "Track remaining voucher credit on the Cost Details page in the console."
+    "Register on the China platform (platform.kimi.com) and complete individual or enterprise verification.",
+    "Complete your first top-up; the RMB 15 voucher can be claimed after that (it is not granted automatically upon registration or verification alone).",
+    "Use the voucher within 3 months from the date of issue."
   ],
   "social_proof": [
     {
