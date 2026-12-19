@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-19T02:06:38Z — 132 of 316 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-19T02:14:28Z — 132 of 316 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -25,10 +25,10 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints
 - Page: https://freetokens.custats.info/offers/openrouter-glm-5-3-free.html
 - Summary: OpenRouter lists Z.ai: GLM 5.3 (free) as z-ai/glm-5.3:free, served by one endpoint (Decart) at $0 per prompt and completion token, with a 1,048,576-token context and up to 943,718 completion tokens. OpenRouter describes GLM-5.3 as a large-scale reasoning model from Z.ai built for complex software engineering and long-horizon agent tasks.
-### Nebius AI Builder Program — $125 in Credits (AI Cloud, Token Factory, Tavily, Toloka)
+### Nebius AI Builder Program — Up to $125 in Credits (AI Cloud, Token Factory, Tavily, Toloka)
 - Provider: Nebius
 - Category: startup_program
-- Amount: $25 AI Cloud + $25 Token Factory + $25 Tavily + $50 Toloka credits after free sign-up and email verification, no credit card required; Nebius promo credits expire 90 days after issuance; marketing cites $400+ total in partner credits/discounts
+- Amount: $25 Token Factory + $25 Tavily credit codes on free sign-up and email verification (per program T&C); the program page also lists $25 AI Cloud + $50 Toloka credits, with partner offers "subject to eligibility, availability, and individual partner terms"; no credit card required; Nebius promo credits expire 90 days after issuance; marketing cites $400+ total in partner credits/discounts
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://nebius.com/builders-terms-and-conditions
@@ -1304,11 +1304,10 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 ## Deals (discounts on paid plans, not free)
 
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 3 of 89 deals: free offers get the 200KB llms-full budget first.
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 2 of 89 deals: free offers get the 200KB llms-full budget first.
 
 - [Krea yearly plans — Christmas Sale](https://freetokens.custats.info/deals/krea-yearly-plans.html): Krea — kind=deal · discount: Up to 70% off yearly plans (Max 70%, Pro 50%, Business 40%) · price: Pro $21/month, billed yearly (regular Pro $42/month, billed yearly) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-19 · last_checked=2026-12-18 · source: https://www.krea.ai/christmas
 - [Together AI H100 cluster reservations — 5% off](https://freetokens.custats.info/deals/together-ai-h100-reservations.html): Together AI — kind=deal · discount: Save 5% on H100 reservations of 31–90 days · price: $3.28 per GPU-hour (regular $3.45 per GPU-hour) · occasion=other · category=agent_compute · ends 2026-12-19 · last_checked=2026-12-16 · source: https://www.together.ai/pricing
-- [InVideo AI plans — Christmas sale](https://freetokens.custats.info/deals/invideo-ai-plans.html): InVideo — kind=deal · discount: Up to 75% off (annual plans) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-20 · last_checked=2026-12-18 · source: https://invideo.io/pricing
 
 
 This export omits all 15 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
