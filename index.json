@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:15:39Z",
+  "generated_at": "2026-12-19T10:17:21Z",
   "count": 413,
   "active_count": 316,
   "expired_count": 97,
@@ -6313,6 +6313,21 @@
     },
     {
       "kind": "deal",
+      "slug": "baidu-qianfan-token-plan-personal",
+      "title": "Baidu Qianfan Token Plan Personal — Double 12 first-purchase price",
+      "provider": "Baidu AI Cloud",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off the first purchase of credit-based plans",
+      "regular_price": "Lite 39 CNY/month",
+      "deal_price": "Lite 19.9 CNY first purchase",
+      "occasion": "other",
+      "expiry_date": "2026-12-21",
+      "source_url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+      "verified_date": "2026-12-19",
+      "description": "Qianfan model subscription for AI coding and agent tools. Returning customers pay 60% of the price on their first renewal. Credit-based (积分制) plans only."
+    },
+    {
+      "kind": "deal",
       "slug": "dreamhost-hermes-agent-vps",
       "title": "DreamHost Hermes Agent VPS — Holiday Sale",
       "provider": "DreamHost",
@@ -6456,6 +6471,22 @@
     },
     {
       "kind": "deal",
+      "slug": "everygen-ai-christmas-sale",
+      "title": "EveryGen AI plans and credit packs — Christmas Sale",
+      "provider": "EveryGen AI",
+      "category": "ai_tool_api",
+      "discount": "30% off one eligible purchase",
+      "regular_price": "Lite $12.90/month",
+      "deal_price": "Lite $9.03 for the first 30 days",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-13",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://everygenai.live/christmas",
+      "verified_date": "2026-12-19",
+      "description": "AI image and video generator (image to video, Santa greeting videos) with monthly and annual credit plans and one-time packs. Once per account; subscriptions renew at the regular price."
+    },
+    {
+      "kind": "deal",
       "slug": "evoto-annual-plans",
       "title": "Evoto annual plans — Christmas",
       "provider": "Evoto",
@@ -6513,6 +6544,21 @@
       "source_url": "https://www.pie.chat/holiday",
       "verified_date": "2026-12-17",
       "description": "AI assistant for Chrome. Pie Pro includes a weekly token quota, Deep Research, Cloud Memory and multiple models; renews at $62.99/yr."
+    },
+    {
+      "kind": "deal",
+      "slug": "right-suite-credit-bundles",
+      "title": "Right Suite credit bundles — Christmas sale",
+      "provider": "Right Suite",
+      "category": "ai_tool_api",
+      "discount": "Up to 57% off credit bundles",
+      "regular_price": "60 credits $69",
+      "deal_price": "60 credits $30",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://rightsuite.co/",
+      "verified_date": "2026-12-19",
+      "description": "Tests prices, landing pages, ads and outreach on simulated buyers modelled on your audience; also works from Claude Code, Cursor and VS Code as an MCP server. Credits are a one-off purchase."
     },
     {
       "kind": "deal",
@@ -6729,6 +6775,21 @@
     },
     {
       "kind": "deal",
+      "slug": "on1-photo-raw-max",
+      "title": "ON1 Photo RAW MAX 2027 — Holiday Special",
+      "provider": "ON1",
+      "category": "ai_tool_api",
+      "discount": "Save up to 35%",
+      "regular_price": "$169.99 one-time",
+      "deal_price": "$129.99 one-time",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-30",
+      "source_url": "https://www.on1.com/products/photo-raw/",
+      "verified_date": "2026-12-19",
+      "description": "Raw photo editor for Mac and Windows with AI tools; MAX adds Restore AI and the AI Culling Assistant. Photo RAW 2027 is also on holiday pricing."
+    },
+    {
+      "kind": "deal",
       "slug": "unifab-all-in-one",
       "title": "UniFab All-In-One — Christmas Sale",
       "provider": "UniFab",
@@ -6798,6 +6859,21 @@
       "source_url": "https://www.audionotes.app/pricing",
       "verified_date": "2026-12-18",
       "description": "AI note taker that turns voice notes, audio and video into transcripts and summaries."
+    },
+    {
+      "kind": "deal",
+      "slug": "backlinkgenie-plans",
+      "title": "BacklinkGenie plans — Year-end offer",
+      "provider": "BacklinkGenie",
+      "category": "ai_tool_api",
+      "discount": "50% off yearly, 30% off monthly, for as long as you stay subscribed",
+      "regular_price": "Starter $990/year",
+      "deal_price": "Starter $495/year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://backlinkgenie.com/pricing/",
+      "verified_date": "2026-12-19",
+      "description": "AI link-building agents that find prospects and run outreach from your own mailboxes. The discount is applied at checkout with no code."
     },
     {
       "kind": "deal",
@@ -7651,6 +7727,21 @@
       "source_url": "https://sumistudio.ai/en/holiday",
       "verified_date": "2026-12-19",
       "description": "AI video creation studio. Starter is $182.40 for the first year (renews at $228/year); web prices only."
+    },
+    {
+      "kind": "deal",
+      "slug": "transcriptyt-plans-packs",
+      "title": "TranscriptYT plans and credit packs — Holiday deal",
+      "provider": "TranscriptYT",
+      "category": "ai_tool_api",
+      "discount": "20% off plans (first 3 months) and credit packs",
+      "regular_price": "$9/month (4,000 transcripts)",
+      "promo_code": "BF2026",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://transcript-yt.com/pricing",
+      "verified_date": "2026-12-19",
+      "description": "YouTube transcript tool with bulk downloads, an API and an MCP server, billed in credits."
     },
     {
       "kind": "deal",
