@@ -1,0 +1,11 @@
+# Verified 2026-12-19 against https://www.upstage.ai/pricing ("Solar Mini 4.5 is now live. Get 70% off through Jan 6 (UTC)." / standard card "Solar Mini 4.5 … Input 0.10 1M tokens")
+title: Upstage Solar Mini 4.5 API — Launch Promo
+provider: Upstage
+category: ai_tool_api
+discount: 70% off Solar Mini 4.5 API usage
+regular_price: $0.10 per 1M input tokens
+occasion: other
+expiry_date: 2027-01-06
+source_url: https://www.upstage.ai/pricing
+verified_date: 2026-12-19
+description: Upstage's compact agentic LLM (3B active parameters) on its paid API. The 70% launch discount runs through 6 Jan 2027 (UTC); it is a model-launch promo, not a holiday sale.

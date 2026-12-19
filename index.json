@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:17:21Z",
+  "generated_at": "2026-12-19T18:21:08Z",
   "count": 413,
   "active_count": 316,
   "expired_count": 97,
@@ -6269,21 +6269,6 @@
   "deals": [
     {
       "kind": "deal",
-      "slug": "krea-yearly-plans",
-      "title": "Krea yearly plans — Christmas Sale",
-      "provider": "Krea",
-      "category": "ai_tool_api",
-      "discount": "Up to 70% off yearly plans (Max 70%, Pro 50%, Business 40%)",
-      "regular_price": "Pro $42/month, billed yearly",
-      "deal_price": "Pro $21/month, billed yearly",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-19",
-      "source_url": "https://www.krea.ai/christmas",
-      "verified_date": "2026-12-18",
-      "description": "AI image and video generation platform. The sale covers Pro, Max and Business billed yearly (Max $28 instead of $94 a month); Basic is not included."
-    },
-    {
-      "kind": "deal",
       "slug": "together-ai-h100-reservations",
       "title": "Together AI H100 cluster reservations — 5% off",
       "provider": "Together AI",
@@ -6530,6 +6515,20 @@
     },
     {
       "kind": "deal",
+      "slug": "piclumen-annual-plans",
+      "title": "PicLumen annual plans — Christmas Sale",
+      "provider": "PicLumen",
+      "category": "ai_tool_api",
+      "discount": "30% off annual plans",
+      "promo_code": "PK-PMKQQ-9TC77",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://www.piclumen.com/christmas-sale-2026/",
+      "verified_date": "2026-12-19",
+      "description": "AI image and video generator. The code applies to annual plans at checkout for users without an active PicLumen membership; monthly plans are not included. Ends 25 Dec 2026, 11:59 PM UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "pie-pro-annual",
       "title": "Pie Pro Annual — Christmas sale",
       "provider": "Pie",
@@ -6574,6 +6573,21 @@
       "source_url": "https://canvas.storeel.com/en/blog/christmas-annual-membership-offer-2026/",
       "verified_date": "2026-12-19",
       "description": "AI video canvas. Same monthly credits and benefits as the regular plan; only the first-year price is lower."
+    },
+    {
+      "kind": "deal",
+      "slug": "trendmochi-video-packs",
+      "title": "TrendMochi video packs — Christmas & New Year Special",
+      "provider": "TrendMochi",
+      "category": "ai_tool_api",
+      "discount": "30% off the Single Video Pack; Holiday 3-Pack $14.99",
+      "regular_price": "Single Video Pack $9.99",
+      "deal_price": "Single Video Pack $6.99",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://trendmochi.com/pricing",
+      "verified_date": "2026-12-19",
+      "description": "AI video studio that turns trending templates into short videos. The special applies to one-time credit packs, not monthly plans. Ends 25 Dec, 23:59 UTC."
     },
     {
       "kind": "deal",
@@ -6714,6 +6728,22 @@
       "source_url": "https://vid.ai/",
       "verified_date": "2026-12-15",
       "description": "AI video generation for YouTube and short-form content. New customers only; the code is already applied and the usual price follows. The page prints no year for Dec 26."
+    },
+    {
+      "kind": "deal",
+      "slug": "krea-yearly-plans",
+      "title": "Krea yearly plans — Christmas Sale",
+      "provider": "Krea",
+      "category": "ai_tool_api",
+      "discount": "Up to 70% off yearly plans (Max 70%, Pro 50%, Business 52%)",
+      "regular_price": "Pro $42/month, billed yearly",
+      "deal_price": "Pro $21/month, billed yearly",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-17",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://www.krea.ai/christmas",
+      "verified_date": "2026-12-19",
+      "description": "AI image and video generation platform. The sale covers Pro, Max and Business billed yearly (Max $28 instead of $94 a month); Basic is not included. Krea names a separate New Year's Sale from 28 Dec but gives no terms for it yet."
     },
     {
       "kind": "deal",
@@ -7281,6 +7311,20 @@
     },
     {
       "kind": "deal",
+      "slug": "take-dictation-lifetime",
+      "title": "Take Dictation Lifetime — Holiday Special",
+      "provider": "Take Dictation",
+      "category": "ai_tool_api",
+      "discount": "Holiday special $29 lifetime licence ($39 from January 1)",
+      "deal_price": "$29 one-time",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://takedictation.com/pricing",
+      "verified_date": "2026-12-19",
+      "description": "AI dictation app for Mac. One lifetime licence covers up to 3 Macs; the price rises to $39 on 1 January and $49 on 1 February."
+    },
+    {
+      "kind": "deal",
       "slug": "taskade-yearly-plans",
       "title": "Taskade yearly plans — 30% off the first year",
       "provider": "Taskade",
@@ -7438,6 +7482,22 @@
       "source_url": "https://www.sloyd.ai/pricing",
       "verified_date": "2026-12-19",
       "description": "AI 3D model generator. Plus is $10/mo billed yearly ($120) instead of $15/mo; no coupon needed."
+    },
+    {
+      "kind": "deal",
+      "slug": "audimee-yearly-plans",
+      "title": "Audimee yearly plans — End of Year Sale",
+      "provider": "Audimee",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off yearly plans, first year (Starter 30%, Pro 40%, Ultimate 50%)",
+      "regular_price": "Ultimate $49/month",
+      "deal_price": "Ultimate $24/month for the first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.audimee.com/pricing",
+      "verified_date": "2026-12-19",
+      "description": "AI vocal tool (voice conversion, harmonies, text to vocals). Ultimate is billed $288 for the first year. The sale price applies to the first year of a yearly plan; Pro is $15/month ($180 for the first year) instead of $25."
     },
     {
       "kind": "deal",
@@ -7668,6 +7728,21 @@
     },
     {
       "kind": "deal",
+      "slug": "dxo-pureraw-6",
+      "title": "DxO PureRAW 6 — Holiday Season",
+      "provider": "DxO",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off every DxO software; PureRAW 6 save €35.00",
+      "regular_price": "€129.99 new licence",
+      "deal_price": "€94.99 new licence",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://www.dxo.com/en/v1/shop/",
+      "verified_date": "2026-12-19",
+      "description": "AI RAW photo processing (DeepPRIME denoising and sharpening) for Mac and Windows, sold as a perpetual licence. The same sale cuts DxO PhotoLab and Nik Collection; ends 3 Jan 2027 at 23:59."
+    },
+    {
+      "kind": "deal",
       "slug": "tubeonai-annual-plans",
       "title": "TubeOnAI annual plans — Holiday sale",
       "provider": "TubeOnAI",
@@ -7681,6 +7756,22 @@
       "source_url": "https://tubeonai.com/holiday/",
       "verified_date": "2026-12-17",
       "description": "Turns videos, podcasts and documents into transcripts, posts and visuals, on the web, iOS and Android."
+    },
+    {
+      "kind": "deal",
+      "slug": "vercel-pro-token-pass",
+      "title": "Vercel Pro + Token Pass — Holiday Bundle",
+      "provider": "Vercel",
+      "category": "ai_tool_api",
+      "discount": "First month of Vercel Pro and Token Pass for $10",
+      "regular_price": "$25/month after the first month",
+      "deal_price": "$10 for the first month",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-18",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
+      "verified_date": "2026-12-19",
+      "description": "Vercel's AI Gateway Token Pass bundled with the Pro plan. The first month includes up to $100 in tokens for eligible Token Pass models and $20 of Pro infrastructure usage, then renews at $25/month unless canceled. Only for teams new to both Token Pass and Pro; ends 3 Jan 2027, 11:59pm PST."
     },
     {
       "kind": "deal",
@@ -7761,6 +7852,20 @@
     },
     {
       "kind": "deal",
+      "slug": "upstage-solar-mini-4-5-api",
+      "title": "Upstage Solar Mini 4.5 API — Launch Promo",
+      "provider": "Upstage",
+      "category": "ai_tool_api",
+      "discount": "70% off Solar Mini 4.5 API usage",
+      "regular_price": "$0.10 per 1M input tokens",
+      "occasion": "other",
+      "expiry_date": "2027-01-06",
+      "source_url": "https://www.upstage.ai/pricing",
+      "verified_date": "2026-12-19",
+      "description": "Upstage's compact agentic LLM (3B active parameters) on its paid API. The 70% launch discount runs through 6 Jan 2027 (UTC); it is a model-launch promo, not a holiday sale."
+    },
+    {
+      "kind": "deal",
       "slug": "hyper3d-rodin-plans",
       "title": "Hyper3D Rodin plans — Christmas",
       "provider": "Hyper3D",
@@ -7772,6 +7877,21 @@
       "source_url": "https://hyper3d.ai/pricing",
       "verified_date": "2026-12-18",
       "description": "Rodin AI text- and image-to-3D generator. The page does not list which plans and billing periods get the 50%."
+    },
+    {
+      "kind": "deal",
+      "slug": "teamily-ai-personal-plans",
+      "title": "Teamily AI personal plans — Holiday Sale",
+      "provider": "Teamily AI",
+      "category": "ai_subscription",
+      "discount": "60% off the first month of a new personal plan",
+      "regular_price": "Plus $19.99/month",
+      "deal_price": "Plus $8.00 for the first month",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://teamily.ai/pricing",
+      "verified_date": "2026-12-19",
+      "description": "AI agents workspace (custom agents, agent teams, docs, images and video). The discount covers Plus, Premium ($40.00 instead of $99.99) and Pro for new personal subscriptions, monthly or annual, through 7 Jan 2027 Pacific Time."
     },
     {
       "kind": "deal",
