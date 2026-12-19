@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T18:06:13Z",
-  "count": 411,
-  "active_count": 314,
+  "generated_at": "2026-12-19T02:06:38Z",
+  "count": 413,
+  "active_count": 316,
   "expired_count": 97,
   "offers": [
     {
@@ -4747,6 +4747,21 @@
       "status": "active"
     },
     {
+      "slug": "nebius-ai-builder-program",
+      "title": "Nebius AI Builder Program — $125 in Credits (AI Cloud, Token Factory, Tavily, Toloka)",
+      "provider": "Nebius",
+      "category": "startup_program",
+      "amount": "$25 AI Cloud + $25 Token Factory + $25 Tavily + $50 Toloka credits after free sign-up and email verification, no credit card required; Nebius promo credits expire 90 days after issuance; marketing cites $400+ total in partner credits/discounts",
+      "expiry_date": null,
+      "source_url": "https://nebius.com/builders-terms-and-conditions",
+      "verified_date": "2026-12-19",
+      "added_date": "2026-09-12",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
       "slug": "alibaba-model-studio-free-quota",
       "title": "Alibaba Cloud Model Studio — Free Quota for New Users",
       "provider": "Alibaba Cloud",
@@ -4784,21 +4799,6 @@
       "amount": "10,000 one-time free credits for verified students using an academic account email; redeem STUDENTEDU in Settings → Billing; high-school/bootcamp cases require review",
       "expiry_date": null,
       "source_url": "https://www.firecrawl.dev/student-program",
-      "verified_date": "2026-12-18",
-      "added_date": "2026-09-12",
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "nebius-ai-builder-program",
-      "title": "Nebius AI Builder Program — $25 Token Factory + $25 Tavily Credits",
-      "provider": "Nebius",
-      "category": "startup_program",
-      "amount": "$25 Nebius Token Factory + $25 Tavily promo credits after registration and email verification (expire 90 days after issuance); marketing cites $400+ total in partner credits/discounts",
-      "expiry_date": null,
-      "source_url": "https://nebius.com/builders-terms-and-conditions",
       "verified_date": "2026-12-18",
       "added_date": "2026-09-12",
       "verification": "social_proof",
@@ -6230,6 +6230,36 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "openrouter-glm-5-3-free",
+      "title": "GLM 5.3 Free (OpenRouter)",
+      "provider": "OpenRouter",
+      "category": "api_provider",
+      "amount": "Free z-ai/glm-5.3:free inference at $0 prompt and completion (1,048,576-token context, up to 943,718 completion tokens; Z.ai reasoning model for software engineering and long-horizon agent tasks)",
+      "expiry_date": null,
+      "source_url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints",
+      "verified_date": "2026-12-19",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "sakana-ai-sakana-code-10-credits",
+      "title": "Sakana Code — $10 Launch Credits",
+      "provider": "Sakana AI",
+      "category": "coding",
+      "amount": "$10 in Sakana API Platform credits for the open-source Sakana Code coding agent (Fugu Max v2 default model), limited time until January 31, 2027, while supplies last; Credit Supplemental Terms apply (promotional credits once per account per promotion unless stated otherwise)",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://sakana.ai/sakana-code-release/",
+      "verified_date": "2026-12-19",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [

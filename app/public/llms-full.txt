@@ -2,11 +2,39 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-18T18:06:13Z — 131 of 314 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-19T02:06:38Z — 132 of 316 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Sakana Code — $10 Launch Credits
+- Provider: Sakana AI
+- Category: coding
+- Amount: $10 in Sakana API Platform credits for the open-source Sakana Code coding agent (Fugu Max v2 default model), limited time until January 31, 2027, while supplies last; Credit Supplemental Terms apply (promotional credits once per account per promotion unless stated otherwise)
+- Status: active — enrollment deadline: 2027-01-31
+- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://sakana.ai/sakana-code-release/
+- Page: https://freetokens.custats.info/offers/sakana-ai-sakana-code-10-credits.html
+- Summary: Sakana AI released Sakana Code, an open-source (Apache 2.0) coding agent, alongside Fugu Max v2 on 2026-12-15. The release post offers $10 in credits for a limited time until January 31, 2027, while supplies last, under the Credit Supplemental Terms. To get started, users log in to a Sakana AI account or sign up on the Sakana API Platform, where Fugu Max v2 is the default model.
+### GLM 5.3 Free (OpenRouter)
+- Provider: OpenRouter
+- Category: api_provider
+- Amount: Free z-ai/glm-5.3:free inference at $0 prompt and completion (1,048,576-token context, up to 943,718 completion tokens; Z.ai reasoning model for software engineering and long-horizon agent tasks)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints
+- Page: https://freetokens.custats.info/offers/openrouter-glm-5-3-free.html
+- Summary: OpenRouter lists Z.ai: GLM 5.3 (free) as z-ai/glm-5.3:free, served by one endpoint (Decart) at $0 per prompt and completion token, with a 1,048,576-token context and up to 943,718 completion tokens. OpenRouter describes GLM-5.3 as a large-scale reasoning model from Z.ai built for complex software engineering and long-horizon agent tasks.
+### Nebius AI Builder Program — $125 in Credits (AI Cloud, Token Factory, Tavily, Toloka)
+- Provider: Nebius
+- Category: startup_program
+- Amount: $25 AI Cloud + $25 Token Factory + $25 Tavily + $50 Toloka credits after free sign-up and email verification, no credit card required; Nebius promo credits expire 90 days after issuance; marketing cites $400+ total in partner credits/discounts
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://nebius.com/builders-terms-and-conditions
+- Page: https://freetokens.custats.info/offers/nebius-ai-builder-program.html
+- Summary: The Nebius AI Builder Program is a free membership layer for AI builders. After completing the registration form and verifying your email (double opt-in), members receive promotional credit codes for USD $25 in Nebius Token Factory credits and USD $25 in Tavily partner credits; both expire 90 days from issuance. Programme credits cannot be used for production workloads, large-scale commercial deployment, or revenue-generating activity beyond prototyping and experimentation. Nebius marketing cites $400+ in total credits and discounts across partners (LangChain, Toloka, and more), plus member-rate $1 certifications, office hours, and community benefits. One account per verified email; disposable email domains are blocked and corporate/educational addresses preferred. Distinct from the existing $1 Nebius Token Factory trial credit.
+- Claim steps: Complete the Builder Program registration form (name, email, company or university, role, country, what you are building) and accept the program terms. | Verify your email via the double opt-in message — membership activates only after verification. | Redeem the issued promo codes: $25 for Nebius Token Factory and $25 for Tavily. Credits expire 90 days from issuance. | Use Programme credits for prototyping and experimentation, not production workloads, large-scale commercial deployment, or revenue-generating activity beyond that scope.
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -1224,16 +1252,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/nebius-startups-nvidia-inception-credits.html
 - Summary: Nebius for Startups offer for NVIDIA Inception members: $5,000 in introductory credits for training or inference on Nebius on demand, plus up to $150,000 in compute savings. Due to demand, selection is temporarily limited to AI-native startups with $5M+ in venture backing, with preference for startups backed by Nebius's partner VC firms. All applications go to a waitlist, acceptance is not guaranteed, and applicants should use a company email address.
 - Claim steps: Be an NVIDIA Inception member | Apply on the Nebius Inception offering page using a company email address | Wait for waitlist review and acceptance
-### Nebius AI Builder Program — $25 Token Factory + $25 Tavily Credits
-- Provider: Nebius
-- Category: startup_program
-- Amount: $25 Nebius Token Factory + $25 Tavily promo credits after registration and email verification (expire 90 days after issuance); marketing cites $400+ total in partner credits/discounts
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-18 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://nebius.com/builders-terms-and-conditions
-- Page: https://freetokens.custats.info/offers/nebius-ai-builder-program.html
-- Summary: The Nebius AI Builder Program is a free membership layer for AI builders. After completing the registration form and verifying your email (double opt-in), members receive promotional credit codes for USD $25 in Nebius Token Factory credits and USD $25 in Tavily partner credits; both expire 90 days from issuance. Programme credits cannot be used for production workloads, large-scale commercial deployment, or revenue-generating activity beyond prototyping and experimentation. Nebius marketing cites $400+ in total credits and discounts across partners (LangChain, Toloka, and more), plus member-rate $1 certifications, office hours, and community benefits. One account per verified email; disposable email domains are blocked and corporate/educational addresses preferred. Distinct from the existing $1 Nebius Token Factory trial credit.
-- Claim steps: Complete the Builder Program registration form (name, email, company or university, role, country, what you are building) and accept the program terms. | Verify your email via the double opt-in message — membership activates only after verification. | Redeem the issued promo codes: $25 for Nebius Token Factory and $25 for Tavily. Credits expire 90 days from issuance. | Use Programme credits for prototyping and experimentation, not production workloads, large-scale commercial deployment, or revenue-generating activity beyond that scope.
 ### NagaAI Free Plan — Free Models API Access
 - Provider: NagaAI
 - Category: api_provider
@@ -1274,16 +1292,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/modelbridge-free-tier.html
 - Summary: ModelBridge (aibridge-api.com) free tier: 500,000 tokens per month at $0 plus a one-time 500K welcome bonus, all models included. OpenAI-compatible gateway focused on Chinese LLMs (DeepSeek, Qwen, GLM, Kimi/Moonshot) on Hong Kong nodes.
 - Claim steps: Create a free account on aibridge-api.com — no credit card for the free tier. | Use the OpenAI-compatible API endpoint with your ModelBridge key.
-### Modal Starter Plan — $30/month free compute credits
-- Provider: Modal
-- Category: api_provider
-- Amount: $30/month in compute credits
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-18 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modal.com/pricing
-- Page: https://freetokens.custats.info/offers/modal-starter-30-month-free-compute.html
-- Summary: Modal's Starter plan costs $0/month plus metered usage and includes $30/month in compute credits for Functions and Sandboxes CPU, memory and GPU time, with up to 3 workspace seats, 100 containers and 10 GPU concurrency. The credit recurs monthly rather than being a one-time grant. It does not cover Shared Endpoints: token usage is billed from the first request, even if included compute remains unused. Compute beyond the $30 allowance and services not covered by it are separately billed; review workspace spend limits to cap out-of-pocket charges. No fixed end date is stated for the offer. Claiming requires creating a Modal account via the Get Started flow. Modal’s billing guide requires a payment method on file to use the service. Monthly and incremental usage charges beyond credits may be charged automatically.
-- Claim steps: Go to https://modal.com/pricing and review the Starter plan ($0 + compute / month). | Click Get Started to create a Modal account and add a payment method; Modal’s billing guide requires one on file to use the service. | Create a workspace — the Starter plan includes up to 3 workspace seats. | Use the $30/month allowance for Functions or Sandboxes CPU/memory/GPU compute. Compute overage is billed; Shared Endpoints tokens are billed separately from the first request and never covered by this allowance. | Review the billing guide and set workspace spend limits before running metered workloads to cap out-of-pocket charges.
 
 ## Community offers (not verified by freetokens)
 
