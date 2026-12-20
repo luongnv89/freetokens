@@ -2,11 +2,81 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-19T18:21:08Z — 131 of 316 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-20T02:09:26Z — 132 of 323 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Synap402 Free Tier — Qwen3 Coder 30B Daily Allowance
+- Provider: Synap402
+- Category: api_provider
+- Amount: Free Qwen3 Coder 30B API access with no card: 100,000 tokens (50 requests) on your first day, then 30,000 tokens and 25 requests a day, 10 requests a minute per key, up to 4,096 output tokens per request; resets 00:00 UTC
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-20 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://synap402.com/free
+- Page: https://freetokens.custats.info/offers/synap402-free-qwen3-coder-30b.html
+- Summary: Synap402 (by Linkrra LLC) offers a no-card free tier on qwen3-coder-30b: 100,000 tokens and 50 requests on the first day, then 30,000 tokens and 25 requests a day, 10 requests a minute per key, up to 4,096 output tokens per request. One allowance per Google account or email address and per network address. Resets 00:00 UTC daily. Free capacity is also capped across all free accounts per day; the tier runs only on GPUs dedicated to this model and returns a 503 if none is online. Other models need credits.
+- Claim steps: Sign in with Google at synap402.com | Create a key on your account page (it starts with sk-pool-) | Call https://synap402.com/v1/chat/completions with model qwen3-coder-30b
+### Munito AI Free Tier — 2M-4M Tokens a Day per Model
+- Provider: Munito AI
+- Category: api_provider
+- Amount: Free tier on spare capacity (verified phone number required): 2,000,000 tokens a day each for DeepSeek-V4.1-Flash-1017 (incl. abliterated), DeepSeek-V4-Flash and GLM-5.3-Flash; 4,000,000 tokens a day for each other chat model; resets 00:00 UTC
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-20 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://docs.munito.ai/rate-limits
+- Page: https://freetokens.custats.info/offers/munito-ai-free-tier.html
+- Summary: Munito AI is an EU open-model inference API. Its Free tier ($0) runs on spare capacity at lower priority than paid traffic and needs a verified phone number. Each free organization can use each chat model up to a daily token cap: 2,000,000 tokens a day for deepseek-v4.1-flash-1017, its abliterated variant, glm-5.3-flash and deepseek-v4-flash, and 4,000,000 tokens a day for each other chat model. Input, cache reads and output count; limits reset at 00:00 UTC; requests use up to 256,000 tokens of context. Free limits do not rise automatically; adding credits lifts them.
+- Claim steps: Open munito.ai/pricing and choose Start free | Verify a phone number for the account | Create an API key in the console and call free-tier chat models within the daily token caps
+### Kado — Free Ad-Supported LLM API
+- Provider: Kado
+- Category: api_provider
+- Amount: Free OpenAI-compatible LLM API (model kado = DeepSeek-V4.1-Flash-1017, 128K) with built-in web search; up to 1,000 requests or 2M effective tokens per end user per UTC day; free verification-based workspace tiers from Sandbox (5 daily users); no credit card required
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-20 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://kado.so/free-llm-api
+- Page: https://freetokens.custats.info/offers/kado-free-llm-api.html
+- Summary: Kado is a free, OpenAI-compatible LLM API for consumer apps with streaming, tool calling, inline image inputs and built-in web search. Managed inference runs on Microsoft Azure (Azure AI Foundry) in the United States and is funded by relevant, disclosed sponsored offers that enter model context only when a user has commercial intent; developers can earn a revenue share. The managed free model is kado (DeepSeek-V4.1-Flash-1017, 128K context). Per-user limits (scoped per safety_identifier): 5 concurrent requests, 60 requests/minute, and 1,000 requests or 2M effective tokens per UTC day. Workspaces start on Sandbox (5 daily managed users, development and testing only) after email verification and move up through free verification-based tiers: Build (100), Launch (1,000) and Scale (custom). No credit card required.
+- Claim steps: Sign up at kado.so and verify your email; the workspace starts on the Sandbox tier | Get a free app API key from the dashboard | Point an OpenAI SDK at base URL https://api.kado.so/v1 and set model to kado
+### Inpherio Free Models — 20,000 Tokens a Day
+- Provider: Inpherio
+- Category: api_provider
+- Amount: Free calls to models badged Free* with no card: up to 25 calls and 20,000 tokens a day across all free models, each model up to 20 calls an hour, one request at a time; needs a verified email and 2FA
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-20 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://inpherio.co.uk/free-models
+- Page: https://freetokens.custats.info/offers/inpherio-free-models.html
+- Summary: Inpherio is a UK open-model inference marketplace (beta). Models badged Free* can be called through the same OpenAI-compatible API from any account with a verified email address and two-factor sign-in, with no card. Limits: up to 25 free calls and 20,000 tokens a day across all free models, each model its own hourly limit (up to 20 calls an hour), prompts up to about 4,000 tokens unless the model shows its own cap, one free request at a time. Limits triple while the account balance is above £0. One account per person and device; accounts created from a VPN, cloud server or hosting network get no free models. Which models are free can change at any time.
+- Claim steps: Sign up at inpherio.co.uk and verify your email | Turn on two-factor sign-in (2FA) | Create an API key and call a model badged Free* (e.g. gemma4:e4b) with any OpenAI-compatible SDK
+### CheapLLM — Free Qwen4 35B A3B API
+- Provider: CheapLLM
+- Category: api_provider
+- Amount: Free qwen4-35b-a3b API access with no card and no hourly limit; free accounts run one request at a time
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-20 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://cheapllm.shop/
+- Page: https://freetokens.custats.info/offers/cheapllm-free-qwen4-35b-a3b.html
+- Summary: cheapllm.shop serves qwen4-35b-a3b free with no card and no hourly limit through OpenAI (/v1/chat/completions) and Anthropic (/v1/messages) compatible endpoints. Free accounts run one request at a time; when the model is busy requests wait in line and may get a 503 with Retry-After. Free requests are for your own use: no reselling, proxy or shared keys. The terms say free models without an hourly limit may be limited or withdrawn at any time. DeepSeek V4.1 Flash models are paid from prepaid credit.
+- Claim steps: Create a free account at cheapllm.shop with email and password | Create an API key (sk-cheap-) in the dashboard | Set base URL https://cheapllm.shop/v1 and model qwen4-35b-a3b
+### AxForge — 3M Free Serverless Tokens Every 30 Days
+- Provider: AxForge
+- Category: api_provider
+- Amount: 3M free serverless tokens every 30 days for every new account, after a card check (nothing charged); free plan runs 1 call at a time, last in line on a busy chat model
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-20 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://axforge.ai/pricing/
+- Page: https://freetokens.custats.info/offers/axforge-free-serverless-tokens.html
+- Summary: AxForge is an EU-hosted (Stockholm and Málaga) OpenAI-compatible API for open models (Qwen, MiMo, GLM and others). Every new account includes 3M free serverless tokens every 30 days after a card check, with nothing charged. On the free plan one call runs at a time and it is last in line on a busy chat model; web search comes with the paid plans. Paid plan tokens replace the free allowance. Pay-as-you-go starts at the listed per-token prices with no subscription and no minimum.
+- Claim steps: Create an account at axforge.ai | Complete the card check (nothing is charged) | Get your API key from the console and use it with any OpenAI-compatible client
+### AMD Token Lab — 5 Free Points for Open-Model API (30 Days)
+- Provider: AMD
+- Category: api_provider
+- Amount: New accounts start with 5 points on a 30-day API key (30 requests per minute) for open models labelled Free, e.g. Gemma-4-31B-IT at 0.035 pts per 1M input / 0.07 pts per 1M output tokens; costliest model DeepSeek-V4.1-Flash at 0.56 pts per 1M output tokens
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-20 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://notebooks.amd.com/tokenlab
+- Page: https://freetokens.custats.info/offers/amd-token-lab-free-points.html
+- Summary: Token Lab (beta) is AMD's OpenAI-compatible API for open models served on AMD Instinct and Radeon GPUs, at base URL https://api.tokenlab.amd.com/v1. Sign in with an AMD AI Developer Program account to get an API key valid for 30 days. New accounts start with 5 points; each model uses points per million tokens at its own rate (e.g. 0.035 pts per 1M input tokens on Gemma-4-31B-IT; up to 0.56 pts per 1M output tokens on DeepSeek-V4.1-Flash). Points don't reset daily; requests return 429 when points run out and 403 when the access period ends. Rate limit 30 requests per minute per key. More points can be requested, and access can be extended once by 15 days in the last 5 days of the period.
+- Claim steps: Open notebooks.amd.com/tokenlab and sign in or sign up with an AMD AI Developer Program account | Click Get my API key (valid for 30 days) | Set OPENAI_BASE_URL to https://api.tokenlab.amd.com/v1 and OPENAI_API_KEY to your key
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -1222,66 +1292,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/naga-ai-free-models-plan.html
 - Summary: NagaAI's Free plan costs $0 and gives access to its zero-cost models only (the pricing page says 15+ models), with rate limits of 10 requests per minute and 100 requests per day. Paid pay-as-you-go unlocks the full catalog. API keys are created from the NagaAI dashboard.
 - Claim steps: Sign up at naga.ac via 'Get started for free' | Create an API key on the dashboard API Keys page | Call free models within 10 RPM / 100 RPD
-### Murf Startup Incubator Program
-- Provider: Murf AI
-- Category: startup_program
-- Amount: $1,500 free TTS/voice API credits for 3 months (one-time; overage $0.03/1K characters)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://murf.ai/startup-program
-- Page: https://freetokens.custats.info/offers/murf-startup-incubator-program.html
-- Summary: Murf's Startup Incubator Program gives early-stage startups $1,500 in free Murf API (TTS/voice) credits for a 3-month period, one-time only. Overage beyond the credits is charged at $0.03 per 1,000 characters. Eligibility: under 10 years since incorporation, fewer than 100 employees, a fully functioning company website, and a valid use case for the Murf API. Applications are reviewed; the page gives 1–2 days in the process section and up to one week in the application FAQ. The application is a HubSpot form. Continued usage after the three-month period requires upgrading to Pay-As-You-Go; confirm account billing before continuing. The linked form requires a work email and phone; LinkedIn is optional.
-- Claim steps: Open Apply Now at murf.ai/startup-program. Prepare your work email, phone, company website, founding year, location, headcount and product/API use case; the linked HubSpot form requires them. LinkedIn is optional. | Meet criteria: under 10 years since incorporation, fewer than 100 employees, functioning company website, valid Murf API use case (no reselling/non-compliant use). | Wait for application review: the process section says 1–2 days, while the application FAQ says within one week. On approval the credit plan is activated and $1,500 added to your account.
-### ModelRunner Open Source Program — $25–$500 One-Time API Credit
-- Provider: ModelRunner
-- Category: oss_program
-- Amount: One-time API credit for OSS maintainers: Starter $25–$50 (100–1,000 stars), Growth $75–$150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–$500 (10,000+ stars); credits expire 365 days after they are added and cannot be used with coding assistants or AI coding agents
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modelrunner.ai/oss-program
-- Page: https://freetokens.custats.info/offers/modelrunner-oss-program-credits.html
-- Summary: ModelRunner's Open Source Program gives maintainers a one-time credit of $25 to $500 for image, video, audio, 3D and language models. Tiers: Starter $25–50 (100–1,000 GitHub stars), Growth $75–150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–500 (10,000+ stars or ecosystem-critical infrastructure); stars are a first-pass signal, not the whole decision. Eligibility: primary or core maintainer; public project under an OSI-approved license; a commit within the last 3 months; one application per project from the email on your ModelRunner account; toy projects, demos and star-farmed repositories are not eligible. Credits expire 365 days after they are added, do not renew automatically, cannot be used with coding assistants or AI coding agents, and cover building, testing and demoing the integration, not a free hosted public AI service. The credit is added only after ModelRunner's integration pull request is merged, and the README badge must stay visible while the grant is active (removing it pauses the grant). A person reads every application and usually replies within 3–5 business days.
-- Claim steps: Submit the application form on the official page with your repository, your role, and where AI providers plug into the code | ModelRunner's engineers write the integration and open a pull request | Review and merge the pull request; once it merges, the credit is added to your ModelRunner account | Add the README badge and keep it visible while the grant is active
-### ModelBridge Free Tier
-- Provider: ModelBridge
-- Category: api_provider
-- Amount: 500K tokens/month free + 500K welcome bonus; OpenAI-compatible API gateway for Chinese LLMs (DeepSeek, Qwen, GLM, Kimi)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://aibridge-api.com/pricing.html
-- Page: https://freetokens.custats.info/offers/modelbridge-free-tier.html
-- Summary: ModelBridge (aibridge-api.com) free tier: 500,000 tokens per month at $0 plus a one-time 500K welcome bonus, all models included. OpenAI-compatible gateway focused on Chinese LLMs (DeepSeek, Qwen, GLM, Kimi/Moonshot) on Hong Kong nodes.
-- Claim steps: Create a free account on aibridge-api.com — no credit card for the free tier. | Use the OpenAI-compatible API endpoint with your ModelBridge key.
-### Modal Starter Plan — $30/month free compute credits
-- Provider: Modal
-- Category: api_provider
-- Amount: $30/month in compute credits
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modal.com/pricing
-- Page: https://freetokens.custats.info/offers/modal-starter-30-month-free-compute.html
-- Summary: Modal's Starter plan costs $0/month plus metered usage and includes $30/month in compute credits for Functions and Sandboxes CPU, memory and GPU time, with up to 3 workspace seats, 100 containers and 10 GPU concurrency. The credit recurs monthly rather than being a one-time grant. It does not cover Shared Endpoints: token usage is billed from the first request, even if included compute remains unused. Compute beyond the $30 allowance and services not covered by it are separately billed; review workspace spend limits to cap out-of-pocket charges. No fixed end date is stated for the offer. Claiming requires creating a Modal account via the Get Started flow. Modal’s billing guide requires a payment method on file to use the service. Monthly and incremental usage charges beyond credits may be charged automatically.
-- Claim steps: Go to https://modal.com/pricing and review the Starter plan ($0 + compute / month). | Click Get Started to create a Modal account and add a payment method; Modal’s billing guide requires one on file to use the service. | Create a workspace — the Starter plan includes up to 3 workspace seats. | Use the $30/month allowance for Functions or Sandboxes CPU/memory/GPU compute. Compute overage is billed; Shared Endpoints tokens are billed separately from the first request and never covered by this allowance. | Review the billing guide and set workspace spend limits before running metered workloads to cap out-of-pocket charges.
-### Modal for Startups
-- Provider: Modal
-- Category: startup_program
-- Amount: One-time free GPU/platform credits valid for 1 year ("thousands" per program page, not itemized) + technical and GTM support
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modal.com/startups
-- Page: https://freetokens.custats.info/offers/modal-for-startups.html
-- Summary: Modal for Startups grants a one-time award of free GPU/platform credits ('thousands' per the program page, not itemized) plus engineering/GTM support and a founder community. Eligibility: new Modal customers; Seed–Series A tier requires VC funding from Modal's partner network or >$1M raised from any fund; a Scaling/Series B+ tier exists for >$30M raised / post-Series B with a partner-network VC. Credits are a one-time grant per tier, last one year, cannot be reinstated after expiry, and cannot pay plan fees or endpoint charges. Credit status and expiration are shown on the billing page. A payment method is required so apps can continue after credits run out; monitor usage and stop unwanted billable apps to avoid ongoing costs. Create a Modal workspace before applying; the form requires its name, an email tied to it, and proof of funding.
-- Claim steps: Create a Modal account and organization workspace first (new Modal customers only). | Apply at modal.com/startups with the workspace name, an email tied to that workspace, and proof of funding. | Seed–Series A: VC funding from Modal's partner network, or >$1M raised from any fund. | On acceptance, the one-time credit grant lands on your account; add a payment method as required so apps can continue after credits run out. | Credits last one year and cannot be reinstated after expiry. Check credit status and expiration on the billing page. | Credits cannot pay plan fees or endpoint charges. Monitor usage and stop unwanted billable apps before credits run out to avoid ongoing costs.
-### Modal for Academics — Up to $20k Compute Credits
-- Provider: Modal
-- Category: student
-- Amount: Up to $20k in Modal compute credits for graduate students, postdocs, and professors in academic labs working on submissions to select conferences; credits last until conference submission results are finalized; undergraduates not eligible; payment method required
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-19 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modal.com/academics
-- Page: https://freetokens.custats.info/offers/modal-for-academics.html
-- Summary: Modal for Academics grants up to $20k of Modal credits to graduate students, postdocs, and professors in academic labs working on submissions to select conferences that require compute. The amount depends on university affiliation, publication history, and project quality. Credits can be used on all compute resources including in-demand GPU types, but not on team or enterprise subscription fees. Credits last until conference submission results are finalized and cannot be reinstated. Undergraduate students are not eligible. A payment method is required so apps are not interrupted after credits run out.
-- Claim steps: Open https://modal.com/academics and click Apply for Credits | Submit the application; email academics@modal.com if there is no reply within a week | Check credit status and expiration on the Modal billing page
 
 ## Community offers (not verified by freetokens)
 
@@ -1292,10 +1302,14 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-This export omits all 117 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+## Deals (discounts on paid plans, not free)
+
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 116 deals: free offers get the 200KB llms-full budget first.
+
+- [InVideo AI plans — Christmas sale](https://freetokens.custats.info/deals/invideo-ai-plans.html): InVideo — kind=deal · discount: Up to 75% off (annual plans) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-20 · last_checked=2026-12-18 · source: https://invideo.io/pricing
 
 
-This export omits all 15 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
+This export omits all 14 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
 
 ## Pages
 

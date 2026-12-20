@@ -1,0 +1,22 @@
+{
+  "summary": "Token Lab (beta) is AMD's OpenAI-compatible API for open models served on AMD Instinct and Radeon GPUs, at base URL https://api.tokenlab.amd.com/v1. Sign in with an AMD AI Developer Program account to get an API key valid for 30 days. New accounts start with 5 points; each model uses points per million tokens at its own rate (e.g. 0.035 pts per 1M input tokens on Gemma-4-31B-IT; up to 0.56 pts per 1M output tokens on DeepSeek-V4.1-Flash). Points don't reset daily; requests return 429 when points run out and 403 when the access period ends. Rate limit 30 requests per minute per key. More points can be requested, and access can be extended once by 15 days in the last 5 days of the period.",
+  "claim_steps": [
+    "Open notebooks.amd.com/tokenlab and sign in or sign up with an AMD AI Developer Program account",
+    "Click Get my API key (valid for 30 days)",
+    "Set OPENAI_BASE_URL to https://api.tokenlab.amd.com/v1 and OPENAI_API_KEY to your key"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://notebooks.amd.com/tokenlab",
+      "title": "Token Lab - AMD AI Notebooks",
+      "text": "Token Lab · Beta Build with open models on AMD GPUs. New accounts start with 5 points. Points remaining 5 what a new account starts with. Access period 30 days starting when you get your key. Rate limit 30 requests per minute. Each model uses points per million tokens at its own rate (shown on each model card)."
+    },
+    {
+      "type": "link",
+      "url": "https://notebooks.amd.com/tokenlab/api/public/models",
+      "title": "Token Lab public models API",
+      "text": "Gemma-4-31B-IT badge Free: Input 0.035 pts / 1M tokens, Output 0.07 pts / 1M tokens. DeepSeek-V4.1-Flash badge Free: Input 0.28 pts / 1M tokens, Output 0.56 pts / 1M tokens."
+    }
+  ]
+}

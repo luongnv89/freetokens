@@ -1,0 +1,28 @@
+{
+  "summary": "Kado is a free, OpenAI-compatible LLM API for consumer apps with streaming, tool calling, inline image inputs and built-in web search. Managed inference runs on Microsoft Azure (Azure AI Foundry) in the United States and is funded by relevant, disclosed sponsored offers that enter model context only when a user has commercial intent; developers can earn a revenue share. The managed free model is kado (DeepSeek-V4.1-Flash-1017, 128K context). Per-user limits (scoped per safety_identifier): 5 concurrent requests, 60 requests/minute, and 1,000 requests or 2M effective tokens per UTC day. Workspaces start on Sandbox (5 daily managed users, development and testing only) after email verification and move up through free verification-based tiers: Build (100), Launch (1,000) and Scale (custom). No credit card required.",
+  "claim_steps": [
+    "Sign up at kado.so and verify your email; the workspace starts on the Sandbox tier",
+    "Get a free app API key from the dashboard",
+    "Point an OpenAI SDK at base URL https://api.kado.so/v1 and set model to kado"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://kado.so/free-llm-api",
+      "title": "Free LLM API for Developers — Kado",
+      "text": "Models kado (DeepSeek-V4.1-Flash-1017, 128K) ... Daily allowance 1,000 requests or 2M effective tokens / UTC day ... Pricing Free across Sandbox, Build, Launch, and Scale; no credit card required"
+    },
+    {
+      "type": "link",
+      "url": "https://kado.so/",
+      "title": "Kado — Free LLM API for Consumer Apps",
+      "text": "Each end user gets up to 1,000 requests or 2M effective tokens per UTC day (with cached tokens at 1/10th weight), and workspaces scale for free through verification-based tiers: Sandbox (5 daily users), Build (100), Launch (1,000), and Scale (custom)."
+    },
+    {
+      "type": "link",
+      "url": "https://news.ycombinator.com/item?id=50865741",
+      "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
+      "text": "Show HN by vaishnavsm: Kado is a free, OpenAI-compatible API serving DeepSeek V4.1 Flash, plus free web search, to be monetized with selective 'value advertising' with ad revenue shared with developers; developers can assign end-user identifiers to enforce per-user usage limits. The same founder posted on r/LocalLLaMA (reported 2026-12-17) that Kado serves ~1B tokens/day."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "summary": "AxForge is an EU-hosted (Stockholm and Málaga) OpenAI-compatible API for open models (Qwen, MiMo, GLM and others). Every new account includes 3M free serverless tokens every 30 days after a card check, with nothing charged. On the free plan one call runs at a time and it is last in line on a busy chat model; web search comes with the paid plans. Paid plan tokens replace the free allowance. Pay-as-you-go starts at the listed per-token prices with no subscription and no minimum.",
+  "claim_steps": [
+    "Create an account at axforge.ai",
+    "Complete the card check (nothing is charged)",
+    "Get your API key from the console and use it with any OpenAI-compatible client"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://axforge.ai/pricing/",
+      "title": "Pricing: AI API, Coder plans and GPU rental in Europe | AxForge",
+      "text": "Every new account includes 3M free serverless tokens every 30 days, after a card check (nothing charged). ... Free every new account, after a card check; last in line on a busy chat model; web search comes with the paid plans Free 3M tokens every 30 days 1"
+    },
+    {
+      "type": "link",
+      "url": "https://axforge.ai/",
+      "title": "Your compliant AI in Europe: GB10 rental and AI API | AxForge",
+      "text": "Every new account includes 3M free serverless tokens every 30 days, after a card check (nothing charged). ... Create an account and your API key is in the console."
+    }
+  ]
+}
