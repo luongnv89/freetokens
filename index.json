@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:12:55Z",
+  "generated_at": "2026-12-20T18:14:17Z",
   "count": 420,
   "active_count": 323,
   "expired_count": 97,
@@ -6820,6 +6820,21 @@
     },
     {
       "kind": "deal",
+      "slug": "3droomdesign-ai-plans",
+      "title": "3DRoomDesign.ai plans — Christmas Sale",
+      "provider": "3DRoomDesign.ai",
+      "category": "ai_tool_api",
+      "discount": "20% off your first month, plus 10% off your first credit pack",
+      "regular_price": "$19.90/month (Starter)",
+      "deal_price": "$15.92 first month (Starter)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://3droomdesign.ai/pricing",
+      "verified_date": "2026-12-20",
+      "description": "AI interior and floor-plan design tool with image, video and 3D generation. First-time subscribers only; one discounted credit pack order per account. Pro is $39.92 for the first month, then $49.90/month. Ends 27 Dec, 11:59 PM PST."
+    },
+    {
+      "kind": "deal",
       "slug": "krea-yearly-plans",
       "title": "Krea yearly plans — Christmas Sale",
       "provider": "Krea",
@@ -6935,6 +6950,20 @@
     },
     {
       "kind": "deal",
+      "slug": "aikonic-ai-plans",
+      "title": "AIKONIC AI plans — Christmas sale",
+      "provider": "AIKONIC",
+      "category": "ai_tool_api",
+      "discount": "Up to 39% off AI plans (first billing cycle)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-10",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://aikonic.me/en-us/pages/aikonic-holiday-2026",
+      "verified_date": "2026-12-20",
+      "description": "AI transcription and summary memberships for AIKONIC's AI Note recorder and EarNote apps. Monthly Pro is 33% off and Unlimited 39% off; annual Pro is 38% off and Unlimited 32% off. Renews at the regular price."
+    },
+    {
+      "kind": "deal",
       "slug": "alibaba-cloud-token-plan-personal",
       "title": "Alibaba Cloud Token Plan Personal Edition — new-user price",
       "provider": "Alibaba Cloud",
@@ -6947,6 +6976,21 @@
       "source_url": "https://help.aliyun.com/en/model-studio/token-plan-personal-overview",
       "verified_date": "2026-12-18",
       "description": "Model Studio subscription for coding agents (Claude Code, Qwen Code and similar). Essential is 39.5 CNY instead of 79 CNY a month; only for users who never bought a Token Plan Personal Edition."
+    },
+    {
+      "kind": "deal",
+      "slug": "artistly-unlimited",
+      "title": "Artistly Unlimited — December Sale",
+      "provider": "Artistly",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$147 one-time",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://artistly.ai/go/",
+      "verified_date": "2026-12-20",
+      "description": "AI image, logo and design generator with text rendering, sold for a one-time payment with a commercial licence."
     },
     {
       "kind": "deal",
@@ -7023,6 +7067,21 @@
       "source_url": "https://claudekit.app/pricing",
       "verified_date": "2026-12-15",
       "description": "Chrome extension for Claude.ai (not affiliated with Anthropic) that shows your Claude usage limits live. No code needed; $20 is applied at checkout when you choose annual in the extension. Renews at $28/year."
+    },
+    {
+      "kind": "deal",
+      "slug": "clonevoiceai-app",
+      "title": "CloneVoiceAI — December Sale",
+      "provider": "CloneVoiceAI",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$49 single payment (Basic)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://clonevoice.ai/",
+      "verified_date": "2026-12-20",
+      "description": "AI voice cloning, dubbing, podcast and audiobook app sold for a single payment. The All-Access plan is $169 single payment before the code."
     },
     {
       "kind": "deal",
@@ -7455,6 +7514,21 @@
       "source_url": "https://takedictation.com/pricing",
       "verified_date": "2026-12-19",
       "description": "AI dictation app for Mac. One lifetime licence covers up to 3 Macs; the price rises to $39 on 1 January and $49 on 1 February."
+    },
+    {
+      "kind": "deal",
+      "slug": "talkingphotos-ai-plans",
+      "title": "TalkingPhotos.ai — December Sale",
+      "provider": "TalkingPhotos.ai",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$49 one-time (Basic)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://talkingphotos.ai/",
+      "verified_date": "2026-12-20",
+      "description": "AI tool that turns photos into talking, singing and lip-synced videos, sold for a one-time payment."
     },
     {
       "kind": "deal",
@@ -7951,6 +8025,22 @@
       "source_url": "https://vois.so/pricing",
       "verified_date": "2026-12-20",
       "description": "Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. The holiday price stays while the subscription continues."
+    },
+    {
+      "kind": "deal",
+      "slug": "winxdvd-winxvideo-ai-lifetime",
+      "title": "Winxvideo AI lifetime licence — Christmas Sale",
+      "provider": "WinXDVD",
+      "category": "ai_tool_api",
+      "discount": "39% off the Winxvideo AI lifetime licence",
+      "regular_price": "$89.95 one-time",
+      "deal_price": "$54.95 one-time",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.winxdvd.com/buy.htm",
+      "verified_date": "2026-12-20",
+      "description": "AI video and image enhancer for Windows (upscale, stabilise, denoise) with video conversion, compression and recording. Lifetime licence for 1 PC."
     },
     {
       "kind": "deal",
