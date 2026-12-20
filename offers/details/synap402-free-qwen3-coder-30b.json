@@ -1,0 +1,28 @@
+{
+  "summary": "Synap402 (by Linkrra LLC) offers a no-card free tier on qwen3-coder-30b: 100,000 tokens and 50 requests on the first day, then 30,000 tokens and 25 requests a day, 10 requests a minute per key, up to 4,096 output tokens per request. One allowance per Google account or email address and per network address. Resets 00:00 UTC daily. Free capacity is also capped across all free accounts per day; the tier runs only on GPUs dedicated to this model and returns a 503 if none is online. Other models need credits.",
+  "claim_steps": [
+    "Sign in with Google at synap402.com",
+    "Create a key on your account page (it starts with sk-pool-)",
+    "Call https://synap402.com/v1/chat/completions with model qwen3-coder-30b"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://synap402.com/free",
+      "title": "Free AI API — 100,000 tokens on day one, then 30,000 a day, no card — Synap",
+      "text": "Start free. 100,000 tokens on day one. Sign in with Google, create an API key, call qwen3-coder-30b . No card , full allowance on your first day, then 30,000 tokens a day . Tokens 100,000 on your first day, then 30,000 a day, input and output counted Requests 50 on your first day, then 25 a day, 10 a minute per key Answer length Up to 4,096 output tokens per request"
+    },
+    {
+      "type": "link",
+      "url": "https://synap402.com/docs",
+      "title": "Synap402 API documentation — SDKs, MCP and coding tools",
+      "text": "402 , with a key: the model needs credits (the free tier covers qwen3-coder-30b only), or today's free allowance is used up"
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/changelog/free-tier-changes.md",
+      "title": "awesome-free-ai-apis — changelog/free-tier-changes.md",
+      "text": "2026-12-10 Synap: New free provider: daily free allowance on Qwen3 Coder 30B, 10 RPM per key. README: \"Daily free token allowance on Qwen3 Coder 30B, served on its own GPUs\"; \"max 4,096 output tokens per request\"."
+    }
+  ]
+}
