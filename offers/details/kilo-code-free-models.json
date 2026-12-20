@@ -11,7 +11,7 @@
       "type": "link",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "title": "Authentication",
-      "text": "The gateway allows unauthenticated access for free models only. Anonymous requests are identified by IP address and are subject to rate limiting (200 requests per hour per IP)."
+      "text": "The gateway allows unauthenticated access for free models only. Free model rate limits apply per IP address for anonymous requests."
     },
     {
       "type": "link",
