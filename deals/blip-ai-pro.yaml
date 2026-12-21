@@ -1,0 +1,14 @@
+# Verified 2026-12-21 against https://www.blipai.app/holiday-sale ("A limited-time 50% off Pro with code HOLIDAY50, until December 31." / "From December 21 to December 31, 2026, code HOLIDAY50 takes 50% off Blip AI Pro, monthly or yearly: the yearly bill of $144 becomes $72, and the monthly bill of $15 becomes $7.50" / "At midnight UTC at the end of December 31, 2026")
+title: Blip AI Pro — Holiday Sale
+provider: Blip AI
+category: ai_tool_api
+discount: 50% off the first bill of Pro, monthly or yearly
+regular_price: $144/year (Pro)
+deal_price: $72 first year (Pro)
+promo_code: HOLIDAY50
+occasion: christmas_new_year
+start_date: 2026-12-21
+expiry_date: 2026-12-31
+source_url: https://www.blipai.app/holiday-sale
+verified_date: 2026-12-21
+description: AI voice dictation in any app plus a meeting notetaker with no bot. Pro monthly drops from $15 to $7.50 for the first month; Pro then renews at $144 a year or $15 a month. US prices; checkout shows your local price.
