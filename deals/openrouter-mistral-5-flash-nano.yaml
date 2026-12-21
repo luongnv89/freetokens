@@ -1,0 +1,11 @@
+# Verified 2026-12-21 against https://openrouter.ai/models (banner "50% off Mistral 5 Flash & Mistral 5 Nano — exclusive on OpenRouter through Dec 31.") and https://openrouter.ai/mistralai/mistral-5-flash ("50% off $0.084 / $0.24 per 1M", released Dec 17, 2026). No holiday wording.
+title: Mistral 5 Flash and Mistral 5 Nano on OpenRouter — 50% off
+provider: OpenRouter
+category: ai_tool_api
+discount: 50% off Mistral 5 Flash and Mistral 5 Nano API prices
+deal_price: $0.084 in / $0.24 out per 1M (Flash)
+occasion: other
+expiry_date: 2026-12-31
+source_url: https://openrouter.ai/models
+verified_date: 2026-12-21
+description: Model API router. Mistral's new Flash and Nano models are half price on OpenRouter through 31 Dec; the Flash price shown is per million input / output tokens.
