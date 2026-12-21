@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:47:28Z",
+  "generated_at": "2026-12-21T10:16:33Z",
   "count": 422,
   "active_count": 325,
   "expired_count": 97,
@@ -6475,6 +6475,19 @@
     },
     {
       "kind": "deal",
+      "slug": "invideo-ai-plans",
+      "title": "InVideo AI plans — Christmas sale",
+      "provider": "InVideo",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off (annual plans)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-23",
+      "source_url": "https://invideo.io/pricing",
+      "verified_date": "2026-12-21",
+      "description": "AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off."
+    },
+    {
+      "kind": "deal",
       "slug": "ave-pro-lifetime",
       "title": "AVE Pro Lifetime — Year-end sale",
       "provider": "AVE",
@@ -6713,6 +6726,21 @@
     },
     {
       "kind": "deal",
+      "slug": "trendforge-plans",
+      "title": "TrendForge plans — Christmas Wish Deal",
+      "provider": "TrendForge",
+      "category": "ai_tool_api",
+      "discount": "50% off the first 12 months of Basic, Preferred or Premium",
+      "regular_price": "US$45.00/month (Basic)",
+      "deal_price": "US$22.50/month for 12 months (Basic)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://trendforge.abacusai.app/christmas-wish-deal",
+      "verified_date": "2026-12-21",
+      "description": "AI-powered trending content and lead-capture tool for business owners and creators. For new members and eligible expired-trial members; monthly or annual billing. Preferred is US$42.50 instead of US$85.00 a month."
+    },
+    {
+      "kind": "deal",
       "slug": "trendmochi-video-packs",
       "title": "TrendMochi video packs — Christmas & New Year Special",
       "provider": "TrendMochi",
@@ -6741,6 +6769,21 @@
       "source_url": "https://watchflows.app/",
       "verified_date": "2026-12-17",
       "description": "Visual workflow automation for macOS with AI built in; bring your own AI (Claude, ChatGPT or Gemini subscription, your keys, Ollama, Apple Intelligence). One-time purchase."
+    },
+    {
+      "kind": "deal",
+      "slug": "ai-image-studio-plans",
+      "title": "AI Image Studio plans — Christmas Sale",
+      "provider": "AI Image Studio",
+      "category": "ai_tool_api",
+      "discount": "50% off every plan",
+      "regular_price": "$39.80/month (Basic)",
+      "deal_price": "$19.90/month (Basic)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-26",
+      "source_url": "https://ai-image.studio/pricing",
+      "verified_date": "2026-12-21",
+      "description": "AI image and video generation with GPT Image, Grok Imagine and other models on one credit balance. Basic, Standard and Pro plans, monthly or yearly, are half off. Ends 26 Dec at 11:59 PM PST."
     },
     {
       "kind": "deal",
@@ -7451,6 +7494,20 @@
     },
     {
       "kind": "deal",
+      "slug": "openrouter-mistral-5-flash-nano",
+      "title": "Mistral 5 Flash and Mistral 5 Nano on OpenRouter — 50% off",
+      "provider": "OpenRouter",
+      "category": "ai_tool_api",
+      "discount": "50% off Mistral 5 Flash and Mistral 5 Nano API prices",
+      "deal_price": "$0.084 in / $0.24 out per 1M (Flash)",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://openrouter.ai/models",
+      "verified_date": "2026-12-21",
+      "description": "Model API router. Mistral's new Flash and Nano models are half price on OpenRouter through 31 Dec; the Flash price shown is per million input / output tokens."
+    },
+    {
+      "kind": "deal",
       "slug": "orbysystems-plus-premium",
       "title": "OrbySystems Plus and Premium — Holiday offer",
       "provider": "OrbySystems",
@@ -7650,6 +7707,21 @@
     },
     {
       "kind": "deal",
+      "slug": "tendre-ai-subscription",
+      "title": "Tendre.AI subscription — Christmas offer",
+      "provider": "Tendre.AI",
+      "category": "ai_tool_api",
+      "discount": "First month half price",
+      "regular_price": "€19.90/month",
+      "deal_price": "€9.95 first month",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://tendre.ai/en",
+      "verified_date": "2026-12-21",
+      "description": "AI image and video generator with consistent characters, in the cloud or locally on Windows and Mac. The monthly subscription includes 400 credits a month and renews at €19.90."
+    },
+    {
+      "kind": "deal",
       "slug": "vidglory-pro-deep",
       "title": "VidGlory Pro and Deep — Christmas",
       "provider": "VidGlory",
@@ -7762,6 +7834,20 @@
       "expiry_date": "2027-01-01",
       "source_url": "https://fluentmac.app/",
       "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
+      "slug": "orylia-annual-plans",
+      "title": "Orylia annual plans — Christmas offer",
+      "provider": "Orylia",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off the first year of annual plans",
+      "deal_price": "Lite $9.50/mo ($114 first year)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://orylia.ai/",
+      "verified_date": "2026-12-21",
+      "description": "AI video and image generator with Veo, Kling, Seedance and other models on one credit balance. Annual Plus is $20/mo and Pro $45/mo for the first year; Lite renews at $180/yr."
     },
     {
       "kind": "deal",
