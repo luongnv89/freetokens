@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T18:14:17Z",
-  "count": 420,
-  "active_count": 323,
+  "generated_at": "2026-12-21T02:06:50Z",
+  "count": 422,
+  "active_count": 325,
   "expired_count": 97,
   "offers": [
     {
@@ -6365,6 +6365,36 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
+    },
+    {
+      "slug": "claude-ship-enterprise-promotional-credits",
+      "title": "Claude Ship — $10,000–$50,000 Promotional Credits for Claude Enterprise",
+      "provider": "Anthropic",
+      "category": "coding",
+      "amount": "$10,000–$50,000 in promotional credits (free use of Code Review, PR Steward and Claude Approvals) per eligible paid Claude Enterprise organization, based on active Claude Code seats; one claim per organization, usable for 30 days from the claim",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://support.claude.com/en/articles/17603594-free-claude-ship-promotional-credits-for-claude-enterprise",
+      "verified_date": "2026-12-21",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "freepi-free-coding-agent",
+      "title": "Freepi — Unlimited Free DeepSeek V4.1 Flash in an Open-Source Coding CLI (Limited Time)",
+      "provider": "Freepi",
+      "category": "coding",
+      "amount": "Unlimited free DeepSeek V4.1 Flash for signed-in CLI and Desktop users for a limited time; other models on a server-set free daily allowance refilling at UTC midnight; no card or API key; funded by terminal ads and free-tier traces that may be trained on",
+      "expiry_date": null,
+      "source_url": "https://www.freepi.ai/pricing",
+      "verified_date": "2026-12-21",
+      "added_date": null,
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
     }
   ],
   "always_free": [
@@ -6372,19 +6402,6 @@
     "opencode-mimo-v2-6-flash-free"
   ],
   "deals": [
-    {
-      "kind": "deal",
-      "slug": "invideo-ai-plans",
-      "title": "InVideo AI plans — Christmas sale",
-      "provider": "InVideo",
-      "category": "ai_tool_api",
-      "discount": "Up to 75% off (annual plans)",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-20",
-      "source_url": "https://invideo.io/pricing",
-      "verified_date": "2026-12-18",
-      "description": "AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off."
-    },
     {
       "kind": "deal",
       "slug": "baidu-qianfan-token-plan-personal",

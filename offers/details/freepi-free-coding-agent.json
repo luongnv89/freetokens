@@ -1,0 +1,29 @@
+{
+  "summary": "Freepi is an open-source (MIT) terminal coding agent. Signed-in CLI and Desktop users get unlimited free DeepSeek V4.1 Flash for a limited time (Particle-1 and GLM 5.3 Flash share this uncounted lane); it does not apply to guests, Handoff, Bots, or the Inference API, and the server can turn it off. Other models draw on a server-set free daily allowance that refills at UTC midnight; GitHub-signed-in accounts generally get a larger allowance. Up to 4 parallel sessions apply. Terminal ads and free-tier session traces pay for free inference; free-tier traces may be stored, trained on, shared, or sold. No credit card and no API key.",
+  "claim_steps": [
+    "Install Node.js 22.15 or newer",
+    "Run npx -y free-pi-cli@latest",
+    "Sign in with GitHub, Google, or email",
+    "Pick DeepSeek V4.1 Flash (Free Unlimited) in the /model picker"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.freepi.ai/pricing",
+      "title": "Freepi pricing: free tier, subscriptions, and top-up credits — Freepi",
+      "text": "Signed-in CLI and Desktop users get unlimited free DeepSeek V4.1 Flash for a limited time (Particle-1 and GLM 5.3 Flash share this uncounted lane). Other models draw on a server-set free daily allowance that refills at UTC midnight. Freepi is $0 to start with no credit card and no API key. Free-tier traces may be stored, trained on, shared, or sold."
+    },
+    {
+      "type": "link",
+      "url": "https://www.freepi.ai/",
+      "title": "The most powerful free AI CLI.",
+      "text": "Unlimited free DeepSeek V4.1 Flash, more free models on a daily allowance. Open source · MIT"
+    },
+    {
+      "type": "link",
+      "url": "https://aifree.dev/offer/freepi-free-coding-agent",
+      "title": "Freepi Free AI Coding Agent",
+      "text": "Ad-funded open-source (MIT) terminal coding agent with macOS desktop app. Unlimited DeepSeek V4.1 Flash only for signed-in CLI and Desktop users, for a limited time; other models get a server-set daily allowance. Up to 4 concurrent sessions, terminal ads, free-tier traces may be used for training. No card; sign in with GitHub, Google or email."
+    }
+  ]
+}
