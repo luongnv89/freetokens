@@ -1,9 +1,39 @@
 {
-  "generated_at": "2026-12-21T02:06:50Z",
+  "generated_at": "2026-12-21T02:30:11Z",
   "count": 422,
   "active_count": 325,
   "expired_count": 97,
   "offers": [
+    {
+      "slug": "claude-ship-enterprise-promotional-credits",
+      "title": "Claude Ship — $10,000–$50,000 Promotional Credits for Claude Enterprise",
+      "provider": "Anthropic",
+      "category": "coding",
+      "amount": "$10,000–$50,000 in promotional credits (free use of Code Review, PR Steward and Claude Approvals) per eligible paid Claude Enterprise organization, based on active Claude Code seats; one claim per organization, usable for 30 days from the claim",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://support.claude.com/en/articles/17603594-free-claude-ship-promotional-credits-for-claude-enterprise",
+      "verified_date": "2026-12-21",
+      "added_date": "2026-12-21",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "freepi-free-coding-agent",
+      "title": "Freepi — Unlimited Free DeepSeek V4.1 Flash in an Open-Source Coding CLI (Limited Time)",
+      "provider": "Freepi",
+      "category": "coding",
+      "amount": "Unlimited free DeepSeek V4.1 Flash for signed-in CLI and Desktop users for a limited time; other models on a server-set free daily allowance refilling at UTC midnight; no card or API key; funded by terminal ads and free-tier traces that may be trained on",
+      "expiry_date": null,
+      "source_url": "https://www.freepi.ai/pricing",
+      "verified_date": "2026-12-21",
+      "added_date": "2026-12-21",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
     {
       "slug": "amd-token-lab-free-points",
       "title": "AMD Token Lab — 5 Free Points for Open-Model API (30 Days)",
@@ -6365,36 +6395,6 @@
       "review_status": "verified",
       "signup": "required",
       "status": "expired"
-    },
-    {
-      "slug": "claude-ship-enterprise-promotional-credits",
-      "title": "Claude Ship — $10,000–$50,000 Promotional Credits for Claude Enterprise",
-      "provider": "Anthropic",
-      "category": "coding",
-      "amount": "$10,000–$50,000 in promotional credits (free use of Code Review, PR Steward and Claude Approvals) per eligible paid Claude Enterprise organization, based on active Claude Code seats; one claim per organization, usable for 30 days from the claim",
-      "expiry_date": "2027-01-15",
-      "source_url": "https://support.claude.com/en/articles/17603594-free-claude-ship-promotional-credits-for-claude-enterprise",
-      "verified_date": "2026-12-21",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
-    },
-    {
-      "slug": "freepi-free-coding-agent",
-      "title": "Freepi — Unlimited Free DeepSeek V4.1 Flash in an Open-Source Coding CLI (Limited Time)",
-      "provider": "Freepi",
-      "category": "coding",
-      "amount": "Unlimited free DeepSeek V4.1 Flash for signed-in CLI and Desktop users for a limited time; other models on a server-set free daily allowance refilling at UTC midnight; no card or API key; funded by terminal ads and free-tier traces that may be trained on",
-      "expiry_date": null,
-      "source_url": "https://www.freepi.ai/pricing",
-      "verified_date": "2026-12-21",
-      "added_date": null,
-      "verification": "social_proof",
-      "review_status": "under-review",
-      "signup": "required",
-      "status": "active"
     }
   ],
   "always_free": [
@@ -6590,6 +6590,37 @@
       "source_url": "https://www.evoto.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI portrait retouching and color correction for Mac and Windows. Starter Plan-800 shows 15% off and Basic plans 20% off the first year; eligible plans also get Christmas and Winter editing assets. Prices shown vary by region."
+    },
+    {
+      "kind": "deal",
+      "slug": "getgenie-ai-plans",
+      "title": "GetGenie AI plans — Holiday Savings",
+      "provider": "GetGenie AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off GetGenie AI plans",
+      "regular_price": "$10/month (Starter, billed annually)",
+      "deal_price": "$5.00/month (Starter, billed annually)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://www.getgenie.ai/pricing/",
+      "verified_date": "2026-12-21",
+      "description": "AI writing and SEO assistant for WordPress. The 50% cut is on annual billing; the end date comes from the pricing page's holiday countdown (25 Dec, 23:59 UTC+6)."
+    },
+    {
+      "kind": "deal",
+      "slug": "hubitos-pro-max-annual",
+      "title": "Hubitos Pro and Max annual — Christmas",
+      "provider": "Hubitos",
+      "category": "ai_tool_api",
+      "discount": "50% off your first year of Pro or Max",
+      "regular_price": "US$328/year (Pro)",
+      "deal_price": "US$164 first year (Pro)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-01",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://hubitos.ai/blog/christmas-2026",
+      "verified_date": "2026-12-21",
+      "description": "AI tool for product images, short videos and social posts. Max is US$206 for the first year instead of US$412; Min is US$69 instead of US$90. Ends 15:59 UTC on 25 Dec."
     },
     {
       "kind": "deal",
@@ -7057,6 +7088,20 @@
     },
     {
       "kind": "deal",
+      "slug": "baidu-qianfan-token-plan-mini",
+      "title": "Baidu Qianfan Token Plan Mini — limited-time price",
+      "provider": "Baidu AI Cloud",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off the Mini plan",
+      "deal_price": "Mini 4.9 CNY",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+      "verified_date": "2026-12-21",
+      "description": "Qianfan model subscription for AI coding tools (OpenClaw, OpenCode, Cursor). Mini orders placed in the sale also get 1,000 extra Baidu AI Search calls. A separate cut from the Token Plan Personal first-purchase price."
+    },
+    {
+      "kind": "deal",
       "slug": "black-forest-labs-flux-3-1-image",
       "title": "FLUX 3.1 Image API — 25% off",
       "provider": "Black Forest Labs",
@@ -7187,6 +7232,35 @@
       "source_url": "https://exemplary.ai/pricing",
       "verified_date": "2026-12-17",
       "description": "AI video and content tool for explainer videos, motion graphics and AI image generation."
+    },
+    {
+      "kind": "deal",
+      "slug": "fal-flux-3-max-video",
+      "title": "FLUX 3 Max video on fal — 35% off",
+      "provider": "fal",
+      "category": "ai_tool_api",
+      "discount": "35% off FLUX 3 Max video generation",
+      "regular_price": "$0.17 per second (720p)",
+      "deal_price": "$0.1105 per second (720p)",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://fal.ai/flux-3-max",
+      "verified_date": "2026-12-21",
+      "description": "Pay-per-use video generation API, billed per second of output video. Text to video and image to video cost the same. A separate cut from the HappyWan deal on fal."
+    },
+    {
+      "kind": "deal",
+      "slug": "fasteer-base-prepaid",
+      "title": "Fasteer Base prepaid — Christmas Promo",
+      "provider": "Fasteer",
+      "category": "ai_subscription",
+      "discount": "Christmas Promo prepaid Base plan from €59 for 3 months",
+      "deal_price": "€59 for 3 months",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://fasteer.ai/en/christmas",
+      "verified_date": "2026-12-21",
+      "description": "Private AI workspace, also €99 for 6 months or €199 for 12 months, paid once and activated from 6 January 2027. After 3 or 6 months the Base plan renews at €24.50/month through December 2027; after 12 months at €49/month. VAT included."
     },
     {
       "kind": "deal",
@@ -7660,6 +7734,19 @@
       "source_url": "https://crayo.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI clipping tool that turns podcasts, streams and long videos into short clips. Covers Hobby, Clipper and Pro."
+    },
+    {
+      "kind": "deal",
+      "slug": "fal-meta-muse-video-2",
+      "title": "Meta Muse Video 2 on fal — 50% off",
+      "provider": "fal",
+      "category": "ai_tool_api",
+      "discount": "50% off Meta Muse Video 2",
+      "occasion": "other",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://fal.ai/models/meta/muse-video-2/text-to-video",
+      "verified_date": "2026-12-21",
+      "description": "Pay-per-use video generation API on fal. The page banner gives the cut and end date but not the regular per-second price."
     },
     {
       "kind": "deal",
