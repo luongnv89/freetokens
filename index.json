@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:23:14Z",
+  "generated_at": "2026-12-22T18:27:29Z",
   "count": 431,
   "active_count": 334,
   "expired_count": 97,
@@ -6554,21 +6554,6 @@
     },
     {
       "kind": "deal",
-      "slug": "flowith-yearly-plans",
-      "title": "Flowith yearly plans — Christmas Sale",
-      "provider": "Flowith",
-      "category": "ai_tool_api",
-      "discount": "Pro yearly $198 (save $102), Ultimate yearly $468 (save $252)",
-      "regular_price": "$25/month (Pro)",
-      "deal_price": "$198/year (Pro)",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-23",
-      "source_url": "https://flowith.io/pricing/",
-      "verified_date": "2026-12-22",
-      "description": "AI canvas for generating images, video and text. Yearly plans renew at the same price. The page countdown ends at 16:00 UTC on 23 December."
-    },
-    {
-      "kind": "deal",
       "slug": "invideo-ai-plans",
       "title": "InVideo AI plans — Christmas sale",
       "provider": "InVideo",
@@ -9165,6 +9150,21 @@
     },
     {
       "kind": "deal",
+      "slug": "flowith-yearly-plans",
+      "title": "Flowith yearly plans — Christmas Sale",
+      "provider": "Flowith",
+      "category": "ai_tool_api",
+      "discount": "Pro yearly $198 (save $102), Ultimate yearly $468 (save $252)",
+      "regular_price": "$25/month (Pro)",
+      "deal_price": "$198/year (Pro)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-09",
+      "source_url": "https://flowith.io/pricing/",
+      "verified_date": "2026-12-22",
+      "description": "AI canvas for generating images, video and text. Yearly plans renew at the same price. The sale stops at 04:00 UTC on 9 January."
+    },
+    {
+      "kind": "deal",
       "slug": "musicful-annual-plans",
       "title": "Musicful annual plans — Christmas sale",
       "provider": "Musicful",
@@ -9327,7 +9327,7 @@
       "expiry_date": "2027-01-14",
       "source_url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
       "verified_date": "2026-12-22",
-      "description": "Qianfan model subscription for AI coding and agent tools. Returning customers pay 60% of the price on their first renewal. Credit-based (积分制) plans only."
+      "description": "Qianfan model subscription for AI coding and agent tools. Returning customers get a separate first-renewal offer that varies by plan. Credit-based (积分制) plans only."
     },
     {
       "kind": "deal",
