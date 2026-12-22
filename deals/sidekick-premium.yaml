@@ -1,13 +1,13 @@
-# Verified 2026-12-03 against https://heysidekick.app/black-friday/ ("For Black Friday and Cyber Week it's $6 with the code CYBERWEEK." / "Ends 5 December 2026.")
-title: Sidekick Premium — Cyber Week
+# Verified 2026-12-22 against https://heysidekick.app/pricing/ ("Premium is $7.49 instead of $9 with the code NEWYEAR, until 3 January." / "$9 from 4 January.").
+title: Sidekick Premium — Holiday and New Year sale
 provider: Sidekick
 category: ai_tool_api
-discount: 33% off Premium
+discount: Premium for $7.49 instead of $9
 regular_price: $9 once
-deal_price: $6 once
-promo_code: CYBERWEEK
-occasion: cyber_monday
-expiry_date: 2026-12-05
-source_url: https://heysidekick.app/black-friday/
-verified_date: 2026-12-03
+deal_price: $7.49 once
+promo_code: NEWYEAR
+occasion: christmas_new_year
+expiry_date: 2027-01-03
+source_url: https://heysidekick.app/pricing/
+verified_date: 2026-12-22
 description: Puts Google Tasks inside Claude, ChatGPT and other AI apps, and as a floating list on the Mac desktop.

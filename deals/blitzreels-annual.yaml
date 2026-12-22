@@ -1,12 +1,12 @@
-# Verified 2026-11-28 against https://blitzreels.com/pricing ("Black Friday, until December 1, 2026: first year at $139 (Starter), $379 (Growth) or $949 (Agency), plus 90 bonus credits.")
-title: BlitzReels annual plans — Black Friday
+# Verified 2026-12-22 against https://blitzreels.com/pricing ("Winter Sale: a year of BlitzReels from €15/mo" / Starter "€169 first year, then €252/yr" / Growth "€459 first year, then €708/yr"). The page shows a countdown; its script ends the sale at 2027-01-06T08:00:00Z, midnight Pacific at the end of 5 Jan. Prices are in EUR because the page was read from France.
+title: BlitzReels annual plans — Winter Sale
 provider: BlitzReels
 category: ai_tool_api
-discount: First year of Starter, Growth or Agency at a lower price
-regular_price: $204/year (Starter)
-deal_price: $139 first year (Starter)
-occasion: black_friday
-expiry_date: 2026-12-01
+discount: First year of annual plans at a lower price, from €15/mo
+regular_price: €252/year (Starter)
+deal_price: €169 first year (Starter)
+occasion: christmas_new_year
+expiry_date: 2027-01-05
 source_url: https://blitzreels.com/pricing
-verified_date: 2026-11-28
-description: AI video clipping. Renews at the normal annual price; monthly plans keep their normal price.
+verified_date: 2026-12-22
+description: AI video clipping. Growth is €459 for the first year, then €708. Renews at the normal annual price.

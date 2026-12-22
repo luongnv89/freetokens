@@ -1,0 +1,12 @@
+# Verified 2026-12-22 against https://sousaku.ai/en/subscription ("Limited Time: 35% OFF on First Plan" / Standard "$6.5 $10 /month Billed yearly as $78" / Premium "$234" / Ultimate "$702"). The end comes from the sale settings in the site's own script (priceDiscount, annualDiscountPercent 35, endsAt "2026-12-27 23:59:59").
+title: SousakuAI annual plans — Christmas sale
+provider: SousakuAI
+category: ai_tool_api
+discount: 35% off your first annual plan
+regular_price: $10/month (Standard)
+deal_price: $78 first year (Standard)
+occasion: christmas_new_year
+expiry_date: 2026-12-27
+source_url: https://sousaku.ai/en/subscription
+verified_date: 2026-12-22
+description: AI image and video creation platform. Premium is $234 and Ultimate $702, billed yearly. Monthly plans keep their normal price.

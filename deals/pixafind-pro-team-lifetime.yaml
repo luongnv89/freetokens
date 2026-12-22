@@ -1,12 +1,12 @@
-# Verified 2026-11-29 against https://pixafind.com/ ("Black Friday to Cyber Monday: 50% off your first payment." / "Ends Monday, November 30." / Pro "$96 $48 first year"; page "updated 2026-11-28")
-title: PixaFind Pro, Team and Lifetime — Black Friday
+# Verified 2026-12-22 against https://pixafind.com/ ("Holiday sale: 30% off your first payment on every paid plan." / "Applied at checkout, no code needed. Ends Saturday, January 2." / Pro "$96 $67.20 first year" / Lifetime "$249 $174.30 once").
+title: PixaFind Pro, Team and Lifetime — Holiday sale
 provider: PixaFind
 category: ai_tool_api
-discount: 50% off your first payment
+discount: 30% off your first payment
 regular_price: $96/year (Pro)
-deal_price: $48 first year (Pro)
-occasion: black_friday
-expiry_date: 2026-11-30
+deal_price: $67.20 first year (Pro)
+occasion: christmas_new_year
+expiry_date: 2027-01-02
 source_url: https://pixafind.com/
-verified_date: 2026-11-29
-description: Local AI semantic search for files and images; models run on your own hardware.
+verified_date: 2026-12-22
+description: Local AI semantic search for files and images; models run on your own hardware. Lifetime is $174.30 instead of $249.

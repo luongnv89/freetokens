@@ -1,0 +1,12 @@
+# Verified 2026-12-22 against https://fal.ai/flux-3.1-video ("It is 50% off list price until December 23 and 25% off until January 6." / Text or image to video, Fast mode, 720p "$0.05 $0.10"). No holiday wording.
+title: FLUX 3.1 Video on fal — launch pricing
+provider: fal
+category: ai_tool_api
+discount: 50% off list price until 23 Dec, then 25% off until 6 Jan
+regular_price: $0.10 per second (Fast, 720p)
+deal_price: $0.05 per second until 23 Dec (Fast)
+occasion: other
+expiry_date: 2027-01-06
+source_url: https://fal.ai/flux-3.1-video
+verified_date: 2026-12-22
+description: Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, Quality and Fast modes from 720p to 4K. A separate price cut from the one on the Black Forest Labs API.
