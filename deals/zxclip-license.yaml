@@ -1,13 +1,13 @@
-# Verified 2026-12-01 against https://zxclip.com/ ("Black Friday 2026 · 70% off" / "Regular price $80 Sale price $24 · One-time purchase" / "Sale price applied automatically at checkout."). The page names no end date, so the window end is used.
-title: ZxClip one-time license — Black Friday
+# Verified 2026-12-22 against https://zxclip.com/ ("Holidays 2026 · 70% off" / "Regular price $80 Sale price $24 · One-time purchase" / "Sale price applied automatically at checkout."). The page names no end date, so the window end is used.
+title: ZxClip one-time license — Holidays 2026
 provider: ZxClip
 category: ai_tool_api
 discount: 70% off the one-time license
 regular_price: $80 one-time
 deal_price: $24 one-time
-occasion: black_friday
-expiry_date: 2026-12-03
-expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+occasion: christmas_new_year
+expiry_date: 2027-01-02
+expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
 source_url: https://zxclip.com/
-verified_date: 2026-12-01
+verified_date: 2026-12-22
 description: Mac app that edits audio and video by editing the transcript, using AI models that run on your device.

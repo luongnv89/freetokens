@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-22T03:17:42Z — 134 of 334 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-22T10:15:13Z — 134 of 334 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -1323,9 +1323,9 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 ## Deals (discounts on paid plans, not free)
 
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 156 deals: free offers get the 200KB llms-full budget first.
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 183 deals: free offers get the 200KB llms-full budget first.
 
-- [FLUX 3.1 Video API — 50% off](https://freetokens.custats.info/deals/black-forest-labs-flux-3-1-video.html): Black Forest Labs — kind=deal · discount: 50% off FLUX 3.1 Video Quality and Video Fast per-second prices · price: $0.05/s (Video Fast, HD) (regular $0.10/s (Video Fast, HD)) · occasion=other · category=ai_tool_api · ends 2026-12-23 · last_checked=2026-12-17 · source: https://bfl.ai/pricing
+- [Elyum yearly plans — yearly sale](https://freetokens.custats.info/deals/elyum-yearly-plans.html): Elyum — kind=deal · discount: Up to 50% off the first year of yearly plans · price: $64.80 first year (Plus) (regular $90/year (Plus, renewal price)) · occasion=other · category=ai_tool_api · ends 2026-12-22 · last_checked=2026-12-22 · source: https://elyum.ai/pricing
 
 
 This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.

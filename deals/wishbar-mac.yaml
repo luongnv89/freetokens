@@ -1,13 +1,12 @@
-# Verified 2026-11-29 against https://wishbar.app/black-friday ("Black Friday and Cyber Monday sale Wishbar, 50% off. Ends soon" / "Solo · 1 Mac $39 $19 one-time"). The page names no end date, so the window end is used.
-title: Wishbar — Black Friday
+# Verified 2026-12-22 against https://wishbar.app/pricing ("Our biggest year-end sale: 40% off every licence. Ends in 13 days, 21 hours." / "Solo · 1 Mac $39 $21 pay once"). Read on 22 Dec at about 10:10 UTC, so the sale ends around 08:00 UTC on 5 Jan, midnight Pacific at the end of 4 Jan.
+title: Wishbar — year-end sale
 provider: Wishbar
 category: ai_tool_api
-discount: 50% off
+discount: 40% off every licence
 regular_price: $39 one-time (Solo, 1 Mac)
-deal_price: $19 one-time (Solo, 1 Mac)
-occasion: black_friday
-expiry_date: 2026-12-03
-expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
-source_url: https://wishbar.app/black-friday
-verified_date: 2026-11-29
-description: Mac menu bar app that builds live widgets from plain-language requests using your own AI account.
+deal_price: $21 one-time (Solo, 1 Mac)
+occasion: christmas_new_year
+expiry_date: 2027-01-04
+source_url: https://wishbar.app/pricing
+verified_date: 2026-12-22
+description: Mac menu bar app that builds live widgets from plain-language requests using your own AI account. Personal (2 Macs) is $27 instead of $49.

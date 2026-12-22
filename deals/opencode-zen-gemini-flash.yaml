@@ -1,0 +1,12 @@
+# Verified 2026-12-22 against https://opencode.ai/docs/zen ("Gemini 3.8 Flash (50% off) $1.50 $0.75 $7.50 $3.75" / "Gemini 3.8 Flash, Gemini 3.7 Flash, and Gemini 3.6 Flash: The 50% discount applies through December 31, 2026." / "Jev 1.16: The 50% discount applies through December 31, 2026."). No holiday wording.
+title: Gemini Flash and Jev 1.16 on OpenCode Zen — 50% off
+provider: OpenCode
+category: ai_tool_api
+discount: 50% off Gemini 3.6, 3.7 and 3.8 Flash and Jev 1.16
+regular_price: $1.50 in / $7.50 out per 1M (3.8 Flash)
+deal_price: $0.75 in / $3.75 out per 1M (3.8 Flash)
+occasion: other
+expiry_date: 2026-12-31
+source_url: https://opencode.ai/docs/zen
+verified_date: 2026-12-22
+description: Pay-as-you-go model gateway for coding agents by the OpenCode team. Jev 1.16 input is $0.021 instead of $0.042 per 1M tokens.

@@ -1,11 +1,10 @@
-# Verified 2026-12-16 against https://www.musicful.ai/pricing/ ("Limited Time Christmas Sale · Up to 70% OFF" / "Holiday deal ends in 24 d") and the homepage banner ("CHRISTMAS 2026 UP TO 70% OFF ANNUAL PLAN")
+# Verified 2026-12-22 against https://www.musicful.ai/pricing/ ("Limited Time Christmas Sale · Up to 70% OFF" / "Holiday deal ends in 17d"). The countdown value in the page is 2027-01-09T03:59:00Z.
 title: Musicful annual plans — Christmas sale
 provider: Musicful
 category: ai_tool_api
 discount: Up to 70% off annual plans
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page shows only a countdown and names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2027-01-09
 source_url: https://www.musicful.ai/pricing/
-verified_date: 2026-12-16
+verified_date: 2026-12-22
 description: AI music generator for songs, covers, music videos and lyric videos. Plan prices load at checkout.

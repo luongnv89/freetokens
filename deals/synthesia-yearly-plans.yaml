@@ -1,11 +1,13 @@
-# Verified 2026-12-15 against https://www.synthesia.io/pricing ("Holiday Season Get Pro from $19, or Team from $29" / "Offer valid from 11:00 GMT on 9 December 2026 to 10:00 GMT on 21 December 2026 and must be paid for before it ends.")
-title: Synthesia Pro and Team — Holiday Season
+# Verified 2026-12-22 against https://www.synthesia.io/pricing ("New Year Offer · Limited Time 76% off your first month Get Pro from €19" / Pro "€79" / "Offer valid from 10:00 GMT on 22 December 2026 to 10:00 GMT on 11 January 2027 and must be paid for before it ends." / "Discount applies to the first billing period, then renews at the standard rate."). Prices are in EUR because the page was read from France.
+title: Synthesia Pro — New Year Offer
 provider: Synthesia
 category: ai_tool_api
-discount: Pro from $19, or Team from $29
+discount: 76% off your first month of Pro, or 54% with a yearly plan
+regular_price: €79/month (Pro)
+deal_price: €19 first month (Pro)
 occasion: christmas_new_year
-start_date: 2026-12-09
-expiry_date: 2026-12-21
+start_date: 2026-12-22
+expiry_date: 2027-01-11
 source_url: https://www.synthesia.io/pricing
-verified_date: 2026-12-15
-description: AI video platform with lifelike AI avatars. For new customers and users upgrading from the starter tier, not current paid subscribers. Ends 21 Dec 2026, 10:00 GMT.
+verified_date: 2026-12-22
+description: AI video platform with lifelike AI avatars. For new customers and users upgrading from the starter tier, not current paid subscribers. A yearly Pro plan is €432 for the first year. Team is also on offer. Ends 11 Jan 2027, 10:00 GMT.

@@ -1,0 +1,12 @@
+# Verified 2026-12-22 against https://subq.ai/pricing ("Pay as you go 50% off through December 27th." / SubQ Savant "Input tokens Was $0.10 , now $0.05" "Output tokens Was $0.50 , now $0.25") and the https://subq.ai/ banner ("50% off until Dec 27, 11:59 PM PST"). No holiday wording.
+title: SubQ Savant and Snap API — 50% off
+provider: Subquadratic
+category: ai_tool_api
+discount: 50% off pay-as-you-go API prices
+regular_price: $0.10 in / $0.50 out per 1M (Savant)
+deal_price: $0.05 in / $0.25 out per 1M (Savant)
+occasion: other
+expiry_date: 2026-12-27
+source_url: https://subq.ai/pricing
+verified_date: 2026-12-22
+description: API for SubQ Savant, a reasoning model with a 4M-token context, and SubQ Snap, a decision model (text input $0.02 instead of $0.04 per 1M tokens).

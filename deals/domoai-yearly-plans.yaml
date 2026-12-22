@@ -1,0 +1,13 @@
+# Verified 2026-12-22 against https://www.domoai.app/pricing ("Christmas & Year-End Sale More than 40% OFF" / Basic "$91.80 first year · then $108/yr" / "During the Christmas & Year-End sale, DOMOAIXMAS26 is applied automatically at checkout." / "The sale ends on January 5, 2027 at 7:00 PM PST (January 6, 2027 at 3:00 AM UTC)." / "The discount only applies to your first payment.").
+title: DomoAI yearly plans — Christmas and Year-End Sale
+provider: DomoAI
+category: ai_tool_api
+discount: More than 40% off the first year of yearly plans
+regular_price: $13/month (Basic)
+deal_price: $91.80 first year (Basic)
+promo_code: DOMOAIXMAS26
+occasion: christmas_new_year
+expiry_date: 2027-01-05
+source_url: https://www.domoai.app/pricing
+verified_date: 2026-12-22
+description: AI video and image generator. The 40% compares yearly billing with paying monthly; Basic renews at $108 a year. The code is applied at checkout, covers the first payment only and does not work on credit packs. Ends 5 Jan, 7 PM Pacific.
