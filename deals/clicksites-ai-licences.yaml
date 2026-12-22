@@ -1,4 +1,4 @@
-# Verified 2026-12-22 against https://clicksites.ai/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Our December Sale 30% discount (code SANTA) applies to the one-time price." / "Personal (Basic) Plan: $49 One-Time Price."). No end date is given, so the window end is used.
+# Verified 2026-12-22 against https://clicksites.ai/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Our December Sale 30% discount (code SANTA) applies to the one-time price." / "Personal (Basic) Plan: $49 One-Time Price."). No sentence states the end; the page's own sale banner script ends at "2026-12-31T23:59:59-05:00", so 31 Dec is used.
 title: ClickSites.ai — December Sale
 provider: ClickSites.ai
 category: ai_tool_api
@@ -6,8 +6,7 @@ discount: 30% off with code SANTA
 regular_price: $49 one-time (Personal)
 promo_code: SANTA
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2026-12-31
 source_url: https://clicksites.ai/
 verified_date: 2026-12-22
 description: AI website builder sold for a one-time payment. The All-Access plan is $179 before the code; the AI text key you bring is billed separately.

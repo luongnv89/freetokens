@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:36:11Z",
+  "generated_at": "2026-12-22T02:40:19Z",
   "count": 431,
   "active_count": 334,
   "expired_count": 97,
@@ -7390,6 +7390,21 @@
     },
     {
       "kind": "deal",
+      "slug": "clicksites-ai-licences",
+      "title": "ClickSites.ai — December Sale",
+      "provider": "ClickSites.ai",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$49 one-time (Personal)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://clicksites.ai/",
+      "verified_date": "2026-12-22",
+      "description": "AI website builder sold for a one-time payment. The All-Access plan is $179 before the code; the AI text key you bring is billed separately."
+    },
+    {
+      "kind": "deal",
       "slug": "clonevoiceai-app",
       "title": "CloneVoiceAI — December Sale",
       "provider": "CloneVoiceAI",
@@ -7938,6 +7953,21 @@
     },
     {
       "kind": "deal",
+      "slug": "videoexpress-licences",
+      "title": "VideoExpress — December Sale",
+      "provider": "VideoExpress",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$179 one-time (All-Access)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://videoexpress.ai/",
+      "verified_date": "2026-12-22",
+      "description": "AI text-to-video and image-to-video maker with a timeline editor, sold for a one-time payment. The Basic plan is $49 before the discount."
+    },
+    {
+      "kind": "deal",
       "slug": "videosly-all-access",
       "title": "Videosly — December Sale",
       "provider": "Videosly",
@@ -8172,22 +8202,6 @@
       "source_url": "https://www.byteplus.com/en/activity/sale",
       "verified_date": "2026-12-19",
       "description": "Model API credit pack (DeepSeek, Doubao, GLM, Seed models). First purchase only, one pack per account."
-    },
-    {
-      "kind": "deal",
-      "slug": "clicksites-ai-licences",
-      "title": "ClickSites.ai — December Sale",
-      "provider": "ClickSites.ai",
-      "category": "ai_tool_api",
-      "discount": "30% off with code SANTA",
-      "regular_price": "$49 one-time (Personal)",
-      "promo_code": "SANTA",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://clicksites.ai/",
-      "verified_date": "2026-12-22",
-      "description": "AI website builder sold for a one-time payment. The All-Access plan is $179 before the code; the AI text key you bring is billed separately."
     },
     {
       "kind": "deal",
@@ -8447,22 +8461,6 @@
       "source_url": "https://venice.ai/lp/christmas-sale",
       "verified_date": "2026-12-20",
       "description": "Private AI platform whose credits work across chat, image, video, audio and the API. Applied automatically at checkout on orders of $500 or more."
-    },
-    {
-      "kind": "deal",
-      "slug": "videoexpress-licences",
-      "title": "VideoExpress — December Sale",
-      "provider": "VideoExpress",
-      "category": "ai_tool_api",
-      "discount": "30% off with code SANTA",
-      "regular_price": "$179 one-time (All-Access)",
-      "promo_code": "SANTA",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://videoexpress.ai/",
-      "verified_date": "2026-12-22",
-      "description": "AI text-to-video and image-to-video maker with a timeline editor, sold for a one-time payment. The Basic plan is $49 before the discount."
     },
     {
       "kind": "deal",
