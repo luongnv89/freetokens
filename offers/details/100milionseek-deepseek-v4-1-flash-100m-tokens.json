@@ -1,0 +1,33 @@
+{
+  "summary": "100milionseek serves the DeepSeek V4.1 Flash 1214 model through its own API and states it is not affiliated with DeepSeek or OpenAI. A free account gets 100,000,000 tokens once, at sign-up; they do not refill. Free-plan limits are 5 requests per minute and 5 concurrent requests. Its privacy page says request and response records are kept for building datasets for training AI models, and datasets may be shared with third parties.",
+  "claim_steps": [
+    "Open https://100milionseek.top/docs and select Get started (/signup)",
+    "Sign up and start the free trial on the Billing tab"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://100milionseek.top/docs",
+      "title": "Docs · 100milionseek",
+      "text": "A free account gets 100,000,000 tokens once, at sign-up; they do not refill. Up to 5 requests per account can run at the same time."
+    },
+    {
+      "type": "link",
+      "url": "https://100milionseek.top/pricing",
+      "title": "Pricing · 100milionseek",
+      "text": "Free for everyone. A pass adds priority and higher limits."
+    },
+    {
+      "type": "link",
+      "url": "https://100milionseek.top/privacy",
+      "title": "Privacy · 100milionseek",
+      "text": "Request and response records are kept for building datasets for training AI models. Datasets may be shared with third parties, including companies outside your country."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21",
+      "title": "Release Free AI this week (2026-12-21) · yanstd888/awesome-free-ai",
+      "text": "New: 100milionseek, DeepSeek V4.1 Flash API: 100M tokens once, no refill; 5 req/min, 5 concurrent. Entry (checked 17 Dec 2026) quotes docs: \"A free account gets 100,000,000 tokens once, at sign-up; they do not refill.\" No credit card. Privacy page says prompts/responses may be used to build AI training datasets."
+    }
+  ]
+}

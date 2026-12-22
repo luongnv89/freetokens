@@ -1,0 +1,21 @@
+{
+  "summary": "CLōD's quickstart docs list a daily free allowance: free text models get 50 requests and 200K tokens per day, free video gets 3 videos per user per day, and free images get 5 per user per day plus 5 free premium images per user lifetime. Free models are marked on the models page. Pay-as-you-go top-ups start at $5.",
+  "claim_steps": [
+    "Pick a model marked free on the models page (app.clod.io/models)",
+    "Call it within the daily free limits"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://clod.io/docs/quickstart",
+      "title": "Quickstart, Your First CLōD API Call in Minutes | CLōD Docs",
+      "text": "Free text models: 50 requests and 200K tokens per day. Free video: 3 free videos per user per day. Free images: 5 free images per user per day, plus 5 free premium images per user lifetime. Free usage to start. Pay as you go for more: top-ups start at $5."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21",
+      "title": "Release Free AI this week (2026-12-21) · yanstd888/awesome-free-ai",
+      "text": "New: CLōD: 50 text requests and 200K tokens/day; 3 video and 5 image/day."
+    }
+  ]
+}
