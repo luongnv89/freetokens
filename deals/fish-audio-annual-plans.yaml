@@ -1,11 +1,12 @@
-# Verified 2026-12-02 against https://fish.audio/pricing ("Black Friday: 50% off your first year on annual plans."). The banner is rendered by JavaScript; its text is in the page's own campaign data (percent_off 50, ends_at 2026-12-05T07:59:00Z), but no end date is written on the page, so the window end is used.
-title: Fish Audio annual plans — Black Friday
+# Verified 2026-12-22 against https://fish.audio/plan/ ("Holiday Sale: 50% off all Creator plans" / Plus "€4.96 €13.49 / month First year 50% off · €59.50 billed yearly" / Pro "First year 50% off · €399.50 billed yearly"). The banner shows a countdown; the campaign data in the page ends it at 2027-01-01T04:59:00Z, so the last day is 31 Dec (US Eastern).
+title: Fish Audio annual plans — Holiday Sale
 provider: Fish Audio
 category: ai_tool_api
-discount: 50% off your first year on annual plans
-occasion: black_friday
-expiry_date: 2026-12-03
-expiry_note: The page names no end date in its text; the Black Friday window end (3 Dec) is used.
-source_url: https://fish.audio/pricing
-verified_date: 2026-12-02
-description: AI text to speech and voice cloning.
+discount: 50% off your first year on annual Creator plans
+regular_price: €13.49/month (Plus)
+deal_price: €59.50 first year (Plus)
+occasion: christmas_new_year
+expiry_date: 2026-12-31
+source_url: https://fish.audio/plan/
+verified_date: 2026-12-22
+description: AI text to speech and voice cloning. Covers the Plus, Pro and Max plans billed yearly. Prices are in EUR because the page was read from France.
