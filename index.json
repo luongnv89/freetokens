@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:15:13Z",
+  "generated_at": "2026-12-22T10:30:28Z",
   "count": 431,
   "active_count": 334,
   "expired_count": 97,
@@ -7872,8 +7872,8 @@
     },
     {
       "kind": "deal",
-      "slug": "opencode-zen-gemini-flash",
-      "title": "Gemini Flash and Jev 1.16 on OpenCode Zen — 50% off",
+      "slug": "opencode-console-gemini-flash",
+      "title": "Gemini Flash and Jev 1.16 on OpenCode Console — 50% off",
       "provider": "OpenCode",
       "category": "ai_tool_api",
       "discount": "50% off Gemini 3.6, 3.7 and 3.8 Flash and Jev 1.16",
@@ -7881,7 +7881,7 @@
       "deal_price": "$0.75 in / $3.75 out per 1M (3.8 Flash)",
       "occasion": "other",
       "expiry_date": "2026-12-31",
-      "source_url": "https://opencode.ai/docs/zen",
+      "source_url": "https://opencode.ai/docs/console/models/",
       "verified_date": "2026-12-22",
       "description": "Pay-as-you-go model gateway for coding agents by the OpenCode team. Jev 1.16 input is $0.021 instead of $0.042 per 1M tokens."
     },
@@ -8123,6 +8123,7 @@
       "discount": "50% off the first 12 months of Basic, Preferred or Premium",
       "regular_price": "US$45.00/month (Basic)",
       "deal_price": "US$22.50/month for 12 months (Basic)",
+      "promo_code": "TRENDXMAS2026",
       "occasion": "christmas_new_year",
       "expiry_date": "2026-12-31",
       "source_url": "https://trendforge.abacusai.app/christmas-wish-deal",
@@ -9218,7 +9219,7 @@
       "expiry_date": "2027-01-11",
       "source_url": "https://www.synthesia.io/pricing",
       "verified_date": "2026-12-22",
-      "description": "AI video platform with lifelike AI avatars. For new customers and users upgrading from the starter tier, not current paid subscribers. A yearly Pro plan is €432 for the first year. Team is also on offer. Ends 11 Jan 2027, 10:00 GMT."
+      "description": "AI video platform with lifelike AI avatars. For new customers and Basic plan users upgrading to a paid plan, not current paid subscribers. A yearly Pro plan is €432 for the first year. Team is also on offer. Ends 11 Jan 2027, 10:00 GMT."
     },
     {
       "kind": "deal",
