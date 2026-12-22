@@ -1,0 +1,12 @@
+# Verified 2026-12-22 against https://whizi.io/pricing/ ("Black Friday: 30% off your first year on Annual, until Dec 24" / Annual view, Pro "€213.99 €149.79 for your first year"). The banner is drawn in the browser; the page's pricing API returns "percentOff":30,"endsAt":"2026-12-25T07:59:59Z". No year is printed next to the date.
+title: Whizi annual plans — 30% off the first year
+provider: Whizi
+category: ai_subscription
+discount: 30% off your first year on Annual
+regular_price: €213.99/year (Pro)
+deal_price: €149.79 for the first year (Pro)
+occasion: other
+expiry_date: 2026-12-24
+source_url: https://whizi.io/pricing/
+verified_date: 2026-12-22
+description: One subscription for Claude, ChatGPT and other frontier models on web, iOS and Android. The page still calls this a Black Friday sale. Prices are shown in the local currency.

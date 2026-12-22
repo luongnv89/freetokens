@@ -1,0 +1,12 @@
+# Verified 2026-12-22 against https://platform.vidu.com/ ("Create More This Christmas—Save Up to 50% on Vidu Credits!" / "Christmas New User Pack Limited −50% Off $19.9 $40 Credits 8,000"). The banner shows a countdown; its embedded end time is "2027-01-05T15:59:00.000Z", so 5 Jan is used.
+title: Vidu API credit packs — Christmas
+provider: Vidu
+category: ai_tool_api
+discount: Up to 50% off Vidu API credit packs
+regular_price: $40 (8,000-credit new user pack)
+deal_price: $19.90 (8,000-credit new user pack)
+occasion: christmas_new_year
+expiry_date: 2027-01-05
+source_url: https://platform.vidu.com/
+verified_date: 2026-12-22
+description: Credits for the Vidu video and real-time generation API. The 50% cut is on the new user pack; the larger one-time packs are 20% to about 45% off.
