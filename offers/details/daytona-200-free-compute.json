@@ -17,6 +17,12 @@
       "url": "https://www.daytona.io/docs/billing",
       "title": "Billing | Daytona",
       "text": "Free credit balance: the amount of free credits; not available for GPU sandboxes. Daytona consumes free credits before paid credits."
+    },
+    {
+      "type": "link",
+      "url": "https://www.daytona.io/docs/en/billing/",
+      "title": "Billing | Daytona",
+      "text": "Free credit balance : the amount of free credits; not available for GPU sandboxes"
     }
   ]
 }

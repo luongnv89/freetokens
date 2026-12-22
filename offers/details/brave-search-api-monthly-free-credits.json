@@ -30,6 +30,12 @@
       "url": "https://brave.com/search/api/",
       "title": "Brave Search API FAQ — third-party copyright",
       "text": "The Brave Search API does not grant any rights to third-party content such as webpages. Customers who access URLs displayed in the Brave Search API must ensure their access to those webpages complies with the copyright terms of the page publishers."
+    },
+    {
+      "type": "link",
+      "url": "https://api-dashboard.search.brave.com/documentation/pricing",
+      "title": "Pricing - Brave Search API",
+      "text": "Includes free $5 in credits every month."
     }
   ]
 }

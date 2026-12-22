@@ -24,6 +24,18 @@
       "url": "https://docs.llm7.io/guides/models-api",
       "title": "Models API - LLM7.io Documentation",
       "text": "turbo models are fast models available with free API tokens, subject to the free-tier rate and token limits. data[].usage_based_only: true means the model is only available through paid usage accounting, such as a Pro allowance or topped-up balance. data[].pricing: Per-model pricing metadata used to calculate request cost for paid usage and paid allowance accounting."
+    },
+    {
+      "type": "link",
+      "url": "https://raw.githubusercontent.com/chigwell/llm7.io/main/TERMS.md",
+      "title": "Terms of Service (LLM7.io)",
+      "text": "Pay-as-you-go usage is charged at the applicable model rates and is subject to available account balance"
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/chigwell/llm7.io/commit/1079e97",
+      "title": "fix(docs): revise service descriptions in privacy policy, terms, and … · chigwell/llm7.io@1079e97 · GitHub",
+      "text": "Use an API token and funded account to call the service"
     }
   ]
 }
