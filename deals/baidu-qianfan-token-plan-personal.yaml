@@ -1,12 +1,12 @@
-# Verified 2026-12-19 against https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6 ("活动二｜双十二新老用户专享 活动期间，积分制新客首购低至 5 折 ，老客首次续费享 6 折" / "活动时间：2026-11-06 0:00 至 2026-12-21 23:59；仅适用「积分制」套餐。")
-title: Baidu Qianfan Token Plan Personal — Double 12 first-purchase price
+# Verified 2026-12-22 against https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6 ("活动二｜限时福利，新老用户专享 活动期间，积分制新客首购低至 5 折 ，老客首次续费享 6 折" / "Lite 19.9元 11,500 首购 5 折" / "活动时间：2026-11-06 0:00 至 2027-1-14 23:59；仅适用「积分制」套餐。"). The end moved from 21 December to 14 January.
+title: Baidu Qianfan Token Plan Personal — first-purchase price
 provider: Baidu AI Cloud
 category: ai_tool_api
 discount: Up to 50% off the first purchase of credit-based plans
 regular_price: Lite 39 CNY/month
 deal_price: Lite 19.9 CNY first purchase
 occasion: other
-expiry_date: 2026-12-21
+expiry_date: 2027-01-14
 source_url: https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6
-verified_date: 2026-12-19
+verified_date: 2026-12-22
 description: Qianfan model subscription for AI coding and agent tools. Returning customers pay 60% of the price on their first renewal. Credit-based (积分制) plans only.

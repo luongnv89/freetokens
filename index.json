@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:30:28Z",
+  "generated_at": "2026-12-22T18:23:14Z",
   "count": 431,
   "active_count": 334,
   "expired_count": 97,
@@ -6554,18 +6554,18 @@
     },
     {
       "kind": "deal",
-      "slug": "black-forest-labs-flux-3-1-video",
-      "title": "FLUX 3.1 Video API — 50% off",
-      "provider": "Black Forest Labs",
+      "slug": "flowith-yearly-plans",
+      "title": "Flowith yearly plans — Christmas Sale",
+      "provider": "Flowith",
       "category": "ai_tool_api",
-      "discount": "50% off FLUX 3.1 Video Quality and Video Fast per-second prices",
-      "regular_price": "$0.10/s (Video Fast, HD)",
-      "deal_price": "$0.05/s (Video Fast, HD)",
-      "occasion": "other",
+      "discount": "Pro yearly $198 (save $102), Ultimate yearly $468 (save $252)",
+      "regular_price": "$25/month (Pro)",
+      "deal_price": "$198/year (Pro)",
+      "occasion": "christmas_new_year",
       "expiry_date": "2026-12-23",
-      "source_url": "https://bfl.ai/pricing",
-      "verified_date": "2026-12-17",
-      "description": "Text/image-to-video and reference-to-video API pricing per video second; Video Quality HD is $0.06/s instead of $0.12/s; higher resolutions are also 50% off."
+      "source_url": "https://flowith.io/pricing/",
+      "verified_date": "2026-12-22",
+      "description": "AI canvas for generating images, video and text. Yearly plans renew at the same price. The page countdown ends at 16:00 UTC on 23 December."
     },
     {
       "kind": "deal",
@@ -6998,6 +6998,23 @@
     },
     {
       "kind": "deal",
+      "slug": "aunio-credit-packs",
+      "title": "Aunio credit packs — Christmas Sale",
+      "provider": "FineShare",
+      "category": "ai_tool_api",
+      "discount": "30% to 60% off one-time credit packs",
+      "regular_price": "$99.99 (200,000 credits)",
+      "deal_price": "$39.99 (200,000 credits)",
+      "promo_code": "XMASAUNIO60",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-15",
+      "expiry_date": "2026-12-26",
+      "source_url": "https://finevoice.ai/campaign/christmas",
+      "verified_date": "2026-12-22",
+      "description": "AI agents for voice, music and podcasts from the maker of FineVoice. Each pack has its own code; XMASAUNIO30, XMASAUNIO40 and XMASAUNIO50 cover the 18,000, 40,000 and 90,000 credit packs. Codes can end sooner once redemption limits are reached."
+    },
+    {
+      "kind": "deal",
       "slug": "singify-pro-annual",
       "title": "Singify Pro annual — Christmas Sale",
       "provider": "FineShare",
@@ -7297,21 +7314,6 @@
       "source_url": "https://elevenlabs.io/pricing",
       "verified_date": "2026-12-15",
       "description": "First-month offers can be used once. Creator monthly also has a first month at $11, then $22 per month."
-    },
-    {
-      "kind": "deal",
-      "slug": "designs-ai-plus",
-      "title": "Designs.ai Plus — 50% off",
-      "provider": "Designs.ai",
-      "category": "ai_tool_api",
-      "discount": "50% off the Plus plan",
-      "regular_price": "$39.00/month (Plus)",
-      "deal_price": "$19.50/month (Plus)",
-      "occasion": "other",
-      "expiry_date": "2026-12-30",
-      "source_url": "https://designs.ai/en/pricing",
-      "verified_date": "2026-12-22",
-      "description": "AI design suite by Pixlr for branding, images, video, slides and audio. Plus has 2,500 credits a month and 2 users."
     },
     {
       "kind": "deal",
@@ -7628,6 +7630,21 @@
     },
     {
       "kind": "deal",
+      "slug": "designs-ai-plus",
+      "title": "Designs.ai Plus — 50% off",
+      "provider": "Designs.ai",
+      "category": "ai_tool_api",
+      "discount": "50% off the Plus plan",
+      "regular_price": "$39.00/month (Plus)",
+      "deal_price": "$19.50/month (Plus)",
+      "occasion": "other",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://designs.ai/en/pricing",
+      "verified_date": "2026-12-22",
+      "description": "AI design suite by Pixlr for branding, images, video, slides and audio. Plus has 2,500 credits a month and 2 users."
+    },
+    {
+      "kind": "deal",
       "slug": "exemplary-ai-plans",
       "title": "Exemplary AI paid plans — Christmas sale",
       "provider": "Exemplary AI",
@@ -7667,6 +7684,21 @@
       "source_url": "https://fasteer.ai/en/christmas",
       "verified_date": "2026-12-21",
       "description": "Private AI workspace, also €99 for 6 months or €199 for 12 months, paid once and activated from 6 January 2027. After 3 or 6 months the Base plan renews at €24.50/month through December 2027; after 12 months at €49/month. VAT included."
+    },
+    {
+      "kind": "deal",
+      "slug": "fish-audio-annual-plans",
+      "title": "Fish Audio annual plans — Holiday Sale",
+      "provider": "Fish Audio",
+      "category": "ai_tool_api",
+      "discount": "50% off your first year on annual Creator plans",
+      "regular_price": "€13.49/month (Plus)",
+      "deal_price": "€59.50 first year (Plus)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://fish.audio/plan/",
+      "verified_date": "2026-12-22",
+      "description": "AI text to speech and voice cloning. Covers the Plus, Pro and Max plans billed yearly. Prices are in EUR because the page was read from France."
     },
     {
       "kind": "deal",
@@ -8447,6 +8479,22 @@
     },
     {
       "kind": "deal",
+      "slug": "firecut-yearly-plans",
+      "title": "FireCut yearly plans — End of Year offer",
+      "provider": "FireCut",
+      "category": "ai_tool_api",
+      "discount": "50% off every yearly plan",
+      "regular_price": "$34/month (Pro, yearly)",
+      "deal_price": "$17/month billed yearly (Pro)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://firecut.ai/pricing/all/",
+      "verified_date": "2026-12-22",
+      "description": "AI video editor plugin for Premiere Pro and DaVinci Resolve. Premiere Starter drops from $19 to $9.50 and Max from $59 to $29.50 a month on yearly billing."
+    },
+    {
+      "kind": "deal",
       "slug": "flexclip-annual-plans",
       "title": "FlexClip annual plans — Christmas sale",
       "provider": "FlexClip",
@@ -8540,15 +8588,15 @@
       "title": "Off Grid AI Pro lifetime — limited price",
       "provider": "Off Grid AI",
       "category": "ai_subscription",
-      "discount": "Pro for life at $43.99 instead of $119",
+      "discount": "Pro for life at $39.99 instead of $119",
       "regular_price": "$119 one-time",
-      "deal_price": "$43.99 one-time",
+      "deal_price": "$39.99 one-time",
       "occasion": "other",
       "expiry_date": "2027-01-02",
       "expiry_note": "The page names no end date and says the price rises every 43 sales; the Christmas and New Year window end (2 Jan) is used.",
       "source_url": "https://getoffgridai.co/pro/",
       "verified_date": "2026-12-22",
-      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The next price step shown is $45.99."
+      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The next price step shown is $41.99."
     },
     {
       "kind": "deal",
@@ -8985,6 +9033,22 @@
     },
     {
       "kind": "deal",
+      "slug": "black-forest-labs-flux-3-1-video",
+      "title": "FLUX 3.1 Video API — launch discount",
+      "provider": "Black Forest Labs",
+      "category": "ai_tool_api",
+      "discount": "50% off list price until 23 Dec, then 25% off until 6 Jan",
+      "regular_price": "$0.10/s (Video Fast, HD)",
+      "deal_price": "$0.05/s until 23 Dec (Video Fast, HD)",
+      "occasion": "other",
+      "start_date": "2026-12-09",
+      "expiry_date": "2027-01-06",
+      "source_url": "https://docs.bfl.ai/release-notes",
+      "verified_date": "2026-12-22",
+      "description": "Text/image-to-video and reference-to-video API pricing per video second; Video Quality HD is $0.06/s instead of $0.12/s until 23 December. The discount applies automatically."
+    },
+    {
+      "kind": "deal",
       "slug": "fal-flux-3-1-video",
       "title": "FLUX 3.1 Video on fal — launch pricing",
       "provider": "fal",
@@ -9083,6 +9147,21 @@
       "source_url": "https://cartpilot.ai/pricing/",
       "verified_date": "2026-12-22",
       "description": "AI sales agent for online stores that helps shoppers find products, get answers and add items to cart. Monthly plans are 25% off the first month."
+    },
+    {
+      "kind": "deal",
+      "slug": "storepulse-tryaura-pro",
+      "title": "TryAura Pro plans — Holiday Surprise Sale",
+      "provider": "StorePulse",
+      "category": "ai_tool_api",
+      "discount": "30% to 45% off Pro plans, annual and lifetime",
+      "regular_price": "$39/year (Starter)",
+      "deal_price": "$28/year (Starter, first year)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-08",
+      "source_url": "https://storepulse.co/plugins/tryaura/pricing/",
+      "verified_date": "2026-12-22",
+      "description": "AI product images and video for WooCommerce stores, using your own Gemini API key. Starter 30% off, Professional 35% off, Agency 40% off yearly or 45% off lifetime. Annual plans renew at the regular price."
     },
     {
       "kind": "deal",
@@ -9234,6 +9313,21 @@
       "source_url": "https://fal.ai/models/alibaba/happy-wan/image-to-video",
       "verified_date": "2026-12-18",
       "description": "Pay-per-use generative media API. The HappyWan (Wan 4.0) video endpoints are cut until 14 Jan 2027 at 00:00 UTC, so 13 Jan is the last full day."
+    },
+    {
+      "kind": "deal",
+      "slug": "baidu-qianfan-token-plan-personal",
+      "title": "Baidu Qianfan Token Plan Personal — first-purchase price",
+      "provider": "Baidu AI Cloud",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off the first purchase of credit-based plans",
+      "regular_price": "Lite 39 CNY/month",
+      "deal_price": "Lite 19.9 CNY first purchase",
+      "occasion": "other",
+      "expiry_date": "2027-01-14",
+      "source_url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+      "verified_date": "2026-12-22",
+      "description": "Qianfan model subscription for AI coding and agent tools. Returning customers pay 60% of the price on their first renewal. Credit-based (积分制) plans only."
     },
     {
       "kind": "deal",
