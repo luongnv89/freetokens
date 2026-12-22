@@ -2,11 +2,98 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-21T18:17:23Z — 132 of 325 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-22T02:09:49Z — 136 of 334 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### VLM Run Starter — $10 Free Signup Balance
+- Provider: VLM Run
+- Category: api_provider
+- Amount: $10 USD free signup balance on the $0/mo pay-as-you-go Starter plan, up to 10 requests/min, no card required
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://vlm.run/pricing
+- Page: https://freetokens.custats.info/offers/vlm-run-starter-10-signup-balance.html
+- Summary: VLM Run's Starter plan is $0/mo pay-as-you-go with usage billed in USD. Every account starts with a $10 USD balance, no card required. Starter is capped at up to 10 requests/min.
+### Vaaya Free LLM API — 200,000 Tokens a Day
+- Provider: Vaaya
+- Category: api_provider
+- Amount: 200,000 free tokens a day and 30 requests a minute on one OpenAI-compatible key for four open models (DeepSeek V4.1 Flash, GPT-OSS 120B, Gemma 4 26B, GPT-OSS 20B); no card; one key per GitHub account at least 90 days old
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://vaaya.ai/free-llm-api
+- Page: https://freetokens.custats.info/offers/vaaya-free-llm-api-200k-tokens-day.html
+- Summary: Vaaya gives one free API key per GitHub account (account at least 90 days old) for four open models through an OpenAI-compatible endpoint: DeepSeek V4.1 Flash, GPT-OSS 120B, Gemma 4 26B and GPT-OSS 20B. The allowance is 200,000 tokens a day and 30 requests a minute, resetting at midnight IST, with embeddings, speech and transcription on the same key. No card; prompts are never used for training. Newer GitHub accounts work after a one-time ₹99 UPI or $1 card payment. Free while we can afford it; Vaaya says it will email first if limits change.
+- Claim steps: Sign in to Vaaya and connect a GitHub account that is at least 90 days old. | Your key appears in about 30 seconds at vaaya.ai/free-llm-api/key.
+### Unstructured Personal Plan — $150 One-Time Credit
+- Provider: Unstructured
+- Category: api_provider
+- Amount: $150 in credit, one time, on the Personal plan; no card required
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://unstructured.io/pricing
+- Page: https://freetokens.custats.info/offers/unstructured-personal-150-credit.html
+- Summary: Unstructured's Personal plan (for building on your own) includes $150 in credit, one time, with no card required. Balance can be added any time, from $50.
+- Claim steps: Open https://unstructured.io/pricing | Choose the Personal plan and select Get Started | Create an account; the one-time $150 credit applies without a card
+### Linkup Search API — $20 Free Credit Every Month
+- Provider: Linkup
+- Category: api_provider
+- Amount: $20 of free credit, topped back up to $20 each month (about 4,000 standard-depth searches) for accounts signing up with a professional email address
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.linkup.so/pricing
+- Page: https://freetokens.custats.info/offers/linkup-search-api-monthly-free-credit.html
+- Summary: Linkup's pricing page says accounts that sign up with a professional email address receive $20 of free credit, topped back up to $20 each month, about 4,000 searches at the standard depth. Standard search costs $0.005 per call ($5 per 1,000). Startups can apply separately for up to $20,000 in free credits.
+- Claim steps: Sign up for Linkup with a professional email address | Use the $20 monthly free credit on the Search, Fetch or Research endpoints
+### HPC-AI Fine-Tuning — $5 Free Credits for New Accounts
+- Provider: HPC-AI
+- Category: api_provider
+- Amount: $5.00 in free credits added automatically to new accounts to test the Fine-Tuning SDK workflow, no credit card needed up front
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.hpc-ai.com/fine-tuning
+- Page: https://freetokens.custats.info/offers/hpc-ai-fine-tuning-5-free-credits.html
+- Summary: HPC-AI's Fine-Tuning page says new accounts automatically receive free credits ($5.00) to get started, so users can test the SDK workflow without adding a credit card immediately. Separately, the Model APIs launch blog offers $2 in free credits to all users.
+### Experiential Labs Free Plan — 1M Tokens a Day
+- Provider: Experiential Labs
+- Category: api_provider
+- Amount: 1M free tokens a day shared across core models (GPT-6 Luna, DeepSeek V4.1 Flash 1017, Clef), 10 RPM and 250K TPM per core model, 5K logged requests/mo and 1 GB log storage; card verified with a $1 hold that drops off automatically
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://experientiallabs.ai/pricing
+- Page: https://freetokens.custats.info/offers/experiential-labs-free-1m-tokens-day.html
+- Summary: Experiential Labs' $0/mo Free plan includes 1M free tokens a day shared across core models GPT-6 Luna, DeepSeek V4.1 Flash 1017 and Clef, at 10 RPM and 250K TPM per core model (global 240 RPM and 4M TPM). It includes 5K logged requests/mo and 1 GB log storage, with no monthly credits; other models are pay as you go. The card is verified with a $1 hold that drops off automatically.
+### CLōD Free Models — 200K Tokens/Day
+- Provider: CLōD
+- Category: api_provider
+- Amount: Free text models: 50 requests and 200K tokens per day; 3 free videos and 5 free images per user per day
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://clod.io/docs/quickstart
+- Page: https://freetokens.custats.info/offers/clod-free-models-daily-allowance.html
+- Summary: CLōD's quickstart docs list a daily free allowance: free text models get 50 requests and 200K tokens per day, free video gets 3 videos per user per day, and free images get 5 per user per day plus 5 free premium images per user lifetime. Free models are marked on the models page. Pay-as-you-go top-ups start at $5.
+- Claim steps: Pick a model marked free on the models page (app.clod.io/models) | Call it within the daily free limits
+### AetherComputee Free Tier — 50M Tokens per Month
+- Provider: AetherComputee
+- Category: api_provider
+- Amount: 50M tokens per month (5M/day claimed manually in the dashboard); 5 RPM, 5 concurrent requests
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://aethercomputee.com/pricing
+- Page: https://freetokens.custats.info/offers/aethercomputee-free-tier-50m-tokens.html
+- Summary: AetherComputee is an OpenAI-compatible API gateway. Its Free plan ($0.00/mo) gives 50M monthly tokens, claimed as 5M per day by clicking Claim 5M Daily Tokens once per day in the dashboard after midnight IST. Limits are 5 RPM and 5 concurrent requests; no credit card required. The free tier includes GLM 5.3 Flash, DeepSeek V4.1 Flash and MiMo 2.6 Flash; GLM 5.4 and Claude Fable 5.2 share a 1M TPD / 1,000 RPD free quota.
+- Claim steps: Create an account and generate an API key in the AetherComputee Console | Click Claim 5M Daily Tokens once per day in the dashboard after midnight IST | Call the OpenAI-compatible API with your key
+### 100milionseek DeepSeek V4.1 Flash API — 100M Free Tokens
+- Provider: 100milionseek
+- Category: api_provider
+- Amount: 100,000,000 tokens once at sign-up (no refill); 5 requests/min, 5 concurrent
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://100milionseek.top/docs
+- Page: https://freetokens.custats.info/offers/100milionseek-deepseek-v4-1-flash-100m-tokens.html
+- Summary: 100milionseek serves the DeepSeek V4.1 Flash 1214 model through its own API and states it is not affiliated with DeepSeek or OpenAI. A free account gets 100,000,000 tokens once, at sign-up; they do not refill. Free-plan limits are 5 requests per minute and 5 concurrent requests. Its privacy page says request and response records are kept for building datasets for training AI models, and datasets may be shared with third parties.
+- Claim steps: Open https://100milionseek.top/docs and select Get started (/signup) | Sign up and start the free trial on the Billing tab
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -1242,56 +1329,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/nebius-ai-builder-program.html
 - Summary: The Nebius AI Builder Program is a free membership layer for AI builders. After completing the registration form and verifying your email (double opt-in), members receive promotional credit codes for USD $25 in Nebius Token Factory credits and USD $25 in Tavily partner credits; both expire 90 days from issuance. Programme credits cannot be used for production workloads, large-scale commercial deployment, or revenue-generating activity beyond prototyping and experimentation. Nebius marketing cites $400+ in total credits and discounts across partners (LangChain, Toloka, and more), plus member-rate $1 certifications, office hours, and community benefits. One account per verified email; disposable email domains are blocked and corporate/educational addresses preferred. Distinct from the existing $1 Nebius Token Factory trial credit.
 - Claim steps: Complete the Builder Program registration form (name, email, company or university, role, country, what you are building) and accept the program terms. | Verify your email via the double opt-in message — membership activates only after verification. | Redeem the issued promo codes: $25 for Nebius Token Factory and $25 for Tavily. Credits expire 90 days from issuance. | Use Programme credits for prototyping and experimentation, not production workloads, large-scale commercial deployment, or revenue-generating activity beyond that scope.
-### NagaAI Free Plan — Free Models API Access
-- Provider: NagaAI
-- Category: api_provider
-- Amount: $0 Free plan with API access to free models only, rate-limited to 10 requests/minute and 100 requests/day
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-21 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://naga.ac/pricing
-- Page: https://freetokens.custats.info/offers/naga-ai-free-models-plan.html
-- Summary: NagaAI's Free plan costs $0 and gives access to its zero-cost models only (the pricing page says 15+ models), with rate limits of 10 requests per minute and 100 requests per day. Paid pay-as-you-go unlocks the full catalog. API keys are created from the NagaAI dashboard.
-- Claim steps: Sign up at naga.ac via 'Get started for free' | Create an API key on the dashboard API Keys page | Call free models within 10 RPM / 100 RPD
-### Murf Startup Incubator Program
-- Provider: Murf AI
-- Category: startup_program
-- Amount: $1,500 free TTS/voice API credits for 3 months (one-time; overage $0.03/1K characters)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-21 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://murf.ai/startup-program
-- Page: https://freetokens.custats.info/offers/murf-startup-incubator-program.html
-- Summary: Murf's Startup Incubator Program gives early-stage startups $1,500 in free Murf API (TTS/voice) credits for a 3-month period, one-time only. Overage beyond the credits is charged at $0.03 per 1,000 characters. Eligibility: under 10 years since incorporation, fewer than 100 employees, a fully functioning company website, and a valid use case for the Murf API. Applications are reviewed; the page gives 1–2 days in the process section and up to one week in the application FAQ. The application is a HubSpot form. Continued usage after the three-month period requires upgrading to Pay-As-You-Go; confirm account billing before continuing. The linked form requires a work email and phone; LinkedIn is optional.
-- Claim steps: Open Apply Now at murf.ai/startup-program. Prepare your work email, phone, company website, founding year, location, headcount and product/API use case; the linked HubSpot form requires them. LinkedIn is optional. | Meet criteria: under 10 years since incorporation, fewer than 100 employees, functioning company website, valid Murf API use case (no reselling/non-compliant use). | Wait for application review: the process section says 1–2 days, while the application FAQ says within one week. On approval the credit plan is activated and $1,500 added to your account.
-### Munito AI Free Tier — 2M-4M Tokens a Day per Model
-- Provider: Munito AI
-- Category: api_provider
-- Amount: Free tier on spare capacity (verified phone number required): 2,000,000 tokens a day each for DeepSeek-V4.1-Flash-1017 (incl. abliterated), DeepSeek-V4-Flash and GLM-5.3-Flash; 4,000,000 tokens a day for each other chat model; resets 00:00 UTC
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-21 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://docs.munito.ai/rate-limits
-- Page: https://freetokens.custats.info/offers/munito-ai-free-tier.html
-- Summary: Munito AI is an EU open-model inference API. Its Free tier ($0) runs on spare capacity at lower priority than paid traffic and needs a verified phone number. Each free organization can use each chat model up to a daily token cap: 2,000,000 tokens a day for deepseek-v4.1-flash-1017, its abliterated variant, glm-5.3-flash and deepseek-v4-flash, and 4,000,000 tokens a day for each other chat model. Input, cache reads and output count; limits reset at 00:00 UTC; requests use up to 256,000 tokens of context. Free limits do not rise automatically; adding credits lifts them.
-- Claim steps: Open munito.ai/pricing and choose Start free | Verify a phone number for the account | Create an API key in the console and call free-tier chat models within the daily token caps
-### ModelRunner Open Source Program — $25–$500 One-Time API Credit
-- Provider: ModelRunner
-- Category: oss_program
-- Amount: One-time API credit for OSS maintainers: Starter $25–$50 (100–1,000 stars), Growth $75–$150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–$500 (10,000+ stars); credits expire 365 days after they are added and cannot be used with coding assistants or AI coding agents
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-21 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://modelrunner.ai/oss-program
-- Page: https://freetokens.custats.info/offers/modelrunner-oss-program-credits.html
-- Summary: ModelRunner's Open Source Program gives maintainers a one-time credit of $25 to $500 for image, video, audio, 3D and language models. Tiers: Starter $25–50 (100–1,000 GitHub stars), Growth $75–150 (1,000–10,000 stars or 100k+ monthly downloads), Flagship $200–500 (10,000+ stars or ecosystem-critical infrastructure); stars are a first-pass signal, not the whole decision. Eligibility: primary or core maintainer; public project under an OSI-approved license; a commit within the last 3 months; one application per project from the email on your ModelRunner account; toy projects, demos and star-farmed repositories are not eligible. Credits expire 365 days after they are added, do not renew automatically, cannot be used with coding assistants or AI coding agents, and cover building, testing and demoing the integration, not a free hosted public AI service. The credit is added only after ModelRunner's integration pull request is merged, and the README badge must stay visible while the grant is active (removing it pauses the grant). A person reads every application and usually replies within 3–5 business days.
-- Claim steps: Submit the application form on the official page with your repository, your role, and where AI providers plug into the code | ModelRunner's engineers write the integration and open a pull request | Review and merge the pull request; once it merges, the credit is added to your ModelRunner account | Add the README badge and keep it visible while the grant is active
-### ModelBridge Free Tier
-- Provider: ModelBridge
-- Category: api_provider
-- Amount: 500K tokens/month free + 500K welcome bonus; OpenAI-compatible API gateway for Chinese LLMs (DeepSeek, Qwen, GLM, Kimi)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-21 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://aibridge-api.com/pricing.html
-- Page: https://freetokens.custats.info/offers/modelbridge-free-tier.html
-- Summary: ModelBridge (aibridge-api.com) free tier: 500,000 tokens per month at $0 plus a one-time 500K welcome bonus, all models included. OpenAI-compatible gateway focused on Chinese LLMs (DeepSeek, Qwen, GLM, Kimi/Moonshot) on Hong Kong nodes.
-- Claim steps: Create a free account on aibridge-api.com — no credit card for the free tier. | Use the OpenAI-compatible API endpoint with your ModelBridge key.
 
 ## Community offers (not verified by freetokens)
 
@@ -1300,17 +1337,6 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Mistral Vibe Pro free for 1 month — code MISTRALVIBE (Europe)](https://freetokens.custats.info/offers/mistral-vibe-pro-mistralvibe-code.html): Mistral AI — One month of Vibe Pro free with code MISTRALVIBE (builders in Europe) · community promo_code — not verified by freetokens · shared by @MistralAI (Mistral AI) on 2026-11-23: https://x.com/MistralAI/status/2124905610386780451 · code: MISTRALVIBE · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-23
 - [Devin Bots giveaway — pitch Poke for up to $10,000 in credits](https://freetokens.custats.info/offers/devin-bots-poke-giveaway.html): Cognition (Devin) — up to $10,000 per account (10,000 accounts) · community giveaway — not verified by freetokens · shared by @walden_yan (Walden) on 2026-11-18: https://x.com/walden_yan/status/2123163580778635579 · 10000 codes · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
-
-
-## Deals (discounts on paid plans, not free)
-
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 2 of 148 deals: free offers get the 200KB llms-full budget first.
-
-- [Baidu Qianfan Token Plan Personal — Double 12 first-purchase price](https://freetokens.custats.info/deals/baidu-qianfan-token-plan-personal.html): Baidu AI Cloud — kind=deal · discount: Up to 50% off the first purchase of credit-based plans · price: Lite 19.9 CNY first purchase (regular Lite 39 CNY/month) · occasion=other · category=ai_tool_api · ends 2026-12-21 · last_checked=2026-12-19 · source: https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6
-- [DreamHost Hermes Agent VPS — Holiday Sale](https://freetokens.custats.info/deals/dreamhost-hermes-agent-vps.html): DreamHost — kind=deal · discount: Up to 75% off VPS plans for the first 2 years (Stack 4 75%, Stack 8 68%) · price: €3.99/mo for the first 2 years (Stack 4) · occasion=christmas_new_year · category=agent_compute · ends 2026-12-21 · last_checked=2026-12-19 · source: https://www.dreamhost.com/hosting/vps/hermes-agent/
-
-
-This export omits all 14 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
 
 ## Pages
 

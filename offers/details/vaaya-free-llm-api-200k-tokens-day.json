@@ -1,0 +1,21 @@
+{
+  "summary": "Vaaya gives one free API key per GitHub account (account at least 90 days old) for four open models through an OpenAI-compatible endpoint: DeepSeek V4.1 Flash, GPT-OSS 120B, Gemma 4 26B and GPT-OSS 20B. The allowance is 200,000 tokens a day and 30 requests a minute, resetting at midnight IST, with embeddings, speech and transcription on the same key. No card; prompts are never used for training. Newer GitHub accounts work after a one-time ₹99 UPI or $1 card payment. Free while we can afford it; Vaaya says it will email first if limits change.",
+  "claim_steps": [
+    "Sign in to Vaaya and connect a GitHub account that is at least 90 days old.",
+    "Your key appears in about 30 seconds at vaaya.ai/free-llm-api/key."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://vaaya.ai/free-llm-api",
+      "title": "Free LLM API Key: 200,000 Tokens a Day, No Card · Vaaya",
+      "text": "200,000 tokens a day and 30 requests a minute. The count resets at midnight IST. One free AI API key for four open models, through an OpenAI-compatible endpoint. No card, and your prompts are never used for training. One free key per GitHub account. The account must be at least 90 days old."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21",
+      "title": "Release Free AI this week (2026-12-21) · yanstd888/awesome-free-ai",
+      "text": "New: Vaaya: 200,000 tokens/day, 30 req/min, four open models, no card. Entry (checked 16 Dec 2026) quotes vaaya.ai: \"200,000 tokens a day and 30 requests a minute.\" Requires GitHub account at least 90 days old; \"Free-tier prompts are not used for training.\""
+    }
+  ]
+}
