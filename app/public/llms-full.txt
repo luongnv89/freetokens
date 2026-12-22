@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-22T03:07:21Z — 134 of 334 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-22T03:17:42Z — 134 of 334 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -1309,7 +1309,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://docs.munito.ai/rate-limits
 - Page: https://freetokens.custats.info/offers/munito-ai-free-tier.html
-- Summary: Munito AI is an EU open-model inference API. Its Free tier ($0) runs on spare capacity at lower priority than paid traffic and needs a verified phone number. Each free organization can use each chat model up to a daily token cap: 2,000,000 tokens a day for deepseek-v4.1-flash-1017, its abliterated variant, glm-5.3-flash and deepseek-v4-flash, and 4,000,000 tokens a day for each other chat model. Input, cache reads and output count; limits reset at 00:00 UTC; requests use up to 256,000 tokens of context. Free limits do not rise automatically; adding credits lifts them.
+- Summary: Munito AI is an EU open-model inference API. Its Free tier ($0) runs on spare capacity at lower priority than paid traffic and needs a verified phone number. Each free organization can use each chat model up to a daily token cap: 2,000,000 tokens a day for deepseek-v4.1-flash-1017, glm-5.3-flash and deepseek-v4-flash, and 4,000,000 tokens a day for each other chat model, except DeepSeek-V4.1-Flash-1017 Abliterated, which has no free tier. Input, cache reads and output count; limits reset at 00:00 UTC; requests use up to 256,000 tokens of context. Free limits do not rise automatically; adding credits lifts them.
 - Claim steps: Open munito.ai/pricing and choose Start free | Verify a phone number for the account | Create an API key in the console and call free-tier chat models within the daily token caps
 
 ## Community offers (not verified by freetokens)
