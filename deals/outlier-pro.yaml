@@ -1,11 +1,11 @@
-# Verified 2026-12-18 against https://outlier.host/ ("Buy Outlier Pro , 50% off, $19.50 until December 31"; page sale script: ["HOLIDAY", Date.UTC(2026, 11, 6, 8, 16, 44), Date.UTC(2027, 0, 1, 4, 59, 59)])
-title: Outlier Pro — 50% off until 31 December
+# Verified 2026-12-22 against https://outlier.host/ ("Holiday sale: 50% off Outlier, $19.50 until December 24 at midnight Eastern, with code HOLIDAY Copy applied for you when you press Buy."). The page now gives an earlier end date.
+title: Outlier Pro — 50% off until 24 December
 provider: Outlier
 category: ai_tool_api
 discount: 50% off Pro
 deal_price: $19.50 one-time
 occasion: other
-expiry_date: 2026-12-31
+expiry_date: 2026-12-24
 source_url: https://outlier.host/
-verified_date: 2026-12-18
+verified_date: 2026-12-22
 description: Local AI chat app and offline coding assistant for Apple Silicon Macs (M1 or newer, macOS 15 or later). The licence covers up to 3 Macs.

@@ -1,12 +1,12 @@
-# Verified 2026-11-28 against https://bemusic.ai/black-friday ("Yearly is 40% off the first year, monthly is 30% off the first month. After that, the regular price applies." / "ends at the end of Cyber Monday, November 30, 2026, Pacific Time." / Pro yearly "$384" → "$230.40")
-title: BeMusic AI plans — Black Friday
+# Verified 2026-12-22 against https://bemusic.ai/pricing ("Christmas Sale" / Creator "$72 billed for the first year · Renews at $120/year") and https://bemusic.ai/updates ("From now through January 4, yearly plans save up to 60% compared with paying monthly, and monthly plans are up to 40% off the first month." / "Ends January 4, Pacific time.")
+title: BeMusic AI plans — Christmas Sale
 provider: BeMusic AI
 category: ai_tool_api
-discount: 40% off the first year (yearly) or 30% off the first month (monthly)
-regular_price: $384/year (Pro)
-deal_price: $230.40 first year (Pro)
-occasion: black_friday
-expiry_date: 2026-11-30
-source_url: https://bemusic.ai/black-friday
-verified_date: 2026-11-28
-description: AI song generator, from text to a finished song with vocals. No code needed. Existing members qualify only when upgrading; credit packs are excluded.
+discount: Up to 40% off the first month, or Creator yearly at $72 for the first year
+regular_price: $120/year (Creator)
+deal_price: $72 first year (Creator)
+occasion: christmas_new_year
+expiry_date: 2027-01-04
+source_url: https://bemusic.ai/pricing
+verified_date: 2026-12-22
+description: AI song generator, from text to a finished song with vocals. The discount covers your first billing period only, then plans renew at the regular price. Credit packs are not included.
