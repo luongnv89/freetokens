@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T03:30:58Z",
-  "count": 436,
-  "active_count": 337,
+  "generated_at": "2026-12-23T08:20:37Z",
+  "count": 438,
+  "active_count": 339,
   "expired_count": 99,
   "offers": [
     {
@@ -27,6 +27,36 @@
       "amount": "Free ad-supported coding agent. In the US, UK, Canada, Australia, Ireland and France, 14 unmetered models (including GPT-6 Luna, GLM 5.3 Flash, DeepSeek V4.1 Flash 1214 and MiMo 2.6 Flash) plus up to 250 Theos a day for 22 frontier models; in other countries, 3 unmetered models",
       "expiry_date": null,
       "source_url": "https://deepai.org/chat/ai-code",
+      "verified_date": "2026-12-23",
+      "added_date": "2026-12-23",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "devin-holiday-bots-for-startups",
+      "title": "Devin Holiday Bots for Startups — $1,000 Bot Credits + Free Month of Max",
+      "provider": "Cognition (Devin)",
+      "category": "startup_program",
+      "amount": "$1,000 in Devin Bot credits at work, plus a free month of personal Devin Max and another $1,000 in Bot credits at home, for Devin for Startups members through Jan 3",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://devin.ai/startups",
+      "verified_date": "2026-12-23",
+      "added_date": "2026-12-23",
+      "verification": "social_proof",
+      "review_status": "under-review",
+      "signup": "required",
+      "status": "active"
+    },
+    {
+      "slug": "fireworks-free-training-inkling-2-small-glm-5-3-flash",
+      "title": "Free Training of Inkling 2 Small and GLM-5.3-Flash on Fireworks",
+      "provider": "Fireworks AI",
+      "category": "api_provider",
+      "amount": "Free Serverless Training (LoRA) of Inkling 2 Small and GLM-5.3-Flash through January 7, with no dollar or token cap; includes rollout sampling from your run's checkpoints while the run is active; 1 active free run per model per account, on spare capacity behind paid work",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
       "verified_date": "2026-12-23",
       "added_date": "2026-12-23",
       "verification": "social_proof",
