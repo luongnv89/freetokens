@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:27:28Z",
+  "generated_at": "2026-12-23T02:57:09Z",
   "count": 436,
   "active_count": 337,
   "expired_count": 99,
@@ -6657,6 +6657,21 @@
     },
     {
       "kind": "deal",
+      "slug": "foliosort-elite",
+      "title": "FolioSort Elite — Christmas",
+      "provider": "FolioSort",
+      "category": "ai_tool_api",
+      "discount": "Elite for €29.99 instead of €49.99",
+      "regular_price": "€49.99 one-time",
+      "deal_price": "€29.99 one-time",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-24",
+      "source_url": "https://www.foliosort.app/pricing",
+      "verified_date": "2026-12-23",
+      "description": "Photo organizer for Mac and Windows with on-device AI search and face grouping. Elite covers three devices; VAT may apply."
+    },
+    {
+      "kind": "deal",
       "slug": "getimg-ai-plans",
       "title": "getimg.ai plans — Holiday offer",
       "provider": "getimg.ai",
@@ -6670,6 +6685,21 @@
       "source_url": "https://getimg.ai/blog/getimg-ai-holiday-offer-2026",
       "verified_date": "2026-12-15",
       "description": "Creative AI studio for image, video, music and speech generation. Covers Entry, Core, Plus and Ultra; applied automatically at checkout for new subscriptions, not upgrades."
+    },
+    {
+      "kind": "deal",
+      "slug": "higgsfield-plus-ultra",
+      "title": "Higgsfield Plus and Ultra — Christmas",
+      "provider": "Higgsfield",
+      "category": "ai_tool_api",
+      "discount": "Up to 69% off premium plans",
+      "regular_price": "$387/mo (Ultra, 9,000 credits)",
+      "deal_price": "$119/mo billed yearly (Ultra, 9,000)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-24",
+      "source_url": "https://higgsfield.ai/",
+      "verified_date": "2026-12-23",
+      "description": "AI video and image generator. Plus is $30/mo billed yearly against a $59/mo list price. Prices are for customers in the United States and can differ elsewhere."
     },
     {
       "kind": "deal",
@@ -6815,6 +6845,22 @@
       "source_url": "https://www.getgenie.ai/pricing/",
       "verified_date": "2026-12-21",
       "description": "AI writing and SEO assistant for WordPress. The 50% cut is on annual billing; the end date comes from the pricing page's holiday countdown (25 Dec, 23:59 UTC+6)."
+    },
+    {
+      "kind": "deal",
+      "slug": "heynews-monthly-plans",
+      "title": "HeyNews monthly plans — Christmas",
+      "provider": "HeyNews",
+      "category": "ai_tool_api",
+      "discount": "30% off your first 12 monthly payments",
+      "regular_price": "$29/month (Solo)",
+      "promo_code": "CHRISTMAS30",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-18",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://heynews.co/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI writers that draft newsletters in your own voice. The code applies to monthly billing."
     },
     {
       "kind": "deal",
@@ -7344,6 +7390,20 @@
       "source_url": "https://picsart.com/holiday-sale-terms/",
       "verified_date": "2026-12-22",
       "description": "AI photo and video editor with image and video generation. For new Ultra annual subscribers, Pro to Ultra annual upgrades, and higher Ultra annual credit packs, bought on the Picsart website (not the app stores). Applied automatically at checkout, no code. Ends 11:59 p.m. PT on 28 Dec."
+    },
+    {
+      "kind": "deal",
+      "slug": "visualgpt-pro-annual",
+      "title": "VisualGPT Pro annual — Christmas",
+      "provider": "VisualGPT",
+      "category": "ai_tool_api",
+      "discount": "Save $36 on the regular annual price of Pro",
+      "deal_price": "$204/year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-28",
+      "source_url": "https://visualgpt.io/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI image and video generator and editor. Pro includes 2,000 credits a month. The page's \"Up to 92% OFF\" compares with a $200 monthly list price, so the saving on the regular annual price is used here."
     },
     {
       "kind": "deal",
@@ -8524,6 +8584,40 @@
     },
     {
       "kind": "deal",
+      "slug": "cloudways-managed-ai-agents",
+      "title": "Cloudways Managed AI Agents — Year-end offer",
+      "provider": "Cloudways",
+      "category": "agent_compute",
+      "discount": "40% off for 3 months",
+      "regular_price": "$9.99/month",
+      "deal_price": "$5.99/month",
+      "promo_code": "WELCOME27",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.cloudways.com/en/promo-code.php",
+      "verified_date": "2026-12-23",
+      "description": "Managed hosting for OpenClaw and Hermes agents. The code is for new customers and also covers the other Cloudways plans."
+    },
+    {
+      "kind": "deal",
+      "slug": "deepai-plans",
+      "title": "DeepAI plans — Holiday sale",
+      "provider": "DeepAI",
+      "category": "ai_subscription",
+      "discount": "30% off any plan",
+      "regular_price": "$89.99/year (Pro)",
+      "deal_price": "$62.99 first year (Pro)",
+      "promo_code": "HOLIDAY30",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-22",
+      "expiry_date": "2027-01-02",
+      "source_url": "https://deepai.org/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI chat, image, video, music and voice tools in one subscription. Yearly plans renew at the regular price."
+    },
+    {
+      "kind": "deal",
       "slug": "firecut-yearly-plans",
       "title": "FireCut yearly plans — End of Year offer",
       "provider": "FireCut",
@@ -8612,6 +8706,21 @@
       "source_url": "https://image2ai.cloud/ai-image-generator-christmas-sale",
       "verified_date": "2026-12-19",
       "description": "AI image generator. The discount is applied automatically on the sale page; Basic, monthly plans and credit packs stay at regular prices."
+    },
+    {
+      "kind": "deal",
+      "slug": "linguise-translation-plans",
+      "title": "Linguise translation plans — Christmas and New Year",
+      "provider": "Linguise",
+      "category": "ai_tool_api",
+      "discount": "20% off all new translation plans",
+      "promo_code": "CHRISTMAS",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-21",
+      "expiry_date": "2027-01-02",
+      "source_url": "https://www.linguise.com/blog/deal/christmas-new-year-sale-2026/",
+      "verified_date": "2026-12-23",
+      "description": "AI website translation for WordPress, Shopify and other sites. The code works on new plan activations."
     },
     {
       "kind": "deal",
@@ -8848,6 +8957,23 @@
     },
     {
       "kind": "deal",
+      "slug": "rewritebar-licenses",
+      "title": "RewriteBar licenses — Christmas",
+      "provider": "RewriteBar",
+      "category": "ai_tool_api",
+      "discount": "30% off everything",
+      "regular_price": "$29 Standard; $59 Pro",
+      "deal_price": "$20.30 Standard; $41.30 Pro",
+      "promo_code": "XMAS2026",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-10",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://rewritebar.com/pricing",
+      "verified_date": "2026-12-23",
+      "description": "Mac menu-bar app that rewrites, fixes and translates selected text in any app with cloud or local AI models. The code also covers extra devices and the yearly Gateway."
+    },
+    {
+      "kind": "deal",
       "slug": "sidekick-premium",
       "title": "Sidekick Premium — Holiday and New Year sale",
       "provider": "Sidekick",
@@ -9048,6 +9174,21 @@
     },
     {
       "kind": "deal",
+      "slug": "vector-ink-lifetime",
+      "title": "Vector Ink Lifetime — Holiday sale",
+      "provider": "Vector Ink",
+      "category": "ai_tool_api",
+      "discount": "Lifetime for $49.99 instead of $59.99",
+      "regular_price": "$59.99 once",
+      "deal_price": "$49.99 once",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://vectorink.io/",
+      "verified_date": "2026-12-23",
+      "description": "Browser vector design tool with AI image-to-SVG, upscaling and an AI assistant."
+    },
+    {
+      "kind": "deal",
       "slug": "vidu-api-credit-packs",
       "title": "Vidu API credit packs — Christmas",
       "provider": "Vidu",
@@ -9106,6 +9247,21 @@
       "source_url": "https://fal.ai/flux-3.1-video",
       "verified_date": "2026-12-22",
       "description": "Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, Quality and Fast modes from 720p to 4K. A separate price cut from the one on the Black Forest Labs API."
+    },
+    {
+      "kind": "deal",
+      "slug": "mito-plans",
+      "title": "MITO plans — Christmas",
+      "provider": "MITO",
+      "category": "ai_tool_api",
+      "discount": "Up to 46% off new plans",
+      "regular_price": "$56/month (Individual)",
+      "deal_price": "$355.20 first year (Individual)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-06",
+      "source_url": "https://mito.ai/pricing/",
+      "verified_date": "2026-12-23",
+      "description": "AI video platform with an agent that directs image, video and voice models. Individual annual then renews at $444 a year; Team is $528 per seat for the first year, then $660. The offer ends at 11:59 pm Pacific on 6 January."
     },
     {
       "kind": "deal",

@@ -1,13 +1,14 @@
-# Verified 2026-12-03 against https://rewritebar.com/black-friday ("50 % off every license, extra devices, and Gateway." / "Ends December 3, 2026, 11:59 PM UTC")
-title: RewriteBar licenses — Black Friday
+# Verified 2026-12-23 against https://rewritebar.com/pricing ("Christmas Sale: 30% off everything. Code XMAS2026 is applied at checkout." / Standard "$29 $20.30 USD One-time" / Pro "$59 $41.30 USD One-time"; the page script gives endLabel "January 3, 2027")
+title: RewriteBar licenses — Christmas
 provider: RewriteBar
 category: ai_tool_api
-discount: 50% off every license, extra devices and Gateway
+discount: 30% off everything
 regular_price: $29 Standard; $59 Pro
-deal_price: $14.50 Standard; $29.50 Pro
-promo_code: BF2026
-occasion: black_friday
-expiry_date: 2026-12-03
-source_url: https://rewritebar.com/black-friday
-verified_date: 2026-12-03
-description: Mac menu-bar app that rewrites, fixes and translates selected text in any app with cloud or local AI models.
+deal_price: $20.30 Standard; $41.30 Pro
+promo_code: XMAS2026
+occasion: christmas_new_year
+start_date: 2026-12-10
+expiry_date: 2027-01-03
+source_url: https://rewritebar.com/pricing
+verified_date: 2026-12-23
+description: Mac menu-bar app that rewrites, fixes and translates selected text in any app with cloud or local AI models. The code also covers extra devices and the yearly Gateway.
