@@ -1,8 +1,8 @@
 # Hunted 2026-10-13 by offer-hunter; verified against https://liner.com/developers
 # ("Get up to $15 for free. No purchase necessary. Just add your card. Claim now")
 # Lead: https://pricingsaas.com/feed?dimension=ai-themes&category=credits
-# Unconfirmed 2026-12-23 (#988): https://liner.com/developers (static and rendered) shows no $15
-# offer, and https://liner.com/developers/docs/pricing says only "Credits are a prepaid balance
+# Unconfirmed 2026-12-23 (#988): the rendered https://liner.com/developers page shows no $15
+# offer (the banner strings remain in the page source only), and https://liner.com/developers/docs/pricing says only "Credits are a prepaid balance
 # used to pay for API use." Kept live; official silence is not an end notice.
 title: Liner API — Up to $15 Free Credits on Sign-up
 provider: Liner

@@ -3,7 +3,9 @@
 # Lead: https://cloud.mara.com/plans
 # Ended: rechecked 2026-12-23 (#988). https://cloud.mara.com/plans redirects to
 # https://www.mara.com/plans, which returns "404: Not Found"; https://cloud.mara.com/ and /docs
-# also redirect to the corporate site, whose home page and sitemap list no inference service. No
+# also redirect to the corporate site, whose home page and sitemap list no inference service; the
+# API host api.cloud.mara.com/v1/models also lands on a mara.com 404. Left over: MARA Cloud terms at
+# mara.com/legal/ai-policies and a docs copy on vercel.app. No
 # end date was published, so expiry_date is the day of the check.
 title: MARA Inference — $5 Free Credit
 provider: MARA
