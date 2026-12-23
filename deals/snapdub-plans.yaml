@@ -1,11 +1,12 @@
-# Verified 2026-11-28 against https://snapdub.ai/ ("Black Friday 20% off your first month on any plan with code BLACKFRIDAY20, until December 4.")
-title: SnapDub plans — Black Friday
+# Verified 2026-12-23 against https://snapdub.ai/pricing ("50% off your first year on any yearly plan with code CHRISTMAS50, until December 31." / "Annual billing is 2 months free: Starter $149.99 a year, Pro $329.99, Business $1199.99.")
+title: SnapDub yearly plans — Christmas
 provider: SnapDub
 category: ai_tool_api
-discount: 20% off your first month on any plan
-promo_code: BLACKFRIDAY20
-occasion: black_friday
-expiry_date: 2026-12-04
-source_url: https://snapdub.ai/
-verified_date: 2026-11-28
-description: AI clipping tool that turns long videos into short captioned clips. First month only.
+discount: 50% off your first year on any yearly plan
+regular_price: $149.99 a year (Starter)
+promo_code: CHRISTMAS50
+occasion: christmas_new_year
+expiry_date: 2026-12-31
+source_url: https://snapdub.ai/pricing
+verified_date: 2026-12-23
+description: AI clipping tool that turns long videos into short captioned clips. List prices are $329.99 a year for Pro and $1199.99 for Business. The page also says monthly Starter and Pro prices rise on 1 January.
