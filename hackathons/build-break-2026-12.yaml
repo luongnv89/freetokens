@@ -1,0 +1,16 @@
+# Verified 2026-12-23 against https://buildbreak.sh/, read with curl (page description) and through the r.jina.ai reader (rules and FAQ) (source_url; "Build Break is a five-week virtual build event, open to builders everywhere during Shipmas and into the new year. A new prize unlocks every Monday, with over $20,000 in prizes from Convex and our partners." — weekly prizes are announced each Monday, no per-place lines; "December 14 - January 15"; "Week 5 and the final deadline are Friday, January 15, 2027 at 5:00 PM PT."; no registration deadline stated; the page names no tracks, so the theme is its build brief "Build anything you like with Convex and the Build Break partner stack.")
+title: "Build Break"
+organizer: "Convex"
+url: https://buildbreak.sh/
+format: online
+location: null
+start_date: 2026-12-14
+end_date: 2027-01-15
+registration_deadline: null
+themes: ["Build anything you like with Convex"]
+prizes: {"lines": [], "total": "over $20,000 in prizes from Convex and our partners"}
+credits: "Daytona, Anchor Browser and Photon give credits to every builder. Other partner credits go to winning teams, in the weeks those credits are part of the prizes."
+eligibility: "You have to be 18 or older. Employees of Convex or a participating partner, and their immediate family, can't enter. It's not open in places where US or local law doesn't allow prize events, including Quebec, Russia, Crimea, Cuba, Iran, North Korea, Syria, and other OFAC-listed countries … Teams are two people max."
+existing_work_rule: "Can I enter an app I started before December 14? No. Your app has to be new."
+source_url: https://buildbreak.sh/
+verified_at: 2026-12-23

@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-23T03:30:58Z — 133 of 337 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-23T09:40:35Z — 133 of 337 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -1321,7 +1321,7 @@ Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, eac
 - [FolioSort Elite — Christmas](https://freetokens.custats.info/deals/foliosort-elite.html): FolioSort — kind=deal · discount: Elite for €29.99 instead of €49.99 · price: €29.99 one-time (regular €49.99 one-time) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-23 · source: https://www.foliosort.app/pricing
 
 
-This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
+This export omits all 20 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
 
 ## Pages
 

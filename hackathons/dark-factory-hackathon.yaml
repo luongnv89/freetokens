@@ -1,15 +1,15 @@
-# Verified 2026-12-17 against https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon (source_url; "BAND prizes 1st place $750", "$3,500 total prize pool", "Registration and submissions close Dec 21, 2026, 18:00 GMT+1"; existing_work_rule re-quoted from its "Allowed work" line, which replaced the 2026-12-01 wording "Design your band before kick-off. The run you submit starts at kick-off.")
+# Verified 2026-12-23 against https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon, fetched with curl (source_url; the close moved by one day: "Registration and submissions close Dec 22, 2026, 18:00 GMT+1", was Dec 21; the page now says "This hackathon has ended"; prizes unchanged, "$3,500" pool, BAND 1st place $750)
 title: "Dark Factory Hackathon"
 organizer: "Starfield Labs"
 url: https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
 format: online
 location: null
 start_date: 2026-12-14
-end_date: 2026-12-21
-registration_deadline: 2026-12-21
+end_date: 2026-12-22
+registration_deadline: 2026-12-22
 themes: ["Multi-agent systems", "Coding agents", "Open-weight models"]
 prizes: {"lines": ["BAND prizes: 1st place $750", "BAND prizes: 2nd place $500", "BAND prizes: 3rd place $250", "Starfield prizes (best builds on small models): 1st place $1,000", "Starfield prizes (best builds on small models): 2nd place $600", "Starfield prizes (best builds on small models): 3rd place $400"], "total": "$3,500 total prize pool"}
 eligibility: "Teams of 1-6, fully online, free to join."
 existing_work_rule: "Try seats, mandates and whole bands as much as you like. The run you submit happens in a fresh room and a fresh result repository, with any saved agent memory empty. … Open-source libraries, models and your own earlier tools are fine; say what you reused."
 source_url: https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon
-verified_at: 2026-12-17
+verified_at: 2026-12-23
