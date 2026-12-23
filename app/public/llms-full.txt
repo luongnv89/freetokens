@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-23T02:08:12Z — 134 of 337 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-23T02:18:18Z — 133 of 337 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -15,7 +15,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-23 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://plamo.preferredai.jp/api
 - Page: https://freetokens.custats.info/offers/plamo-api-free-plan.html
-- Summary: Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The terms require users to be 18 or older and resident in Japan, or a company in Japan.
+- Summary: Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The plan comparison marks commercial provision as a generative-AI service as not available on the Free plan. The terms require users to be 18 or older and resident in Japan, or a company in Japan.
 - Claim steps: Open the PLaMo API page at https://plamo.preferredai.jp/api and choose the Free plan (無料で始める). | Register in the PLaMo API console at https://console.platform.preferredai.jp/. The terms require you to be 18 or older and resident in Japan, or a company in Japan. | Create an API key in the console. | Call the OpenAI-compatible Chat Completions API with the model plamo-3.1-prime.
 ### Parasail for AI Startups — Up to $50K in Credits
 - Provider: Parasail
@@ -55,7 +55,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-23 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://www.akamai.com/cloud/start-ups/rise
 - Page: https://freetokens.custats.info/offers/akamai-rise-startup-program.html
-- Summary: Rise is Akamai Cloud's three-year start-up program. Approved companies get between $500 and $120,000 in cloud credits in the first year, then discounted cloud services in years two and three. Applicants must be early-stage, for-profit companies under seven years old, and existing customers are not eligible. First-year and unused credits do not roll over month to month or to later years, and usage above the monthly credit is billed. The page says credits apply to cloud services including virtual machines and cloud storage. Akamai's German Linode page for the program also lists GPUs, but the current English page does not, so confirm GPU coverage on the discovery call.
+- Summary: Rise is Akamai Cloud's three-year start-up program. Approved companies get between $500 and $120,000 in cloud credits in the first year, then discounted cloud services in years two and three. Applicants must be early-stage, for-profit companies under seven years old, and existing customers, resellers and managed service providers are not eligible. Akamai also looks for at least one of: paid employees besides the founders, active outside users, initial revenue or VC funding. First-year and unused credits do not roll over month to month or to later years, and usage above the monthly credit is billed. The page says credits apply to cloud services including virtual machines and cloud storage. Akamai's German Linode page for the program also lists GPUs, but the current English page does not, so confirm GPU coverage on the discovery call.
 - Claim steps: Create a new Akamai Cloud account with your corporate email address and a valid credit card; the email domain must match your company's website. | Complete the Rise intake form with details about your start-up and cloud needs. | Wait for the review; a status update comes within two weeks. | If selected, attend a brief discovery call with a team member to discuss your goals. | Once accepted, credits are added to your Akamai Cloud account.
 ### Zed Student Plan
 - Provider: Zed
@@ -1301,16 +1301,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/notion-education-plus.html
 - Summary: Notion gives eligible college/university students and teachers a free individual Education plan for a one-member workspace, with included pages & blocks, file uploads, 30-day version history and up to 100 guests. Eligibility requires an active WHED-recognized higher-education institution email as the account's main email; K–12 is not eligible. Each school email can claim the Education Plan once, for one workspace. Upgrading that workspace to Plus, Business or Enterprise permanently ends its Education eligibility. You must re-verify your status with your school email once a year; if you can no longer verify a valid education email, the workspace and content move to the Free plan. Claim the plan on web or desktop, not mobile.
 - Claim steps: Use your active WHED-recognized college/university email as the main email on your Notion account, and keep only one workspace member for the individual Education plan. K–12 is not eligible. | On web or desktop (not mobile), go to Settings → Upgrade plan → Get free Education plan. Each school email may claim once, for one workspace. | If your school is recognized, the upgrade applies automatically. If you meet the requirements but the option is missing, use the support contact linked in Notion's education help page. | Re-verify your education status with your school email once a year to keep the Education plan. If verification fails, the workspace moves to the Free plan. | Do not upgrade your Education workspace to Plus, Business or Enterprise expecting to return later: a paid-plan upgrade permanently ends that workspace's Education eligibility.
-### NeuralSpeak Free Plan
-- Provider: NeuralSpeak
-- Category: api_provider
-- Amount: Free plan: 500 NST/month (~40 min voice or ~1K texts), 1 service, 2 API keys
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-22 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://neuralspeak.ai/
-- Page: https://freetokens.custats.info/offers/neuralspeak-free-plan.html
-- Summary: NeuralSpeak's Free plan is $0/month with 500 NST (NeuralSpeak Tokens) included — roughly 40 minutes of voice or about 1,000 text exchanges — plus 1 service and 2 API keys, with STT/LLM/TTS orchestration, RAG, structured outputs, and analytics. No credit card required.
-- Claim steps: Sign up for the Free plan at neuralspeak.ai (/register or 'Start free'). | No credit card stated for the Free plan; once signed in, create a service and get API keys from the dashboard.
 
 ## Community offers (not verified by freetokens)
 
@@ -1319,6 +1309,12 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Mistral Vibe Pro free for 1 month — code MISTRALVIBE (Europe)](https://freetokens.custats.info/offers/mistral-vibe-pro-mistralvibe-code.html): Mistral AI — One month of Vibe Pro free with code MISTRALVIBE (builders in Europe) · community promo_code — not verified by freetokens · shared by @MistralAI (Mistral AI) on 2026-11-23: https://x.com/MistralAI/status/2124905610386780451 · code: MISTRALVIBE · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-23
 - [Devin Bots giveaway — pitch Poke for up to $10,000 in credits](https://freetokens.custats.info/offers/devin-bots-poke-giveaway.html): Cognition (Devin) — up to $10,000 per account (10,000 accounts) · community giveaway — not verified by freetokens · shared by @walden_yan (Walden) on 2026-11-18: https://x.com/walden_yan/status/2123163580778635579 · 10000 codes · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
+
+
+This export omits all 188 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+
+
+This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
 
 ## Pages
 
