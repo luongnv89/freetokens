@@ -50,6 +50,12 @@
       "url": "https://amd-aim.github.io/radeon-cloud-docs/",
       "title": "AMD Radeon Cloud | Radeon Cloud Docs",
       "text": "Models hosted by the platform behind an OpenAI-compatible API. Copy your API key and send a request, free."
+    },
+    {
+      "type": "link",
+      "url": "https://amd-aim.github.io/radeon-cloud-docs/api/terms/",
+      "title": "API terms of use | Radeon Cloud Docs",
+      "text": "Token Factory is free. Credits, quotas and rate limits are capacity controls,"
     }
   ]
 }

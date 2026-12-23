@@ -22,6 +22,18 @@
       "url": "https://freellm.net/changelog/2026-10",
       "title": "freellm.net changelog — October 2026",
       "text": "October 22, 2026 — New (OpenRouter, released Oct 21, 2026, all free): NVIDIA: Nemotron 3.5 Embed 8B (free) /models/openrouter/nvidia-nemotron-3-5-embed-8b-20261021; NVIDIA: Nemotron 3.5 Embed 1B (free) /models/openrouter/nvidia-nemotron-3-5-embed-1b-20261021"
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/nvidia/nemotron-3.5-embed-8b:free",
+      "title": "Nemotron 3.5 Embed 8B (free) - API Pricing & Providers | OpenRouter",
+      "text": "The pricing shown on this page for Nemotron 3.5 Embed 8B (free) is zero, so you are not charged for embedded tokens."
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/nvidia/nemotron-3.5-embed-1b:free",
+      "title": "Nemotron 3.5 Embed 1B (free) - API Pricing & Providers | OpenRouter",
+      "text": "The pricing shown on this page for Nemotron 3.5 Embed 1B (free) is zero, so you are not charged for embedded tokens."
     }
   ]
 }

@@ -10,7 +10,7 @@
       "type": "link",
       "url": "https://docs.munito.ai/rate-limits",
       "title": "API rate limits, 429 and 503 · Munito AI",
-      "text": "deepseek-ai/deepseek-v4.1-flash-1017, zai-org/glm-5.3-flash and deepseek-ai/deepseek-v4-flash: 2,000,000 tokens a day each. Each other chat model: 4,000,000 tokens a day. Input tokens, cache reads included, and output tokens count. The limits reset at 00:00 UTC. DeepSeek-V4.1-Flash-1017 Abliterated has no free tier."
+      "text": "Each organization can use each chat model up to a number of tokens a day: deepseek-ai/deepseek-v4.1-flash-1214, deepseek-ai/deepseek-v4.1-flash-1017, zai-org/glm-5.3-flash and deepseek-ai/deepseek-v4-flash: 1,000,000 tokens a day each. Each other chat model: 4,000,000 tokens a day."
     },
     {
       "type": "link",
@@ -28,13 +28,19 @@
       "type": "link",
       "url": "https://docs.munito.ai/changelog",
       "title": "Changelog · Munito AI",
-      "text": "DeepSeek-V4.1-Flash-1017 Abliterated has no free tier. An organization on the Free usage tier gets 403 with the code paid_tier_required"
+      "text": "(previously 4,000,000 for DeepSeek-V4.1-Flash-1214 and 2,000,000 for the others)"
     },
     {
       "type": "link",
       "url": "https://docs.munito.ai/pricing",
       "title": "Inference pricing · Munito AI",
       "text": "A new account with a verified phone number can use the free tier, when capacity is available."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.munito.ai/faq",
+      "title": "FAQ: open-model inference API for Europe · Munito AI",
+      "text": "A new account with a verified phone number can use the free tier, subject to available capacity"
     }
   ]
 }
