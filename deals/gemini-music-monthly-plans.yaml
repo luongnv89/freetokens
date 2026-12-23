@@ -1,0 +1,13 @@
+# Verified 2026-12-18 against https://geminimusic.studio/pricing ("Save 30% on your first month" / "CHRISTMAS30" / "Basic $10.49 for the first month, then $14.99/month. Pro $31.49 for the first month, then $44.99/month." / "Ends December 26, 2026 at 23:59 UTC. Monthly plans only.")
+title: Gemini Music Basic and Pro monthly — Christmas
+provider: Gemini Music
+category: ai_tool_api
+discount: 30% off your first month (Basic or Pro monthly)
+regular_price: Basic $14.99/month
+deal_price: Basic $10.49 first month
+promo_code: CHRISTMAS30
+occasion: christmas_new_year
+expiry_date: 2026-12-26
+source_url: https://geminimusic.studio/pricing
+verified_date: 2026-12-18
+description: AI song generator at geminimusic.studio (an independent service, not Google Gemini). First-time paying customers only; Pro is $31.49 for the first month instead of $44.99.

@@ -1,0 +1,22 @@
+{
+  "summary": "cheapllm.shop serves qwen4-35b-a3b free with no card and no hourly limit through OpenAI (/v1/chat/completions) and Anthropic (/v1/messages) compatible endpoints. Free accounts run one request at a time; when the model is busy requests wait in line and may get a 503 with Retry-After. Free requests are for your own use: no reselling, proxy or shared keys. The terms say free models without an hourly limit may be limited or withdrawn at any time. DeepSeek V4.1 Flash models are paid from prepaid credit.",
+  "claim_steps": [
+    "Create a free account at cheapllm.shop with email and password",
+    "Create an API key (sk-cheap-) in the dashboard",
+    "Set base URL https://cheapllm.shop/v1 and model qwen4-35b-a3b"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://cheapllm.shop/",
+      "title": "DeepSeek V4.1 Flash 1017 API $0.06/M / cheapllm.shop",
+      "text": "Free, no card qwen4-35b-a3b , no hourly limit. DeepSeek flash-1017 and flash-1214 are paid from prepaid credit only. Is it really free? The Qwen model is: qwen4-35b-a3b has no hourly limit and needs no card. Free accounts have an hourly allowance and run one request at a time (a second one meanwhile gets a 429 )."
+    },
+    {
+      "type": "link",
+      "url": "https://cheapllm.shop/terms",
+      "title": "Terms of service / cheapllm.shop",
+      "text": "Models offered for free without an hourly limit, such as Qwen4 35B A3B, may be limited or withdrawn at any time. The free service is for your own use."
+    }
+  ]
+}

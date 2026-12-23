@@ -1,0 +1,12 @@
+# Verified 2026-12-17 against https://bfl.ai/pricing ("FLUX 3.1 Image Fast 25% off until 31 Dec" 1K "$0.015 $0.01125/img" / "FLUX 3.1 Image Quality 25% off until 31 Dec" 1K "$0.03 $0.0225/img"). No holiday wording; no year is printed, the cut is running now, so 2026-12-31.
+title: FLUX 3.1 Image API — 25% off
+provider: Black Forest Labs
+category: ai_tool_api
+discount: 25% off FLUX 3.1 Image Fast and Image Quality per-image prices
+regular_price: $0.015/img (Image Fast, 1K)
+deal_price: $0.01125/img (Image Fast, 1K)
+occasion: other
+expiry_date: 2026-12-31
+source_url: https://bfl.ai/pricing
+verified_date: 2026-12-17
+description: Image generation API pricing per image; Image Quality 1K is $0.0225/img instead of $0.03/img. A separate cut from the FLUX 3.1 Video API deal.

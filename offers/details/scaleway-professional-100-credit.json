@@ -11,6 +11,18 @@
       "url": "https://www.scaleway.com/en/signup-trial/",
       "title": "Scaleway Business signup trial",
       "text": "Get started with €100 free credit when you create a Business account. New Business customers with a valid payment method are eligible; you must never have had an invoice (even €0). Credits exclude VAT and are valid 30 days once activated; the voucher can only be activated once."
+    },
+    {
+      "type": "link",
+      "url": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/billing/billing-management/redeem-voucher-code.mdx",
+      "title": "Redeem a Scaleway voucher",
+      "text": "You automatically get a free €100 credit voucher when you create a Scaleway Corporate account (Enterprise, Startup, Consultant). It does not apply to Personal accounts."
+    },
+    {
+      "type": "link",
+      "url": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/account/setup-lifecycle/create-an-account.mdx",
+      "title": "Scaleway docs source: Create an account",
+      "text": "Corporate accounts (Enterprise, Startup, Consultant) automatically receive a free €100 credit voucher."
     }
   ]
 }

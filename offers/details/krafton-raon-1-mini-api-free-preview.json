@@ -1,5 +1,5 @@
 {
-  "summary": "KRAFTON offers its Raon-1 mini preview model (30B-A4B) through an API that is free for a limited time to celebrate the model's release. Per-user limits on token usage and the number of requests may apply, and any future charges will be announced separately. No end date is given.",
+  "summary": "KRAFTON offers its Raon-1 mini model (30B-A4B) through an API that is free for a limited time to celebrate the model's release. Per-user limits on token usage and the number of requests may apply, and any future charges will be announced separately. No end date is given.",
   "claim_steps": [
     "Apply on the Raon page with your name, email, affiliation, role and intended use.",
     "KRAFTON emails you an invitation to the Raon console right away.",
@@ -10,13 +10,31 @@
       "type": "link",
       "url": "https://raon-mini.krafton.ai/en",
       "title": "Raon — Korean Intelligence for a More Open World",
-      "text": "To celebrate the release of KRAFTON's model, we're offering the API service free for a limited time. ... Per-user limits on token usage and the number of requests may apply. Any future charges and related policies will be announced separately."
+      "text": "크래프톤, 라온-1 미니 정식 버전 공개…2027 수능서 401.3점 기록 (2026.11.25) … To celebrate the model's release, API access is currently free for a limited time. Per-user limits on token usage and the number of requests may apply. Any future charges and related policies will be announced separately."
     },
     {
       "type": "link",
       "url": "https://freeai.alexai.top/",
       "title": "Free AI API Credits & Free Model Offers (2026, Updated Weekly)",
       "text": "KRAFTON AI: Raon-1 mini API free for a limited time (preview released Oct 21, 2026). Verified Oct 21, 2026."
+    },
+    {
+      "type": "link",
+      "url": "https://raon-mini.krafton.ai/en/docs",
+      "title": "Getting started — Raon Docs",
+      "text": "Raon serves the raon-1-mini model through three widely used API formats. … The model is free for a limited time. Token usage and rate limits still apply."
+    },
+    {
+      "type": "link",
+      "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+      "title": "KRAFTON/Raon-1-mini · Hugging Face",
+      "text": "Raon-1 mini is a 30B-A4B Mixture-of-Experts (MoE) language model, designed and trained from scratch by KRAFTON AI."
+    },
+    {
+      "type": "link",
+      "url": "https://huggingface.co/KRAFTON/Raon-1-mini-preview",
+      "title": "KRAFTON/Raon-1-mini-preview · Hugging Face",
+      "text": "This is a preview release, not a final model. Specs and results may change before the final version."
     }
   ]
 }

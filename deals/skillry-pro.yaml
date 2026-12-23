@@ -1,4 +1,4 @@
-# Verified 2026-12-15 against https://skillry.dev/ ("Winter Kickoff Sale: 50% off all Pro & Lifetime plans" / "Christmas 50% off covers the first billing period; subscriptions renew at regular price." / "$79 50% OFF $39.50 / year" / "$249 50% OFF $124.50 one-time"). The page shows a countdown but no end date, so the window end is used.
+# Verified 2026-12-22 against https://skillry.dev/ ("Christmas Sale: 50% off all Pro & Lifetime plans" / "Christmas 50% off covers the first billing period; subscriptions renew at regular price." / "$79 50% OFF $39.50 / year"). The page shows a countdown; its script ends the sale at 2027-01-04T08:00:00Z, midnight Pacific at the end of 3 Jan.
 title: Skillry Pro and Lifetime — Christmas and New Year
 provider: Skillry
 category: ai_tool_api
@@ -6,8 +6,7 @@ discount: 50% off all Pro and Lifetime plans (first billing period)
 regular_price: $79/year (Pro) or $249 (Lifetime)
 deal_price: $39.50/year (Pro) or $124.50
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date (countdown only); the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2027-01-03
 source_url: https://skillry.dev/
-verified_date: 2026-12-15
+verified_date: 2026-12-22
 description: Catalog of agent skills for Claude Code, Codex and Cursor, installed through MCP, the CLI or the web. Pro + AI is $9.95 for the first month (was $19.90). Subscriptions renew at the regular price.

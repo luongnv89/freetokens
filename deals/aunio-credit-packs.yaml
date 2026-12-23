@@ -1,0 +1,14 @@
+# Verified 2026-12-22 against https://finevoice.ai/campaign/christmas, the FineShare campaign page ("Need More Credits? Top Up Your Aunio Credit Pack" / "One-time credit packs that never expire." / "60% OFF 200,000 Credits $39.99 $99.99 Save $60.00 Code: XMASAUNIO60" / "The Christmas Sale runs for 12 days, from December 15, 2026 through December 26, 2026 (23:59 UTC).")
+title: Aunio credit packs — Christmas Sale
+provider: FineShare
+category: ai_tool_api
+discount: 30% to 60% off one-time credit packs
+regular_price: $99.99 (200,000 credits)
+deal_price: $39.99 (200,000 credits)
+promo_code: XMASAUNIO60
+occasion: christmas_new_year
+start_date: 2026-12-15
+expiry_date: 2026-12-26
+source_url: https://finevoice.ai/campaign/christmas
+verified_date: 2026-12-22
+description: AI agents for voice, music and podcasts from the maker of FineVoice. Each pack has its own code; XMASAUNIO30, XMASAUNIO40 and XMASAUNIO50 cover the 18,000, 40,000 and 90,000 credit packs. Codes can end sooner once redemption limits are reached.

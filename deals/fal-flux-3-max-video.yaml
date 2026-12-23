@@ -1,0 +1,12 @@
+# Verified 2026-12-21 against https://fal.ai/flux-3-max ("FLUX 3 Max is 35% off until December 31, so it runs at $0.1105 per second at 720p. List price is $0.17 per second at 720p."). No year is printed; the cut is running now, so 2026-12-31. No holiday wording.
+title: FLUX 3 Max video on fal — 35% off
+provider: fal
+category: ai_tool_api
+discount: 35% off FLUX 3 Max video generation
+regular_price: $0.17 per second (720p)
+deal_price: $0.1105 per second (720p)
+occasion: other
+expiry_date: 2026-12-31
+source_url: https://fal.ai/flux-3-max
+verified_date: 2026-12-21
+description: Pay-per-use video generation API, billed per second of output video. Text to video and image to video cost the same. A separate cut from the HappyWan deal on fal.

@@ -1,0 +1,13 @@
+# Hunted 2026-12-20 by offer-hunter; verified against https://notebooks.amd.com/tokenlab
+# ("New accounts start with 5 points. Sign in to get your API key Sign in or sign up with your AMD AI Developer Program account.")
+# Lead: https://github.com/RitOnchain/awesome-free-ai-apis/blob/main/changelog/free-tier-changes.md
+title: AMD Token Lab — 5 Free Points for Open-Model API (30 Days)
+provider: AMD
+category: api_provider
+amount: New accounts start with 5 points on a 30-day API key (30 requests per minute) for open models labelled Free, e.g. Gemma-4-31B-IT at 0.035 pts per 1M input / 0.07 pts per 1M output tokens; costliest model DeepSeek-V4.1-Flash at 0.56 pts per 1M output tokens
+expiry_date: null
+source_url: https://notebooks.amd.com/tokenlab
+verified_date: 2026-12-22
+verification: social_proof
+review_status: under-review
+signup: required

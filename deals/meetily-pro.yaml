@@ -1,11 +1,12 @@
-# Verified 2026-12-02 against https://meetily.ai/pricing ("Black Friday 55% off Meetily Pro: effectively $4.50/user/month , billed annually" / "Ends Dec 3"); extended from 2 Dec.
-title: Meetily Pro — Black Friday
+# Verified 2026-12-22 against https://meetily.ai/pricing ("Holiday 45% off Meetily Pro: effectively $5.50/user/month, billed annually Ends Jan 4" / "Billed yearly at $66 instead of $120.").
+title: Meetily Pro — Holiday sale
 provider: Meetily
 category: ai_tool_api
-discount: 55% off Meetily Pro, billed annually
-deal_price: $4.50/user/month, billed annually
-occasion: black_friday
-expiry_date: 2026-12-03
+discount: 45% off Meetily Pro, billed annually
+regular_price: $120/user/year
+deal_price: $66/user/year
+occasion: christmas_new_year
+expiry_date: 2027-01-04
 source_url: https://meetily.ai/pricing
-verified_date: 2026-12-02
-description: Privacy-first meeting transcription and notes that run on your device. The page states the sale price as "effectively $4.50/user/month".
+verified_date: 2026-12-22
+description: Privacy-first meeting transcription and notes that run on your device. The discount is applied at checkout.

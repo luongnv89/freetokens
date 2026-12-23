@@ -24,6 +24,12 @@
       "url": "https://www.scaleway.com/en/docs/generative-apis/faq/",
       "title": "Generative APIs FAQ | Scaleway Documentation",
       "text": "There is a Free Tier available for Serverless . The Free Tier allows you to process, without incurring any costs, up to: 1,000,000 tokens for models billed by tokens 60 minutes of audio transcription for models billed by audio minutes"
+    },
+    {
+      "type": "link",
+      "url": "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/generative-apis/faq.mdx",
+      "title": "Scaleway docs source: Generative APIs FAQ",
+      "text": "There is a Free Tier available for *Serverless*. The Free Tier allows you to process, without incurring any costs, up to: - 1,000,000 tokens for models billed by tokens"
     }
   ]
 }

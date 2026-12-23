@@ -1,0 +1,28 @@
+{
+  "summary": "AetherComputee is an OpenAI-compatible API gateway. Its Free plan ($0.00/mo) gives 50M monthly tokens, claimed as 5M per day by clicking Claim 5M Daily Tokens once per day in the dashboard after midnight IST. Limits are 5 RPM and 5 concurrent requests; no credit card required. The free tier includes GLM 5.3 Flash, DeepSeek V4.1 Flash and MiMo 2.6 Flash; GLM 5.4 and Claude Fable 5.2 share a 1M TPD / 1,000 RPD free quota.",
+  "claim_steps": [
+    "Create an account and generate an API key in the AetherComputee Console",
+    "Click Claim 5M Daily Tokens once per day in the dashboard after midnight IST",
+    "Call the OpenAI-compatible API with your key"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://aethercomputee.com/pricing",
+      "title": "AetherComputee — OpenAI-Compatible AI API Gateway (50M Free)",
+      "text": "Prototyping & local testing. 50M monthly tokens (5M/day manual claim). 5 RPM · 5 concurrent requests. No credit card required."
+    },
+    {
+      "type": "link",
+      "url": "https://aethercomputee.com/docs",
+      "title": "AetherComputee Docs — API Reference & SDK Integration Guide",
+      "text": "$0.00 / mo. 50M Tokens / mo (Claim 5M Daily in Console). 5 RPM (5 Concurrent)."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21",
+      "title": "Release Free AI this week (2026-12-21) · yanstd888/awesome-free-ai",
+      "text": "New: AetherComputee, hosted models: 50M tokens/month, 5M daily claim, 5 RPM, 5 concurrent. Entry (checked 19 Dec 2026): \"50M Tokens / mo (Claim 5M Daily in Console)\"; price $0.00; account needed; terms unclear, provider may end free access without notice."
+    }
+  ]
+}

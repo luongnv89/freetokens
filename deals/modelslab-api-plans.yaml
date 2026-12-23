@@ -1,0 +1,12 @@
+# Verified 2026-12-19 against https://modelslab.com/pricing ("CHRISTMAS SALE · Exclusive offer on all services and products" / "CHRISTMAS SALE 20 % OFF 07 days 05 hours" / Standard Plan "$99 $79.20 /month $79.20 for the first month, then $99/month"). The page prints no end date in text; its countdown data ends_at 1798274492000 = 2026-12-26 08:41 UTC.
+title: ModelsLab API plans — Christmas Sale
+provider: ModelsLab
+category: ai_tool_api
+discount: 20% off the first month of API plans
+regular_price: $99/month (Standard)
+deal_price: $79.20 first month (Standard)
+occasion: christmas_new_year
+expiry_date: 2026-12-26
+source_url: https://modelslab.com/pricing
+verified_date: 2026-12-19
+description: Image, video and open-source model API. The Open Source Unlimited plan is also 20% off the first month.

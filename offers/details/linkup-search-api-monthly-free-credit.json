@@ -1,0 +1,27 @@
+{
+  "summary": "Linkup's pricing page says accounts that sign up with a professional email address receive $20 of free credit, topped back up to $20 each month, about 4,000 searches at the standard depth. Standard search costs $0.005 per call ($5 per 1,000). Startups can apply separately for up to $20,000 in free credits.",
+  "claim_steps": [
+    "Sign up for Linkup with a professional email address",
+    "Use the $20 monthly free credit on the Search, Fetch or Research endpoints"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.linkup.so/pricing",
+      "title": "Linkup API pricing",
+      "text": "Accounts that sign up with a professional email address receive $20 of free credit, topped back up to $20 each month (about 4,000 searches at the standard depth)."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21",
+      "title": "Release Free AI this week (2026-12-21) · yanstd888/awesome-free-ai",
+      "text": "New: Linkup: 4,000 free queries for new users."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.linkup.so/pages/documentation/platform/pricing",
+      "title": "Pricing - Linkup API Documentation",
+      "text": "When you first sign up with a professional email address, your account is automatically credited with $20. We will top up eligible accounts back to $20 each month."
+    }
+  ]
+}

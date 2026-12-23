@@ -1,0 +1,18 @@
+{
+  "summary": "OpenRouter lists Z.ai: GLM 5.3 (free) as z-ai/glm-5.3:free, served by one endpoint (Decart) at $0 per prompt and completion token, with a 1,048,576-token context and up to 943,718 completion tokens. OpenRouter describes GLM-5.3 as a large-scale reasoning model from Z.ai built for complex software engineering and long-horizon agent tasks.",
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints",
+      "title": "Z.ai: GLM 5.3 (free)",
+      "text": "\"name\":\"Z.ai: GLM 5.3 (free)\" \"context_length\":1048576 \"pricing\":{\"prompt\":\"0\",\"completion\":\"0\",\"discount\":0}"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/KevinWwwrz/status/2133021584554353013",
+      "author": "KevinW",
+      "text": "【12月16日】周三 AI 编程硬核羊毛合集（国际版） ... 到 OpenRouter 上架 GLM-5.3 1M 上下文免费版 ...",
+      "handle": "@KevinWwwrz"
+    }
+  ]
+}

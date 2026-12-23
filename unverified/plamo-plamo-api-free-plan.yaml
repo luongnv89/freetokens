@@ -1,0 +1,13 @@
+# Unverified lead (offer-hunter): seen on X, Reddit, or the web; not confirmed on an official page.
+# Never an offer: listed on the Unverified page for 3 days after the newest post.
+slug: plamo-plamo-api-free-plan
+provider: "PLaMo"
+title: "PLaMo API Free plan"
+claim: "PLaMo | Free plan; some trial models free until 2027-01-31"
+amount_claimed: null
+sources: [{"url": "https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21", "type": "web", "author": null, "handle": null, "date": "2026-12-21"}]
+first_seen: 2026-12-22
+last_seen: 2026-12-22
+reason: no_amount
+reason_detail: "The Preferred Networks press release confirms a PLaMo API Free plan with usage caps and rate limits but gives no figure or end date. The PLaMo product and support pages render no text to a fetch."
+official_urls_tried: ["https://plamo.preferredai.jp/", "https://plamo.preferredai.jp/api", "https://support.preferredai.jp/api", "https://www.preferred.jp/ja/news/pr20261027"]

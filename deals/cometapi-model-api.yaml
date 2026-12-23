@@ -1,12 +1,11 @@
-# Verified 2026-11-27 against https://www.cometapi.com/cometapi-black-friday-2026-is-live/ ("Get an extra 5%–10% off regular CometAPI prices on selected models." / "The Black Friday model discounts are valid only from 5:00:00 on Nov 24, 2026, to 05:00:00 on Dec 3, 2026, UTC.")
-title: CometAPI selected models — Black Friday
+# Verified 2026-12-18 against https://www.cometapi.com/campaigns/christmas ("Selected model offers currently save up to 22% off, paying 78% of official price." / "DeepSeek V4 Pro → 78% of official price 22% off vs. official price" / "The promotion runs from Dec 18, 2026, 00:00:00 — Dec 31, 2026, 23:59:00 (UTC+0)." / "The promotion is open to both new and existing users.")
+title: CometAPI selected models — Christmas Sale
 provider: CometAPI
 category: ai_tool_api
-discount: Extra 5–10% off regular CometAPI prices on 14 selected models
-occasion: black_friday
-start_date: 2026-11-24
-expiry_date: 2026-12-03
-expiry_note: Ends 3 Dec 2026 at 05:00 UTC.
-source_url: https://www.cometapi.com/cometapi-black-friday-2026-is-live/
-verified_date: 2026-11-27
-description: No promo code; new and existing users. xAI models get 10% extra, Google and OpenAI 8%, DeepSeek, Z.AI, Moonshot and MiniMax 5%.
+discount: Up to 22% off eligible model calls (78% of official price)
+occasion: christmas_new_year
+start_date: 2026-12-18
+expiry_date: 2026-12-31
+source_url: https://www.cometapi.com/campaigns/christmas
+verified_date: 2026-12-18
+description: Unified API for many AI models. 19 eligible models, including DeepSeek V4 Pro, DeepSeek V4.1 Flash and doubao-seedance-2-0-fast at 22% off; each model offer follows its listed dates. New and existing users, no new top-up needed. Ends 31 Dec 2026 at 23:59 UTC.

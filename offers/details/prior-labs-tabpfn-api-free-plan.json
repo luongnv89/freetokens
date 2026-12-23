@@ -29,6 +29,12 @@
       "url": "https://docs.priorlabs.ai/api/metering",
       "title": "Metering - Prior Labs",
       "text": "Daily tokens 5,000,000 Midnight UTC Monthly tokens 20,000,000 for the first 14 days on a new standard account, then 5,000,000 1st of each month, midnight UTC"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.priorlabs.ai/api/metering.md",
+      "title": "Metering",
+      "text": "Monthly tokens | 20,000,000 for the first 14 days on a new standard account, then 5,000,000"
     }
   ]
 }

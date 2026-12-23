@@ -1,15 +1,14 @@
-# Verified 2026-11-27 against https://perch.run/black-friday ("Until 1 Dec, the licence is 40% off for the first 500 orders." / "$17.40 instead of $29 one-time, solo or per team seat" / code BLACKFRIDAY2026 / "From 2 Nov until the end of 1 Dec 2026, Pacific time, or until 500 orders have used the code, whichever comes first.")
-title: Perch Mac licence — Black Friday
+# Verified 2026-12-17 against https://perch.run/ ("Missed Black Friday? The Perch licence is $20.30 until 4 Jan, then $29, with code MISSEDBF30") and https://perch.run/black-friday ("From 2 Dec 2026 until the end of 4 Jan 2027, Pacific time.")
+title: Perch Mac licence — Missed Black Friday
 provider: Perch
 category: coding_agent
-discount: 40% off the licence for the first 500 orders
+discount: Licence for $20.30 instead of $29 with code MISSEDBF30
 regular_price: $29 one-time
-deal_price: $17.40 one-time
-promo_code: BLACKFRIDAY2026
-occasion: black_friday
-start_date: 2026-11-02
-expiry_date: 2026-12-01
-expiry_note: Ends 1 Dec 2026 (Pacific time) or after 500 orders, whichever comes first.
-source_url: https://perch.run/black-friday
-verified_date: 2026-11-27
+deal_price: $20.30 one-time
+promo_code: MISSEDBF30
+occasion: other
+start_date: 2026-12-02
+expiry_date: 2027-01-04
+source_url: https://perch.run/
+verified_date: 2026-12-17
 description: Mac menu bar app that watches Claude Code, Codex, Cursor and other coding-agent sessions. Perch Pro (iPhone subscription) is excluded from the code.

@@ -1,0 +1,12 @@
+# Verified 2026-12-21 against https://www.getgenie.ai/pricing/ ("Coolest Holiday Savings Are Here UP TO 50% OFF" / Starter "$10 $5. 00 / Month (billed annually)"). No date is printed; the page's own countdown script sets SALE_END = '2026-12-25T23:59:59+06:00'.
+title: GetGenie AI plans — Holiday Savings
+provider: GetGenie AI
+category: ai_tool_api
+discount: Up to 50% off GetGenie AI plans
+regular_price: $10/month (Starter, billed annually)
+deal_price: $5.00/month (Starter, billed annually)
+occasion: christmas_new_year
+expiry_date: 2026-12-25
+source_url: https://www.getgenie.ai/pricing/
+verified_date: 2026-12-21
+description: AI writing and SEO assistant for WordPress. The 50% cut is on annual billing; the end date comes from the pricing page's holiday countdown (25 Dec, 23:59 UTC+6).

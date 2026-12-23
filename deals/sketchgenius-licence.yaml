@@ -1,0 +1,12 @@
+# Verified 2026-12-22 against https://sketchgenius.com/now/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "(Coupon "SANTA" For 30% OFF) Get SketchGenius For Just $69 One-Time"). No sentence states the end; the page's own sale banner script ends at "2026-12-31T23:59:59-05:00", so 31 Dec is used.
+title: SketchGenius — December Sale
+provider: SketchGenius
+category: ai_tool_api
+discount: 30% off with code SANTA
+regular_price: $69 one-time
+promo_code: SANTA
+occasion: christmas_new_year
+expiry_date: 2026-12-31
+source_url: https://sketchgenius.com/now/
+verified_date: 2026-12-22
+description: AI app that turns photos and text into sketch-style animated videos, sold for a one-time payment.

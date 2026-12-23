@@ -1,0 +1,28 @@
+{
+  "summary": "Inpherio is a UK open-model inference marketplace (beta). Models badged Free* can be called through the same OpenAI-compatible API from any account with a verified email address and two-factor sign-in, with no card. Limits: up to 25 free calls and 20,000 tokens a day across all free models, each model its own hourly limit (up to 20 calls an hour), prompts up to about 4,000 tokens unless the model shows its own cap, one free request at a time. Limits triple while the account balance is above £0. One account per person and device; accounts created from a VPN, cloud server or hosting network get no free models. Which models are free can change at any time.",
+  "claim_steps": [
+    "Sign up at inpherio.co.uk and verify your email",
+    "Turn on two-factor sign-in (2FA)",
+    "Create an API key and call a model badged Free* (e.g. gemma4:e4b) with any OpenAI-compatible SDK"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://inpherio.co.uk/free-models",
+      "title": "Free AI models — no card needed | Inpherio",
+      "text": "Per day: up to 25 free calls and 20,000 tokens a day across all free models; one free request at a time. Models badged Free* on the Inpherio marketplace are free within limits, from any account with a verified email address and two-factor sign-in (2FA) turned on."
+    },
+    {
+      "type": "link",
+      "url": "https://inpherio.co.uk/",
+      "title": "Inpherio: open AI model API, or earn from your idle GPU",
+      "text": "Each free model has its own hourly limit (up to 20 calls an hour, shown next to it) and 25 free calls a day in total."
+    },
+    {
+      "type": "link",
+      "url": "https://inpherio.co.uk/free-terms",
+      "title": "Free usage terms | Inpherio",
+      "text": "You don't need a card or credit to make a key or to use a free model. Your account also has a daily allowance of free calls and tokens across all free models together, and one free request can run at a time."
+    }
+  ]
+}
