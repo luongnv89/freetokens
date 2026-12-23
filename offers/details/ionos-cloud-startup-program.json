@@ -1,0 +1,35 @@
+{
+  "summary": "IONOS CLOUD gives approved startups credits in two tiers: SPARK, up to $5,000 for 12 months, and ACCELERATE, up to $100,000 for up to 24 months. IONOS assigns the tier. In ACCELERATE the first $10,000 is applied to invoices in full, then credits cover 50% of every further invoice. Applicants must be a registered company founded less than five years ago, with a company website, ideally an MVP already in place, and must not yet be an IONOS CLOUD customer. Credits apply across the Public Cloud portfolio. Private Cloud powered by VMware is excluded, and capacity-limited resources such as Cloud GPUs may be too. IONOS CLOUD also sells the AI Model Hub, a token-priced API for open-source models; the program pages do not name it, so confirm coverage. Unused credits expire at the end of the usage period.",
+  "claim_steps": [
+    "Sign up for a free IONOS CLOUD account, then submit the application form with proof of company registration and your business website.",
+    "Wait for the review; a reply by email usually comes within two weeks.",
+    "If approved, accept the offer and add valid payment information to the IONOS CLOUD account you applied with within 30 days of the offer being sent.",
+    "Credits are added once the offer is accepted and payment information is in place."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://cloud.ionos.com/startup-programm/faq",
+      "title": "IONOS Start-up-Programm | FAQ",
+      "text": "SPARK offers up to $5,000 in credits, available for 12 months. ACCELERATE offers up to $100,000 in credits, available for up to 24 months."
+    },
+    {
+      "type": "link",
+      "url": "https://cloud.ionos.com/startup-program/application-form",
+      "title": "Application Form | IONOS Startup Program",
+      "text": "Completing the form does not guarantee admission to the IONOS CLOUD Startup Program."
+    },
+    {
+      "type": "link",
+      "url": "https://cloud.ionos.com/managed/ai-model-hub",
+      "title": "AI Model Hub | Use top AI models by API | LLM Hosting",
+      "text": "Get full access to the IONOS CLOUD AI Model Hub API"
+    },
+    {
+      "type": "link",
+      "url": "https://www.aicredits.space/",
+      "title": "Free AI Credits Directory (2026): Every Free Token, Tier & Startup Credit",
+      "text": "Aggregator entry: IONOS Cloud Startup Program, up to $100k. Eligibility not stated. The site says every offer was re-checked for December 2026. AI or GPU coverage not stated."
+    }
+  ]
+}

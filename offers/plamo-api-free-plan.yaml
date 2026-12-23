@@ -1,0 +1,13 @@
+# Hunted 2026-12-23 by offer-hunter; verified against https://docs.plamo.preferredai.jp/ja/limit
+# ("RPM は、Freeプランで1分あたり20回、Standardプランで1分あたり100回です。2027年2月1日から、TPM、RPD、TPD の上限も設けます。")
+# Lead: https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21
+title: PLaMo API Free Plan — PLaMo 3.1 Prime at 20 Requests/Minute
+provider: PLaMo
+category: api_provider
+amount: Free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
+expiry_date: null
+source_url: https://plamo.preferredai.jp/api
+verified_date: 2026-12-23
+verification: social_proof
+review_status: under-review
+signup: required

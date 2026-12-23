@@ -1,0 +1,24 @@
+{
+  "summary": "Parasail offers AI-native startups up to $50K in credits, usable on any Parasail deployment and valid for six months. Applicants must be new to Parasail, have live users or a launch in the next 90 days, and be running or forecasting 100M+ tokens a day. Organizations with paid usage beyond the $25 starting balance are not eligible. Parasail replies within 3 business days with the credit amount. The program also includes hands-on help migrating and tuning one production workload and a shared Slack channel. A card is required to create an endpoint, and normal deployment rates apply once credits run out. Credits are granted at Parasail's discretion, have no cash value and can't be transferred.",
+  "claim_steps": [
+    "Open https://www.parasail.io/startups and select Apply for credits.",
+    "Describe your product and projected tokens per day; the current inference provider and a VC or accelerator referral code are optional.",
+    "Wait for Parasail's reply, within 3 business days, with your credit amount and next steps.",
+    "Move one production workload to Parasail with its engineers' help; credits last 6 months."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.parasail.io/startups",
+      "title": "Parasail for Startups",
+      "text": "Start with up to $50K in credits."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/beginnersblog1/status/2133642807911047418",
+      "author": "Beginnersblog",
+      "text": "🚨AI STARTUP LISTEN: Your launch goes viral. Thousands of people try your AI product. Their first experience? “Too many requests. Try again later.” You could rent enough GPUs to handle that spike, but then you're paying for your busiest hour on your quietest days. Parasa…",
+      "handle": "@beginnersblog1"
+    }
+  ]
+}
