@@ -1,0 +1,28 @@
+{
+  "summary": "Crux Alpha is a stealth reasoning model in early access with a 1M token context and image input; its maker has chosen to stay anonymous for the preview. It is free in Command Code until 00:00 UTC on January 5, so January 4 is the last full day (UTC). Input, output and cache reads are all $0.00 per million tokens, with 1000 requests a day per account and a quota that resets at midnight UTC. It is available to all customers (Go, GOAT, Pro, Max, Ultra, and Team Pro), and you need $1 of credits in your account to start a session. The provider may keep your prompts and outputs and train on them, so Crux Alpha won't run in a CMD_ZDR=1 session. A stealth preview can change or end without notice.",
+  "claim_steps": [
+    "Sign in to Command Code and keep at least $1 of credits in your account",
+    "Run cmd --model stealth/crux-alpha:free, or type /model in a session and pick it",
+    "Keep sensitive work elsewhere: the provider may keep your prompts and outputs and train on them"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits",
+      "title": "Pricing Limits | Command Code - Command Code Docs",
+      "text": "Crux Alpha is free until 00:00 UTC on January 5. Requests cost no credits: Input, output, and cache reads are all $0.00 per million tokens. Need to have $1 of credits in your account to start a session. 1000 requests a day, per account : the quota resets at midnight UTC."
+    },
+    {
+      "type": "link",
+      "url": "https://commandcode.ai/models/crux-alpha-free",
+      "title": "Crux Alpha — pricing & benchmarks - Command Code",
+      "text": "Every request on Crux Alpha is billed $0.00 — input, output and cache reads alike. FREE until 00:00 UTC on January 5"
+    },
+    {
+      "type": "link",
+      "url": "https://commandcode.ai/pricing",
+      "title": "Pricing - Command Code AI",
+      "text": "Crux Alpha effective usage Requests cost no credits until 00:00 UTC on January 5"
+    }
+  ]
+}
