@@ -1,11 +1,13 @@
-# Verified 2026-12-01 against https://www.luma.ai/pricing ("Black Friday plans Up to 50% OFF On your first plan payment."). The page text names no end date, so the window end is used.
-title: Luma AI plans — Black Friday
+# Verified 2026-12-23 against https://www.luma.ai/pricing ("Christmas offer 30% off your first month, until December 31." / Monthly "30% OFF $49.99 $34.99 /Month Then $49.99/Month"). The page's campaign data runs 2026-12-23T00:00:00Z to 2027-01-01T00:00:00Z. This replaces the ended Black Friday sale.
+title: Luma AI plans — Christmas offer
 provider: Luma AI
 category: ai_tool_api
-discount: Up to 50% off your first plan payment
-occasion: black_friday
-expiry_date: 2026-12-03
-expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+discount: 30% off your first month
+regular_price: $49.99/month
+deal_price: $34.99 first month
+occasion: christmas_new_year
+start_date: 2026-12-23
+expiry_date: 2026-12-31
 source_url: https://www.luma.ai/pricing
-verified_date: 2026-12-01
-description: AI video and image generation (Dream Machine) from Luma.
+verified_date: 2026-12-23
+description: AI video and image generator at luma.ai, which says it is not related to Dream Machine by Luma Labs. The first week of the weekly plan is $5.00 instead of $9.99, and the first year of the yearly plan $79.99 instead of $99.99. Regular prices apply after the first payment and can differ by region.
