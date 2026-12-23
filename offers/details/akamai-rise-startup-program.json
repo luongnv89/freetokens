@@ -1,0 +1,30 @@
+{
+  "summary": "Rise is Akamai Cloud's three-year start-up program. Approved companies get between $500 and $120,000 in cloud credits in the first year, then discounted cloud services in years two and three. Applicants must be early-stage, for-profit companies under seven years old, and existing customers are not eligible. First-year and unused credits do not roll over month to month or to later years, and usage above the monthly credit is billed. The page says credits apply to cloud services including virtual machines and cloud storage. Akamai's German Linode page for the program also lists GPUs, but the current English page does not, so confirm GPU coverage on the discovery call.",
+  "claim_steps": [
+    "Create a new Akamai Cloud account with your corporate email address and a valid credit card; the email domain must match your company's website.",
+    "Complete the Rise intake form with details about your start-up and cloud needs.",
+    "Wait for the review; a status update comes within two weeks.",
+    "If selected, attend a brief discovery call with a team member to discuss your goals.",
+    "Once accepted, credits are added to your Akamai Cloud account."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.akamai.com/cloud/start-ups/rise",
+      "title": "Rise: A Cloud Computing Program Built for Start-Ups | Akamai",
+      "text": "Receive between $500 and $120,000 in cloud credits during your first year in Rise."
+    },
+    {
+      "type": "link",
+      "url": "https://www.linode.com/de/start-ups/rise/",
+      "title": "Rise Start-up-Program",
+      "text": "Sichern Sie sich Credits, um auf erschwinglichen Cloudprodukten wie VMs, GPUs und Speicher zu entwickeln"
+    },
+    {
+      "type": "link",
+      "url": "https://www.aicredits.space/",
+      "title": "Free credits for AI tokens, GPUs and Agentic tools",
+      "text": "Aggregator entry: Akamai Cloud Rise Start-Up Program, up to $120k. Eligibility not stated. The site says every offer was re-checked for December 2026. Title is from the Hacker News submission of 2026-12-11."
+    }
+  ]
+}

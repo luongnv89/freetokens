@@ -7,7 +7,7 @@ claim: "SuperToken: 250,000,000 tokens/day shared across free users; shared dail
 amount_claimed: "250,000,000 tokens/day shared across all free users"
 sources: [{"url": "https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21", "type": "web", "author": null, "handle": null, "date": "2026-12-21"}]
 first_seen: 2026-12-22
-last_seen: 2026-12-22
+last_seen: 2026-12-23
 reason: no_amount
-reason_detail: "The official free page confirms a no-signup free tier with a daily quota shared by all users that resets at 00:00 UTC, but states no token figure or per-user allowance. Docs and pricing were not needed beyond this page, which is the offer page."
-official_urls_tried: ["https://std.ai.id/free"]
+reason_detail: "The official free page confirms a no-signup free tier with a daily quota shared by all users that resets at 00:00 UTC, but gives no token figure or per-user allowance. The pricing and docs pages state no free-tier figure either."
+official_urls_tried: ["https://std.ai.id/free", "https://std.ai.id/free/", "https://std.ai.id/en/free/", "https://std.ai.id/pricing/", "https://std.ai.id/docs/"]

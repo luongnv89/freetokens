@@ -1,0 +1,29 @@
+{
+  "summary": "DeepAI Code is a free, ad-supported AI coding agent for Mac, Windows and Linux. The official page lists 36 models from 17 labs. 14 are unmetered and never spend Theos, including GPT-6 Luna, GLM 5.3 Flash, DeepSeek V4.1 Flash 1214 and MiMo 2.6 Flash. The other 22 frontier models share a daily allowance: a free account gets up to 250 Theos a day, which the page says is up to 12 requests to Claude Fable 5.2. The balance refreshes 24 hours after it was last granted, and unused Theos do not carry over. Free models and daily Theos vary by country, and some countries get a smaller selection of free models. No card or API key is needed, but you sign in with a free DeepAI account (Google or Apple). Prompts and relevant file contents are sent to AI models to complete the task.",
+  "claim_steps": [
+    "Open https://deepai.org/chat/ai-code and download DeepAI Code for Mac, Windows or Linux.",
+    "Install and open the app, then sign in with a free DeepAI account using Google or Apple.",
+    "Choose a project folder and start a chat.",
+    "Choose a model and an access mode: unmetered models never use Theos, frontier models spend the daily Theos allowance."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://deepai.org/chat/ai-code",
+      "title": "Coding AI: Free Coding Agent for Mac, Windows and Linux | DeepAI",
+      "text": "DeepAI Code is supported by ads. Its 14 unmetered models never spend Theos, and its 22 frontier models share a free daily allowance of Theos. Free models and daily Theos vary by country."
+    },
+    {
+      "type": "link",
+      "url": "https://deepai.org/docs",
+      "title": "DeepAI Docs",
+      "text": "DeepAI Code is for accounts signed in with Google or Apple, or on DeepAI Pro with a verified email. Fast models such as GLM 5.3 Flash and GPT-6 Luna are free. Premium models spend Theos, the daily allowance those accounts receive; DeepAI Pro adds more each day."
+    },
+    {
+      "type": "link",
+      "url": "https://deepai.org/pricing",
+      "title": "Pricing | DeepAI",
+      "text": "Every model on DeepAI is included in every paid plan. Nothing is sold separately."
+    }
+  ]
+}

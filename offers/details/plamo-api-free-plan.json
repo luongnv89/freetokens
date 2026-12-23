@@ -1,0 +1,41 @@
+{
+  "summary": "Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The terms require users to be 18 or older and resident in Japan, or a company in Japan.",
+  "claim_steps": [
+    "Open the PLaMo API page at https://plamo.preferredai.jp/api and choose the Free plan (無料で始める).",
+    "Register in the PLaMo API console at https://console.platform.preferredai.jp/. The terms require you to be 18 or older and resident in Japan, or a company in Japan.",
+    "Create an API key in the console.",
+    "Call the OpenAI-compatible Chat Completions API with the model plamo-3.1-prime."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://docs.plamo.preferredai.jp/ja/limit",
+      "title": "制限事項 | リファレンス",
+      "text": "plamo-3.0-prime と plamo-3.1-prime の上限は、現在は RPM だけです。RPM は、Freeプランで1分あたり20回、Standardプランで1分あたり100回です。2027年2月1日から、TPM、RPD、TPD の上限も設けます。設ける上限の種類は、プランによって異なります。"
+    },
+    {
+      "type": "link",
+      "url": "https://plamo.preferredai.jp/api",
+      "title": "PLaMo",
+      "text": "ChatとAPIの両方を無料で利用可能"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.plamo.preferredai.jp/ja/pricing",
+      "title": "料金とデータの取り扱い | リファレンス",
+      "text": "plamo-3.0-translate-trial は2027年1月31日まで、全プランで入力・出力ともに0円で、Freeプランでも入力と出力を学習に利用しません。"
+    },
+    {
+      "type": "link",
+      "url": "https://www.preferred.jp/ja/news/pr20261027",
+      "title": "国産生成AI基盤モデルPLaMo PrimeにWeb検索・Deep Research搭載 - 株式会社Preferred Networks",
+      "text": "Freeプラン：無料（利用上限・レートリミットあり）"
+    },
+    {
+      "type": "link",
+      "url": "https://plamo.preferredai.jp/info/terms",
+      "title": "PLaMo",
+      "text": "本サービスの利用者は、18歳以上であり、日本国内の居住者又は法人である必要があります。"
+    }
+  ]
+}
