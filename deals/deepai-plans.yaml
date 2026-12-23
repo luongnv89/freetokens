@@ -1,12 +1,14 @@
-# Verified 2026-12-01 against https://deepai.org/pricing ("Black Friday 30% off any plan with code BLACKFRIDAY"). The page text names no end date, so the window end is used.
-title: DeepAI plans — Black Friday
+# Verified 2026-12-23 against https://deepai.org/pricing ("Holiday Sale 30% off any plan with code HOLIDAY30" / Pro "First year $62.99, then $89.99 a year"; the promo banner carries data-starts="2026-12-22T00:00:00Z" data-ends="2027-01-02T23:59:00Z")
+title: DeepAI plans — Holiday sale
 provider: DeepAI
 category: ai_subscription
 discount: 30% off any plan
-promo_code: BLACKFRIDAY
-occasion: black_friday
-expiry_date: 2026-12-03
-expiry_note: The page names no end date; the Black Friday window end (3 Dec) is used.
+regular_price: $89.99/year (Pro)
+deal_price: $62.99 first year (Pro)
+promo_code: HOLIDAY30
+occasion: christmas_new_year
+start_date: 2026-12-22
+expiry_date: 2027-01-02
 source_url: https://deepai.org/pricing
-verified_date: 2026-12-01
-description: AI chat, image, video, music and voice tools in one subscription.
+verified_date: 2026-12-23
+description: AI chat, image, video, music and voice tools in one subscription. Yearly plans renew at the regular price.

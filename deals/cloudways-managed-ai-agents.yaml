@@ -1,10 +1,14 @@
-# Verified 2026-12-02 against https://www.cloudways.com/en/managed-ai-agents/hermes.php ("Create a new account using code BFCM802 by December 4 and receive 80% off the first 2 months of your Hermes plan, up to $200 off per month.")
-title: Cloudways Managed AI Agents — Black Friday
+# Verified 2026-12-23 against https://www.cloudways.com/en/promo-code.php ("The year-end offer code gives you 40% off for 3 months on all products, hosting plans, and add-ons" / Managed AI Agents "Starting $9.99 $5.99/mon 40% Off for 3 Months" / "Enter the promo code [WELCOME27] at the time of sign-up" / "This specific promo code is for new customers only."). The page names no end date, so the window end is used.
+title: Cloudways Managed AI Agents — Year-end offer
 provider: Cloudways
 category: agent_compute
-discount: 80% off the first 2 months (up to $200 off per month, new accounts)
-promo_code: BFCM802
-occasion: black_friday
-expiry_date: 2026-12-04
-source_url: https://www.cloudways.com/en/managed-ai-agents/hermes.php
-verified_date: 2026-12-02
+discount: 40% off for 3 months
+regular_price: $9.99/month
+deal_price: $5.99/month
+promo_code: WELCOME27
+occasion: christmas_new_year
+expiry_date: 2027-01-02
+expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+source_url: https://www.cloudways.com/en/promo-code.php
+verified_date: 2026-12-23
+description: Managed hosting for OpenClaw and Hermes agents. The code is for new customers and also covers the other Cloudways plans.
