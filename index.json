@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:40:19Z",
+  "generated_at": "2026-12-23T18:16:50Z",
   "count": 436,
   "active_count": 337,
   "expired_count": 99,
@@ -6614,19 +6614,6 @@
   "deals": [
     {
       "kind": "deal",
-      "slug": "invideo-ai-plans",
-      "title": "InVideo AI plans — Christmas sale",
-      "provider": "InVideo",
-      "category": "ai_tool_api",
-      "discount": "Up to 75% off (annual plans)",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-23",
-      "source_url": "https://invideo.io/pricing",
-      "verified_date": "2026-12-21",
-      "description": "AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off."
-    },
-    {
-      "kind": "deal",
       "slug": "ave-pro-lifetime",
       "title": "AVE Pro Lifetime — Year-end sale",
       "provider": "AVE",
@@ -6700,6 +6687,19 @@
       "source_url": "https://higgsfield.ai/",
       "verified_date": "2026-12-23",
       "description": "AI video and image generator. Plus is $30/mo billed yearly against a $59/mo list price. Prices are for customers in the United States and can differ elsewhere."
+    },
+    {
+      "kind": "deal",
+      "slug": "invideo-ai-plans",
+      "title": "InVideo AI plans — Christmas sale",
+      "provider": "InVideo",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off (annual plans)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-24",
+      "source_url": "https://invideo.io/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off."
     },
     {
       "kind": "deal",
@@ -6784,6 +6784,21 @@
       "source_url": "https://budgetpixel.com/pricing",
       "verified_date": "2026-12-18",
       "description": "AI image, video and music generator with credit-based pricing. Credit packs are 10% off with code PACKS10 during the same sale."
+    },
+    {
+      "kind": "deal",
+      "slug": "cuddler-plans-credit-packs",
+      "title": "Cuddler plans and credit packs — Christmas Sale",
+      "provider": "Cuddler",
+      "category": "ai_tool_api",
+      "discount": "First month of Plus for $9.95 instead of $19.90; every plan is on sale",
+      "regular_price": "$19.90/month (Plus)",
+      "deal_price": "$9.95 first month (Plus)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://cuddler.ai/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI video and image studio. The first month of Pro is $19.95 (then $39.90) and Ultra $49.95 (then $99.90). First payment only, for accounts without a running paid membership, through Stripe Checkout on cuddler.ai; quantities are limited. Credit packs are on sale too. Ends 26 Dec, 07:59 UTC (25 Dec Pacific)."
     },
     {
       "kind": "deal",
@@ -6935,20 +6950,6 @@
       "source_url": "https://narrationbox.com/pricing",
       "verified_date": "2026-12-15",
       "description": "AI text-to-speech and voice-cloning studio for audiobooks and voiceovers."
-    },
-    {
-      "kind": "deal",
-      "slug": "piclumen-annual-plans",
-      "title": "PicLumen annual plans — Christmas Sale",
-      "provider": "PicLumen",
-      "category": "ai_tool_api",
-      "discount": "30% off annual plans",
-      "promo_code": "PK-PMKQQ-9TC77",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-25",
-      "source_url": "https://www.piclumen.com/christmas-sale-2026/",
-      "verified_date": "2026-12-19",
-      "description": "AI image and video generator. The code applies to annual plans at checkout for users without an active PicLumen membership; monthly plans are not included. Ends 25 Dec 2026, 11:59 PM UTC."
     },
     {
       "kind": "deal",
@@ -7451,21 +7452,6 @@
     },
     {
       "kind": "deal",
-      "slug": "elevenlabs-starter-first-month",
-      "title": "ElevenLabs Starter — first month for $1",
-      "provider": "ElevenLabs",
-      "category": "ai_tool_api",
-      "discount": "First month of Starter for $1",
-      "regular_price": "$6 per month",
-      "deal_price": "$1 first month",
-      "occasion": "other",
-      "expiry_date": "2026-12-29",
-      "source_url": "https://elevenlabs.io/pricing",
-      "verified_date": "2026-12-15",
-      "description": "First-month offers can be used once. Creator monthly also has a first month at $11, then $22 per month."
-    },
-    {
-      "kind": "deal",
       "slug": "on1-photo-raw-max",
       "title": "ON1 Photo RAW MAX 2027 — Holiday Special",
       "provider": "ON1",
@@ -7500,13 +7486,12 @@
       "category": "ai_tool_api",
       "discount": "60% off Lifetime and All Access",
       "regular_price": "$99 one-time (Lifetime, per module)",
-      "deal_price": "$39.60 one-time (Lifetime, per module)",
-      "promo_code": "XMAS2026",
+      "deal_price": "$39 one-time (Lifetime, per module)",
       "occasion": "christmas_new_year",
       "expiry_date": "2026-12-31",
       "source_url": "https://ai-toolbox.co/pricing",
-      "verified_date": "2026-12-22",
-      "description": "Chrome extension adding folders, search and export to ChatGPT, Gemini, Claude and Grok. All Access Lifetime for all four is $79.60. Monthly and Teams plans are not included."
+      "verified_date": "2026-12-23",
+      "description": "Chrome extension adding folders, search and export to ChatGPT, Gemini, Claude and Grok. All Access Lifetime for all four is $79 instead of $199. Monthly and Teams plans are not included."
     },
     {
       "kind": "deal",
@@ -7907,6 +7892,21 @@
     },
     {
       "kind": "deal",
+      "slug": "higgsfield-api",
+      "title": "Higgsfield API model prices — Christmas Sale",
+      "provider": "Higgsfield",
+      "category": "ai_tool_api",
+      "discount": "30% to 55% off all API models",
+      "regular_price": "from $0.050/s (Happy Wan)",
+      "deal_price": "from $0.023/s (Happy Wan)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://open.higgsfield.ai/pricing",
+      "verified_date": "2026-12-23",
+      "description": "Pay-as-you-go API for image and video models. Happy Wan and Happy Wan Prime are 55% off, Muse 2.0 50% off, Seedance 2.6 and every other API model 30% off. Separate from the Higgsfield app plans. Ends 1 Jan 2027, 00:00 UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "humanpal-licences",
       "title": "HumanPal — December Sale",
       "provider": "HumanPal",
@@ -7932,6 +7932,22 @@
       "source_url": "https://www.ibm.com/products/ai-coding-agent/pricing",
       "verified_date": "2026-12-15",
       "description": "IBM Bob is IBM's AI coding agent. The page shows no annual list price for the discount."
+    },
+    {
+      "kind": "deal",
+      "slug": "luma-ai-plans",
+      "title": "Luma AI plans — Christmas offer",
+      "provider": "Luma AI",
+      "category": "ai_tool_api",
+      "discount": "30% off your first month",
+      "regular_price": "$49.99/month",
+      "deal_price": "$34.99 first month",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-23",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.luma.ai/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI video and image generator at luma.ai, which says it is not related to Dream Machine by Luma Labs. The first week of the weekly plan is $5.00 instead of $9.99, and the first year of the yearly plan $79.99 instead of $99.99. Regular prices apply after the first payment and can differ by region."
     },
     {
       "kind": "deal",
@@ -8005,6 +8021,21 @@
       "source_url": "https://www.musicwave.ai/pricing",
       "verified_date": "2026-12-20",
       "description": "AI song generator with access to several music models (Wave 6, ElevenLabs Music, Lyria 3 Pro, MiniMax). The sale runs until New Year's Eve."
+    },
+    {
+      "kind": "deal",
+      "slug": "nano-ai-yearly-plans",
+      "title": "Nano AI yearly plans — Holiday Sale",
+      "provider": "Nano AI",
+      "category": "ai_tool_api",
+      "discount": "20% off your first year on yearly plans",
+      "regular_price": "$96/year (Basic)",
+      "deal_price": "$76.80 first year (Basic)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://nanobnana.com/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI image and video generator with many third-party models. Pro is $153.60 for the first year (then $192) and Max $384 (then $480), before tax. Credit packs of $20 or more get 15% extra credits instead of a lower price."
     },
     {
       "kind": "deal",
@@ -8753,6 +8784,21 @@
     },
     {
       "kind": "deal",
+      "slug": "fliki-annual-plans",
+      "title": "Fliki annual Standard and Premium — Christmas Sale",
+      "provider": "Fliki",
+      "category": "ai_tool_api",
+      "discount": "40% off annual Standard and Premium plans",
+      "promo_code": "FLIKINY40",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://fliki.ai/pricing",
+      "verified_date": "2026-12-23",
+      "description": "Turns text, scripts and slides into videos with AI voices. Monthly billing is not discounted."
+    },
+    {
+      "kind": "deal",
       "slug": "framemux-annual-plans",
       "title": "FrameMux annual plans — Christmas Special",
       "provider": "FrameMux",
@@ -9093,6 +9139,23 @@
     },
     {
       "kind": "deal",
+      "slug": "piclumen-annual-plans",
+      "title": "PicLumen plans — Christmas Sale",
+      "provider": "PicLumen",
+      "category": "ai_tool_api",
+      "discount": "Up to 55% off your first year, or up to 50% off your first month",
+      "regular_price": "US$24.99/mo (Standard)",
+      "deal_price": "US$11.25/mo billed yearly (Standard)",
+      "promo_code": "HOLIDAY",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-22",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://www.piclumen.com/christmas-sale-2026/",
+      "verified_date": "2026-12-23",
+      "description": "AI image and video generator. For users without an active subscription, one use each; daily and total redemption limits apply. Subscriptions renew at the regular price. Ends 3 Jan 2027, 11:59 PM UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "rewritebar-licenses",
       "title": "RewriteBar licenses — Christmas",
       "provider": "RewriteBar",
@@ -9138,6 +9201,20 @@
       "source_url": "https://skillry.dev/",
       "verified_date": "2026-12-22",
       "description": "Catalog of agent skills for Claude Code, Codex and Cursor, installed through MCP, the CLI or the web. Pro + AI is $9.95 for the first month (was $19.90). Subscriptions renew at the regular price."
+    },
+    {
+      "kind": "deal",
+      "slug": "sourcely-pro-ultra",
+      "title": "Sourcely Pro and Ultra — Christmas",
+      "provider": "Sourcely",
+      "category": "ai_tool_api",
+      "discount": "20% off Pro or Ultra for new subscribers",
+      "promo_code": "XMAS26",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://www.sourcely.net/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI tool for finding and checking academic sources. New subscribers only; enter the code at checkout."
     },
     {
       "kind": "deal",
@@ -9199,6 +9276,21 @@
       "source_url": "https://bemusic.ai/pricing",
       "verified_date": "2026-12-22",
       "description": "AI song generator, from text to a finished song with vocals. The discount covers your first billing period only, then plans renew at the regular price. Credit packs are not included."
+    },
+    {
+      "kind": "deal",
+      "slug": "genbay-credit-packs",
+      "title": "GenBay credit packs — Christmas Sale",
+      "provider": "GenBay",
+      "category": "ai_tool_api",
+      "discount": "Up to 40% off credit packs",
+      "regular_price": "$9.99 (200 credits)",
+      "deal_price": "$5.99 (200 credits)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://genbay.io/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI photo-to-video and image effects, paid with one-time credits that do not expire. 300 credits cost $8.99 instead of $14.99, 600 cost $14.99 instead of $24.99 and 1,200 cost $27.99 instead of $44.99. The $1.99 starter pack gets bonus credits, not a lower price."
     },
     {
       "kind": "deal",
@@ -9666,6 +9758,21 @@
       "source_url": "https://www.synthesia.io/pricing",
       "verified_date": "2026-12-22",
       "description": "AI video platform with lifelike AI avatars. For new customers and Basic plan users upgrading to a paid plan, not current paid subscribers. A yearly Pro plan is €432 for the first year. Team is also on offer. Ends 11 Jan 2027, 10:00 GMT."
+    },
+    {
+      "kind": "deal",
+      "slug": "elevenlabs-starter-first-month",
+      "title": "ElevenLabs Starter — first month for $1",
+      "provider": "ElevenLabs",
+      "category": "ai_tool_api",
+      "discount": "First month of Starter for $1",
+      "regular_price": "$6 per month",
+      "deal_price": "$1 first month",
+      "occasion": "other",
+      "expiry_date": "2027-01-12",
+      "source_url": "https://elevenlabs.io/pricing",
+      "verified_date": "2026-12-23",
+      "description": "First-month offers can be used once. Creator monthly also has a first month at $11, then $22 per month."
     },
     {
       "kind": "deal",

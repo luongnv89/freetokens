@@ -1,13 +1,12 @@
-# Verified 2026-12-22 against https://ai-toolbox.co/pricing ("Christmas Sale 60% off Lifetime and All Access through December 31. Code XMAS2026 is applied automatically at checkout. Monthly and Teams plans are not included." / "Lifetime is $39.60 one-time per module (was $99)")
+# Verified 2026-12-23 against https://ai-toolbox.co/pricing ("60% off Lifetime and All Access through December 31. No code needed: the price shown is what you pay at checkout." / ChatGPT Lifetime "$99 $39 once"). The page dropped the code XMAS2026 and rounded the prices down.
 title: AI Toolbox Lifetime and All Access — Christmas Sale
 provider: AI Toolbox
 category: ai_tool_api
 discount: 60% off Lifetime and All Access
 regular_price: $99 one-time (Lifetime, per module)
-deal_price: $39.60 one-time (Lifetime, per module)
-promo_code: XMAS2026
+deal_price: $39 one-time (Lifetime, per module)
 occasion: christmas_new_year
 expiry_date: 2026-12-31
 source_url: https://ai-toolbox.co/pricing
-verified_date: 2026-12-22
-description: Chrome extension adding folders, search and export to ChatGPT, Gemini, Claude and Grok. All Access Lifetime for all four is $79.60. Monthly and Teams plans are not included.
+verified_date: 2026-12-23
+description: Chrome extension adding folders, search and export to ChatGPT, Gemini, Claude and Grok. All Access Lifetime for all four is $79 instead of $199. Monthly and Teams plans are not included.
