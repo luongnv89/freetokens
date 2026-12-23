@@ -1,0 +1,16 @@
+# Verified 2026-12-23 against https://nebiusaibuilderhackathon.devpost.com/rules, fetched through the r.jina.ai reader because Devpost serves curl a Cloudflare challenge (source_url; prize lines are the six rows of its "Prizes" table in page order; "Submission Period: Friday, December 18, 2026 (10:00 am Pacific Time) – Thursday, March 11, 2027 (12:00 pm Pacific Time)"; no separate registration deadline stated) and https://nebiusaibuilderhackathon.devpost.com/ (total: "$50,000+ in prizes"; themes from "Build or update an AI-powered project" and "Whether it is an app, an agent, a developer tool, or something entirely new")
+title: "Nebius AI Builder Hackathon"
+organizer: "Nebius"
+url: https://nebiusaibuilderhackathon.devpost.com/
+format: online
+location: null
+start_date: 2026-12-18
+end_date: 2027-03-11
+registration_deadline: null
+themes: ["AI-powered project", "App", "Agent", "Developer tool"]
+prizes: {"lines": ["Grand Prize — $20,000 USD — 1", "Second Place — $15,000 USD — 1", "Third Place — $10,000 USD — 1", "Best Use of NVIDIA — $5,000 USD — 1", "Best Use of Tavily — $5,000 in Tavily credits (approximate retail value (ARV) $5,000 USD; no cash value) — 1", "Best Use of Composio — 1 year of Composio Pro and $4000 in instant credits — 1"], "total": "$50,000+ in prizes"}
+credits: "Entrants may receive $25 USD in Nebius Token Factory credits and $25 USD in Nebius AI Cloud credits by signing up for the free Nebius Builder Program. … Credits must be applied to the Entrant’s Nebius account before the submission deadline on March 11, 2027."
+eligibility: "Individuals who are at least the age of majority where they reside as of the time of entry and who are residents of one of the following countries: Argentina, Australia, … United States of America, and Virgin Islands (U.S.) … The Hackathon IS NOT open to: … Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea … or any country not listed as an Eligible Country"
+existing_work_rule: "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly updated after the start of the Hackathon Submission Period. Entrants should explain how their Project was significantly updated during the Submission Period."
+source_url: https://nebiusaibuilderhackathon.devpost.com/rules
+verified_at: 2026-12-23

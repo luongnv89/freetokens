@@ -1,0 +1,16 @@
+# Verified 2026-12-23 against https://globalhackathon.clickhouse.com/, fetched with curl (source_url; "Online hackathon Jan 4 – Feb 5, 2027 Worldwide"; "Required stack ClickHouse AWS Langfuse + any LLM"; "Applications are accepted until the end of the build window on February 5, 2027."; prize lines in page order, the last entry "Social raffle … 10 boxes" (ClickHouse swag) is left out because the schema allows 8 lines; no prize total stated; themes from its "Build for" list; eligibility and existing-work rule from the FAQ and terms on the same page)
+title: "Data for Good Work"
+organizer: "ClickHouse, AWS and Langfuse"
+url: https://globalhackathon.clickhouse.com/
+format: online
+location: null
+start_date: 2027-01-04
+end_date: 2027-02-05
+registration_deadline: 2027-02-05
+themes: ["Health and care", "Education", "Climate and the environment", "Food and agriculture", "Public services and local government", "Disaster response and safety"]
+prizes: {"lines": ["Grand prize · 4 winners — A trip to your nearest AWS Summit, for up to 4 teammates … Or, if you prefer, you can take a $5,000 cash prize instead.", "2nd place — $2,500", "3rd place — $1,500", "Best use of Postgres — $1,000", "Best use of LibreChat — $1,000", "Best use of ClickStack — $1,000", "Best first-time builder — $500", "Most Valuable Feedback — 5 × $100"], "total": "unknown"}
+credits: "Approved participants receive AWS credits to use during the event."
+eligibility: "Anyone 18 or older who is a current customer of ClickHouse, AWS or Langfuse. You only need to be a customer of one. … You can enter alone or in a team of up to 4. For legal and sanctions reasons, residents of some countries and regions can't take part, including China, Vietnam, Russia, Belarus, Cuba, Iran, North Korea and Syria."
+existing_work_rule: "By submitting, you confirm that the project is your original work, created during the build window. Open-source libraries, public APIs, public datasets and AI coding assistants may be used in line with their licenses."
+source_url: https://globalhackathon.clickhouse.com/
+verified_at: 2026-12-23

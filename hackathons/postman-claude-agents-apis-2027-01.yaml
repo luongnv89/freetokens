@@ -1,0 +1,15 @@
+# Verified 2026-12-23 against https://luma.com/anthropic-postman-SF-hackathon via https://api.lu.ma/url?url=anthropic-postman-SF-hackathon (source_url; "Join Anthropic and Postman for a one-day hackathon around building real-world AI applications."; the intro says "$20,000+ in cash and prizes", the prize list says "$23,000 in cash and Claude credits, plus a one-year Postman Team plan for each winning team"; start_at 2027-01-29T17:30Z = Jan 29, 9:30 AM in America/Los_Angeles; Luma city San Francisco, country United States; registration open, needs approval, no deadline stated; no existing-work rule found)
+title: "Agents & APIs Hackathon SF - Postman x Claude"
+organizer: "Anthropic and Postman"
+url: https://luma.com/anthropic-postman-SF-hackathon
+format: in-person
+location: {"city": "San Francisco", "country": "United States", "region": "north-america"}
+start_date: 2027-01-29
+end_date: 2027-01-29
+registration_deadline: null
+themes: ["Real-world AI applications", "Build agents that ship"]
+prizes: {"lines": ["First place: $10,000 cash + $2,500 in Claude credits + a one-year Postman Team plan", "Second place: $5,000 cash + $1,500 in Claude credits + a one-year Postman Team plan", "Third place: $3,000 cash + $1,000 in Claude credits + a one-year Postman Team plan"], "total": "$23,000 in cash and Claude credits"}
+eligibility: "AI engineers, technical founders, and product and engineering teams at AI-native startups and enterprises. … Bring a team of 2–4. Solo? Find teammates in our Discord before kickoff. … All guests must be 18+ and present a valid government-issued physical photo ID at check-in"
+existing_work_rule: "unknown"
+source_url: https://luma.com/anthropic-postman-SF-hackathon
+verified_at: 2026-12-23

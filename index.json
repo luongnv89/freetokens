@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:30:58Z",
+  "generated_at": "2026-12-23T09:54:40Z",
   "count": 436,
   "active_count": 337,
   "expired_count": 99,
@@ -9579,6 +9579,37 @@
   "hackathons": [
     {
       "kind": "hackathon",
+      "slug": "virtax-holiday-2026-12",
+      "title": "virtax holiday hackathon",
+      "organizer": "boxd",
+      "eligibility": "People aged 18 or older, alone or in a team of up to four, each on one team. Employees and contractors of boxd, and the people they live with, may build but cannot win. Entries from places where a prize cannot lawfully be paid are not eligible.",
+      "existing_work_rule": "Built during the hackathon and running on virtax. Earlier code is allowed if the README says what was made during the hackathon.",
+      "url": "https://virtax.dev/hackathon/",
+      "source_url": "https://virtax.dev/hackathon/",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-02",
+      "registration_deadline": "2027-01-02",
+      "themes": [
+        "Apps on top",
+        "Host and guest services",
+        "Integration points",
+        "More languages",
+        "Installers"
+      ],
+      "prizes": {
+        "lines": [
+          "First $10,000",
+          "Second $3,000",
+          "Third $2,000"
+        ],
+        "total": "$15k in prize money"
+      },
+      "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
       "slug": "open-agentic-web-challenge",
       "title": "Open Agentic Web Challenge",
       "organizer": "Cognizant",
@@ -9673,6 +9704,30 @@
     },
     {
       "kind": "hackathon",
+      "slug": "build-break-2026-12",
+      "title": "Build Break",
+      "organizer": "Convex",
+      "eligibility": "You have to be 18 or older. Employees of Convex or a participating partner, and their immediate family, can't enter. It's not open in places where US or local law doesn't allow prize events, including Quebec, Russia, Crimea, Cuba, Iran, North Korea, Syria, and other OFAC-listed countries … Teams are two people max.",
+      "existing_work_rule": "Can I enter an app I started before December 14? No. Your app has to be new.",
+      "url": "https://buildbreak.sh/",
+      "source_url": "https://buildbreak.sh/",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-14",
+      "end_date": "2027-01-15",
+      "registration_deadline": null,
+      "themes": [
+        "Build anything you like with Convex"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "Over $20,000 in prizes and cash"
+      },
+      "credits": "Daytona, Anchor Browser and Photon give credits to every builder. Other partner credits go to winning teams, in the weeks those credits are part of the prizes.",
+      "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
       "slug": "eeml-hackathon-2027-03",
       "title": "Eastern European Machine Learning Hackathon",
       "organizer": "EEML organising team (Google DeepMind, Mila, ANNT, University of Sarajevo)",
@@ -9740,10 +9795,42 @@
     },
     {
       "kind": "hackathon",
+      "slug": "zynd-gtm-agents-2027-01",
+      "title": "Zynd GTM Agents Hackathon",
+      "organizer": "Zynd AI",
+      "eligibility": "Developers & AI engineers · College & MBA students · Marketing, sales & growth professionals · Founders & entrepreneurs · Product managers & designers · AI & automation enthusiasts",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/dz50bvgp",
+      "source_url": "https://luma.com/dz50bvgp",
+      "format": "hybrid",
+      "location": {
+        "city": "Delhi",
+        "country": "India",
+        "region": "asia"
+      },
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "registration_deadline": null,
+      "themes": [
+        "AI Sales Agents",
+        "AI Voice Agents",
+        "Marketing Agents",
+        "Market Research Agents",
+        "GTM Automation Agents",
+        "Growth Intelligence Agents"
+      ],
+      "prizes": {
+        "lines": [],
+        "total": "₹10,00,000 Prize Pool"
+      },
+      "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
       "slug": "mongodb-agent-build-day-2027-01",
       "title": "Agent Build Day with MongoDB & Cerebral Valley",
       "organizer": "MongoDB and Cerebral Valley",
-      "eligibility": "This event is fully in-person in Seattle. Teams may have up to four members. All attendees must apply and be approved.",
+      "eligibility": "This event is fully in-person in Seattle. Teams may have up to four members. All attendees must apply and be approved. … Event Full",
       "existing_work_rule": "unknown",
       "url": "https://luma.com/el08bdgn",
       "source_url": "https://luma.com/el08bdgn",
@@ -9765,7 +9852,7 @@
         ],
         "total": "$10K prize pool"
       },
-      "verified_at": "2026-12-17"
+      "verified_at": "2026-12-23"
     },
     {
       "kind": "hackathon",
@@ -9798,6 +9885,38 @@
       },
       "credits": "Eligible Entrants who are registered for the Hackathon may request one (1) Twilio promo code worth USD $25 … Entrants must complete the credit request form by January 22, 2027 at 12:00 pm Pacific Time. Limit one (1) promo code per Entrant.",
       "verified_at": "2026-12-02"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "postman-claude-agents-apis-2027-01",
+      "title": "Agents & APIs Hackathon SF - Postman x Claude",
+      "organizer": "Anthropic and Postman",
+      "eligibility": "AI engineers, technical founders, and product and engineering teams at AI-native startups and enterprises. … Bring a team of 2–4. Solo? Find teammates in our Discord before kickoff. … All guests must be 18+ and present a valid government-issued physical photo ID at check-in",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/anthropic-postman-SF-hackathon",
+      "source_url": "https://luma.com/anthropic-postman-SF-hackathon",
+      "format": "in-person",
+      "location": {
+        "city": "San Francisco",
+        "country": "United States",
+        "region": "north-america"
+      },
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "registration_deadline": null,
+      "themes": [
+        "Real-world AI applications",
+        "Build agents that ship"
+      ],
+      "prizes": {
+        "lines": [
+          "First place: $10,000 cash + $2,500 in Claude credits + a one-year Postman Team plan",
+          "Second place: $5,000 cash + $1,500 in Claude credits + a one-year Postman Team plan",
+          "Third place: $3,000 cash + $1,000 in Claude credits + a one-year Postman Team plan"
+        ],
+        "total": "$23,000 in cash and Claude credits"
+      },
+      "verified_at": "2026-12-23"
     },
     {
       "kind": "hackathon",
@@ -9861,7 +9980,45 @@
         ],
         "total": "Total value of all prizes: $66,000 (USD)."
       },
-      "verified_at": "2026-12-17"
+      "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "data-for-good-work-2027-01",
+      "title": "Data for Good Work",
+      "organizer": "ClickHouse, AWS and Langfuse",
+      "eligibility": "Anyone 18 or older who is a current customer of ClickHouse, AWS or Langfuse. You only need to be a customer of one. … You can enter alone or in a team of up to 4. For legal and sanctions reasons, residents of some countries and regions can't take part, including China, Vietnam, Russia, Belarus, Cuba, Iran, North Korea and Syria.",
+      "existing_work_rule": "By submitting, you confirm that the project is your original work, created during the build window. Open-source libraries, public APIs, public datasets and AI coding assistants may be used in line with their licenses.",
+      "url": "https://globalhackathon.clickhouse.com/",
+      "source_url": "https://globalhackathon.clickhouse.com/",
+      "format": "online",
+      "location": null,
+      "start_date": "2027-01-04",
+      "end_date": "2027-02-05",
+      "registration_deadline": "2027-02-05",
+      "themes": [
+        "Health and care",
+        "Education",
+        "Climate and the environment",
+        "Food and agriculture",
+        "Public services and local government",
+        "Disaster response and safety"
+      ],
+      "prizes": {
+        "lines": [
+          "Grand prize · 4 winners — A trip to your nearest AWS Summit, for up to 4 teammates … Or, if you prefer, you can take a $5,000 cash prize instead.",
+          "2nd place — $2,500",
+          "3rd place — $1,500",
+          "Best use of Postgres — $1,000",
+          "Best use of LibreChat — $1,000",
+          "Best use of ClickStack — $1,000",
+          "Best first-time builder — $500",
+          "Most Valuable Feedback — 5 × $100"
+        ],
+        "total": "unknown"
+      },
+      "credits": "Approved participants receive AWS credits to use during the event.",
+      "verified_at": "2026-12-23"
     },
     {
       "kind": "hackathon",
@@ -9894,12 +10051,45 @@
           "Spotify: Challenge — $1,000 in cash — 1 winner",
           "Red Hat: Challenge — $1,000 in cash — 2 winners",
           "MESCIUS: Challenge — $1,000 in cash — 2 winners",
-          "Descope: Challenge — $1,000 in cash — 1 winner",
-          "Nimble: Challenge — $1,000 in cash — 1 winner"
+          "Mirador: Challenge — $1,000 in cash — 1 winner",
+          "Playerzero: Challenge — $1,000 in cash — 1 winner"
         ],
-        "total": "$11,000+ in prizes"
+        "total": "$13,000+ in prizes"
       },
-      "verified_at": "2026-12-04"
+      "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "edf-ai-vibecoding-2027-02",
+      "title": "AI Vibecoding Hackathon 2027",
+      "organizer": "Endangered Developers Foundation (EDF) and Cohortea",
+      "eligibility": "Any developer, designer, or builder, anywhere in the world … Teams of 1–4 … You need an endangered.dev account so we can prefill your details and keep your team together, and that is the only membership requirement.",
+      "existing_work_rule": "Bring your idea, not your codebase. Boilerplate, design systems, and libraries are fine; a half-finished product is not.",
+      "url": "https://endangered.dev/hackathon-AI-vibecoding-2027-Online",
+      "source_url": "https://endangered.dev/hackathon-AI-vibecoding-2027-Online",
+      "format": "online",
+      "location": null,
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-25",
+      "registration_deadline": null,
+      "themes": [
+        "Vibe coding",
+        "Ship something that works"
+      ],
+      "prizes": {
+        "lines": [
+          "1st place — $5,000 + Matching AI credits",
+          "2nd place — $2,000 + Matching AI credits",
+          "3rd place — $1,000 + Matching AI credits",
+          "4th place — Finalist AI credit package",
+          "5th place — Finalist AI credit package",
+          "6th place — Finalist AI credit package",
+          "7th place — Finalist AI credit package"
+        ],
+        "total": "unknown"
+      },
+      "credits": "AI credits land in your accounts and your team gets access to its repository.",
+      "verified_at": "2026-12-23"
     },
     {
       "kind": "hackathon",
@@ -9930,6 +10120,40 @@
       },
       "credits": "$200K+ in AI tools and credits available to participating teams",
       "verified_at": "2026-12-04"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "nebius-ai-builder-2026-12",
+      "title": "Nebius AI Builder Hackathon",
+      "organizer": "Nebius",
+      "eligibility": "Individuals who are at least the age of majority where they reside as of the time of entry and who are residents of one of the following countries: Argentina, Australia, … United States of America, and Virgin Islands (U.S.) … The Hackathon IS NOT open to: … Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea … or any country not listed as an Eligible Country",
+      "existing_work_rule": "New & Existing: Projects must be either newly created by the Entrant or, if the Entrant’s Project existed prior to the Hackathon Submission Period, must have been significantly updated after the start of the Hackathon Submission Period. Entrants should explain how their Project was significantly updated during the Submission Period.",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "source_url": "https://nebiusaibuilderhackathon.devpost.com/rules",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-18",
+      "end_date": "2027-03-11",
+      "registration_deadline": null,
+      "themes": [
+        "AI-powered project",
+        "App",
+        "Agent",
+        "Developer tool"
+      ],
+      "prizes": {
+        "lines": [
+          "Grand Prize — $20,000 USD — 1",
+          "Second Place — $15,000 USD — 1",
+          "Third Place — $10,000 USD — 1",
+          "Best Use of NVIDIA — $5,000 USD — 1",
+          "Best Use of Tavily — $5,000 in Tavily credits (approximate retail value (ARV) $5,000 USD; no cash value) — 1",
+          "Best Use of Composio — 1 year of Composio Pro and $4000 in instant credits — 1"
+        ],
+        "total": "$50,000+ in prizes"
+      },
+      "credits": "Entrants may receive $25 USD in Nebius Token Factory credits and $25 USD in Nebius AI Cloud credits by signing up for the free Nebius Builder Program. … Credits must be applied to the Entrant’s Nebius account before the submission deadline on March 11, 2027.",
+      "verified_at": "2026-12-23"
     },
     {
       "kind": "hackathon",
