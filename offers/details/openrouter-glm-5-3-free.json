@@ -5,7 +5,7 @@
       "type": "link",
       "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints",
       "title": "Z.ai: GLM 5.3 (free)",
-      "text": "\"name\":\"Z.ai: GLM 5.3 (free)\" \"context_length\":1048576 \"pricing\":{\"prompt\":\"0\",\"completion\":\"0\",\"discount\":0}"
+      "text": "\"context_length\":1048576,\"pricing\":{\"prompt\":\"0\",\"completion\":\"0\",\"discount\":0}"
     },
     {
       "type": "x",
@@ -13,6 +13,12 @@
       "author": "KevinW",
       "text": "【12月16日】周三 AI 编程硬核羊毛合集（国际版） ... 到 OpenRouter 上架 GLM-5.3 1M 上下文免费版 ...",
       "handle": "@KevinWwwrz"
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/z-ai/glm-5.3:free",
+      "title": "GLM 5.3 (free) - API Pricing & Benchmarks | OpenRouter",
+      "text": "Free variant retiring January 7, 2027"
     }
   ]
 }

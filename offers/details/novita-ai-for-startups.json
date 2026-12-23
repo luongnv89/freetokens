@@ -1,10 +1,10 @@
 {
-  "summary": "Novita AI for Startups offers up to $10,000 in usage credits across Novita's Model APIs (LLM, image, video, voice) and Agent Sandbox: up to $1,000 upfront, the next $5,000 matched 1:1 (every dollar spent earns a dollar of credit), and the final $4,000 matched 2:1 (every two dollars spent earns one). Credits are redeemable for one year and split up to $5K Agent Sandbox + $5K Model API. The landing lists venture-backed, Series B or earlier, AI-native and new-user criteria. Its linked official application is stricter: pre-seed through early Series B, latest funding round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. Final eligibility and credit amount remain at Novita's discretion; confirm any mismatch before relying on the broader landing criteria.",
+  "summary": "Novita AI for Startups offers up to $10,000 in Novita Agent Sandbox credits, which cannot be used for Model APIs. Depending on the approved credit package, credits are granted upfront or unlocked through eligible paid usage, and are valid for up to six months. The landing lists venture-backed, Series B or earlier, AI-native and new-user criteria. Its linked official application is stricter: pre-seed through early Series B, latest funding round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. Final eligibility and credit amount remain at Novita's discretion; confirm any mismatch before relying on the broader landing criteria.",
   "claim_steps": [
     "Apply via the Google Form linked from https://startups.novita.ai/ .",
     "Check the linked application: venture-backed pre-seed through early Series B, latest round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user.",
     "If the broader landing criteria and stricter application differ for your case, ask startups@novita.ai to confirm eligibility. Final eligibility and credit amount are discretionary.",
-    "On approval: up to $1K upfront credit, then spend-match to unlock the rest (1:1 up to $5K, then 2:1 up to $4K); redeemable for one year."
+    "On approval: receive Agent Sandbox credits upfront or unlock them through eligible paid usage, depending on the approved credit package; valid for up to six months."
   ],
   "social_proof": [
     {
@@ -18,6 +18,12 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfU4-JTNobsrS24ZuTu6aGqN7nZxFgVFJc8JCQH7tAy624P4Q/viewform",
       "title": "Novita official startup application eligibility",
       "text": "Stage: Pre-Seed → early Series B (latest round ≤ 12 months ago). Founded: within the last 3 years. AI focus: AI is central to the product and active sandbox usage in production. New Novita user. Final eligibility and credit amount at Novita’s discretion."
+    },
+    {
+      "type": "link",
+      "url": "https://novita.ai/startups",
+      "title": "Novita Sandbox Startup Program | Up to $10,000 in Credits",
+      "text": "Eligible startups can receive up to $10,000 in Sandbox credits, based on their company stage, product traction, existing sandbox usage, and growth potential. … Startup credits are exclusively applicable to Novita Agent Sandbox usage and cannot be used for Model APIs. … Depending on your approved credit package, credits may be granted upfront or unlocked through eligible paid usage. … Credits are valid for up to six months, depending on your approved credit package."
     }
   ]
 }
