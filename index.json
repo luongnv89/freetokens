@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:30:58Z",
+  "generated_at": "2026-12-23T10:40:19Z",
   "count": 436,
   "active_count": 337,
   "expired_count": 99,
@@ -7043,6 +7043,22 @@
     },
     {
       "kind": "deal",
+      "slug": "voksha-plans",
+      "title": "Voksha AI receptionist — Christmas deal",
+      "provider": "Voksha",
+      "category": "ai_tool_api",
+      "discount": "30% off your first 3 months",
+      "regular_price": "$14/month (Starter)",
+      "deal_price": "$9.80/month for 3 months (Starter)",
+      "promo_code": "FESTIVE30",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://voksha.com/pricing/",
+      "verified_date": "2026-12-23",
+      "description": "AI receptionist that answers business calls 24/7 and sends call summaries. New customers only; enter the code at checkout. Starter includes 15 calls a month, then $1 per call. Premium is $69.30 a month instead of $99 for the first 3 months."
+    },
+    {
+      "kind": "deal",
       "slug": "watchflows-mac-license",
       "title": "Watchflows Mac license — Holiday price",
       "provider": "Watchflows",
@@ -7168,6 +7184,21 @@
       "source_url": "https://img2img-ai.com/christmas",
       "verified_date": "2026-12-19",
       "description": "AI image editing and generation. Starter is $4.99 instead of $9.99 and Studio $99.99 instead of $199.99. One-time packs with no subscription; the Christmas price applies to purchases started on the sale page."
+    },
+    {
+      "kind": "deal",
+      "slug": "maketrend-ai-credit-packs",
+      "title": "MakeTrend AI credit packs — Christmas sale",
+      "provider": "MakeTrend AI",
+      "category": "ai_tool_api",
+      "discount": "30% off every credit pack, single video and photo set",
+      "regular_price": "$6.99 (15 credits)",
+      "deal_price": "$4.89 (15 credits)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-26",
+      "source_url": "https://maketrendai.com/christmas-sale",
+      "verified_date": "2026-12-23",
+      "description": "AI video templates that animate a photo of people or pets (dances, singing pets). The largest pack, 585 credits, is $129.49 instead of $184.99. One-time payments; credits never expire."
     },
     {
       "kind": "deal",
@@ -7334,6 +7365,19 @@
       "source_url": "https://subq.ai/pricing",
       "verified_date": "2026-12-22",
       "description": "API for SubQ Savant, a reasoning model with a 4M-token context, and SubQ Snap, a decision model (text input $0.02 instead of $0.04 per 1M tokens)."
+    },
+    {
+      "kind": "deal",
+      "slug": "ux-pilot-annual-plans",
+      "title": "UX Pilot Pro annual — Winter Sale",
+      "provider": "UX Pilot",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off your first year of Pro",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://uxpilot.ai/",
+      "verified_date": "2026-12-23",
+      "description": "AI UI/UX design generator with Figma and code export. The cut grows with the credit tier, from 40% to 60%, on annual plans only; the regular annual price applies at renewal."
     },
     {
       "kind": "deal",
@@ -8141,6 +8185,21 @@
     },
     {
       "kind": "deal",
+      "slug": "snapdub-plans",
+      "title": "SnapDub yearly plans — Christmas",
+      "provider": "SnapDub",
+      "category": "ai_tool_api",
+      "discount": "50% off your first year on any yearly plan",
+      "regular_price": "$149.99 a year (Starter)",
+      "promo_code": "CHRISTMAS50",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://snapdub.ai/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI clipping tool that turns long videos into short captioned clips. List prices are $329.99 a year for Pro and $1199.99 for Business. The page also says monthly Starter and Pro prices rise on 1 January."
+    },
+    {
+      "kind": "deal",
       "slug": "supacv-pro-career",
       "title": "SupaCV Pro and Career — Year-end sale",
       "provider": "SupaCV",
@@ -8269,6 +8328,21 @@
     },
     {
       "kind": "deal",
+      "slug": "trinka-annual-plans",
+      "title": "Trinka annual plans — Year-End Sale",
+      "provider": "Trinka AI",
+      "category": "ai_tool_api",
+      "discount": "40% off annual plans",
+      "regular_price": "US $80/year (Premium)",
+      "deal_price": "US $48/year (Premium)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.trinka.ai/blog/trinka-year-end-sale-2026-get-40-off-annual-plans/",
+      "verified_date": "2026-12-23",
+      "description": "AI grammar checker and writing assistant for academic and technical writing. The Confidential Data Plan is US $300 instead of US $500. Applied automatically at checkout."
+    },
+    {
+      "kind": "deal",
       "slug": "univocal-mac",
       "title": "Univocal — Holiday offer",
       "provider": "Univocal",
@@ -8328,6 +8402,20 @@
       "source_url": "https://vidglory.com/christmas-deals",
       "verified_date": "2026-12-18",
       "description": "Credit-based AI image and video generator. Monthly billing gets 40% off the first 2 months; Deep annual is $707.94 instead of $1,179.90. Limited to the first 1,000 redemptions and not combinable with first-month intro offers."
+    },
+    {
+      "kind": "deal",
+      "slug": "vidnix-ios-credit-packs",
+      "title": "Vidnix iOS credit packs — Christmas Mega Sale",
+      "provider": "Vidnix",
+      "category": "ai_tool_api",
+      "discount": "10% off the 7,000 and 16,000 credit packs (iOS app only)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-15",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://vidnix.ai/blog/vidnix-christmas-mega-sale-2026-is-here-get-20-extra-credits-unlock-holiday-surprises",
+      "verified_date": "2026-12-23",
+      "description": "AI photo and video maker. The price cut covers two credit packs bought in the iOS app; web packs get extra credits instead of a lower price."
     },
     {
       "kind": "deal",
@@ -8399,6 +8487,22 @@
       "source_url": "https://crayo.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI clipping tool that turns podcasts, streams and long videos into short clips. Covers Hobby, Clipper and Pro."
+    },
+    {
+      "kind": "deal",
+      "slug": "every-genai-yearly-plans",
+      "title": "EveryGen AI (every-genai.com) yearly plans — Christmas Sale",
+      "provider": "EveryGenAI",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off yearly plans, against paying monthly",
+      "regular_price": "$29.90/month (Creator)",
+      "deal_price": "$251.16 billed yearly (Creator)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-09",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://every-genai.com/pricing",
+      "verified_date": "2026-12-23",
+      "description": "AI video generator with shorts, dance video and ad tools. Creator is 30% off, Pro 40% ($431.28 a year) and Studio 50% ($899.40 a year); the price stays the same at each renewal. A different site from everygenai.live."
     },
     {
       "kind": "deal",
@@ -8709,6 +8813,22 @@
     },
     {
       "kind": "deal",
+      "slug": "image3d-christmas-bulk-pack",
+      "title": "Image3D Christmas Bulk Pack",
+      "provider": "Image3D",
+      "category": "ai_tool_api",
+      "discount": "Save 60% on 8,000 one-time credits",
+      "regular_price": "$199",
+      "deal_price": "$79",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://image3d.io/christmas-deal/",
+      "verified_date": "2026-12-23",
+      "description": "Turns images into 3D models with STL, 3MF, GLB, OBJ and PLY export. The credits never expire, and the pack unlocks the Standard, Pro and Ultra models. One-time purchase, no subscription."
+    },
+    {
+      "kind": "deal",
       "slug": "linguise-translation-plans",
       "title": "Linguise translation plans — Christmas and New Year",
       "provider": "Linguise",
@@ -8742,15 +8862,15 @@
       "title": "Off Grid AI Pro lifetime — limited price",
       "provider": "Off Grid AI",
       "category": "ai_subscription",
-      "discount": "Pro for life at $43.99 instead of $119",
+      "discount": "Pro for life at $41.99 instead of $119",
       "regular_price": "$119 one-time",
-      "deal_price": "$43.99 one-time",
+      "deal_price": "$41.99 one-time",
       "occasion": "other",
       "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date and says the price rises every 43 sales; the Christmas and New Year window end (2 Jan) is used.",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
       "source_url": "https://getoffgridai.co/pro/",
-      "verified_date": "2026-12-22",
-      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The next price step shown is $45.99."
+      "verified_date": "2026-12-23",
+      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The page shows a lower price, $21, when you buy from an Android phone. The price has changed several times this month."
     },
     {
       "kind": "deal",
@@ -8957,6 +9077,22 @@
     },
     {
       "kind": "deal",
+      "slug": "loraai-pro-holiday-packs",
+      "title": "Lora AI Image Generator (loraai.pro) — Holiday Offer",
+      "provider": "LoraAI.pro",
+      "category": "ai_tool_api",
+      "discount": "20% off one-time credit packs or your first month",
+      "regular_price": "$24.90/month (Starter)",
+      "deal_price": "$19.92 first month (Starter)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-20",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://www.loraai.pro/holiday-sale",
+      "verified_date": "2026-12-23",
+      "description": "AI image generator with online LoRA training. Pro is $39.92 for the first month instead of $49.90; 260 credits are $11.99 and 500 credits $23.92, once per account per pack. The first-month price is for a first-ever paid subscription. Annual plans are not discounted."
+    },
+    {
+      "kind": "deal",
       "slug": "rewritebar-licenses",
       "title": "RewriteBar licenses — Christmas",
       "provider": "RewriteBar",
@@ -9113,6 +9249,21 @@
     },
     {
       "kind": "deal",
+      "slug": "wise-imagex-plans",
+      "title": "Wise ImageX — WiseCleaner Christmas Sale",
+      "provider": "WiseCleaner",
+      "category": "ai_tool_api",
+      "discount": "50% off monthly and annual plans",
+      "regular_price": "$29.95 (annual)",
+      "deal_price": "$14.95 (annual)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://www.wisecleaner.com/cp/christmas2026/index.html",
+      "verified_date": "2026-12-23",
+      "description": "AI photo editing and enhancement (repair, enlarge, colorize) for Windows, macOS, iOS and Android, up to 300 images a month. The monthly plan is $4.95 instead of $9.95."
+    },
+    {
+      "kind": "deal",
       "slug": "wishbar-mac",
       "title": "Wishbar — year-end sale",
       "provider": "Wishbar",
@@ -9125,6 +9276,22 @@
       "source_url": "https://wishbar.app/pricing",
       "verified_date": "2026-12-22",
       "description": "Mac menu bar app that builds live widgets from plain-language requests using your own AI account. Personal (2 Macs) is $27 instead of $49."
+    },
+    {
+      "kind": "deal",
+      "slug": "black-forest-labs-flux-3-1-video",
+      "title": "FLUX 3.1 Video API — launch discount",
+      "provider": "Black Forest Labs",
+      "category": "ai_tool_api",
+      "discount": "25% off list price",
+      "regular_price": "$0.10/s (Video Fast, HD)",
+      "deal_price": "$0.075/s (Video Fast, HD)",
+      "occasion": "other",
+      "start_date": "2026-12-23",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://bfl.ai/pricing",
+      "verified_date": "2026-12-23",
+      "description": "Text/image-to-video and reference-to-video API pricing per video second; Video Quality HD is $0.09/s instead of $0.12/s. The discount applies automatically."
     },
     {
       "kind": "deal",
@@ -9156,6 +9323,21 @@
       "source_url": "https://www.domoai.app/pricing",
       "verified_date": "2026-12-22",
       "description": "AI video and image generator. The 40% compares yearly billing with paying monthly; Basic renews at $108 a year. The code is applied at checkout, covers the first payment only and does not work on credit packs. Ends 5 Jan, 7 PM Pacific."
+    },
+    {
+      "kind": "deal",
+      "slug": "fal-flux-3-1-video",
+      "title": "FLUX 3.1 Video on fal — launch pricing",
+      "provider": "fal",
+      "category": "ai_tool_api",
+      "discount": "25% off list price",
+      "regular_price": "$0.10 per second (Fast, 720p)",
+      "deal_price": "$0.075 per second (Fast, 720p)",
+      "occasion": "other",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://fal.ai/flux-3.1-video",
+      "verified_date": "2026-12-23",
+      "description": "Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, Quality and Fast modes from 720p to 4K. A separate price cut from the one on the Black Forest Labs API."
     },
     {
       "kind": "deal",
@@ -9216,37 +9398,6 @@
       "source_url": "https://vocova.app/pricing",
       "verified_date": "2026-12-22",
       "description": "AI transcription. Plus is $63 for the first year, then $90; Pro is $159.6 for the first year, then $228."
-    },
-    {
-      "kind": "deal",
-      "slug": "black-forest-labs-flux-3-1-video",
-      "title": "FLUX 3.1 Video API — launch discount",
-      "provider": "Black Forest Labs",
-      "category": "ai_tool_api",
-      "discount": "50% off list price until 23 Dec, then 25% off until 6 Jan",
-      "regular_price": "$0.10/s (Video Fast, HD)",
-      "deal_price": "$0.05/s until 23 Dec (Video Fast, HD)",
-      "occasion": "other",
-      "start_date": "2026-12-09",
-      "expiry_date": "2027-01-06",
-      "source_url": "https://docs.bfl.ai/release-notes",
-      "verified_date": "2026-12-22",
-      "description": "Text/image-to-video and reference-to-video API pricing per video second; Video Quality HD is $0.06/s instead of $0.12/s until 23 December. The discount applies automatically."
-    },
-    {
-      "kind": "deal",
-      "slug": "fal-flux-3-1-video",
-      "title": "FLUX 3.1 Video on fal — launch pricing",
-      "provider": "fal",
-      "category": "ai_tool_api",
-      "discount": "50% off list price until 23 Dec, then 25% off until 6 Jan",
-      "regular_price": "$0.10 per second (Fast, 720p)",
-      "deal_price": "$0.05 per second until 23 Dec (Fast)",
-      "occasion": "other",
-      "expiry_date": "2027-01-06",
-      "source_url": "https://fal.ai/flux-3.1-video",
-      "verified_date": "2026-12-22",
-      "description": "Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, Quality and Fast modes from 720p to 4K. A separate price cut from the one on the Black Forest Labs API."
     },
     {
       "kind": "deal",
