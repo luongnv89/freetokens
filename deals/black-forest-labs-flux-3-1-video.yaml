@@ -1,4 +1,4 @@
-# Verified 2026-12-23 against https://bfl.ai/pricing ("FLUX 3.1 Video Fast 25% OFF UNTIL 6 JAN $0.10 $0.075 /s") and https://docs.bfl.ai/release-notes ("25% off December 23, 2026–January 6, 2027"). The earlier 50% phase is over. No holiday wording.
+# Verified 2026-12-23 against https://bfl.ai/pricing ("FLUX 3.1 Video Fast 25% OFF UNTIL 6 JAN $0.10 $0.075 /s") and https://docs.bfl.ai/release-notes ("25% off December 23, 2026–January 6, 2027"). The page's promo data ends it at 2027-01-06T00:00:00Z, so 5 Jan is the last day. The earlier 50% phase is over. No holiday wording.
 title: FLUX 3.1 Video API — launch discount
 provider: Black Forest Labs
 category: ai_tool_api
@@ -7,7 +7,7 @@ regular_price: $0.10/s (Video Fast, HD)
 deal_price: $0.075/s (Video Fast, HD)
 occasion: other
 start_date: 2026-12-23
-expiry_date: 2027-01-06
+expiry_date: 2027-01-05
 source_url: https://bfl.ai/pricing
 verified_date: 2026-12-23
 description: Text/image-to-video and reference-to-video API pricing per video second; Video Quality HD is $0.09/s instead of $0.12/s. The discount applies automatically.

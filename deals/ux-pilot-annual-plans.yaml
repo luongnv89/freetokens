@@ -1,10 +1,10 @@
-# Verified 2026-12-23 against https://uxpilot.ai/ ("Winter Sale Up to 60% off Your first year of Pro" / "Up to 60% OFF annual plans."). The page shows a countdown; the sale data in its script ends this round at 2026-12-28T08:00:00Z (wave 2: 40% to 60% by credit tier).
+# Verified 2026-12-23 against https://uxpilot.ai/ ("Winter Sale Up to 60% off Your first year of Pro" / "Up to 60% OFF annual plans."). The page shows a countdown; the sale data in its script ends this round at 2026-12-28T08:00:00Z, midnight Pacific at the end of 27 Dec (wave 2: 40% to 60% by credit tier).
 title: UX Pilot Pro annual — Winter Sale
 provider: UX Pilot
 category: ai_tool_api
 discount: Up to 60% off your first year of Pro
 occasion: christmas_new_year
-expiry_date: 2026-12-28
+expiry_date: 2026-12-27
 source_url: https://uxpilot.ai/
 verified_date: 2026-12-23
 description: AI UI/UX design generator with Figma and code export. The cut grows with the credit tier, from 40% to 60%, on annual plans only; the regular annual price applies at renewal.

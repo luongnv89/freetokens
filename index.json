@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T10:28:50Z",
+  "generated_at": "2026-12-23T10:40:19Z",
   "count": 436,
   "active_count": 337,
   "expired_count": 99,
@@ -7049,12 +7049,13 @@
       "category": "ai_tool_api",
       "discount": "30% off your first 3 months",
       "regular_price": "$14/month (Starter)",
+      "deal_price": "$9.80/month for 3 months (Starter)",
       "promo_code": "FESTIVE30",
       "occasion": "christmas_new_year",
       "expiry_date": "2026-12-25",
       "source_url": "https://voksha.com/pricing/",
       "verified_date": "2026-12-23",
-      "description": "AI receptionist that answers business calls 24/7 and sends call summaries. New customers only; enter the code at checkout. Starter includes 15 calls a month, then $1 per call."
+      "description": "AI receptionist that answers business calls 24/7 and sends call summaries. New customers only; enter the code at checkout. Starter includes 15 calls a month, then $1 per call. Premium is $69.30 a month instead of $99 for the first 3 months."
     },
     {
       "kind": "deal",
@@ -7367,6 +7368,19 @@
     },
     {
       "kind": "deal",
+      "slug": "ux-pilot-annual-plans",
+      "title": "UX Pilot Pro annual — Winter Sale",
+      "provider": "UX Pilot",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off your first year of Pro",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://uxpilot.ai/",
+      "verified_date": "2026-12-23",
+      "description": "AI UI/UX design generator with Figma and code export. The cut grows with the credit tier, from 40% to 60%, on annual plans only; the regular annual price applies at renewal."
+    },
+    {
+      "kind": "deal",
       "slug": "wondershare-filmora-premium-yearly",
       "title": "Filmora Premium Yearly Plan — Christmas Sale",
       "provider": "Wondershare",
@@ -7420,19 +7434,6 @@
       "source_url": "https://picsart.com/holiday-sale-terms/",
       "verified_date": "2026-12-22",
       "description": "AI photo and video editor with image and video generation. For new Ultra annual subscribers, Pro to Ultra annual upgrades, and higher Ultra annual credit packs, bought on the Picsart website (not the app stores). Applied automatically at checkout, no code. Ends 11:59 p.m. PT on 28 Dec."
-    },
-    {
-      "kind": "deal",
-      "slug": "ux-pilot-annual-plans",
-      "title": "UX Pilot Pro annual — Winter Sale",
-      "provider": "UX Pilot",
-      "category": "ai_tool_api",
-      "discount": "Up to 60% off your first year of Pro",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-28",
-      "source_url": "https://uxpilot.ai/",
-      "verified_date": "2026-12-23",
-      "description": "AI UI/UX design generator with Figma and code export. The cut grows with the credit tier, from 40% to 60%, on annual plans only; the regular annual price applies at renewal."
     },
     {
       "kind": "deal",
@@ -9278,6 +9279,22 @@
     },
     {
       "kind": "deal",
+      "slug": "black-forest-labs-flux-3-1-video",
+      "title": "FLUX 3.1 Video API — launch discount",
+      "provider": "Black Forest Labs",
+      "category": "ai_tool_api",
+      "discount": "25% off list price",
+      "regular_price": "$0.10/s (Video Fast, HD)",
+      "deal_price": "$0.075/s (Video Fast, HD)",
+      "occasion": "other",
+      "start_date": "2026-12-23",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://bfl.ai/pricing",
+      "verified_date": "2026-12-23",
+      "description": "Text/image-to-video and reference-to-video API pricing per video second; Video Quality HD is $0.09/s instead of $0.12/s. The discount applies automatically."
+    },
+    {
+      "kind": "deal",
       "slug": "blitzreels-annual",
       "title": "BlitzReels annual plans — Winter Sale",
       "provider": "BlitzReels",
@@ -9306,6 +9323,21 @@
       "source_url": "https://www.domoai.app/pricing",
       "verified_date": "2026-12-22",
       "description": "AI video and image generator. The 40% compares yearly billing with paying monthly; Basic renews at $108 a year. The code is applied at checkout, covers the first payment only and does not work on credit packs. Ends 5 Jan, 7 PM Pacific."
+    },
+    {
+      "kind": "deal",
+      "slug": "fal-flux-3-1-video",
+      "title": "FLUX 3.1 Video on fal — launch pricing",
+      "provider": "fal",
+      "category": "ai_tool_api",
+      "discount": "25% off list price",
+      "regular_price": "$0.10 per second (Fast, 720p)",
+      "deal_price": "$0.075 per second (Fast, 720p)",
+      "occasion": "other",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://fal.ai/flux-3.1-video",
+      "verified_date": "2026-12-23",
+      "description": "Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, Quality and Fast modes from 720p to 4K. A separate price cut from the one on the Black Forest Labs API."
     },
     {
       "kind": "deal",
@@ -9366,37 +9398,6 @@
       "source_url": "https://vocova.app/pricing",
       "verified_date": "2026-12-22",
       "description": "AI transcription. Plus is $63 for the first year, then $90; Pro is $159.6 for the first year, then $228."
-    },
-    {
-      "kind": "deal",
-      "slug": "black-forest-labs-flux-3-1-video",
-      "title": "FLUX 3.1 Video API — launch discount",
-      "provider": "Black Forest Labs",
-      "category": "ai_tool_api",
-      "discount": "25% off list price",
-      "regular_price": "$0.10/s (Video Fast, HD)",
-      "deal_price": "$0.075/s (Video Fast, HD)",
-      "occasion": "other",
-      "start_date": "2026-12-23",
-      "expiry_date": "2027-01-06",
-      "source_url": "https://bfl.ai/pricing",
-      "verified_date": "2026-12-23",
-      "description": "Text/image-to-video and reference-to-video API pricing per video second; Video Quality HD is $0.09/s instead of $0.12/s. The discount applies automatically."
-    },
-    {
-      "kind": "deal",
-      "slug": "fal-flux-3-1-video",
-      "title": "FLUX 3.1 Video on fal — launch pricing",
-      "provider": "fal",
-      "category": "ai_tool_api",
-      "discount": "25% off list price",
-      "regular_price": "$0.10 per second (Fast, 720p)",
-      "deal_price": "$0.075 per second (Fast, 720p)",
-      "occasion": "other",
-      "expiry_date": "2027-01-06",
-      "source_url": "https://fal.ai/flux-3.1-video",
-      "verified_date": "2026-12-23",
-      "description": "Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, Quality and Fast modes from 720p to 4K. A separate price cut from the one on the Black Forest Labs API."
     },
     {
       "kind": "deal",
