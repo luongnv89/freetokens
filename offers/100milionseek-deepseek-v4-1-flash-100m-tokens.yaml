@@ -1,10 +1,17 @@
 # Hunted 2026-12-22 by offer-hunter; verified against https://100milionseek.top/docs
 # ("A free account gets 100,000,000 tokens once, at sign-up; they do not refill.")
 # Lead: https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21
+# Privacy terms added 2026-12-23 (#988), quoted from https://100milionseek.top/privacy (dated
+# 2026-12-17). Kept: "Requests sent to the API and their answers: messages, system prompts, tool
+# definitions and results and model responses, with the IP address, user agent and request headers
+# (never your key)". Why: "Abuse and security investigations, improving the service, and building
+# datasets for training AI models. Datasets may be shared with third parties, including companies
+# outside your country, after keys, credentials and direct identifiers are removed." How long: "Up
+# to 90 days in our encrypted backups; shared datasets are kept by their recipients".
 title: 100milionseek DeepSeek V4.1 Flash API — 100M Free Tokens
 provider: 100milionseek
 category: api_provider
-amount: 100,000,000 tokens once at sign-up (no refill); 5 requests/min, 5 concurrent
+amount: '100,000,000 tokens once at sign-up (no refill); 5 requests/min, 5 concurrent. Prompts and answers are kept for "building datasets for training AI models" that "may be shared with third parties"'
 expiry_date: null
 source_url: https://100milionseek.top/docs
 verified_date: 2026-12-23

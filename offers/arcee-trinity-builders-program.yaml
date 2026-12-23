@@ -3,10 +3,14 @@
 # ("Accepted applicants receive free API credits for Trinity models, allocated based on your project scope and our available capacity.")
 # "Actual allocations, if approved, are determined at review time."
 # "Awarded credits are valid for 90 days from the date of allocation"; no global program end date.
+# Unconfirmed 2026-12-23 (#988):
+# https://www.arcee.ai/blog/introducing-the-trinity-builders-program returns 404 ("The page you're
+# looking for doesn't exist or may have been moved."). The Arcee sitemap and docs index list no
+# builders program. Kept live; official silence is not an end notice.
 title: Arcee AI Trinity Builders Program
 provider: Arcee AI
 category: api_provider
-amount: Free Trinity API credits allocated at review based on project scope and capacity; requested ranges from under 50M to over 1B tokens are not guaranteed awards; awarded credits expire 90 days from allocation
+amount: "Free Trinity API credits allocated at review based on project scope and capacity; awarded credits expire 90 days from allocation; unconfirmed: the official program page now returns 404 (rechecked 2026-12-23)"
 expiry_date: null
 source_url: https://www.arcee.ai/blog/introducing-the-trinity-builders-program
 verified_date: 2026-09-30

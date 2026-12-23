@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-23T03:30:58Z — 133 of 337 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-23T08:23:22Z — 134 of 337 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -74,8 +74,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-23 — review_status=to-be-verified · verification=social_proof · signup=required
 - Source: https://deals.ycombinator.com/students
 - Page: https://freetokens.custats.info/offers/y-combinator-ai-stack-student-credits.html
-- Summary: YC's AI Stack gives students who attend an eligible YC event (starting Fall 2025) free credits from 19 partner companies. The deals page lists $5,000 in AWS cloud credits (down from $10,000 as of 2026-10-28), $1,000 in OpenAI API credits and $500 in Anthropic API credits, plus offers from other YC companies such as Langfuse, Firecrawl, Vapi, Browser Use, Deepgram, Supabase and Gumloop. Until 2026-10-28 the page advertised "Over $25,000" in total; it no longer states an overall total. Access lasts one year from the qualifying event. The 2025 launch blog also mentioned Azure credits, but Azure is not listed on the current deals page.
-- Claim steps: Attend an eligible YC event (Fall 2025 onward), RSVPing with your Hacker News account | Watch for the confirmation email after the event | Sign in at deals.ycombinator.com/students with the same Hacker News account to check eligibility | Check each partner's current amount after sign-in: on 2026-10-29 the page listed AWS $5,000 (previously $10,000), OpenAI $1,000, Anthropic $500 and 17 YC-company offers, with no Azure deal and no stated total. | Browse and redeem each partner deal
+- Summary: YC's AI Stack gives students who attend an eligible YC event (starting Fall 2025) free credits from 18 partner companies. The deals page lists $5,000 in AWS cloud credits (down from $10,000 as of 2026-10-28), $1,000 in OpenAI API credits and $500 in Anthropic API credits, plus offers from 15 YC companies such as Langfuse, Firecrawl, Browser Use, Deepgram, Supabase, Greptile and Roboflow. Until 2026-10-28 the page advertised "Over $25,000" in total; it no longer states an overall total. Access lasts one year from the qualifying event. The 2025 launch blog also mentioned Azure credits, but Azure is not listed on the current deals page.
+- Claim steps: Attend an eligible YC event (Fall 2025 onward), RSVPing with your Hacker News account | Watch for the confirmation email after the event | Sign in at deals.ycombinator.com/students with the same Hacker News account to check eligibility | Check each partner's current amount after sign-in: on 2026-12-23 the page listed AWS $5,000, OpenAI $1,000, Anthropic $500 and offers from 15 YC companies, with no Azure deal and no stated total. | Browse and redeem each partner deal
 ### Y-API Daily Shared Free API Key — $20/Day Pool
 - Provider: Y-API
 - Category: api_provider
@@ -314,16 +314,16 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/uncensoredlabs-qwen4-35b-a3b-abliterated-free.html
 - Summary: UncensoredLabs offers Qwen4 35B A3B Abliterated free for a limited time. Use it at a $0 balance or through the qwen4-35b-a3b-abliterated:free model ID. The free route allows 10 requests per minute, 2 concurrent requests, a 256K context and 32K max output. With prepaid credits, the base model ID bills the paid priority lane (1M context, higher RPM). The API is OpenAI-compatible, and you sign up with an email or an anonymous 16-digit account key.
 - Claim steps: Sign up at uncensoredlabs.dev with an email or an anonymous 16-digit account key | Create an API key | Call the model qwen4-35b-a3b-abliterated:free (or the base ID at a $0 balance)
-### Tripo AI 300 Free API Credits
+### Tripo AI Free API Credits for New Accounts
 - Provider: Tripo AI
 - Category: image
-- Amount: 300 free API credits (~$3 at 100 credits/$1) previously advertised; current official pricing no longer mentions free credits and describes prepaid API usage, so confirm any grant in your API wallet
+- Amount: Free credits for new Tripo developer accounts (amount not stated; 300 were advertised until October 2026)
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-23 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://docs.tripo3d.ai/get-started/pricing.html
+- Source: https://developers.tripo3d.ai/en/docs/codex-plugin
 - Page: https://freetokens.custats.info/offers/tripo-ai-2000-free-api-credits.html
-- Summary: Tripo OpenAPI pricing previously advertised 300 free API credits (~$3 at 100 credits per $1) with the wording 'in 2 weeks'. As of 2026-10-25, the official pricing page (English and Chinese) no longer mentions free credits; it says Tripo API generation is a pay-before-you-go product and that you need to purchase API usage before using the API. No end notice was found, so no expiry date is inferred: confirm in your API wallet whether any free allowance is still granted before relying on it. This listing supersedes the historical 2,000-credit first-key launch reward. Credits cover supported image and 3D generation tasks. An earlier docs banner said API V2 would retire on November 1, 2026 at 00:00 Beijing Time (UTC+8); the current pricing page no longer shows that banner, so check the current changelog and migration docs. Grant timing, credit validity and a no-card claim flow remain untested in an account.
-- Claim steps: Create or sign in to a Tripo API account at https://platform.tripo3d.ai. | Check the API wallet for any free-credit allowance before relying on it: current public pricing no longer advertises the earlier 300 free credits and says API usage must be purchased before use. | Generate an API key and follow the current OpenAPI quickstart. Paid usage uses prepaid credits ($1.00 = 100 credits); a no-card claim flow has not been tested.
+- Summary: Tripo's developer docs say new accounts receive free credits; they do not state how many or how long they last. The pricing page advertised 300 free credits until October 2026, and that figure is gone. Generating a model spends Tripo credits. The old docs.tripo3d.ai pricing page now redirects to developers.tripo3d.ai, where current API prices are listed per operation. Whether a card is needed to claim the credits is not stated.
+- Claim steps: Create a Tripo account at https://developers.tripo3d.ai. | Check your credit balance before generating: the docs promise free credits but do not state the amount. | Check current prices at https://developers.tripo3d.ai/en/pricing; usage beyond the free credits is paid.
 ### Together AI — Ternary Bonsai 27B Free Model API
 - Provider: Together AI
 - Category: api_provider
@@ -786,12 +786,12 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 ### PLaMo API Free Plan — PLaMo 3.1 Prime at 20 Requests/Minute
 - Provider: PLaMo
 - Category: api_provider
-- Amount: Free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
+- Amount: Japan only (residents aged 18 or older, or companies in Japan): free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-23 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://plamo.preferredai.jp/api
 - Page: https://freetokens.custats.info/offers/plamo-api-free-plan.html
-- Summary: Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The plan comparison marks commercial provision as a generative-AI service as not available on the Free plan. The terms require users to be 18 or older and resident in Japan, or a company in Japan.
+- Summary: Japan only: the terms require users to be 18 or older and resident in Japan, or a company in Japan. Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The plan comparison marks commercial provision as a generative-AI service as not available on the Free plan.
 - Claim steps: Open the PLaMo API page at https://plamo.preferredai.jp/api and choose the Free plan (無料で始める). | Register in the PLaMo API console at https://console.platform.preferredai.jp/. The terms require you to be 18 or older and resident in Japan, or a company in Japan. | Create an API key in the console. | Call the OpenAI-compatible Chat Completions API with the model plamo-3.1-prime.
 ### Pinecone Starter — Free Plan with 5M Embedding Tokens/Month (2x through Dec 31, 2026)
 - Provider: Pinecone
@@ -1251,16 +1251,26 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/nvidia-build-kimi-k3-1-pro-free.html
 - Summary: NVIDIA's API catalog at build.nvidia.com lists Kimi K3.1 Pro (added 11/04/2026) among its free inference endpoints. NVIDIA says Developer Program membership enables NVIDIA-hosted NIM APIs for development and testing, with free access for unlimited prototyping. The trial service is governed by the NVIDIA API Trial Terms of Service; the model is governed by the NVIDIA Open Model Agreement and the Kimi K3.1 Pro License.
 - Claim steps: Join the NVIDIA Developer Program | Open the Kimi K3.1 Pro page on build.nvidia.com | Use the hosted free inference endpoint for prototyping
+### Apodex 1.1 Mini Free (Novita)
+- Provider: Novita AI
+- Category: api_provider
+- Amount: Apodex 1.1 Mini free input + output tokens as a launch promotion (35B MoE, 256K context, function calling)
+- Status: active — enrollment deadline: 2026-12-23
+- Last checked: 2026-12-23 — review_status=to-be-verified · verification=social_proof · signup=required
+- Source: https://novita.ai/pricing
+- Page: https://freetokens.custats.info/offers/novita-apodex-1-1-mini-free.html
+- Summary: Ended: on 2026-12-23 Novita's official model list no longer included Apodex 1.1 Mini, its model page returned 404 and the pricing page had no row for it. Apodex 1.1 Mini (model ID apodex/apodex-1.1-mini) is a 35B-parameter mixture-of-experts text model with a 262,144-token context window, function calling, structured outputs and reasoning, served on Novita's OpenAI-compatible serverless API. Novita's pricing page used to list its input and output as Free; the Oct 1 launch blog describes the $0 pricing as a launch promotion that is not permanent and may change.
+- Claim steps: Create a Novita AI account and an API key in Key Management | Call https://api.novita.ai/v3/openai/chat/completions with model apodex/apodex-1.1-mini
 ### Novita AI for Startups
 - Provider: Novita
 - Category: startup_program
 - Amount: Up to $10,000 in Novita Agent Sandbox credits (not usable for Model APIs), granted upfront or unlocked through eligible paid usage; valid up to 6 months; subject to review
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-23 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://startups.novita.ai/
+- Source: https://novita.ai/startups
 - Page: https://freetokens.custats.info/offers/novita-ai-for-startups.html
-- Summary: Novita AI for Startups offers up to $10,000 in Novita Agent Sandbox credits, which cannot be used for Model APIs. Depending on the approved credit package, credits are granted upfront or unlocked through eligible paid usage, and are valid for up to six months. The landing lists venture-backed, Series B or earlier, AI-native and new-user criteria. Its linked official application is stricter: pre-seed through early Series B, latest funding round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. Final eligibility and credit amount remain at Novita's discretion; confirm any mismatch before relying on the broader landing criteria.
-- Claim steps: Apply via the Google Form linked from https://startups.novita.ai/ . | Check the linked application: venture-backed pre-seed through early Series B, latest round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. | If the broader landing criteria and stricter application differ for your case, ask startups@novita.ai to confirm eligibility. Final eligibility and credit amount are discretionary. | On approval: receive Agent Sandbox credits upfront or unlock them through eligible paid usage, depending on the approved credit package; valid for up to six months.
+- Summary: Novita AI for Startups offers up to $10,000 in Novita Agent Sandbox credits, which cannot be used for Model APIs. Depending on the approved credit package, credits are granted upfront or unlocked through eligible paid usage, and are valid for up to six months. Bootstrapped startups can apply: venture funding is an important consideration, but Novita also evaluates product traction, existing sandbox usage and growth potential. It prioritizes startups with a clear sandbox use case in their core product, venture funding or demonstrated product traction, and existing sandbox usage or strong potential for production-scale workloads. Startups using another sandbox provider are welcome to migrate. All applications are subject to review.
+- Claim steps: Open https://novita.ai/startups and select Apply now, which opens the Novita Sandbox Startup Program form. | Give your work email, company, website, total funding raised (bootstrapped is an option), sandbox use case and current sandbox provider. | Applications are subject to review; credits are sized to your stage, sandbox use case and growth potential. Questions: startups@novita.ai. | On approval: receive Agent Sandbox credits upfront or unlock them through eligible paid usage, depending on the approved credit package; valid for up to six months.
 ### Notion for Startups — Up to 6 Months Business + AI
 - Provider: Notion
 - Category: startup_program
@@ -1281,6 +1291,16 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/notion-education-plus.html
 - Summary: Notion gives eligible college/university students and teachers a free individual Education plan for a one-member workspace, with included pages & blocks, file uploads, 30-day version history and up to 100 guests. Eligibility requires an active WHED-recognized higher-education institution email as the account's main email; K–12 is not eligible. Each school email can claim the Education Plan once, for one workspace. Upgrading that workspace to Plus, Business or Enterprise permanently ends its Education eligibility. You must re-verify your status with your school email once a year; if you can no longer verify a valid education email, the workspace and content move to the Free plan. Claim the plan on web or desktop, not mobile.
 - Claim steps: Use your active WHED-recognized college/university email as the main email on your Notion account, and keep only one workspace member for the individual Education plan. K–12 is not eligible. | On web or desktop (not mobile), go to Settings → Upgrade plan → Get free Education plan. Each school email may claim once, for one workspace. | If your school is recognized, the upgrade applies automatically. If you meet the requirements but the option is missing, use the support contact linked in Notion's education help page. | Re-verify your education status with your school email once a year to keep the Education plan. If verification fails, the workspace moves to the Free plan. | Do not upgrade your Education workspace to Plus, Business or Enterprise expecting to return later: a paid-plan upgrade permanently ends that workspace's Education eligibility.
+### NLP Cloud — $15 Free Credit
+- Provider: NLP Cloud
+- Category: api_provider
+- Amount: Automatic $15 free credit on pay-as-you-go signup (credit card required per site FAQ); separate card-free $0 Free plan for pretrained models with limited throughput, no production use, one Free plan per application/website and IP
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-23 — review_status=to-be-verified · verification=social_proof · signup=required
+- Source: https://nlpcloud.com/pricing.html
+- Page: https://freetokens.custats.info/offers/nlp-cloud-15-free-credit.html
+- Summary: NLP Cloud automatically grants a $15 free credit on the pay-as-you-go plan — per the site's own FAQ that plan requires a credit card, so the credit subsidizes a PAYG start rather than being a card-free grant. Separately, a $0 Free plan needs no card and covers pretrained models at 2 parallel requests with limited throughput. The terms say this separate Free plan must only be used for development/testing, never production, and permit only one Free plan per application or website and per IP address. Those Free-plan restrictions are not being attributed to the PAYG credit. Pay-as-you-go has no fixed cost: CPU requests $0.003, GPU $0.005, plus per-token/second surcharges on generative models.
+- Claim steps: Register at nlpcloud.com/home/register. | For the $15 credit: activate the pay-as-you-go plan — the site FAQ states a credit card is needed for this plan; the $15 credit applies automatically. | Card-free option: choose the separate $0 Free plan — pretrained models only, 2 parallel requests, limited throughput. | The terms prohibit production use of the separate Free plan and allow one Free plan per application or website and per IP address.
 ### NeuralSpeak Free Plan
 - Provider: NeuralSpeak
 - Category: api_provider
@@ -1291,16 +1311,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/neuralspeak-free-plan.html
 - Summary: NeuralSpeak's Free plan is $0/month with 500 NST (NeuralSpeak Tokens) included — roughly 40 minutes of voice or about 1,000 text exchanges — plus 1 service and 2 API keys, with STT/LLM/TTS orchestration, RAG, structured outputs, and analytics. No credit card required.
 - Claim steps: Sign up for the Free plan at neuralspeak.ai (/register or 'Start free'). | No credit card stated for the Free plan; once signed in, create a service and get API keys from the dashboard.
-### Nebius for Startups (NVIDIA Inception) — $5,000 Introductory Credits
-- Provider: Nebius
-- Category: startup_program
-- Amount: $5,000 in introductory credits plus up to $150,000 in compute savings for NVIDIA Inception members accepted to Nebius for Startups (currently limited to AI-native startups with $5M+ raised; applications are waitlisted, acceptance not guaranteed)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-23 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://nebius.com/nebius-nvidia-inception-credit-offering
-- Page: https://freetokens.custats.info/offers/nebius-startups-nvidia-inception-credits.html
-- Summary: Nebius for Startups offer for NVIDIA Inception members: $5,000 in introductory credits for training or inference on Nebius on demand, plus up to $150,000 in compute savings. Due to demand, selection is temporarily limited to AI-native startups with $5M+ in venture backing, with preference for startups backed by Nebius's partner VC firms. All applications go to a waitlist, acceptance is not guaranteed, and applicants should use a company email address.
-- Claim steps: Be an NVIDIA Inception member | Apply on the Nebius Inception offering page using a company email address | Wait for waitlist review and acceptance
 
 ## Community offers (not verified by freetokens)
 
@@ -1313,12 +1323,10 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 ## Deals (discounts on paid plans, not free)
 
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 4 of 198 deals: free offers get the 200KB llms-full budget first.
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 2 of 198 deals: free offers get the 200KB llms-full budget first.
 
 - [InVideo AI plans — Christmas sale](https://freetokens.custats.info/deals/invideo-ai-plans.html): InVideo — kind=deal · discount: Up to 75% off (annual plans) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-23 · last_checked=2026-12-21 · source: https://invideo.io/pricing
 - [AVE Pro Lifetime — Year-end sale](https://freetokens.custats.info/deals/ave-pro-lifetime.html): AVE — kind=deal · discount: Save 30% on AVE Pro Lifetime · price: $69.30 once (regular $99 once) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-15 · source: https://www.aivideoeditor.app/pro/
-- [Crisp Video Pro — 50% off until 24 December](https://freetokens.custats.info/deals/crisp-video-pro.html): Crisp Video — kind=deal · discount: 50% off Pro, paid once · price: $9.50 one-time (regular $19 one-time) · occasion=other · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-22 · source: https://crispvideo.app/
-- [FolioSort Elite — Christmas](https://freetokens.custats.info/deals/foliosort-elite.html): FolioSort — kind=deal · discount: Elite for €29.99 instead of €49.99 · price: €29.99 one-time (regular €49.99 one-time) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-23 · source: https://www.foliosort.app/pricing
 
 
 This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.

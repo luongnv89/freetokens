@@ -1,5 +1,5 @@
 {
-  "summary": "Free.ai grants 30,000 tokens/day after free signup (6,000/day if you stay anonymous). No credit card. Tokens reset every 24 hours; the daily free pool covers self-hosted models across the tool catalog, not every model in the 400+ tools. Premium/external model paths require a paid balance; token costs vary by model and tool. Free accounts allow 1 video every 2 days; a clip uses the whole 30,000-token daily pool on the day it is made. Other tools are limited by the token pool, not separate daily image, edit, or music caps. A free account unlocks the OpenAI-compatible developer API at api.free.ai, sharing the daily pool, with 1,000 requests/month and 60 requests/minute. The API docs How-it-works line says \"Purchase tokens, then generate your key,\" but the same page's FAQ and rate table list a Free plan at 30K tokens/day and $0.",
+  "summary": "Free.ai grants 30,000 tokens/day after free signup (6,000/day if you stay anonymous). No credit card. Tokens reset every 24 hours; the daily free pool covers self-hosted models across the tool catalog, not every model in the 400+ tools. Premium/external model paths require a paid balance; token costs vary by model and tool. Video generation is for paid accounts: any token pack or plan unlocks it. Images, music, chat, voice, transcription and OCR are limited only by the daily token pool. A free account unlocks the OpenAI-compatible developer API at api.free.ai, sharing the daily pool, with 1,000 requests/month and 60 requests/minute. The API docs How-it-works line says \"Purchase tokens, then generate your key,\" but the same page's FAQ and rate table list a Free plan at 30K tokens/day and $0.",
   "claim_steps": [
     "Sign up at free.ai/signup/ with Google or Microsoft, an email/password, or an emailed sign-in link; no credit card required.",
     "Confirm your email from the message Free.ai sends: its signup pages say the 30,000 daily tokens unlock once the email is confirmed.",
@@ -11,7 +11,7 @@
       "type": "link",
       "url": "https://free.ai/",
       "title": "Free AI Tools - Chat, Image, Video, Code | Free.ai",
-      "text": "Anonymous users get 6,000 tokens/day. Sign up free for 30,000 tokens/day and spend it however you like: about 300 chat messages, or 30 images, or a full day of music. Video is the one capped tool on free accounts, 1 clip every 2 days, because one clip costs more GPU time than everything else combined. A clip is 30,000 tokens, so it uses the whole daily pool on the day you make it."
+      "text": "Anonymous users get 6,000 tokens/day. Sign up free for 30,000 tokens/day and spend it however you like: about 300 chat messages, or 30 images, or a full day of music. Video generation is for paid accounts, because one clip costs more GPU time than everything else combined: any token pack or plan unlocks it."
     },
     {
       "type": "link",

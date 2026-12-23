@@ -2,11 +2,15 @@
 # ("Eligible users: New users who register with a mainland China mobile
 # number." / "An RMB 15 voucher is granted upon registration." / "The voucher
 # is valid for 3 months from the date it is issued.")
+# Expired 2026-12-23 (#988, Luong's decision): the voucher now needs a paid first top-up, so it is
+# not free. https://www.kimi.com/en/help/kimi-api/api-free-trial: "The RMB 15 voucher can be
+# claimed after completing your first top-up (it is not granted automatically upon registration or
+# verification alone)." No end date was published, so expiry_date is the day of the check.
 title: Kimi API Free Trial (RMB 15)
 provider: Moonshot AI
 category: api_provider
 amount: RMB 15 API voucher for verified users on the China platform (platform.kimi.com), claimable after completing a first top-up; valid 3 months from issuance
-expiry_date: null
+expiry_date: 2026-12-23
 source_url: https://www.kimi.com/en/help/kimi-api/api-free-trial
 verified_date: 2026-12-23
 verification: social_proof

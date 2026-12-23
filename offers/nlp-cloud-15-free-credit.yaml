@@ -4,13 +4,18 @@
 # card is needed for this plan, but you automatically get an initial $15 credit"
 # — the card-free option is the separate $0 Free plan (pretrained models, 2
 # parallel requests, limited throughput, dev/testing only).
+# Confirmed 2026-12-23 (#988) by reading the bot-walled pages through a text proxy (r.jina.ai):
+# https://nlpcloud.com/pricing.html "Automatically get a $15 FREE credit"; https://nlpcloud.com/
+# "A credit card is needed for this plan, but you automatically get an initial $15 credit for your
+# tests."; https://nlpcloud.com/tos.html "Only one free plan is permitted per one application or
+# website, and per one IP address."
 title: NLP Cloud — $15 Free Credit
 provider: NLP Cloud
 category: api_provider
-amount: Automatic $15 free credit on pay-as-you-go signup (credit card required per site FAQ); separate card-free $0 Free plan for pretrained models, 2 parallel requests, no production, one Free plan per application/website and IP per indexed official terms (direct access blocked)
+amount: "Automatic $15 free credit on pay-as-you-go signup (credit card required per site FAQ); separate card-free $0 Free plan for pretrained models with limited throughput, no production use, one Free plan per application/website and IP"
 expiry_date: null
 source_url: https://nlpcloud.com/pricing.html
-verified_date: 2026-12-21
+verified_date: 2026-12-23
 verification: social_proof
 review_status: to-be-verified
 signup: required
