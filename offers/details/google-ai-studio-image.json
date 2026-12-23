@@ -1,5 +1,5 @@
 {
-  "summary": "Google AI Studio supports browser-based image generation and has a free, rate-limited tier. Official billing says AI Studio stays free unless a paid API key is linked for paid features. Free image access is model-dependent: current image API pricing has no free tier, and the public-source check did not confirm which current browser image model works without billing. Check the authenticated model's free/paid notice before generating; linking a paid key can incur charges. No specific free quota or campaign end date is established.",
+  "summary": "Unconfirmed as of December 23, 2026: Google says AI Studio usage is free of charge, but also that select image models require a paid plan or a paid API key, and names no image model that is free. Earlier terms: Google AI Studio supports browser-based image generation and has a free, rate-limited tier. Official billing says AI Studio stays free unless a paid API key is linked for paid features. Free image access is model-dependent: current image API pricing has no free tier, and the public-source check did not confirm which current browser image model works without billing. Check the authenticated model's free/paid notice before generating; linking a paid key can incur charges. No specific free quota or campaign end date is established.",
   "claim_steps": [
     "Open aistudio.google.com in your browser.",
     "Sign in with a Google account.",
@@ -30,6 +30,12 @@
       "url": "https://aistudio.google.com/docs/pricing?auto_signin=false",
       "title": "Gemini Developer API pricing - Gemini API | Google AI Studio",
       "text": "Google AI Studio usage is free of charge in all available regions."
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/google-ai-plans",
+      "title": "Google AI plans in AI Studio — docs",
+      "text": "select image, video, music, and speech models require a paid Google AI Pro or Google AI Ultra subscription"
     }
   ]
 }

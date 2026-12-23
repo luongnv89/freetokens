@@ -1,10 +1,12 @@
 # Hunted 2026-12-23 by offer-hunter; verified against https://docs.plamo.preferredai.jp/ja/limit
 # ("RPM は、Freeプランで1分あたり20回、Standardプランで1分あたり100回です。2027年2月1日から、TPM、RPD、TPD の上限も設けます。")
 # Lead: https://github.com/yanstd888/awesome-free-ai/releases/tag/digest-2026-12-21
+# Japan-only rule added to the listing 2026-12-23 (#988): https://plamo.preferredai.jp/info/terms
+# ("本サービスの利用者は、18歳以上であり、日本国内の居住者又は法人である必要があります。")
 title: PLaMo API Free Plan — PLaMo 3.1 Prime at 20 Requests/Minute
 provider: PLaMo
 category: api_provider
-amount: Free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
+amount: "Japan only (residents aged 18 or older, or companies in Japan): free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)"
 expiry_date: null
 source_url: https://plamo.preferredai.jp/api
 verified_date: 2026-12-23

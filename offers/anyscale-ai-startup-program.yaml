@@ -3,13 +3,17 @@
 # these with your existing cloud provider credits." / "Dedicated Field
 # Engineers to support application architecture design and hands-on
 # technical support.")
+# Unconfirmed 2026-12-23 (#988): https://www.anyscale.com/startup redirects to
+# https://www.anyscale.com/, which does not mention a startup program;
+# https://www.anyscale.com/pricing says only "Get started with $100 in Anyscale Credits". Kept
+# live; official silence is not an end notice.
 title: Anyscale AI Startup Program
 provider: Anyscale
 category: startup_program
-amount: Up to $20,000 in Anyscale usage credits (stackable with AWS/GCP/Azure etc. cloud credits) + dedicated field-engineer support
+amount: "Up to $20,000 in Anyscale usage credits + dedicated field-engineer support; unconfirmed: the program page now redirects to the home page, which does not mention it (rechecked 2026-12-23)"
 expiry_date: null
 source_url: https://www.anyscale.com/startup
 verified_date: 2026-11-18
 verification: social_proof
-review_status: under-review
+review_status: to-be-verified
 signup: required

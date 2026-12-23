@@ -3,6 +3,9 @@
 # Legacy slug retained to avoid breaking links; review qualification in dashboard.)
 # 2026-10-07: https://browser-use.com/pricing now specifies once per person,
 # eligible Google/GitHub/Microsoft signups, no card required.
+# Browser price corrected 2026-12-23 (#988) from $0.02/hour: https://browser-use.com/pricing
+# ("$0.06 per hour, by the minute."; "$5/GB through home-IP proxies."; "Bring your own key:
+# provider cost + 20% (not for BU 4.0 models).")
 title: Browser Use — $1 Signup Credit
 provider: Browser Use
 category: api_provider

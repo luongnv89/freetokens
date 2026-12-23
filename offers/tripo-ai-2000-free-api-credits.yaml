@@ -8,12 +8,16 @@
 # to purchase API usage based on your application's need before using Tripo API." No end notice found; no expiry inferred.
 # Unverifiable 2026-11-10: https://docs.tripo3d.ai/get-started/pricing.html no longer mentions this free credit
 # ("$1.00 = 100 credits"). Kept live; official silence is not an end notice.
-title: Tripo AI 300 Free API Credits
+# Repointed 2026-12-23 (#988): https://docs.tripo3d.ai/get-started/pricing.html now redirects to
+# https://developers.tripo3d.ai/en, and https://developers.tripo3d.ai/en/docs/codex-plugin says
+# "New accounts receive free credits." No page states the amount, so the old 300 figure is
+# dropped.
+title: "Tripo AI Free API Credits for New Accounts"
 provider: Tripo AI
 category: image
-amount: "300 free API credits (~$3 at 100 credits/$1) previously advertised; current official pricing no longer mentions free credits and describes prepaid API usage, so confirm any grant in your API wallet"
+amount: "Free credits for new Tripo developer accounts (amount not stated; 300 were advertised until October 2026)"
 expiry_date: null
-source_url: https://docs.tripo3d.ai/get-started/pricing.html
+source_url: https://developers.tripo3d.ai/en/docs/codex-plugin
 verified_date: 2026-12-23
 verification: social_proof
 review_status: to-be-verified

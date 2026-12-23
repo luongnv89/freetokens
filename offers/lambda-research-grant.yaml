@@ -7,12 +7,16 @@
 # for Lambda's on-demand Instances. Apply ... at lambda.ai/research."
 # ICLR page describes "independent researchers who need compute"; institutional
 # affiliation is not stated as a hard requirement on the pages checked.
+# Repointed 2026-12-23 (#988): https://lambda.ai/research now redirects to
+# https://lambda.com/research ("We're committed to supporting groundbreaking research by offering
+# qualifying researchers up to $5,000 in cloud credits to develop and showcase their work using
+# Lambda's Instances"; "Apply for a grant").
 title: Lambda Research Grant
 provider: Lambda
 category: api_provider
 amount: Up to $5,000 Lambda Cloud GPU (on-demand Instance) credits; research-and-mentorship framing on the grant hub
 expiry_date: null
-source_url: https://lambda.ai/research
+source_url: https://lambda.com/research
 verified_date: 2026-12-23
 verification: social_proof
 review_status: under-review

@@ -4,13 +4,18 @@
 # Rechecked 2026-11-15: the launch post is still live with no end notice, but
 # oncompute.ai/inference no longer mentions free hours; a new one-time $7.30
 # subsidy (blog, November 11, 2026) is announced without saying it ends this promo.
+# Unconfirmed 2026-12-23 (#988): the launch post keeps its title "Your First 6 Hours Are On Us"
+# but no longer contains the "giving away 6 hours" sentence. The free credit Ocean Network
+# documents now is a different program, https://oncompute.ai/blog/ocean-network-subsidy (November
+# 11, 2026): "The first $7.30 is on us, once. That is about 2 hours on an H200 GPU." Kept live;
+# official silence is not an end notice.
 title: Ocean Network Inference — First 6 H200 Hours Free
 provider: Ocean Network
 category: api_provider
-amount: 6 complimentary hours of H200 inference (launch promo; OpenAI-compatible endpoints, curated models, templates) — unconfirmed, the official inference page no longer mentions it (rechecked 2026-11-15)
+amount: "6 complimentary hours of H200 inference (launch promo); unconfirmed: the launch post keeps only the title, and Ocean Network now documents a one-time $7.30 credit instead (about 2 H200 hours) (rechecked 2026-12-23)"
 expiry_date: null
 source_url: https://oncompute.ai/blog/ocean-network-inference-is-on-your-first-6-hours-are-on-us
 verified_date: 2026-12-19
 verification: social_proof
-review_status: "to-be-verified"
+review_status: to-be-verified
 signup: required

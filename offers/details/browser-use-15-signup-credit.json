@@ -1,5 +1,5 @@
 {
-  "summary": "Browser Use advertises $1 in free credits once per person for eligible Google, GitHub, Microsoft or Apple signups; no card required. Credits can pay for browser time ($0.02/hour, plus proxy traffic) and Browser Use Agents (model cost + 20% service fee). Top-ups start at $5; no subscription.",
+  "summary": "Browser Use advertises $1 in free credits once per person for eligible Google, GitHub, Microsoft or Apple signups; no card required. Credits can pay for browser time ($0.06 per hour, billed by the minute, plus proxy traffic) and Browser Use Agents (billed at model token rates; with your own model key, provider cost + 20%, not available for BU 4.0 models). Top-ups start at $5; no subscription.",
   "claim_steps": [
     "Sign up at https://browser-use.com using Google, GitHub, Microsoft or Apple; the $1 free credit is once per person and requires no card.",
     "Check your dashboard for the advertised $1 free credit if eligible.",
@@ -10,7 +10,7 @@
       "type": "link",
       "url": "https://browser-use.com/pricing",
       "title": "Pricing: Browser Infrastructure from $0.06/hour | Browser Use",
-      "text": "$1 free with a Google, GitHub, Microsoft or Apple sign-up. Email and password sign-ups start at $0."
+      "text": "$1 free with a Google, GitHub, Microsoft or Apple sign-up. Email and password sign-ups start at $0. ... $0.06 per hour, by the minute."
     }
   ]
 }
