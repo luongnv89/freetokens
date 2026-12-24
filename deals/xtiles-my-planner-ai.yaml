@@ -1,4 +1,4 @@
-# Verified 2026-12-20 against https://xtiles.ai/checkout/ ("New Year · −50% My Planner AI Save $100 One-time payment · yours to keep $199 $99 once"), countdown only, no end date stated
+# Verified 2026-12-24 against https://xtiles.ai/checkout/ ("New Year · −50% My Planner AI Save $100 One-time payment · yours to keep $0 today then $199 $99 once on 31 December" / "New Year price ends in"). The countdown's end in the page script is 2027-01-04T07:59:59Z, which is 3 Jan 2027, 23:59 PST.
 title: My Planner AI lifetime — New Year
 provider: xTiles
 category: ai_tool_api
@@ -6,8 +6,7 @@ discount: 50% off the one-time license (save $100)
 regular_price: $199 one-time
 deal_price: $99 one-time
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2027-01-03
 source_url: https://xtiles.ai/checkout/
-verified_date: 2026-12-20
-description: One-time-purchase AI planner that runs inside your Claude and pulls mail, calendar, clients and tasks together. A Claude subscription is not included.
+verified_date: 2026-12-24
+description: One-time-purchase AI planner that runs inside your Claude and pulls mail, calendar, clients and tasks together. A Claude subscription is not included. The checkout asks for a card, charges nothing for 7 days, then charges $99 once unless you cancel. Ends 3 January, 23:59 PST.

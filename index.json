@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:14:46Z",
+  "generated_at": "2026-12-24T18:44:37Z",
   "count": 442,
   "active_count": 343,
   "expired_count": 99,
@@ -6850,20 +6850,6 @@
     },
     {
       "kind": "deal",
-      "slug": "aigentools-plans",
-      "title": "AIGenTools Monthly and Yearly plans — Christmas offer",
-      "provider": "AIGenTools",
-      "category": "ai_tool_api",
-      "discount": "Extra 20% off any Monthly or Yearly plan, locked while you stay subscribed",
-      "promo_code": "SAVE20",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-25",
-      "source_url": "https://aigentools.io/christmas-sale-2026",
-      "verified_date": "2026-12-17",
-      "description": "AI image and video generation plans (Lite, Basic, Pro, Max)."
-    },
-    {
-      "kind": "deal",
       "slug": "apper-all-plans",
       "title": "Apper Team and Company plans — Christmas Sale",
       "provider": "Apper",
@@ -7193,6 +7179,20 @@
       "source_url": "https://ai-image.studio/pricing",
       "verified_date": "2026-12-21",
       "description": "AI image and video generation with GPT Image, Grok Imagine and other models on one credit balance. Basic, Standard and Pro plans, monthly or yearly, are half off. Ends 26 Dec at 11:59 PM PST."
+    },
+    {
+      "kind": "deal",
+      "slug": "aigentools-plans",
+      "title": "AIGenTools Monthly and Yearly plans — Christmas offer",
+      "provider": "AIGenTools",
+      "category": "ai_tool_api",
+      "discount": "Extra 20% off any Monthly or Yearly plan, locked while you stay subscribed",
+      "promo_code": "SAVE20",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-26",
+      "source_url": "https://aigentools.io/christmas-sale-2026",
+      "verified_date": "2026-12-24",
+      "description": "AI image and video generation plans (Lite, Basic, Pro, Max)."
     },
     {
       "kind": "deal",
@@ -7527,6 +7527,20 @@
       "source_url": "https://loraai.me/christmas",
       "verified_date": "2026-12-19",
       "description": "AI image and video generator. Premium annual is $139.99 for the first year. Monthly plans are 20% off the first month and one-time packs are 20% off during the sale."
+    },
+    {
+      "kind": "deal",
+      "slug": "otter-pro-business-annual",
+      "title": "Otter Pro and Business annual — 2027 Head Start Sale",
+      "provider": "Otter.ai",
+      "category": "ai_tool_api",
+      "discount": "40% off Pro annual and Business annual",
+      "promo_code": "BAN2027HS26PROA40OFF",
+      "occasion": "other",
+      "expiry_date": "2026-12-28",
+      "source_url": "https://otter.ai/pricing",
+      "verified_date": "2026-12-24",
+      "description": "AI meeting note taker. Code BAN2027HS26PROA40OFF is for Pro annual; use BAN2027HS26BIZA40OFF for Business annual. The discount covers the first year, then the plan renews at the regular annual price. Open to new and Basic subscribers, Pro monthly subscribers, and Business monthly subscribers (Business annual only); not to existing annual or Enterprise subscribers."
     },
     {
       "kind": "deal",
@@ -8263,6 +8277,20 @@
     },
     {
       "kind": "deal",
+      "slug": "outlierkit-plans",
+      "title": "OutlierKit Hobby, Pro and Max — Holiday offer",
+      "provider": "OutlierKit",
+      "category": "ai_tool_api",
+      "discount": "40% off Hobby, Pro and Max while you stay subscribed",
+      "promo_code": "HOLIDAY40",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://outlierkit.com/pricing",
+      "verified_date": "2026-12-24",
+      "description": "AI research tool for YouTube creators that finds outlier videos and keywords and analyses scripts, with an MCP server for Claude. The offer covers subscriptions, not the one-time Lifetime plans."
+    },
+    {
+      "kind": "deal",
       "slug": "pixai-annual-membership",
       "title": "PixAI annual membership — Christmas event",
       "provider": "PixAI",
@@ -8539,6 +8567,21 @@
     },
     {
       "kind": "deal",
+      "slug": "venice-credits",
+      "title": "Venice credits — Christmas Sale",
+      "provider": "Venice",
+      "category": "ai_tool_api",
+      "discount": "25% off your entire credit order when you buy $500 or more",
+      "regular_price": "$500 in credits",
+      "deal_price": "$375",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://venice.ai/lp/christmas-sale",
+      "verified_date": "2026-12-24",
+      "description": "Private AI platform whose credits work across chat, image, video, audio and the API. Applied automatically at checkout on orders of $500 or more."
+    },
+    {
+      "kind": "deal",
       "slug": "videoexpress-licences",
       "title": "VideoExpress — December Sale",
       "provider": "VideoExpress",
@@ -8624,6 +8667,21 @@
       "source_url": "https://voicemaker.in/pricing",
       "verified_date": "2026-12-15",
       "description": "AI text-to-speech. The year-end coupon covers the yearly Creator and Pro plans paid by card."
+    },
+    {
+      "kind": "deal",
+      "slug": "vois-studio-pro",
+      "title": "Vois Studio Pro — Holiday offer",
+      "provider": "Vois",
+      "category": "ai_tool_api",
+      "discount": "Vois Studio Pro for $15 a month, kept while subscribed",
+      "regular_price": "$49/month",
+      "deal_price": "$15/month",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://vois.so/pricing",
+      "verified_date": "2026-12-24",
+      "description": "Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. The holiday price stays while the subscription continues."
     },
     {
       "kind": "deal",
@@ -8725,6 +8783,22 @@
       "source_url": "https://orylia.ai/",
       "verified_date": "2026-12-21",
       "description": "AI video and image generator with Veo, Kling, Seedance and other models on one credit balance. Annual Plus is $20/mo and Pro $45/mo for the first year; Lite renews at $180/yr."
+    },
+    {
+      "kind": "deal",
+      "slug": "pizazoo-pro",
+      "title": "Pizazoo Pro — Holiday sale",
+      "provider": "Pizazoo",
+      "category": "ai_tool_api",
+      "discount": "30% off Pizazoo Pro",
+      "regular_price": "$15 one-time (1 Mac)",
+      "deal_price": "$10.50 one-time (1 Mac)",
+      "promo_code": "HOLIDAY30",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://pizazoo.com/pricing/",
+      "verified_date": "2026-12-24",
+      "description": "Mac app that sorts screenshots into categories with on-device AI and searches the text inside them. Pro adds tags, saved searches, iCloud Sync and access for AI assistants over MCP. 3 Macs cost $17.50 instead of $25 and 5 Macs $24.50 instead of $35 (US prices)."
     },
     {
       "kind": "deal",
@@ -8933,21 +9007,6 @@
     },
     {
       "kind": "deal",
-      "slug": "fliki-annual-plans",
-      "title": "Fliki annual Standard and Premium — Christmas Sale",
-      "provider": "Fliki",
-      "category": "ai_tool_api",
-      "discount": "40% off annual Standard and Premium plans",
-      "promo_code": "FLIKINY40",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://fliki.ai/pricing",
-      "verified_date": "2026-12-23",
-      "description": "Turns text, scripts and slides into videos with AI voices. Monthly billing is not discounted."
-    },
-    {
-      "kind": "deal",
       "slug": "framemux-annual-plans",
       "title": "FrameMux annual plans — Christmas Special",
       "provider": "FrameMux",
@@ -8975,21 +9034,6 @@
       "source_url": "https://geeps.app/pricing",
       "verified_date": "2026-12-17",
       "description": "AI chat app that uses your own API keys (OpenAI, Anthropic, Google, OpenRouter and compatible APIs). Plus unlocks image generation, attachments, search tools and unlimited MCP servers; AI provider usage is billed separately."
-    },
-    {
-      "kind": "deal",
-      "slug": "gostudio-ai-plans",
-      "title": "GoStudio.ai yearly and Ultra monthly plans — Christmas Sale",
-      "provider": "GoStudio.ai",
-      "category": "ai_tool_api",
-      "discount": "30% off all yearly plans and Ultra Plus, Ultra Pro and Ultra Max monthly plans",
-      "occasion": "christmas_new_year",
-      "start_date": "2026-12-16",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://www.gostudio.ai/product-updates/christmas-sale-2026",
-      "verified_date": "2026-12-19",
-      "description": "AI photo and headshot studio. Available in selected countries only, one use per subscription."
     },
     {
       "kind": "deal",
@@ -9069,21 +9113,6 @@
     },
     {
       "kind": "deal",
-      "slug": "otter-pro-business-annual",
-      "title": "Otter Pro and Business annual — 2027 Head Start Sale",
-      "provider": "Otter.ai",
-      "category": "ai_tool_api",
-      "discount": "40% off Pro annual and Business annual",
-      "promo_code": "BAN2027HS26PROA40OFF",
-      "occasion": "other",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://otter.ai/pricing",
-      "verified_date": "2026-12-18",
-      "description": "AI meeting note taker. Code BAN2027HS26PROA40OFF is for Pro annual; use BAN2027HS26BIZA40OFF for Business annual. First-time subscribers only."
-    },
-    {
-      "kind": "deal",
       "slug": "pixafind-pro-team-lifetime",
       "title": "PixaFind Pro, Team and Lifetime — Holiday sale",
       "provider": "PixaFind",
@@ -9154,26 +9183,9 @@
       "deal_price": "$360 first year (Plus)",
       "occasion": "christmas_new_year",
       "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
       "source_url": "https://tezu.ai/pricing",
-      "verified_date": "2026-12-21",
+      "verified_date": "2026-12-24",
       "description": "AI characters, images and talking videos. New subscriptions only; the cut applies to the first month, or the first year on annual billing. Ultra (3,000 credits) is $540 for the first year, then $1,188/year."
-    },
-    {
-      "kind": "deal",
-      "slug": "venice-credits",
-      "title": "Venice credits — Christmas Sale",
-      "provider": "Venice",
-      "category": "ai_tool_api",
-      "discount": "25% off your entire credit order when you buy $500 or more",
-      "regular_price": "$500 in credits",
-      "deal_price": "$375",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://venice.ai/lp/christmas-sale",
-      "verified_date": "2026-12-20",
-      "description": "Private AI platform whose credits work across chat, image, video, audio and the API. Applied automatically at checkout on orders of $500 or more."
     },
     {
       "kind": "deal",
@@ -9193,22 +9205,6 @@
     },
     {
       "kind": "deal",
-      "slug": "vois-studio-pro",
-      "title": "Vois Studio Pro — Holiday offer",
-      "provider": "Vois",
-      "category": "ai_tool_api",
-      "discount": "Vois Studio Pro for $15 a month, kept while subscribed",
-      "regular_price": "$49/month",
-      "deal_price": "$15/month",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://vois.so/pricing",
-      "verified_date": "2026-12-20",
-      "description": "Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. The holiday price stays while the subscription continues."
-    },
-    {
-      "kind": "deal",
       "slug": "winxdvd-winxvideo-ai-lifetime",
       "title": "Winxvideo AI lifetime licence — Christmas Sale",
       "provider": "WinXDVD",
@@ -9222,22 +9218,6 @@
       "source_url": "https://www.winxdvd.com/buy.htm",
       "verified_date": "2026-12-20",
       "description": "AI video and image enhancer for Windows (upscale, stabilise, denoise) with video conversion, compression and recording. Lifetime licence for 1 PC."
-    },
-    {
-      "kind": "deal",
-      "slug": "xtiles-my-planner-ai",
-      "title": "My Planner AI lifetime — New Year",
-      "provider": "xTiles",
-      "category": "ai_tool_api",
-      "discount": "50% off the one-time license (save $100)",
-      "regular_price": "$199 one-time",
-      "deal_price": "$99 one-time",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://xtiles.ai/checkout/",
-      "verified_date": "2026-12-20",
-      "description": "One-time-purchase AI planner that runs inside your Claude and pulls mail, calendar, clients and tasks together. A Claude subscription is not included."
     },
     {
       "kind": "deal",
@@ -9396,6 +9376,21 @@
       "source_url": "https://vercel.com/changelog/holiday-bundle-10-for-pro-and-token-pass",
       "verified_date": "2026-12-19",
       "description": "Vercel's AI Gateway Token Pass bundled with the Pro plan. The first month includes up to $100 in tokens for eligible Token Pass models and $20 of Pro infrastructure usage, then renews at $25/month unless canceled. Only for teams new to both Token Pass and Pro; ends 3 Jan 2027, 11:59pm PST."
+    },
+    {
+      "kind": "deal",
+      "slug": "xtiles-my-planner-ai",
+      "title": "My Planner AI lifetime — New Year",
+      "provider": "xTiles",
+      "category": "ai_tool_api",
+      "discount": "50% off the one-time license (save $100)",
+      "regular_price": "$199 one-time",
+      "deal_price": "$99 one-time",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://xtiles.ai/checkout/",
+      "verified_date": "2026-12-24",
+      "description": "One-time-purchase AI planner that runs inside your Claude and pulls mail, calendar, clients and tasks together. A Claude subscription is not included. The checkout asks for a card, charges nothing for 7 days, then charges $99 once unless you cancel. Ends 3 January, 23:59 PST."
     },
     {
       "kind": "deal",
@@ -9801,6 +9796,37 @@
     },
     {
       "kind": "deal",
+      "slug": "fliki-annual-plans",
+      "title": "Fliki annual Standard and Premium — Christmas Sale",
+      "provider": "Fliki",
+      "category": "ai_tool_api",
+      "discount": "40% off annual Standard and Premium plans",
+      "promo_code": "FLIKINY40",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-08",
+      "source_url": "https://fliki.ai/pricing",
+      "verified_date": "2026-12-24",
+      "description": "Turns text, scripts and slides into videos with AI voices. Monthly billing is not discounted."
+    },
+    {
+      "kind": "deal",
+      "slug": "magic-automa-ai-studio",
+      "title": "Magic Automa AI Studio and Studio Max — Christmas code",
+      "provider": "Magic Automa",
+      "category": "ai_tool_api",
+      "discount": "40% off Studio and Studio Max lifetime licenses",
+      "regular_price": "€49.99 one-time (Studio)",
+      "deal_price": "€29.99 one-time (Studio)",
+      "promo_code": "xmas2026",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-17",
+      "expiry_date": "2027-01-08",
+      "source_url": "https://www.magicautoma.com/",
+      "verified_date": "2026-12-24",
+      "description": "Windows and Mac app that turns a plain-English sentence into a working macro for DaVinci Resolve, Adobe apps, OBS and other desktop software. Studio includes 20 AI generations a day; Studio Max is €89.99 instead of €149.99 with no daily limit. One license covers 2 computers."
+    },
+    {
+      "kind": "deal",
       "slug": "storepulse-tryaura-pro",
       "title": "TryAura Pro plans — Holiday Surprise Sale",
       "provider": "StorePulse",
@@ -9828,6 +9854,20 @@
       "source_url": "https://flowith.io/pricing/",
       "verified_date": "2026-12-22",
       "description": "AI canvas for generating images, video and text. Yearly plans renew at the same price. The sale stops at 04:00 UTC on 9 January."
+    },
+    {
+      "kind": "deal",
+      "slug": "gostudio-ai-plans",
+      "title": "GoStudio.ai yearly and Ultra monthly plans — Christmas Sale",
+      "provider": "GoStudio.ai",
+      "category": "ai_tool_api",
+      "discount": "30% off all yearly plans and Ultra Plus, Ultra Pro and Ultra Max monthly plans",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-16",
+      "expiry_date": "2027-01-09",
+      "source_url": "https://www.gostudio.ai/product-updates/christmas-sale-2026",
+      "verified_date": "2026-12-24",
+      "description": "AI photo and headshot studio. The discount covers the first payment only (first month or first year), then the plan renews at the regular price. Available in selected countries only, one use per subscription."
     },
     {
       "kind": "deal",
@@ -9998,6 +10038,21 @@
     },
     {
       "kind": "deal",
+      "slug": "wegic-plans",
+      "title": "Wegic plans — New Year offer",
+      "provider": "Wegic",
+      "category": "ai_tool_api",
+      "discount": "15% off all plans, upgrades and credit packs of 1,000 or more",
+      "promo_code": "NEWSTART15",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-22",
+      "expiry_date": "2027-01-11",
+      "source_url": "https://wegic.ai/pricing",
+      "verified_date": "2026-12-24",
+      "description": "AI website builder that makes and edits sites by chat. The code stops at 02:00 UTC on 12 January 2027. Wegic says payments are non-refundable."
+    },
+    {
+      "kind": "deal",
       "slug": "elevenlabs-starter-first-month",
       "title": "ElevenLabs Starter — first month for $1",
       "provider": "ElevenLabs",
@@ -10057,6 +10112,21 @@
     },
     {
       "kind": "deal",
+      "slug": "loomacord-plans",
+      "title": "Loomacord plans — Holiday sale",
+      "provider": "Loomacord",
+      "category": "ai_subscription",
+      "discount": "Holiday prices, Standard $18.99 a month, Pro $41.99, Ultra $99",
+      "regular_price": "$35/month from 15 Jan 2027 (Standard)",
+      "deal_price": "$18.99/month (Standard)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-14",
+      "source_url": "https://loomacord.com/pricing",
+      "verified_date": "2026-12-24",
+      "description": "One workspace for AI chat, images, video, voice, code and Office files, using many models. No code needed. Joining by 14 January, 11:59 pm Eastern, locks the price for up to 2 years. From 15 January new members pay $35 for Standard and $60 for Pro; the page gives no later price for Ultra and compares it with $199 in July 2026."
+    },
+    {
+      "kind": "deal",
       "slug": "you-com-inference-router-deepseek",
       "title": "DeepSeek V4.1 Flash 1214 on You.com Inference Router — 60% off",
       "provider": "You.com",
@@ -10069,6 +10139,21 @@
       "source_url": "https://you.com/pricing/inference-router",
       "verified_date": "2026-12-18",
       "description": "You.com's model routing API. The pricing page also lists Kimi K3.1 Pro and GLM 5.3 Flash at 40% off, without a stated time limit."
+    },
+    {
+      "kind": "deal",
+      "slug": "vidiq-boost-max",
+      "title": "vidIQ Boost and MAX — New Year offer",
+      "provider": "vidIQ",
+      "category": "ai_tool_api",
+      "discount": "25% off Boost and MAX (every renewal on yearly plans)",
+      "regular_price": "€16.58/month (Boost, billed yearly)",
+      "deal_price": "€12.44/month (Boost, billed yearly)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-19",
+      "source_url": "https://vidiq.com/pricing/",
+      "verified_date": "2026-12-24",
+      "description": "AI tools for growing a YouTube channel, with idea, thumbnail and title help and an AI coach. Monthly plans get 25% off the first 3 months. Prices vary by country; US list prices before the offer are $199 a year for Boost and $468 a year for MAX. Not combinable with other codes."
     },
     {
       "kind": "deal",
