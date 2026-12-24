@@ -1,12 +1,11 @@
-# Verified 2026-12-23 against https://fliki.ai/pricing ("Christmas Sale! 40% off annual Standard & Premium plans with code FLIKINY40, applied at checkout"). The page names no end date, so the window end is used. This replaces the ended Black Friday sale (50%, FLIKIBFCM50).
+# Verified 2026-12-24 against https://fliki.ai/pricing ("Christmas Sale! 40% off annual Standard & Premium plans with code FLIKINY40, applied at checkout"). The page text names no end date; its sale data gives FLIKINY40 an end of 2027-01-08T23:59:59Z. This replaces the ended Black Friday sale (50%, FLIKIBFCM50).
 title: Fliki annual Standard and Premium — Christmas Sale
 provider: Fliki
 category: ai_tool_api
 discount: 40% off annual Standard and Premium plans
 promo_code: FLIKINY40
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2027-01-08
 source_url: https://fliki.ai/pricing
-verified_date: 2026-12-23
+verified_date: 2026-12-24
 description: Turns text, scripts and slides into videos with AI voices. Monthly billing is not discounted.

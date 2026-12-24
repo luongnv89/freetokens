@@ -1,12 +1,11 @@
-# Verified 2026-12-19 against https://www.gostudio.ai/product-updates/christmas-sale-2026 ("Our Christmas Sale is on now, for a limited time. You get 30% off the same monthly and yearly plans as Black Friday, applied automatically at checkout." / "Christmas Sale — 30% off monthly plans above 1,000 credits (Ultra Plus, Ultra Pro, Ultra Max) and all yearly plans" / "The Christmas Sale is available in selected countries only, one use per subscription."). Dated December 16, 2026; no end date stated.
+# Verified 2026-12-24 against https://www.gostudio.ai/product-updates/christmas-sale-2026 ("Our Christmas Sale is on now, for a limited time. You get 30% off the same monthly and yearly plans as Black Friday, applied automatically at checkout." / "Christmas Sale — 30% off monthly plans above 1,000 credits (Ultra Plus, Ultra Pro, Ultra Max) and all yearly plans" / "The Christmas Sale is available in selected countries only, one use per subscription."). Dated December 16, 2026; the text states no end date, but the sale data in the page script (name "Christmas Sale") gives endsAt 2027-01-09T23:59:59Z.
 title: GoStudio.ai yearly and Ultra monthly plans — Christmas Sale
 provider: GoStudio.ai
 category: ai_tool_api
 discount: 30% off all yearly plans and Ultra Plus, Ultra Pro and Ultra Max monthly plans
 occasion: christmas_new_year
 start_date: 2026-12-16
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2027-01-09
 source_url: https://www.gostudio.ai/product-updates/christmas-sale-2026
-verified_date: 2026-12-19
+verified_date: 2026-12-24
 description: AI photo and headshot studio. Available in selected countries only, one use per subscription.
