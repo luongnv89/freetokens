@@ -1,0 +1,18 @@
+{
+  "summary": "GMI Clouders is GMI Cloud's ambassador program. You apply, and if accepted you start with $100 in credits, then get fresh credits every month to build with across models, Studio and Agentbox; the page does not state the monthly amount. Cash rewards go up to $300 per month, but are not available to ambassadors in certain countries and regions, including Taiwan, Japan, South Korea and Southeast Asia. There are two tracks: Content Creator (2 projects per month, each with a public post showing a working demo, plus a repo where the project has code) and Community Builder (1 event per quarter, hackathons preferred, backed with event credits and resources). Members can also be featured on the GMI demos page, join office hours with devrel, and apply for a one-time credit grant for an ambitious project.",
+  "claim_steps": [
+    "Create a free account at console.gmicloud.ai and build something small before you apply.",
+    "Open the GMI Clouders ambassador program page and choose a track: Content Creator or Community Builder.",
+    "Fill in the application form: name, email, city, country, a link to something you've built, where you post, audience size, and what you would build in your first month.",
+    "If accepted, receive $100 in starting credits, then join Discord and the kickoff.",
+    "Deliver the track's work to stay active: 2 projects per month (Content Creator) or 1 event per quarter (Community Builder)."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.gmicloud.ai/en/company/ambassador-program",
+      "title": "GMI Clouders - Ambassador Program - GMI Cloud",
+      "text": "Accepted, with $100 in credits"
+    }
+  ]
+}

@@ -2,11 +2,72 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-23T18:16:50Z — 133 of 337 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-24T02:09:29Z — 134 of 343 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Ultralytics for Startups — Up to $10,000 in Platform Credits
+- Provider: Ultralytics
+- Category: startup_program
+- Amount: Up to $10,000 in Ultralytics Platform credits for approved VC-backed computer vision startups, Seed stage or later (application required)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.ultralytics.com/startups
+- Page: https://freetokens.custats.info/offers/ultralytics-for-startups-platform-credits.html
+- Summary: Ultralytics for Startups gives qualified startups up to $10,000 in Ultralytics Platform credits. The credits cover eligible Platform services for organizing datasets, training YOLO26 models and preparing production deployments; they are not general-purpose cloud credits. Eligible companies are privately held, for-profit startups that have raised institutional Seed, Series A, Series B, Series C or later funding, with computer vision central to the product or planned for a concrete use case within the next 90 days. A company website and business email are needed. Ultralytics reviews each application and defines the benefit with qualified startups, so approval and the full amount are not guaranteed. The program also offers a discount on the first year of an Enterprise License and guidance from Ultralytics computer vision experts. The page gives no application deadline.
+- Claim steps: Check that your startup has raised institutional Seed or later funding and has a computer vision product or a concrete use case planned within 90 days. | Open the Ultralytics for Startups page and fill in the application form with your business email, company website, funding stage, capital raised, annual revenue, lead investors and pitch deck link. | Describe what you are building and whether you need Platform credits, Enterprise Licensing, or both. | Wait for the Ultralytics team to review the application and define the benefit and activation path.
+### Roboflow for Startups — 1 Free Year of Core Plan
+- Provider: Roboflow
+- Category: startup_program
+- Amount: 12 months of the Core Plan free ($948 value) with a full year of platform credits loaded up front; only for new Roboflow customers with under $5M raised in a partner accelerator, VC or startup program
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://startups.roboflow.com/
+- Page: https://freetokens.custats.info/offers/roboflow-for-startups.html
+- Summary: Roboflow gives eligible startups its Core Plan free for 12 months, which it values at $948. The offer includes a full year of platform credits loaded up front for storage, dataset indexing, AI-assisted labeling, cloud-GPU training, inference API calls and deployment, plus 20 private projects and 3 user seats. It is available only to startups in one of Roboflow's partner startup programs, such as Google Cloud Startups: Scale, Y Combinator and Sequoia Arc; the full partner list is not public. Startups must have raised less than $5 million and be new Roboflow customers. Teams already on a paid plan are not eligible, but teams on the free public plan are. Alumni of partner programs can also redeem it.
+- Claim steps: Check that your accelerator, VC fund or startup program is a Roboflow partner. | Email your program manager or visit your program's perks and discounts list. | Follow the instructions there to redeem the free year of the Core Plan.
+### Photoroom API Startup Plan — 60,000 Free Images
+- Provider: Photoroom
+- Category: startup_program
+- Amount: 60,000 free Basic API images (or the equivalent 12,000 Plus images), valid 1 year from issue; on application, for startups incorporated no more than two years ago with no more than $1M raised
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.photoroom.com/api/startup-plan
+- Page: https://freetokens.custats.info/offers/photoroom-api-startup-plan.html
+- Summary: Photoroom's API Startup plan gives eligible marketplace, e-commerce, creativity app or software startups 60,000 free Basic images, or the equivalent of 12,000 Plus images. Startups must be incorporated no more than two years ago, have raised no more than $1 million in funding, have enabled their Photoroom API key, and never have received a Photoroom API Startup or Partner plan. The offer expires 1 year after its issue date. Access is by application.
+- Claim steps: Sign up for a Photoroom account and enable the Photoroom API. | Prepare your API sign-up email address, your website or app URL, and a link to the LinkedIn profile of your founders or CEO. | Click Apply Now on the startup plan page and submit the application form.
+### GMI Cloud Ambassador Program (GMI Clouders)
+- Provider: GMI Cloud
+- Category: ambassador
+- Amount: $100 in GMI credits on acceptance plus fresh monthly GMI credits (amount not stated), and cash rewards up to $300/month (cash not available in some regions, including Taiwan, Japan, South Korea and Southeast Asia); application, selection and content or event work required
+- Requirements: apply, get selected, then create the content or community work the program asks for (ambassador program, not a no-strings freebie)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.gmicloud.ai/en/company/ambassador-program
+- Page: https://freetokens.custats.info/offers/gmi-cloud-ambassador-program.html
+- Summary: GMI Clouders is GMI Cloud's ambassador program. You apply, and if accepted you start with $100 in credits, then get fresh credits every month to build with across models, Studio and Agentbox; the page does not state the monthly amount. Cash rewards go up to $300 per month, but are not available to ambassadors in certain countries and regions, including Taiwan, Japan, South Korea and Southeast Asia. There are two tracks: Content Creator (2 projects per month, each with a public post showing a working demo, plus a repo where the project has code) and Community Builder (1 event per quarter, hackathons preferred, backed with event credits and resources). Members can also be featured on the GMI demos page, join office hours with devrel, and apply for a one-time credit grant for an ambitious project.
+- Claim steps: Create a free account at console.gmicloud.ai and build something small before you apply. | Open the GMI Clouders ambassador program page and choose a track: Content Creator or Community Builder. | Fill in the application form: name, email, city, country, a link to something you've built, where you post, audience size, and what you would build in your first month. | If accepted, receive $100 in starting credits, then join Discord and the kickoff. | Deliver the track's work to stay active: 2 projects per month (Content Creator) or 1 event per quarter (Community Builder).
+### Denvr AI Ascend — $1,000–$25,000 in Startup Compute Credits
+- Provider: Denvr
+- Category: startup_program
+- Amount: $1,000–$25,000 in initial AI compute credits for approved startups in the US, Canada and the UK (application required)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.denvr.com/ai-ascend
+- Page: https://freetokens.custats.info/offers/denvr-ai-ascend-startup-credits.html
+- Summary: Denvr AI Ascend is a startup program that gives approved teams $1,000–$25,000 in initial credits for Denvr AI Compute Services. The FAQ says the program applies to both AI Compute and AI Inference Services. It is currently available only to startups registered in and operating from the US, Canada and the UK, and applicants are subject to eligibility review, business verification, and sanctions and export-control requirements. Denvr evaluates each project's AI development focus and resource requirements, so approval is not automatic. The length of free access varies based on program fit. Teams can unlock up to $500,000 in additional reward credits, but those are based on compute spend. The page gives no application deadline.
+- Claim steps: Check that your startup is registered in and operating from the US, Canada or the UK. | Open the AI Ascend page and submit the online application form. | Wait for Denvr to evaluate your project's alignment with the program. | If approved, receive access credentials, onboarding support and setup guidance. | Start building with your Denvr AI Compute allocation.
+### Agora VC Conversational AI Jumpstart — Up to $50,000 in Credits
+- Provider: Agora
+- Category: startup_program
+- Amount: Up to $50,000 in Agora credits for portfolio companies of accepted venture capital firms; the VC firm must apply, and acceptance and amount are at Agora's sole discretion
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://explore.agora.io/vc-ai-jumpstart-program
+- Page: https://freetokens.custats.info/offers/agora-vc-conversational-ai-jumpstart.html
+- Summary: Agora's VC Conversational AI Jumpstart program is exclusive to venture capital firms and offers up to $50,000 in credits toward any Agora product, including voice AI agents and real-time video, voice and chat. The credit must be used by portfolio companies of the VC firm that applies, so startups cannot apply directly. Acceptance and the credit amount are at Agora's sole discretion, and acceptance does not guarantee $50,000. Credit has no cash value and cannot be redeemed for cash.
+- Claim steps: Ask your venture capital firm to apply, because the program is exclusive to VC firms. | The VC firm submits the application form on the Jumpstart Program page. | If accepted, the credit granted by Agora is used by the firm's portfolio companies.
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -1251,56 +1312,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/nvidia-build-kimi-k3-1-pro-free.html
 - Summary: NVIDIA's API catalog at build.nvidia.com lists Kimi K3.1 Pro (added 11/04/2026) among its free inference endpoints. NVIDIA says Developer Program membership enables NVIDIA-hosted NIM APIs for development and testing, with free access for unlimited prototyping. The trial service is governed by the NVIDIA API Trial Terms of Service; the model is governed by the NVIDIA Open Model Agreement and the Kimi K3.1 Pro License.
 - Claim steps: Join the NVIDIA Developer Program | Open the Kimi K3.1 Pro page on build.nvidia.com | Use the hosted free inference endpoint for prototyping
-### Novita AI for Startups
-- Provider: Novita
-- Category: startup_program
-- Amount: Up to $10,000 in Novita Agent Sandbox credits (not usable for Model APIs), granted upfront or unlocked through eligible paid usage; valid up to 6 months; subject to review
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-23 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://startups.novita.ai/
-- Page: https://freetokens.custats.info/offers/novita-ai-for-startups.html
-- Summary: Novita AI for Startups offers up to $10,000 in Novita Agent Sandbox credits, which cannot be used for Model APIs. Depending on the approved credit package, credits are granted upfront or unlocked through eligible paid usage, and are valid for up to six months. The landing lists venture-backed, Series B or earlier, AI-native and new-user criteria. Its linked official application is stricter: pre-seed through early Series B, latest funding round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. Final eligibility and credit amount remain at Novita's discretion; confirm any mismatch before relying on the broader landing criteria.
-- Claim steps: Apply via the Google Form linked from https://startups.novita.ai/ . | Check the linked application: venture-backed pre-seed through early Series B, latest round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. | If the broader landing criteria and stricter application differ for your case, ask startups@novita.ai to confirm eligibility. Final eligibility and credit amount are discretionary. | On approval: receive Agent Sandbox credits upfront or unlock them through eligible paid usage, depending on the approved credit package; valid for up to six months.
-### Notion for Startups — Up to 6 Months Business + AI
-- Provider: Notion
-- Category: startup_program
-- Amount: 1–6 months free Notion Business including monthly AI credits: 6 months eligible partner startups, 3 months eligible non-partner startups, 1 month SMBs/teams under 10; $12K is advertised nominal value, not credits
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-23 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.notion.com/help/notion-for-startups
-- Page: https://freetokens.custats.info/offers/notion-for-startups.html
-- Summary: Free subscription time, not cash or a $12,000 credit balance. Eligible partner-affiliated startups may get six months of Business including monthly AI credits; eligible non-partner startups three months. SMBs/service businesses, companies under ten employees or insufficiently verified applicants may receive one month. Requires new/non-paying Notion customer, fewer than 100 employees, company website, work-domain email, valid Notion domain and no prior Notion promotions. Three/six-month offers target scalable tech products/services. Six months requires partner code. One redemption; offers do not stack. No public campaign end date established; legal page was JS-only so separate issuance-expiry terms were not fully verified. No application or benefit delivery tested.
-- Claim steps: Confirm new/non-paying Notion status, fewer than 100 employees, and no previous Notion promotions. | Prepare a public company website, company-domain email and valid Notion workspace/domain. | If partner-affiliated, request the partner code; this is needed for consideration for the six-month offer. | Apply via https://www.notion.com/startups-apply and sign in; Notion determines eligibility and the 1/3/6-month benefit. | If approved, confirm the Business plan (with its monthly AI credits) was applied; review billing and expiry before the free period ends.
-### Notion for Education — Free Education Plan
-- Provider: Notion
-- Category: student
-- Amount: Free Education Plan for students/teachers via school email: included pages & blocks, file uploads, 30-day version history
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-23 — review_status=unverified · verification=social_proof · signup=required
-- Source: https://www.notion.com/help/notion-for-education
-- Page: https://freetokens.custats.info/offers/notion-education-plus.html
-- Summary: Notion gives eligible college/university students and teachers a free individual Education plan for a one-member workspace, with included pages & blocks, file uploads, 30-day version history and up to 100 guests. Eligibility requires an active WHED-recognized higher-education institution email as the account's main email; K–12 is not eligible. Each school email can claim the Education Plan once, for one workspace. Upgrading that workspace to Plus, Business or Enterprise permanently ends its Education eligibility. You must re-verify your status with your school email once a year; if you can no longer verify a valid education email, the workspace and content move to the Free plan. Claim the plan on web or desktop, not mobile.
-- Claim steps: Use your active WHED-recognized college/university email as the main email on your Notion account, and keep only one workspace member for the individual Education plan. K–12 is not eligible. | On web or desktop (not mobile), go to Settings → Upgrade plan → Get free Education plan. Each school email may claim once, for one workspace. | If your school is recognized, the upgrade applies automatically. If you meet the requirements but the option is missing, use the support contact linked in Notion's education help page. | Re-verify your education status with your school email once a year to keep the Education plan. If verification fails, the workspace moves to the Free plan. | Do not upgrade your Education workspace to Plus, Business or Enterprise expecting to return later: a paid-plan upgrade permanently ends that workspace's Education eligibility.
-### NeuralSpeak Free Plan
-- Provider: NeuralSpeak
-- Category: api_provider
-- Amount: Free plan: 500 NST/month (~40 min voice or ~1K texts), 1 service, 2 API keys
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-23 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://neuralspeak.ai/
-- Page: https://freetokens.custats.info/offers/neuralspeak-free-plan.html
-- Summary: NeuralSpeak's Free plan is $0/month with 500 NST (NeuralSpeak Tokens) included — roughly 40 minutes of voice or about 1,000 text exchanges — plus 1 service and 2 API keys, with STT/LLM/TTS orchestration, RAG, structured outputs, and analytics. No credit card required.
-- Claim steps: Sign up for the Free plan at neuralspeak.ai (/register or 'Start free'). | No credit card stated for the Free plan; once signed in, create a service and get API keys from the dashboard.
-### Nebius for Startups (NVIDIA Inception) — $5,000 Introductory Credits
-- Provider: Nebius
-- Category: startup_program
-- Amount: $5,000 in introductory credits plus up to $150,000 in compute savings for NVIDIA Inception members accepted to Nebius for Startups (currently limited to AI-native startups with $5M+ raised; applications are waitlisted, acceptance not guaranteed)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-23 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://nebius.com/nebius-nvidia-inception-credit-offering
-- Page: https://freetokens.custats.info/offers/nebius-startups-nvidia-inception-credits.html
-- Summary: Nebius for Startups offer for NVIDIA Inception members: $5,000 in introductory credits for training or inference on Nebius on demand, plus up to $150,000 in compute savings. Due to demand, selection is temporarily limited to AI-native startups with $5M+ in venture backing, with preference for startups backed by Nebius's partner VC firms. All applications go to a waitlist, acceptance is not guaranteed, and applicants should use a company email address.
-- Claim steps: Be an NVIDIA Inception member | Apply on the Nebius Inception offering page using a company email address | Wait for waitlist review and acceptance
 
 ## Community offers (not verified by freetokens)
 
@@ -1311,14 +1322,7 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-## Deals (discounts on paid plans, not free)
-
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 4 of 215 deals: free offers get the 200KB llms-full budget first.
-
-- [AVE Pro Lifetime — Year-end sale](https://freetokens.custats.info/deals/ave-pro-lifetime.html): AVE — kind=deal · discount: Save 30% on AVE Pro Lifetime · price: $69.30 once (regular $99 once) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-15 · source: https://www.aivideoeditor.app/pro/
-- [Crisp Video Pro — 50% off until 24 December](https://freetokens.custats.info/deals/crisp-video-pro.html): Crisp Video — kind=deal · discount: 50% off Pro, paid once · price: $9.50 one-time (regular $19 one-time) · occasion=other · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-22 · source: https://crispvideo.app/
-- [FolioSort Elite — Christmas](https://freetokens.custats.info/deals/foliosort-elite.html): FolioSort — kind=deal · discount: Elite for €29.99 instead of €49.99 · price: €29.99 one-time (regular €49.99 one-time) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-23 · source: https://www.foliosort.app/pricing
-- [getimg.ai plans — Holiday offer](https://freetokens.custats.info/deals/getimg-ai-plans.html): getimg.ai — kind=deal · discount: 25% off your first payment on any plan · price: $11.25 first month or $135 first year (regular $15/month or $180/year (Entry)) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-15 · source: https://getimg.ai/blog/getimg-ai-holiday-offer-2026
+This export omits all 215 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
 
 
 This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
