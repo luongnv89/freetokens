@@ -30,6 +30,12 @@
       "url": "https://aistudio.google.com/docs/pricing?auto_signin=false",
       "title": "Gemini Developer API pricing - Gemini API | Google AI Studio",
       "text": "Google AI Studio usage is free of charge in all available regions."
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/billing",
+      "title": "Billing - Gemini API | Google AI Studio",
+      "text": "AI Studio usage remains free of charge unless users link a paid API key for access to paid features."
     }
   ]
 }

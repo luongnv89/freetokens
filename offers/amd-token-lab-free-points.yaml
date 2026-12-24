@@ -7,7 +7,7 @@ category: api_provider
 amount: New accounts start with 5 points on a 30-day API key (30 requests per minute) for open models labelled Free, e.g. Gemma-4-31B-IT at 0.035 pts per 1M input / 0.07 pts per 1M output tokens; costliest model DeepSeek-V4.1-Flash at 0.56 pts per 1M output tokens
 expiry_date: null
 source_url: https://notebooks.amd.com/tokenlab
-verified_date: 2026-12-23
+verified_date: 2026-12-24
 verification: social_proof
 review_status: under-review
 signup: required
