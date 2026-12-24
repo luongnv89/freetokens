@@ -1,0 +1,28 @@
+{
+  "summary": "Roboflow gives eligible startups its Core Plan free for 12 months, which it values at $948. The offer includes a full year of platform credits loaded up front for storage, dataset indexing, AI-assisted labeling, cloud-GPU training, inference API calls and deployment, plus 20 private projects and 3 user seats. It is available only to startups in one of Roboflow's partner startup programs, such as Google Cloud Startups: Scale, Y Combinator and Sequoia Arc; the full partner list is not public. Startups must have raised less than $5 million and be new Roboflow customers. Teams already on a paid plan are not eligible, but teams on the free public plan are. Alumni of partner programs can also redeem it.",
+  "claim_steps": [
+    "Check that your accelerator, VC fund or startup program is a Roboflow partner.",
+    "Email your program manager or visit your program's perks and discounts list.",
+    "Follow the instructions there to redeem the free year of the Core Plan."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://startups.roboflow.com/",
+      "title": "Roboflow for Startups",
+      "text": "We're offering access to our Core Plan for free for 12 months to eligible startups in our partner accelerator, VC, and startup programs"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.roboflow.com/reference/changelog/changelog/july-2025/roboflow-for-startups",
+      "title": "Roboflow for Startups | Reference | Roboflow Docs",
+      "text": "Roboflow now offers one free year of our paid plans to startups who participate in select partner accelerators or venture capital deal programs."
+    },
+    {
+      "type": "link",
+      "url": "https://www.aicredits.space/api/credits.json",
+      "title": "Free AI Credits Directory (2026) — data feed",
+      "text": "Eligible startups get 12 months of the Core plan free ($948 value) with a year of platform credits for labeling, training and deployment. Only for new customers with under $5M raised who belong to a partner accelerator, VC or startup program."
+    }
+  ]
+}
