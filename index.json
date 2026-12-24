@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:58:53Z",
+  "generated_at": "2026-12-24T10:14:46Z",
   "count": 442,
   "active_count": 343,
   "expired_count": 99,
@@ -6793,6 +6793,21 @@
     },
     {
       "kind": "deal",
+      "slug": "mubert-render-annual",
+      "title": "Mubert Render annual plans — Christmas Sale",
+      "provider": "Mubert",
+      "category": "ai_tool_api",
+      "discount": "Up to 43% off annual plans for your first year",
+      "regular_price": "$14/month (Creator)",
+      "deal_price": "$112 for the first year (Creator)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-24",
+      "source_url": "https://mubert.com/render/pricing",
+      "verified_date": "2026-12-24",
+      "description": "AI music generator for creators, with royalty-cleared tracks. The percentages compare with paying monthly. Pro is $312 and Ultra $600 for the first year. Ends 24 Dec 2026, 23:59 PST."
+    },
+    {
+      "kind": "deal",
       "slug": "outlier-pro",
       "title": "Outlier Pro — 50% off until 24 December",
       "provider": "Outlier",
@@ -8009,6 +8024,22 @@
       "source_url": "https://humanpal.io/",
       "verified_date": "2026-12-22",
       "description": "AI avatar and talking presenter video maker, sold for a single payment. The Commercial plan is $49 before the code."
+    },
+    {
+      "kind": "deal",
+      "slug": "hyperai-agent-deepseek-flash",
+      "title": "HyperAI Agent, DeepSeek Flash tokens — Holiday Sale",
+      "provider": "HyperAI",
+      "category": "ai_tool_api",
+      "discount": "50% off DeepSeek Flash token prices in HyperAI Agent",
+      "regular_price": "$0.30 input / $1.20 output per 1M",
+      "deal_price": "$0.15 input / $0.60 output per 1M",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-24",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://hyper.ai/docs/agent/model-pricing",
+      "verified_date": "2026-12-24",
+      "description": "AI agent that works with containers, files, models and datasets on the HyperAI GPU platform. Cached input is also half price, $0.003 per million tokens. GPU compute and storage are billed separately at their usual rates. Ends 31 Dec 2026, 07:00 UTC."
     },
     {
       "kind": "deal",
@@ -9489,6 +9520,21 @@
     },
     {
       "kind": "deal",
+      "slug": "aiven-ai-gateway-holiday-pass",
+      "title": "Aiven AI Gateway pass — Holiday offer",
+      "provider": "Aiven",
+      "category": "ai_tool_api",
+      "discount": "$100 in tokens for $10",
+      "regular_price": "$100 in tokens",
+      "deal_price": "$10, paid once",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://aiven.io/ai-gateway-26",
+      "verified_date": "2026-12-24",
+      "description": "One endpoint for coding agents and apps, serving open-weight models from DeepSeek, Kimi, GLM, Qwen and others. The pass is limited to one per organization, does not renew, and its credits last 12 months from purchase. Later top-ups are at list price."
+    },
+    {
+      "kind": "deal",
       "slug": "black-forest-labs-flux-3-1-video",
       "title": "FLUX 3.1 Video API — launch discount",
       "provider": "Black Forest Labs",
@@ -9655,6 +9701,21 @@
     },
     {
       "kind": "deal",
+      "slug": "spriteai-yearly-plans",
+      "title": "SpriteAI.io yearly plans — Holiday Sale",
+      "provider": "SpriteAI.io",
+      "category": "ai_tool_api",
+      "discount": "Extra 15% off your first year on yearly plans",
+      "regular_price": "$96/year (Starter)",
+      "deal_price": "$81.60 the first year (Starter)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-06",
+      "source_url": "https://spriteai.io/christmas-sale",
+      "verified_date": "2026-12-24",
+      "description": "AI generator for game characters, sprite sheets and tilesets, with an MCP server and API. Pro is $224.40 the first year instead of $264, Studio $652.80 instead of $768. The sale also has a Holiday Pack of 800 credits that never expire for $19, one per workspace."
+    },
+    {
+      "kind": "deal",
       "slug": "upstage-solar-mini-4-5-api",
       "title": "Upstage Solar Mini 4.5 API — Launch Promo",
       "provider": "Upstage",
@@ -9678,6 +9739,21 @@
       "expiry_date": "2027-01-07",
       "source_url": "https://www.hitpaw.com/sales-promotion.html",
       "verified_date": "2026-12-22"
+    },
+    {
+      "kind": "deal",
+      "slug": "humni-mac-licenses",
+      "title": "Humni Mac licenses — Early bird offer",
+      "provider": "Humni",
+      "category": "ai_tool_api",
+      "discount": "20% off every one-time license",
+      "regular_price": "$9 (1 Mac)",
+      "deal_price": "$7.20 (1 Mac)",
+      "occasion": "other",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://www.humni.xyz/",
+      "verified_date": "2026-12-24",
+      "description": "Mac app that runs AI on selected text, screenshots and clipboard items through a keyboard shortcut. Two Macs cost $11.20 instead of $14, three cost $15.20 instead of $19. You connect your own AI provider, and its model usage is billed separately. Ends 8 Jan 2027, 00:00 UTC."
     },
     {
       "kind": "deal",
