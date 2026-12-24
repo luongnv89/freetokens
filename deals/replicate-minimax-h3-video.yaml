@@ -1,0 +1,11 @@
+# Verified 2026-12-24 against https://replicate.com/minimax/h3-lite ("50% off list price through December 31, 2026." / "480P ... $0.0125 per second of output video" / "768P ... $0.02 per second of output video") and https://replicate.com/minimax/h3-highspeed ("50% off list price through December 31, 2026." / "$0.03 per second of output video"). No holiday wording.
+title: MiniMax H3 Lite and Highspeed on Replicate — 50% off
+provider: Replicate
+category: ai_tool_api
+discount: 50% off list price for H3 Lite and H3 Highspeed
+deal_price: $0.02 per second (H3 Lite, 768P)
+occasion: other
+expiry_date: 2026-12-31
+source_url: https://replicate.com/minimax/h3-lite
+verified_date: 2026-12-24
+description: Pay-per-use API for running AI models. H3 Lite video costs $0.0125 per second at 480P and $0.02 at 768P; H3 Highspeed costs $0.03 per second at 768P. The full MiniMax H3 model is not part of the cut.
