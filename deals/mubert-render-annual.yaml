@@ -1,12 +1,12 @@
-# Verified 2026-11-30 against https://mubert.com/render/pricing ("Cyber Monday Up to 50% off" / "Up to 50% off annual plans for your first year" / Creator "$ 8.17 /mo $ 14" "Billed $98 for the first year". The countdown script ends at Date.UTC(2026,11,1,7,59,0) (30 Nov 2026, 23:59 PST).)
-title: Mubert Render annual plans — Cyber Monday
+# Verified 2026-12-24 against https://mubert.com/render/pricing ("Christmas Sale Up to 43% off annual plans for your first year" / Creator "$9.33 $14 -33% / month Billed $112 for the first year"). The page's sale data ends at 1798185600000 (2026-12-25T08:00:00Z), which is 24 Dec 2026, 23:59 PST.
+title: Mubert Render annual plans — Christmas Sale
 provider: Mubert
 category: ai_tool_api
-discount: Up to 50% off annual plans for your first year
+discount: Up to 43% off annual plans for your first year
 regular_price: $14/month (Creator)
-deal_price: $98 for the first year (Creator)
-occasion: cyber_monday
-expiry_date: 2026-11-30
+deal_price: $112 for the first year (Creator)
+occasion: christmas_new_year
+expiry_date: 2026-12-24
 source_url: https://mubert.com/render/pricing
-verified_date: 2026-11-30
-description: AI music generator for creators, with royalty-cleared tracks. Ends 30 Nov 2026, 23:59 PST.
+verified_date: 2026-12-24
+description: AI music generator for creators, with royalty-cleared tracks. The percentages compare with paying monthly. Pro is $312 and Ultra $600 for the first year. Ends 24 Dec 2026, 23:59 PST.
