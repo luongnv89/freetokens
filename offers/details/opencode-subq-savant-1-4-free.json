@@ -22,6 +22,12 @@
       "url": "https://opencode.ai/docs/console/models/",
       "title": "Console models | OpenCode",
       "text": "SubQ Savant 1.4 Free is free on OpenCode for a limited time, with its own daily request limit. ... SubQ Savant 1.4 Free: Not used for model training, but requests are retained and may be reviewed by the provider to detect misuse."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/opencode/commit/9ecb40804f905bc62c8febb10c733ba8c504e871",
+      "title": "docs: add paid SubQ Savant 1.4 and 1.5 to Go, remove 1.4 Free (#75344) · anomalyco/opencode@9ecb408 · GitHub",
+      "text": "docs: add paid SubQ Savant 1.4 and 1.5 to Go, remove 1.4 Free (#75344)"
     }
   ]
 }

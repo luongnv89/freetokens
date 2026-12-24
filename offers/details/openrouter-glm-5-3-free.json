@@ -18,7 +18,13 @@
       "type": "link",
       "url": "https://openrouter.ai/z-ai/glm-5.3:free",
       "title": "GLM 5.3 (free) - API Pricing & Benchmarks | OpenRouter",
-      "text": "Free variant retiring January 7, 2027"
+      "text": "Yes. The pricing shown on this page for GLM 5.3 (free) is zero, so you are not charged for prompt or completion tokens."
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/api/v1/models",
+      "title": "Z.ai: GLM 5.3 (free)",
+      "text": "\"expiration_date\":null,\"links\":{\"details\":\"/api/v1/models/z-ai/glm-5.3-20260816/endpoints\"}"
     }
   ]
 }
