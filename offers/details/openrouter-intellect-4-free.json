@@ -1,0 +1,28 @@
+{
+  "summary": "OpenRouter serves INTELLECT-4 (free), Prime Intellect's 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, at $0 for prompt and completion tokens. It has a 1,048,576-token context window, up to 131,072 completion tokens, tool calling and structured outputs. OpenRouter's :free limits apply: 20 requests per minute, and 50 requests per day (1,000 per day once at least 10 credits have been purchased). It is served by one provider, Prime Intellect, and is not currently available through EU in-region routing. The page states no end date. The paid variant is a separate model ID.",
+  "claim_steps": [
+    "Sign up for or sign in to OpenRouter and create an API key.",
+    "Call the model ID prime-intellect/intellect-4:free (keep the :free suffix; the ID without it is paid).",
+    "Stay within 20 requests per minute and 50 requests per day, or 1,000 per day after purchasing at least 10 credits."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "title": "INTELLECT-4 (free) - API Pricing & Providers | OpenRouter",
+      "text": "Yes. The pricing shown on this page for INTELLECT-4 (free) is zero, so you are not charged for prompt or completion tokens. Free endpoints are rate limited — see the rate limit docs"
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/api/v1/models/prime-intellect/intellect-4:free/endpoints",
+      "title": "OpenRouter endpoints API: prime-intellect/intellect-4:free",
+      "text": "\"model_name\":\"Prime Intellect: INTELLECT-4\",\"context_length\":1048576,\"pricing\":{\"prompt\":\"0\",\"completion\":\"0\",\"discount\":0},\"provider_name\":\"PrimeIntellect\""
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/docs/api_reference/limits",
+      "title": "API Credit & Rate Limits | OpenRouter",
+      "text": "If you’re using a free model variant (with an ID ending in :free ), the following limits apply: Credits purchased (all time) Requests per minute Requests per day Less than 10 20 50 At least 10 20 1000"
+    }
+  ]
+}

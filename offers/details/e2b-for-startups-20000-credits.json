@@ -1,0 +1,36 @@
+{
+  "summary": "E2B gives approved startups a one-time $20,000 in sandbox credits plus the Pro tier. Applicants must be under 3 years old, counted from incorporation, have raised less than $5M and be first-time E2B users. The application is for Hobby plan users only and needs a work or institutional email. Teams in YC, a16z Speedrun or Antler apply through their program's portal instead. Approved teams must display the E2B badge and share something positive about the program and E2B within 7 days, or E2B may downgrade the plan and revoke the credits. Credits and Pro last 12 months from acceptance; unused credits then expire, and the workspace stays on Pro with billing moved to the payment method on file. Some accounts may be asked for a one-time, non-refundable $5 card payment at signup, added as usage credits. Places are limited by program capacity, and rejected teams can reapply after 3 months.",
+  "claim_steps": [
+    "Sign up for E2B on the Hobby plan and copy your Project ID from the Console under Project > General > Legacy Project ID.",
+    "Open https://e2b.dev/startups/apply and fill in all fields using a work email.",
+    "Accept the program terms, including the badge and the positive post, and submit the application.",
+    "Wait for the review, typically within 3 weeks.",
+    "If approved, display the E2B badge and share a post about the program within 7 days."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://e2b.dev/startups",
+      "title": "Startups | E2B — The AI Agent Cloud",
+      "text": "One-time $20,000 in E2B credits and the Pro tier for early-stage teams building AI agents. Open to startups under three years old that have raised less than $5M."
+    },
+    {
+      "type": "link",
+      "url": "https://e2b.dev/startups/apply",
+      "title": "Startup Program Application | E2B — The AI Agent Cloud",
+      "text": "This program applies to Hobby plan users only."
+    },
+    {
+      "type": "link",
+      "url": "https://e2b.dev/startups/terms",
+      "title": "Startups and Research - Terms and Conditions | E2B — The AI Agent Cloud",
+      "text": "Approved applicants will receive one-time free usage credits that expire one year after they are redeemed."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/e2b-for-startups",
+      "title": "E2B for Startups",
+      "text": "Approved teams get a one-time $20,000 in E2B usage credits and Pro tier membership. Open to startups under 3 years old that have raised less than $5M and are new to E2B; capacity is limited and rejected teams can reapply after 3 months. (Text from the aicredits.space JSON feed; the catalog has only the $100 Hobby credit.)"
+    }
+  ]
+}

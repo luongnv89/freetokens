@@ -1,0 +1,23 @@
+{
+  "summary": "Capy's Free plan costs $0 with no credit card. It includes the desktop and web apps, unlimited members, 100 review credits a month and 4 free models with unlimited use. Particle-1 is free everywhere with no ads. DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017 and GLM-5.3-Flash are free only in the United States, Canada, the UK and Australia, are supported by a small ad card above the composer, and run only in Capy web and desktop app threads, not from Slack, Linear, the API, the CLI or automations. None of the four has zero data retention, and on the three ad-supported models Capy's ad partner may keep conversation data to match ads. Agents run on your own computer; cloud machines need a paid plan or Capy credits. A Low review uses 1 review credit, Medium 5 and High 10. You can also connect your own API keys or subscriptions at zero markup.",
+  "claim_steps": [
+    "Open https://capy.ai/free and select Get started, or download the desktop app for macOS, Windows or Linux.",
+    "Sign up for the Free plan; no credit card is required.",
+    "Run threads on your own computer in the Capy desktop app.",
+    "Pick a free model in the thread's model picker: Particle-1 anywhere, or one of the other three in the US, Canada, UK or Australia."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://capy.ai/free",
+      "title": "Frontier coding agent at $0 with 4 free models | Capy",
+      "text": "No, the Capy Free plan costs $0 with no credit card required. You get the desktop and web apps, unlimited members, 100 review credits a month and 4 unlimited free models, with three available in 4 countries on web and desktop."
+    },
+    {
+      "type": "link",
+      "url": "https://capy.ai/pricing",
+      "title": "Capy Pricing | Plans for Individuals and Teams",
+      "text": "Capy includes 4 unlimited free models. Particle-1 is free everywhere with no ads, and DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017 and GLM-5.3-Flash are free in the United States, Canada, United Kingdom and Australia, supported by a small ad card above the composer and never in code, pull requests or replies."
+    }
+  ]
+}

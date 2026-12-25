@@ -1,0 +1,29 @@
+{
+  "summary": "The You.com Startup Grant Program gives approved startups up to $1,000 in API credits for the Web Search, Contents and Research APIs (Research tiers up to Deep), with elevated rate limits, priority onboarding and a shared Slack channel. Eligible startups have fewer than 25 employees, are pre-seed through Series A, and are building an AI-native product or LLM/agent workflows that need real-time web data. A corporate email is required. Credits expire in six months, and no credit card is needed to apply; after the credits are used, standard usage-based pricing applies. Applications are reviewed on a rolling basis, with most decisions within 48 hours. Companies in YC, Techstars, NVIDIA Inception, AI Grant, or the Georgian or Radical Ventures portfolios get priority review. The form includes a checkbox to let You.com feature your company logo.",
+  "claim_steps": [
+    "Open https://you.com/startup-grant and click \"Apply Now\".",
+    "Fill in the form with your corporate email, company website, stage, use case, and expected monthly API usage, and review the logo-use and program-terms checkboxes.",
+    "Wait for the review; You.com says most decisions come within 48 hours.",
+    "If approved, get your elevated API key and use the credits within six months."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://you.com/startup-grant",
+      "title": "You.com | Startup Grant Program",
+      "text": "Get up to $1,000 in API credits to power your AI startup with enterprise-grade search, content retrieval, and deep research infrastructure."
+    },
+    {
+      "type": "link",
+      "url": "https://you.com/docs/administration/billing",
+      "title": "Billing & Credits | You.com | Documentation",
+      "text": "New accounts get $10 in free API credit at signup, plus $90 more when you verify your account. No credit card required. Free credits expire 90 days after they’re granted."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/you-com-startup-grant-program",
+      "title": "You.com Startup Grant Program",
+      "text": "Approved startups get up to $1,000 in API credits that expire after 6 months, on top of $100 given at signup. Requires fewer than 25 employees, pre-seed to Series A and a corporate email; YC, Techstars, NVIDIA Inception and some VC portfolios get priority review. (Text from the aicredits.space JSON feed; the catalog has only the $100 signup credit.)"
+    }
+  ]
+}
