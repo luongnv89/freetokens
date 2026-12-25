@@ -1,10 +1,10 @@
-# Verified 2026-12-23 against https://invideo.io/pricing ("CHRISTMAS SALE UP TO 75% OFF" with a countdown; Starter "50% OFF"). The visible banner shows only a countdown; the page's own offer data names the end ("coupon_name":"XMAS26_ANNUAL_75","expires_at":"2026-12-25T08:15:00Z"), just after midnight Pacific, so 24 Dec is the last full day (extended from 23 Dec). Prices vary by region and are not listed.
+# Verified 2026-12-25 against https://invideo.io/pricing ("Christmas sale Up to 75% off" with a countdown; Starter "50% off"). The page's own offer data names the end ("offer_name":"Christmas 26 - Max & Ultra annual, 75% off the first year", "expires_at":"2026-12-27T08:15:00Z"), just after midnight Pacific, so 26 Dec is the last full day (extended from 24 Dec). Prices vary by region and are not listed.
 title: InVideo AI plans — Christmas sale
 provider: InVideo
 category: ai_tool_api
 discount: Up to 75% off (annual plans)
 occasion: christmas_new_year
-expiry_date: 2026-12-24
+expiry_date: 2026-12-26
 source_url: https://invideo.io/pricing
-verified_date: 2026-12-23
+verified_date: 2026-12-25
 description: AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off.

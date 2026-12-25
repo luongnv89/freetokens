@@ -1,11 +1,12 @@
-# Verified 2026-12-22 against https://outlier.host/ ("Holiday sale: 50% off Outlier, $19.50 until December 24 at midnight Eastern, with code HOLIDAY Copy applied for you when you press Buy."). The page now gives an earlier end date.
-title: Outlier Pro — 50% off until 24 December
+# Verified 2026-12-25 against https://outlier.host/ ("27% off, only $28.47 until January 31. Then $39." / "On Windows, Pro adds web search, projects and memory across chats. The bigger models need a Mac."). This replaces the 50% sale that ended on 24 December.
+title: Outlier Pro — 27% off until 31 January
 provider: Outlier
 category: ai_tool_api
-discount: 50% off Pro
-deal_price: $19.50 one-time
+discount: 27% off Pro
+regular_price: $39 one-time
+deal_price: $28.47 one-time
 occasion: other
-expiry_date: 2026-12-24
+expiry_date: 2027-01-31
 source_url: https://outlier.host/
-verified_date: 2026-12-22
-description: Local AI chat app and offline coding assistant for Apple Silicon Macs (M1 or newer, macOS 15 or later). The licence covers up to 3 Macs.
+verified_date: 2026-12-25
+description: Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs.
