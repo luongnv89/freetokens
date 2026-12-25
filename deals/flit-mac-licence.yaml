@@ -1,4 +1,4 @@
-# Verified 2026-12-25 against https://fore.studio/flit ("New Year sale $49 Regular price $149 , paid once, until 8 January" / "$49 for up to 3 of your Macs until 8 January, 67% off the regular $149."). The offer data has priceValidUntil 2027-01-08; no time zone is given.
+# Verified 2026-12-25 against https://fore.studio/flit ("New Year sale $49 Regular price $149 , paid once, until 8 January" / "$49 for up to 3 of your Macs until 8 January, 67% off the regular $149." / "$49 for the next 25 orders. Then $59. The price goes up after every 25 orders and stops at $149."). The offer data has priceValidUntil 2027-01-08.
 title: Flit for Mac — New Year sale
 provider: Fore Studio
 category: ai_tool_api
@@ -9,4 +9,4 @@ occasion: christmas_new_year
 expiry_date: 2027-01-08
 source_url: https://fore.studio/flit
 verified_date: 2026-12-25
-description: Voice dictation, meeting recording and transcription that run on your Mac, with AI summaries and an MCP server for Claude, Codex and Cursor. One licence covers up to three Macs, with updates. Needs macOS 14 or later and Apple silicon; 14-day refund.
+description: Voice dictation, meeting recording and transcription that run on your Mac, with AI summaries and an MCP server for Claude, Codex and Cursor. The page also says the price goes to $59 after the next 25 orders, so $49 may end before 8 January. One licence covers up to three Macs, with updates. Needs macOS 14 or later and Apple silicon; 14-day refund.
