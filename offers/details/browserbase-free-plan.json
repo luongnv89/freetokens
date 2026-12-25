@@ -16,6 +16,12 @@
       "url": "https://docs.browserbase.com/account/billing/plans",
       "title": "Plans & pricing",
       "text": "Each plan includes a monthly allocation of browser hours and proxy bandwidth. Free: 1 hr; Includes 3 concurrent sessions; Search 1,000 calls; Fetch 1,000 calls; Proxies 0 GB; no credit card needed."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.browserbase.com/account/billing/plans.md",
+      "title": "Plans & pricing",
+      "text": "Start free, no credit card needed."
     }
   ]
 }

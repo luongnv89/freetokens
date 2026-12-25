@@ -36,6 +36,12 @@
       "url": "https://aistudio.google.com/docs/billing",
       "title": "Billing - Gemini API | Google AI Studio",
       "text": "AI Studio usage remains free of charge unless users link a paid API key for access to paid features."
+    },
+    {
+      "type": "link",
+      "url": "https://ai.google.dev/gemini-api/docs/billing",
+      "title": "Billing - Gemini API | Google AI Studio",
+      "text": "AI Studio usage remains free of charge unless users link a paid API key for access to paid features."
     }
   ]
 }
