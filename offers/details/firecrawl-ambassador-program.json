@@ -1,5 +1,5 @@
 {
-  "summary": "Firecrawl's Founding 100 ambassador program gives approved builders monthly credits across Firecrawl and Alexandria: 250,000 credits a month at the Ambassador tier (about $200/month by the page's figure), 500,000 at Lead and 1,000,000 at Fellow. Original demos, threads or open-source repos that reach the page's view or star thresholds earn performance bonuses of $150–$1,500 per approved post, and ambassadors can earn 25% recurring affiliate commission for 12 months (15% ongoing). Approval is required and applications are reviewed weekly. Ambassadors ship one public contribution every 30 days; cohorts run in 90-day cycles.",
+  "summary": "Firecrawl's Founding 100 ambassador program gives approved builders 500K free credits a year across Firecrawl and Firecrawl Alexandria (250K per 6-month term, released monthly while active), growing up to 1M a year based on performance. Active ambassadors qualify for monthly contests and rewards in cash, gear or bonus credits, and approved events get budget reimbursement. A separate affiliate program pays 25% of referred subscriptions for 12 months, then 15% ongoing, and ambassadors can stack it. Approval is required and applications are reviewed weekly. Ambassadors ship one public contribution every 30 days; credits are granted per 6-month term.",
   "claim_steps": [
     "Apply on firecrawl.dev/ambassadors with your Firecrawl email, X or GitHub profile, and what you want to build",
     "Wait for selection: applications are reviewed weekly, with a reply within 5 days",
@@ -18,7 +18,13 @@
       "type": "link",
       "url": "https://www.firecrawl.dev/ambassadors",
       "title": "Ambassadors | Firecrawl",
-      "text": "Monthly credits across Firecrawl and Alexandria, performance bonuses, and a direct line to the team. Open to builders of any audience size."
+      "text": "500K to 1M free credits per year ... Start with 500K credits/year (250K per 6-month term, released monthly while active) across Firecrawl and Firecrawl Alexandria. Grow up to 1M/year based on performance ... Active ambassadors qualify for recurring contests, standout quality spotlights, and Ambassador of the Month rewards in cash, gear, or bonus credits. ... We back approved events with budget reimbursement"
+    },
+    {
+      "type": "link",
+      "url": "https://www.firecrawl.dev/affiliates",
+      "title": "Affiliate Program | Firecrawl",
+      "text": "Earn 25% of every subscription you refer for 12 months, then 15% ongoing. ... Already an Ambassador? Stack the affiliate revenue on top."
     }
   ]
 }

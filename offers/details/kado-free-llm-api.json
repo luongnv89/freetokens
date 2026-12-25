@@ -23,6 +23,12 @@
       "url": "https://news.ycombinator.com/item?id=50865741",
       "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
       "text": "Show HN by vaishnavsm: Kado is a free, OpenAI-compatible API serving DeepSeek V4.1 Flash, plus free web search, to be monetized with selective 'value advertising' with ad revenue shared with developers; developers can assign end-user identifiers to enforce per-user usage limits. The same founder posted on r/LocalLLaMA (reported 2026-12-17) that Kado serves ~1B tokens/day."
+    },
+    {
+      "type": "link",
+      "url": "https://kado.so/blog",
+      "title": "Blog — Kado",
+      "text": "Image inputs are live on Kado and more free usage on DeepSeek-V4.1-Flash-1017"
     }
   ]
 }
