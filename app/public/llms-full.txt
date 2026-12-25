@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-25T02:23:05Z — 132 of 351 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-25T03:07:17Z — 132 of 351 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -1303,7 +1303,7 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 ## Deals (discounts on paid plans, not free)
 
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 222 deals: free offers get the 200KB llms-full budget first.
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 224 deals: free offers get the 200KB llms-full budget first.
 
 - [Apper Team and Company plans — Christmas Sale](https://freetokens.custats.info/deals/apper-all-plans.html): Apper — kind=deal · discount: 50% off all plans for 1 year · price: $8/month billed annually (Team) (regular $15.99/month (Team)) · occasion=christmas_new_year · category=coding_agent · ends 2026-12-25 · last_checked=2026-12-22 · source: https://apper.io/black-friday
 
