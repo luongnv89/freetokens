@@ -4,7 +4,7 @@
 title: INTELLECT-4 Free (OpenRouter)
 provider: OpenRouter
 category: api_provider
-amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits)
+amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits); prompts are retained and used for training
 expiry_date: null
 source_url: https://openrouter.ai/prime-intellect/intellect-4:free
 verified_date: 2026-12-25

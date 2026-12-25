@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-25T02:11:19Z — 133 of 351 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-25T02:23:05Z — 132 of 351 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -15,27 +15,27 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://you.com/startup-grant
 - Page: https://freetokens.custats.info/offers/you-com-startup-grant-1000-credits.html
-- Summary: The You.com Startup Grant Program gives approved startups up to $1,000 in API credits for the Web Search, Contents and Research APIs (Research tiers up to Deep), with elevated rate limits, priority onboarding and a shared Slack channel. Eligible startups have fewer than 25 employees, are pre-seed through Series A, and are building an AI-native product or LLM/agent workflows that need real-time web data. A corporate email is required. Credits expire in six months, and no credit card is needed to apply; after the credits are used, standard usage-based pricing applies. Applications are reviewed on a rolling basis, with most decisions within 48 hours. Companies in YC, Techstars, NVIDIA Inception, AI Grant, or the Georgian or Radical Ventures portfolios get priority review. The form includes a checkbox to let You.com feature your company logo.
-- Claim steps: Open https://you.com/startup-grant and click "Apply Now". | Fill in the form with your corporate email, company website, stage, use case, and expected monthly API usage, and review the logo-use and program-terms checkboxes. | Wait for the review; You.com says most decisions come within 48 hours. | If approved, get your elevated API key and use the credits within six months.
+- Summary: The You.com Startup Grant Program gives approved startups up to $1,000 in API credits for the Web Search, Contents and Research APIs (Research tiers up to Deep), with elevated rate limits, priority onboarding and a shared Slack channel. Eligible startups have fewer than 25 employees, are pre-seed through Series A, and are building an AI-native product or LLM/agent workflows that need real-time web data. A corporate email is required. Credits expire in six months, and no credit card is needed to apply; after the credits are used, standard usage-based pricing applies. Applications are reviewed on a rolling basis, with most decisions within 48 hours. Companies in YC, Techstars, NVIDIA Inception, AI Grant, or the Georgian or Radical Ventures portfolios get priority review. The form requires you to agree that You.com may feature your company logo on its website and in marketing materials.
+- Claim steps: Open https://you.com/startup-grant and click "Apply Now". | Fill in the form with your corporate email, company website, stage, use case, and expected monthly API usage, and accept the required logo-use and program-terms checkboxes. | Wait for the review; You.com says most decisions come within 48 hours. | If approved, get your elevated API key and use the credits within six months.
 ### INTELLECT-4 Free (Prime Inference)
 - Provider: Prime Intellect
 - Category: api_provider
-- Amount: Free PrimeIntellect/INTELLECT-4-free inference at $0 input, cached and output (1,048,576-token context, up to 131,072 output tokens); labelled non ZDR (no zero data retention); rate limits not stated
+- Amount: Free PrimeIntellect/INTELLECT-4-free inference at $0 input, cached and output (1,048,576-token context, up to 131,072 output tokens); labelled non ZDR (no zero data retention) and the free tier collects traces; rate limits not stated
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://app.primeintellect.ai/dashboard/inference/serverless
 - Page: https://freetokens.custats.info/offers/prime-intellect-intellect-4-free.html
-- Summary: Prime Intellect lists a free variant of INTELLECT-4, its 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, on Prime Inference at $0 for input, cached and output tokens. The context window is 1,048,576 tokens, with up to 131,072 output tokens. The API is OpenAI-compatible and needs a Prime API key. The free variant is labelled "non ZDR", so do not assume zero data retention; avoid private code and secrets. The pages state no rate limit and no end date. The separate PrimeIntellect/INTELLECT-4 model ID is paid ($0.10 input / $0.40 output per million tokens).
+- Summary: Prime Intellect lists a free variant of INTELLECT-4, its 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, on Prime Inference at $0 for input, cached and output tokens. The context window is 1,048,576 tokens, with up to 131,072 output tokens. The API is OpenAI-compatible and needs a Prime API key. The free variant is labelled "non ZDR" (no zero data retention), and Prime Intellect says its free tier collects traces, which it uses to generate training environments and tasks. Do not send private code or secrets. The pages state no rate limit and no end date. The separate PrimeIntellect/INTELLECT-4 model ID is paid ($0.10 input / $0.40 output per million tokens).
 - Claim steps: Sign in or sign up at app.primeintellect.ai. | Create an API key with the Inference permission. | Set PRIME_API_KEY and use the base URL https://api.pinference.ai/api/v1. | Call the model ID PrimeIntellect/INTELLECT-4-free (PrimeIntellect/INTELLECT-4 without -free is paid).
 ### INTELLECT-4 Free (OpenRouter)
 - Provider: OpenRouter
 - Category: api_provider
-- Amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits)
+- Amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits); prompts are retained and used for training
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://openrouter.ai/prime-intellect/intellect-4:free
 - Page: https://freetokens.custats.info/offers/openrouter-intellect-4-free.html
-- Summary: OpenRouter serves INTELLECT-4 (free), Prime Intellect's 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, at $0 for prompt and completion tokens. It has a 1,048,576-token context window, up to 131,072 completion tokens, tool calling and structured outputs. OpenRouter's :free limits apply: 20 requests per minute, and 50 requests per day (1,000 per day once at least 10 credits have been purchased). It is served by one provider, Prime Intellect, and is not currently available through EU in-region routing. The page states no end date. The paid variant is a separate model ID.
+- Summary: OpenRouter serves INTELLECT-4 (free), Prime Intellect's 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, at $0 for prompt and completion tokens. It has a 1,048,576-token context window, up to 131,072 completion tokens, tool calling and structured outputs. OpenRouter's :free limits apply: 20 requests per minute, and 50 requests per day (1,000 per day once at least 10 credits have been purchased). OpenRouter marks this free endpoint as retaining prompts and training on them, so do not send private code or secrets; if your OpenRouter privacy settings opt out of training on free models, requests are not routed to it. It is served by one provider, Prime Intellect, and is not currently available through EU in-region routing. The page states no end date. The paid variant is a separate model ID.
 - Claim steps: Sign up for or sign in to OpenRouter and create an API key. | Call the model ID prime-intellect/intellect-4:free (keep the :free suffix; the ID without it is paid). | Stay within 20 requests per minute and 50 requests per day, or 1,000 per day after purchasing at least 10 credits.
 ### Merge Startup Program — $2,000 in Merge Gateway Credits
 - Provider: Merge
@@ -70,12 +70,12 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 ### E2B for Startups — $20,000 Credits + Pro Tier
 - Provider: E2B
 - Category: startup_program
-- Amount: $20,000 in one-time E2B credits plus the Pro tier, both for 12 months from acceptance; on application, for startups under 3 years old that have raised less than $5M and are first-time E2B users
+- Amount: $20,000 in one-time E2B credits plus the Pro tier, both for 12 months from acceptance; on application, for incorporated startups under 3 years old that have raised less than $5M and are first-time E2B users
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://e2b.dev/startups
 - Page: https://freetokens.custats.info/offers/e2b-for-startups-20000-credits.html
-- Summary: E2B gives approved startups a one-time $20,000 in sandbox credits plus the Pro tier. Applicants must be under 3 years old, counted from incorporation, have raised less than $5M and be first-time E2B users. The application is for Hobby plan users only and needs a work or institutional email. Teams in YC, a16z Speedrun or Antler apply through their program's portal instead. Approved teams must display the E2B badge and share something positive about the program and E2B within 7 days, or E2B may downgrade the plan and revoke the credits. Credits and Pro last 12 months from acceptance; unused credits then expire, and the workspace stays on Pro with billing moved to the payment method on file. Some accounts may be asked for a one-time, non-refundable $5 card payment at signup, added as usage credits. Places are limited by program capacity, and rejected teams can reapply after 3 months.
+- Summary: E2B gives approved startups a one-time $20,000 in sandbox credits plus the Pro tier. Applicants must be incorporated (unincorporated teams are not eligible) and under 3 years old, counted from incorporation, have raised less than $5M and be first-time E2B users. The application is for Hobby plan users only and needs a work or institutional email. Teams in YC, a16z Speedrun, Antler, South Park Commons or TNT apply through their program's portal instead. Approved teams must display the E2B badge and share something positive about the program and E2B within 7 days, or E2B may downgrade the plan and revoke the credits. Credits and Pro last 12 months from acceptance; unused credits then expire, and the workspace stays on Pro with billing moved to the payment method on file. Some accounts may be asked for a one-time, non-refundable $5 card payment at signup, added as usage credits. Places are limited by program capacity, and rejected teams can reapply after 3 months.
 - Claim steps: Sign up for E2B on the Hobby plan and copy your Project ID from the Console under Project > General > Legacy Project ID. | Open https://e2b.dev/startups/apply and fill in all fields using a work email. | Accept the program terms, including the badge and the positive post, and submit the application. | Wait for the review, typically within 3 weeks. | If approved, display the E2B badge and share a post about the program within 7 days.
 ### Claude Duet — $500/Week Promotional Credit (December Offer)
 - Provider: Anthropic
@@ -1291,16 +1291,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/openai-data-sharing-complimentary-daily-tokens.html
 - Summary: OpenAI gives daily complimentary tokens to some organizations on API traffic they share with OpenAI. If an org qualifies, the offer shows on its data sharing settings page, and the tokens apply automatically to shared traffic on the listed models. Only Org Owners can turn sharing on or off. Orgs with Zero Data Retention cannot opt in. Build organizations get up to 250,000 tokens/day for the first model group and 2.5 million for the second. Launch and Grow organizations get 1 million and 10 million. Limits are shared across the models in each group. A request that would go over the daily limit is billed at normal rates. Tokens refresh daily at 00:00 UTC. Fine-tuned models, fine-tuning training, evals and tool use are not included. OpenAI will give 30 days notice before ending the program.
 - Claim steps: As an Org Owner, open the organization's data sharing settings page on the OpenAI API Platform | Check that the complimentary daily tokens offer is shown (if not, the org is not eligible at this time) | Turn on sharing of API inputs and outputs for the organization or for selected projects | Use the listed models on shared projects; complimentary tokens apply automatically and refresh daily at 00:00 UTC
-### OpenAI Codex Free Tier
-- Provider: OpenAI
-- Category: coding
-- Amount: Limited free Codex access on the ChatGPT Free plan, incl. GPT-6 Luna in the desktop app (subject to rollout; no credit card)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=verified · verification=social_proof · signup=required
-- Source: https://learn.chatgpt.com/docs/pricing
-- Page: https://freetokens.custats.info/offers/openai-codex-free-tier.html
-- Summary: OpenAI's current official pricing lists ChatGPT Free at $0/month for exploring Codex on quick coding tasks, with GPT-6 Luna at Standard speed in the desktop app, subject to rollout. This is not a promise of Free access in every Codex client or to other models. The pricing page does not specify a numeric Free quota. Earlier community posts and the GPT-5.6 Luna screenshot below are historical corroboration, not evidence of today's client/model availability or a supported hidden reasoning setting.
-- Claim steps: Create or sign in to a ChatGPT Free account at https://chatgpt.com. | Use the official desktop app and sign in with your ChatGPT account; the advertised Free Codex access is subject to rollout. | If available to your account, use GPT-6 Luna at Standard speed for quick coding tasks. Do not assume the Free offer includes CLI, IDE, web or other-model access. | Check the app's current usage limits and availability; the official pricing page publishes no numeric Free quota.
 
 ## Community offers (not verified by freetokens)
 
@@ -1311,7 +1301,14 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-This export omits all 222 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+## Deals (discounts on paid plans, not free)
+
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 222 deals: free offers get the 200KB llms-full budget first.
+
+- [Apper Team and Company plans — Christmas Sale](https://freetokens.custats.info/deals/apper-all-plans.html): Apper — kind=deal · discount: 50% off all plans for 1 year · price: $8/month billed annually (Team) (regular $15.99/month (Team)) · occasion=christmas_new_year · category=coding_agent · ends 2026-12-25 · last_checked=2026-12-22 · source: https://apper.io/black-friday
+
+
+This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
 
 ## Pages
 
