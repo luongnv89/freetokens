@@ -1,0 +1,13 @@
+# Verified 2026-12-25 against https://docs.volcengine.com/docs/ecs/agent-scenario-package-first-purchase-discount?lang=zh ("活动时间 2026 年 12 月 16 日～2027 年 05 月 30 日" / 2 vCPU, 2 GiB in Beijing, Shanghai and Guangzhou: "133 元/月 39 元/月 1,596 元 89 元/年" / "首购优惠只覆盖第一段购买周期。" / "活动名额有限，先到先得。"). In scope as agent compute: packages with OpenClaw, DeepSeek Harness or All-in-One Coding images.
+title: Volcengine ECS agent servers — first-purchase price
+provider: Volcengine
+category: agent_compute
+discount: First month from 39 CNY or first year from 89 CNY (first purchase)
+regular_price: 1,596 CNY/year (2 vCPU, 2 GiB)
+deal_price: 89 CNY first year (2 vCPU, 2 GiB)
+occasion: other
+start_date: 2026-12-16
+expiry_date: 2027-05-30
+source_url: https://docs.volcengine.com/docs/ecs/agent-scenario-package-first-purchase-discount?lang=zh
+verified_date: 2026-12-25
+description: Cloud servers with an OpenClaw, DeepSeek Harness or All-in-One Coding image, for accounts with verified identity. One server per configuration and region, while places last, no refunds. Prices are for Beijing, Shanghai and Guangzhou; Hong Kong starts at 45 CNY a month or 299 CNY a year. Model credits are not included. Renewals cost more, at about 80% of the regular price monthly or 70% yearly.

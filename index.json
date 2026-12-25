@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:23:05Z",
+  "generated_at": "2026-12-25T02:53:33Z",
   "count": 452,
   "active_count": 351,
   "expired_count": 101,
@@ -7432,6 +7432,21 @@
     },
     {
       "kind": "deal",
+      "slug": "higgsfield-plus-ultra",
+      "title": "Higgsfield Plus and Ultra — Christmas",
+      "provider": "Higgsfield",
+      "category": "ai_tool_api",
+      "discount": "Up to 70% off premium plans",
+      "regular_price": "$387/mo (Ultra, 9,000 credits)",
+      "deal_price": "$115/mo billed yearly (Ultra, 9,000)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://higgsfield.ai/",
+      "verified_date": "2026-12-25",
+      "description": "AI video and image generator. Plus is $30/mo billed yearly against a $59/mo list price. Prices are for customers in the United States and can differ elsewhere."
+    },
+    {
+      "kind": "deal",
       "slug": "krea-yearly-plans",
       "title": "Krea yearly plans — Christmas Sale",
       "provider": "Krea",
@@ -7561,6 +7576,19 @@
     },
     {
       "kind": "deal",
+      "slug": "skylum-luminar",
+      "title": "Luminar — Holiday Sale",
+      "provider": "Skylum",
+      "category": "ai_tool_api",
+      "discount": "Up to 69% off Luminar",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-28",
+      "source_url": "https://skylum.com/",
+      "verified_date": "2026-12-25",
+      "description": "AI photo editor for desktop, web and mobile with generative and AI masking tools. Prices shown vary by region."
+    },
+    {
+      "kind": "deal",
       "slug": "visualgpt-pro-annual",
       "title": "VisualGPT Pro annual — Christmas",
       "provider": "VisualGPT",
@@ -7572,6 +7600,21 @@
       "source_url": "https://visualgpt.io/pricing",
       "verified_date": "2026-12-23",
       "description": "AI image and video generator and editor. Pro includes 2,000 credits a month. The page's \"Up to 92% OFF\" compares with a $200 monthly list price, so the saving on the regular annual price is used here."
+    },
+    {
+      "kind": "deal",
+      "slug": "designs-ai-plus",
+      "title": "Designs.ai Plus — 50% off",
+      "provider": "Designs.ai",
+      "category": "ai_tool_api",
+      "discount": "50% off the Plus plan",
+      "regular_price": "$39.00/month (Plus)",
+      "deal_price": "$19.50/month (Plus)",
+      "occasion": "other",
+      "expiry_date": "2026-12-30",
+      "source_url": "https://designs.ai/en/pricing",
+      "verified_date": "2026-12-25",
+      "description": "AI design suite by Pixlr for branding, images, video, slides and audio. Plus has 2,500 credits a month and 2 users."
     },
     {
       "kind": "deal",
@@ -7884,21 +7927,6 @@
       "source_url": "https://depthfield.photo/",
       "verified_date": "2026-12-22",
       "description": "AI photo editor for Mac (macOS 26 or later, Apple silicon) that works with depth in the picture. One payment covers up to two Macs; edits with cloud AI models are paid for separately."
-    },
-    {
-      "kind": "deal",
-      "slug": "designs-ai-plus",
-      "title": "Designs.ai Plus — 50% off",
-      "provider": "Designs.ai",
-      "category": "ai_tool_api",
-      "discount": "50% off the Plus plan",
-      "regular_price": "$39.00/month (Plus)",
-      "deal_price": "$19.50/month (Plus)",
-      "occasion": "other",
-      "expiry_date": "2026-12-31",
-      "source_url": "https://designs.ai/en/pricing",
-      "verified_date": "2026-12-22",
-      "description": "AI design suite by Pixlr for branding, images, video, slides and audio. Plus has 2,500 credits a month and 2 users."
     },
     {
       "kind": "deal",
@@ -9164,20 +9192,6 @@
     },
     {
       "kind": "deal",
-      "slug": "skylum-luminar",
-      "title": "Luminar — Winter Sale",
-      "provider": "Skylum",
-      "category": "ai_tool_api",
-      "discount": "Up to 69% off Luminar",
-      "occasion": "other",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date (countdown only); the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://skylum.com/",
-      "verified_date": "2026-12-15",
-      "description": "AI photo editor for desktop, web and mobile with generative and AI masking tools. Prices shown vary by region."
-    },
-    {
-      "kind": "deal",
       "slug": "tezu-plus-ultra",
       "title": "TEZU Plus and Ultra — Christmas sale",
       "provider": "TEZU",
@@ -10173,6 +10187,22 @@
       "source_url": "https://kindclerk.com/",
       "verified_date": "2026-12-15",
       "description": "AI customer service and sales agent for small stores on WhatsApp, Instagram and Messenger."
+    },
+    {
+      "kind": "deal",
+      "slug": "volcengine-ecs-agent-servers",
+      "title": "Volcengine ECS agent servers — first-purchase price",
+      "provider": "Volcengine",
+      "category": "agent_compute",
+      "discount": "First month from 39 CNY or first year from 89 CNY (first purchase)",
+      "regular_price": "1,596 CNY/year (2 vCPU, 2 GiB)",
+      "deal_price": "89 CNY first year (2 vCPU, 2 GiB)",
+      "occasion": "other",
+      "start_date": "2026-12-16",
+      "expiry_date": "2027-05-30",
+      "source_url": "https://docs.volcengine.com/docs/ecs/agent-scenario-package-first-purchase-discount?lang=zh",
+      "verified_date": "2026-12-25",
+      "description": "Cloud servers with an OpenClaw, DeepSeek Harness or All-in-One Coding image, for accounts with verified identity. One server per configuration and region, while places last, no refunds. Prices are for Beijing, Shanghai and Guangzhou; Hong Kong starts at 45 CNY a month or 299 CNY a year. Model credits are not included. Renewals cost more, at about 80% of the regular price monthly or 70% yearly."
     }
   ],
   "hackathons": [
