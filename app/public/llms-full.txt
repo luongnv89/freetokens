@@ -2,11 +2,111 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-24T18:44:37Z — 133 of 343 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-25T02:23:05Z — 132 of 351 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### You.com Startup Grant Program — Up to $1,000 in API Credits
+- Provider: You.com
+- Category: startup_program
+- Amount: Up to $1,000 in You.com API credits for approved startups (fewer than 25 employees, pre-seed through Series A, corporate email); credits expire in six months, no credit card required
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://you.com/startup-grant
+- Page: https://freetokens.custats.info/offers/you-com-startup-grant-1000-credits.html
+- Summary: The You.com Startup Grant Program gives approved startups up to $1,000 in API credits for the Web Search, Contents and Research APIs (Research tiers up to Deep), with elevated rate limits, priority onboarding and a shared Slack channel. Eligible startups have fewer than 25 employees, are pre-seed through Series A, and are building an AI-native product or LLM/agent workflows that need real-time web data. A corporate email is required. Credits expire in six months, and no credit card is needed to apply; after the credits are used, standard usage-based pricing applies. Applications are reviewed on a rolling basis, with most decisions within 48 hours. Companies in YC, Techstars, NVIDIA Inception, AI Grant, or the Georgian or Radical Ventures portfolios get priority review. The form requires you to agree that You.com may feature your company logo on its website and in marketing materials.
+- Claim steps: Open https://you.com/startup-grant and click "Apply Now". | Fill in the form with your corporate email, company website, stage, use case, and expected monthly API usage, and accept the required logo-use and program-terms checkboxes. | Wait for the review; You.com says most decisions come within 48 hours. | If approved, get your elevated API key and use the credits within six months.
+### INTELLECT-4 Free (Prime Inference)
+- Provider: Prime Intellect
+- Category: api_provider
+- Amount: Free PrimeIntellect/INTELLECT-4-free inference at $0 input, cached and output (1,048,576-token context, up to 131,072 output tokens); labelled non ZDR (no zero data retention) and the free tier collects traces; rate limits not stated
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://app.primeintellect.ai/dashboard/inference/serverless
+- Page: https://freetokens.custats.info/offers/prime-intellect-intellect-4-free.html
+- Summary: Prime Intellect lists a free variant of INTELLECT-4, its 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, on Prime Inference at $0 for input, cached and output tokens. The context window is 1,048,576 tokens, with up to 131,072 output tokens. The API is OpenAI-compatible and needs a Prime API key. The free variant is labelled "non ZDR" (no zero data retention), and Prime Intellect says its free tier collects traces, which it uses to generate training environments and tasks. Do not send private code or secrets. The pages state no rate limit and no end date. The separate PrimeIntellect/INTELLECT-4 model ID is paid ($0.10 input / $0.40 output per million tokens).
+- Claim steps: Sign in or sign up at app.primeintellect.ai. | Create an API key with the Inference permission. | Set PRIME_API_KEY and use the base URL https://api.pinference.ai/api/v1. | Call the model ID PrimeIntellect/INTELLECT-4-free (PrimeIntellect/INTELLECT-4 without -free is paid).
+### INTELLECT-4 Free (OpenRouter)
+- Provider: OpenRouter
+- Category: api_provider
+- Amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits); prompts are retained and used for training
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://openrouter.ai/prime-intellect/intellect-4:free
+- Page: https://freetokens.custats.info/offers/openrouter-intellect-4-free.html
+- Summary: OpenRouter serves INTELLECT-4 (free), Prime Intellect's 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, at $0 for prompt and completion tokens. It has a 1,048,576-token context window, up to 131,072 completion tokens, tool calling and structured outputs. OpenRouter's :free limits apply: 20 requests per minute, and 50 requests per day (1,000 per day once at least 10 credits have been purchased). OpenRouter marks this free endpoint as retaining prompts and training on them, so do not send private code or secrets; if your OpenRouter privacy settings opt out of training on free models, requests are not routed to it. It is served by one provider, Prime Intellect, and is not currently available through EU in-region routing. The page states no end date. The paid variant is a separate model ID.
+- Claim steps: Sign up for or sign in to OpenRouter and create an API key. | Call the model ID prime-intellect/intellect-4:free (keep the :free suffix; the ID without it is paid). | Stay within 20 requests per minute and 50 requests per day, or 1,000 per day after purchasing at least 10 credits.
+### Merge Startup Program — $2,000 in Merge Gateway Credits
+- Provider: Merge
+- Category: startup_program
+- Amount: $2,000 in Merge Gateway (LLM routing) credits for approved early-stage, venture-backed startups; application and approval required, credit validity not stated
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.merge.dev/offers/startup-program
+- Page: https://freetokens.custats.info/offers/merge-startup-program-gateway-credits.html
+- Summary: The Merge Startup Program gives approved early-stage, venture-backed startups $2,000 in credits for Merge Gateway, which routes many LLMs through one API with spend controls. It also includes $5,000 off Merge Unified and Agent Handler (a discount on paid products) and a dedicated solutions architect for setup or migration. The offer applies only upon approval, and the page does not say how long the credits last. The Gateway Pro plan, which includes all major models, costs the LLM price plus a 5% fee and lists "Credit card required".
+- Claim steps: Open https://www.merge.dev/offers/startup-program. | Fill in your work email, company size, what you want to accomplish with Merge, your VCs, and your stack. Submitting means you agree to be contacted by a Merge representative. | Wait for approval; the page says "Offer applies upon approval."
+### Linkup Startup Program — Up to $20,000 in API Credits
+- Provider: Linkup
+- Category: startup_program
+- Amount: Up to $20,000 in one-time Linkup API credit (4,000,000+ search API calls), on application
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.linkup.so/startups
+- Page: https://freetokens.custats.info/offers/linkup-startup-program-20000-credits.html
+- Summary: Linkup's startup program offers a one-time credit of up to $20,000, which Linkup equates to more than 4,000,000 search API calls. Additional credits are available case by case. To qualify you need a Linkup account and must tell the team what you are building. If you are a good fit, a team member reaches out within the week. The form asks for a personal LinkedIn profile, company email, company website, amount raised and your own Linkup organization ID; an ID that is not your organization disqualifies the application. The page states no credit expiry date.
+- Claim steps: Create a free Linkup account and copy the organization ID from your organization settings. | Open https://www.linkup.so/startups and fill in the application form with your company email, website, LinkedIn profile and amount raised. | Describe what you are building and submit the application. | If you are a good fit, a Linkup team member reaches out within the week.
+### Lambda Cloud for NVIDIA Inception — $1,000 GPU Credits
+- Provider: Lambda
+- Category: startup_program
+- Amount: $1,000 in Lambda Cloud credits for NVIDIA Inception members, valid 12 months; one grant per company, Lambda approval, company-domain email and valid credit card required, listed countries only
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://lambda.com/nvidia-inception
+- Page: https://freetokens.custats.info/offers/lambda-nvidia-inception-1000-credits.html
+- Summary: Lambda offers NVIDIA Inception members $1,000 in Lambda Cloud credits for on-demand GPU instances, including NVIDIA B200, H100, A100 and GH200; the credits also cover persistent storage. Lambda reviews every application, and applying does not guarantee credits. The limit is one grant per company, and Lambda decides which instances are eligible. You need a work email on your company's domain and a valid credit card, which Lambda says is to prevent fraud and calculate tax. Credits are valid for 12 months from the date they are applied to an account. Available to users located in, and paying with a card from: Australia, Canada, Chile, European Union (except Lithuania), Iceland, Israel, Japan, New Zealand, Norway, Puerto Rico, Singapore, South Africa, South Korea, Switzerland, Taiwan, Turkey, United Arab Emirates, United Kingdom, United States.
+- Claim steps: Be a member of NVIDIA Inception; the offer is limited to members. | Open https://lambda.com/nvidia-inception and fill in the application with a work email on your company's domain, your website, country of residence, and country of your payment card. | Describe your GPU needs, funding, team, and traction in the form, then submit it. | Wait for Lambda's review; if approved, the credits are valid for 12 months from the date they are applied to your account. A valid credit card is required.
+### E2B for Startups — $20,000 Credits + Pro Tier
+- Provider: E2B
+- Category: startup_program
+- Amount: $20,000 in one-time E2B credits plus the Pro tier, both for 12 months from acceptance; on application, for incorporated startups under 3 years old that have raised less than $5M and are first-time E2B users
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://e2b.dev/startups
+- Page: https://freetokens.custats.info/offers/e2b-for-startups-20000-credits.html
+- Summary: E2B gives approved startups a one-time $20,000 in sandbox credits plus the Pro tier. Applicants must be incorporated (unincorporated teams are not eligible) and under 3 years old, counted from incorporation, have raised less than $5M and be first-time E2B users. The application is for Hobby plan users only and needs a work or institutional email. Teams in YC, a16z Speedrun, Antler, South Park Commons or TNT apply through their program's portal instead. Approved teams must display the E2B badge and share something positive about the program and E2B within 7 days, or E2B may downgrade the plan and revoke the credits. Credits and Pro last 12 months from acceptance; unused credits then expire, and the workspace stays on Pro with billing moved to the payment method on file. Some accounts may be asked for a one-time, non-refundable $5 card payment at signup, added as usage credits. Places are limited by program capacity, and rejected teams can reapply after 3 months.
+- Claim steps: Sign up for E2B on the Hobby plan and copy your Project ID from the Console under Project > General > Legacy Project ID. | Open https://e2b.dev/startups/apply and fill in all fields using a work email. | Accept the program terms, including the badge and the positive post, and submit the application. | Wait for the review, typically within 3 weeks. | If approved, display the E2B badge and share a post about the program within 7 days.
+### Claude Duet — $500/Week Promotional Credit (December Offer)
+- Provider: Anthropic
+- Category: coding
+- Amount: $500 per week in Claude Duet promotional credit for paid Pro, Max, Ultra and Team subscribers billed in a supported country (not the UK, Switzerland or EEA); some accounts limited to $75 per 24 hours; unused credit expires at each weekly reset
+- Status: active — enrollment deadline: 2027-01-08
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer
+- Page: https://freetokens.custats.info/offers/claude-duet-december-promotional-credit.html
+- Summary: Claude Duet users on a paid Pro, Max, Ultra or Team plan get $500 USD in promotional credit each week from December 10, 2026 to January 8, 2027 at 11:59 PM PT. It is not available on the Free plan. The plan must be billed in a supported country; Claude Duet is not yet available for plans billed in the UK, Switzerland or the EEA. Enterprise plans, Team trials, invoiced or reseller-billed Teams and public sector Teams are excluded, and so are accounts that already have the credit that started November 23, 2026. Plans started from a free gift code generally wait until the free months end. Each person can use one credit. An account may have a limit of $75 USD of this credit per 24-hour period. Unused credit expires at each weekly reset and does not roll over. It covers most work in Claude Duet, including voice calls and coding in its own tasks, but not Claude Cowork sessions, Claude Code sessions that Claude Duet starts, or fast mode. Claude Fable is covered only on Max, Ultra and Team Premium seats, and is being added in stages. The credit has no cash value, and Anthropic may change or end the promotion at any time.
+- Claim steps: Have an active paid Pro, Max, Ultra or Team plan billed in a country where Claude Duet is available; on a Team plan, Claude Duet must be turned on. | Open Claude Duet at claude.ai/duet or in the iPhone, Android or Mac app and sign in; the credit applies automatically and may take a few minutes to appear. | Check Settings > Usage on the web to confirm the credit, your balance, your weekly reset and whether the $75 per 24 hours limit applies. | Use each week's credit before your weekly reset; the last credit expires January 8, 2027 at 11:59 PM PT.
+### Capy Free — 4 Unlimited Free Coding Models
+- Provider: Capy
+- Category: coding
+- Amount: $0 plan with unlimited use of Particle-1 worldwide, plus DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017 and GLM-5.3-Flash (ad-supported; US, Canada, UK and Australia only), and 100 review credits a month; agents run on your own computer; no credit card
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://capy.ai/free
+- Page: https://freetokens.custats.info/offers/capy-free-plan-unlimited-models.html
+- Summary: Capy's Free plan costs $0 with no credit card. It includes the desktop and web apps, unlimited members, 100 review credits a month and 4 free models with unlimited use. Particle-1 is free everywhere with no ads. DeepSeek V4.1 Flash 1214, DeepSeek V4.1 Flash 1017 and GLM-5.3-Flash are free only in the United States, Canada, the UK and Australia, are supported by a small ad card above the composer, and run only in Capy web and desktop app threads, not from Slack, Linear, the API, the CLI or automations. None of the four has zero data retention, and on the three ad-supported models Capy's ad partner may keep conversation data to match ads. Agents run on your own computer; cloud machines need a paid plan or Capy credits. A Low review uses 1 review credit, Medium 5 and High 10. You can also connect your own API keys or subscriptions at zero markup.
+- Claim steps: Open https://capy.ai/free and select Get started, or download the desktop app for macOS, Windows or Linux. | Sign up for the Free plan; no credit card is required. | Run threads on your own computer in the Capy desktop app. | Pick a free model in the thread's model picker: Particle-1 anywhere, or one of the other three in the US, Canada, UK or Australia.
+### Bright Data AI Startup Program — Up to $20,000 in Credits
+- Provider: Bright Data
+- Category: startup_program
+- Amount: Up to $20,000 in Bright Data web data platform credits for approved AI startups, pre-seed to Series A (application and a meeting with a Bright Data expert required); not LLM inference credits; credit expiry not stated
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://brightdata.com/ai/ai-startups-program
+- Page: https://freetokens.custats.info/offers/bright-data-ai-startup-program.html
+- Summary: Bright Data's AI startup program gives approved startups up to $20,000 in credits for its web data platform, plus expert support and co-marketing opportunities. It is for startups from pre-seed to Series A that have AI at the center of the product and need public web data to grow. The credits are for Bright Data's web data platform, not LLM inference. Approval includes a meeting with a Bright Data expert, and most teams hear back within 7 business days. The page does not state how the amount is set for each startup or when the credits expire.
+- Claim steps: Open the Bright Data AI startup program page and select Apply now. | Fill in the short form about your startup; Bright Data says it takes less than 5 minutes. | Meet with a Bright Data expert; most teams hear back within 7 business days. | Once approved, get your credits and book a kick-off.
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -264,16 +364,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/upstage-studio-agents-10-free-runs.html
 - Summary: Upstage Studio has a $0 Free organization-level plan with a daily-refilling usage quota shared across its agents, not 10 free runs for each agent. The official changelog says the per-agent offer was replaced in September 2026. Free includes all Studio features; jobs stop when quota is exhausted and resume after the next daily refill, with no rollover or Free overage. Current pricing shows a 100-page reference volume, but docs retain a launch note saying a later adjustment to 10 pages/day, so confirm the actual organization quota rather than relying on either number. Page equivalents depend on workflow nodes and model usage; Studio UI and Agents API runs share quota, while direct Console APIs remain separately PAYG billed. The separate paid-plan 7-day trial requires a payment method and automatically starts paid billing if not cancelled.
 - Claim steps: Open https://www.upstage.ai/pricing/studio and sign up at studio.upstage.ai on Free; the Free plan states no payment details required. | Check organization settings/subscription for the actual daily quota. It is shared across agents; do not assume a fresh 10-run allowance per agent. Public pricing/docs disagree on the post-launch page allowance. | Build a document workflow and monitor node/model usage against the shared quota. When Free quota runs out, wait for the next daily refill; no Free overage or unused-quota rollover. | Distinguish Studio/Agents API quota from direct Console API PAYG charges. Do not activate the separate card-required 7-day paid-plan trial unless you intend to manage its automatic paid renewal.
-### Upstage Console — $10 Free Solar API Credits
-- Provider: Upstage
-- Category: api_provider
-- Amount: $10 in free credits automatically on Upstage Console signup to test Upstage APIs; use supported models such as Solar Pro 4 (Solar Pro 2 service ends 2026-10-30 KST, not grant expiry); credit-validity duration not published
-- Status: active — enrollment deadline: 2026-12-24
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.upstage.ai/blog/en/guide-1-upstage-console-api
-- Page: https://freetokens.custats.info/offers/upstage-solar-api-10-free-credits.html
-- Summary: Upstage's official Solar Pro 2 guide says new Console signups automatically receive $10 in free credits, usable for all Upstage APIs. A default API key is generated upon signup. Current API pricing lists Solar Pro 2, Solar Pro 3 and Solar Mini as ending service on 2026-10-30 (KST); choose a currently supported model such as Solar Pro 4. This future model cutoff is not the expiry of the $10 signup-credit campaign. Neither an enrollment deadline nor a three-month credit-validity period is stated on the loaded official pages. Whether the free grant requires a card is unknown; the pricing page's card information concerns paid credit purchases and is not evidence of free-grant eligibility. Paid credit usage can continue with charges to a registered payment method after credits run out. This grant is distinct from institutional free access and Studio agent free runs.
-- Claim steps: Create an Upstage Console account using the Log in control; the official guide says $10 in free credits is granted automatically. | On the Getting Started page, copy the default API key generated upon signup to test the APIs. | Use a currently supported model such as Solar Pro 4. Solar Pro 2, Solar Pro 3 and Solar Mini end service on 2026-10-30 (KST); that model cutoff is not the signup-grant expiry. | Check remaining credits and billing settings: usage can continue with charges to a registered payment method after credits run out.
 ### Upstage Free Access for Education & Public Interest
 - Provider: Upstage
 - Category: student
@@ -1091,16 +1181,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-tidepool-alpha-free.html
 - Summary: Tidepool Alpha Free is a stealth model that's free on OpenCode for a limited time; the team is using this time to collect feedback and improve the model. Model ID tidepool-alpha-free, OpenAI-compatible endpoint https://opencode.ai/inference/openai/v1/chat/completions. Free input, output and cached reads. Free-tier chat models require OpenCode. During its free period, collected data is retained and used to improve the model.
 - Claim steps: Open the OpenCode app | Select the Tidepool Alpha Free model (model ID tidepool-alpha-free)
-### SubQ Savant 1.4 Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free SubQ Savant 1.4 model access in the OpenCode app (free input, output and cached reads; limited time; own daily request limit); not used for model training, but requests are retained and may be reviewed by the provider to detect misuse
-- Status: active — enrollment deadline: 2026-12-24
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-subq-savant-1-4-free.html
-- Summary: OpenCode's console models page lists SubQ Savant 1.4 Free (model id subq-savant-1.4-free), free on OpenCode for a limited time with its own daily request limit and free input, output and cached-read pricing. It is not used for model training, but requests are retained and may be reviewed by the provider to detect misuse. Free-tier chat models are only available from within OpenCode.
-- Claim steps: Open the OpenCode app | Select the SubQ Savant 1.4 Free model (subq-savant-1.4-free)
 ### Nemotron 3.5 Super VL Free on OpenCode
 - Provider: OpenCode
 - Category: coding
@@ -1211,96 +1291,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/openai-data-sharing-complimentary-daily-tokens.html
 - Summary: OpenAI gives daily complimentary tokens to some organizations on API traffic they share with OpenAI. If an org qualifies, the offer shows on its data sharing settings page, and the tokens apply automatically to shared traffic on the listed models. Only Org Owners can turn sharing on or off. Orgs with Zero Data Retention cannot opt in. Build organizations get up to 250,000 tokens/day for the first model group and 2.5 million for the second. Launch and Grow organizations get 1 million and 10 million. Limits are shared across the models in each group. A request that would go over the daily limit is billed at normal rates. Tokens refresh daily at 00:00 UTC. Fine-tuned models, fine-tuning training, evals and tool use are not included. OpenAI will give 30 days notice before ending the program.
 - Claim steps: As an Org Owner, open the organization's data sharing settings page on the OpenAI API Platform | Check that the complimentary daily tokens offer is shown (if not, the org is not eligible at this time) | Turn on sharing of API inputs and outputs for the organization or for selected projects | Use the listed models on shared projects; complimentary tokens apply automatically and refresh daily at 00:00 UTC
-### OpenAI Codex Free Tier
-- Provider: OpenAI
-- Category: coding
-- Amount: Limited free Codex access on the ChatGPT Free plan, incl. GPT-6 Luna in the desktop app (subject to rollout; no credit card)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=verified · verification=social_proof · signup=required
-- Source: https://learn.chatgpt.com/docs/pricing
-- Page: https://freetokens.custats.info/offers/openai-codex-free-tier.html
-- Summary: OpenAI's current official pricing lists ChatGPT Free at $0/month for exploring Codex on quick coding tasks, with GPT-6 Luna at Standard speed in the desktop app, subject to rollout. This is not a promise of Free access in every Codex client or to other models. The pricing page does not specify a numeric Free quota. Earlier community posts and the GPT-5.6 Luna screenshot below are historical corroboration, not evidence of today's client/model availability or a supported hidden reasoning setting.
-- Claim steps: Create or sign in to a ChatGPT Free account at https://chatgpt.com. | Use the official desktop app and sign in with your ChatGPT account; the advertised Free Codex access is subject to rollout. | If available to your account, use GPT-6 Luna at Standard speed for quick coding tasks. Do not assume the Free offer includes CLI, IDE, web or other-model access. | Check the app's current usage limits and availability; the official pricing page publishes no numeric Free quota.
-### OpenAI Codex for Students — $100 ChatGPT Credits
-- Provider: OpenAI
-- Category: student
-- Amount: $100 (2,500 ChatGPT credits) for Codex, not API credits; verified university students enrolled and residing in US/Canada only; one offer per student; credits expire 12 months after grant
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://developers.openai.com/community/students
-- Page: https://freetokens.custats.info/offers/openai-codex-for-students.html
-- Summary: OpenAI offers verified university students $100 in ChatGPT credits (2,500 credits) for Codex. Students must be currently enrolled at a degree-granting university in the United States or Canada and reside in the United States or Canada when claiming. One offer per student. These are not OpenAI API credits. Credits expire 12 months after the grant; no claim deadline is stated. The official page links to an active claim flow, but a bot challenge prevented completing it. Enrollment verification and credit delivery were not tested.
-- Claim steps: Confirm current enrollment at a degree-granting university in the United States or Canada and residence in either country when claiming. | Open https://chatgpt.com/codex/offers/students and sign in with a ChatGPT Free, Go, Plus, or Pro account; a personal account is permitted. | Use your university email in the student-verification flow. Successful verification is required; one offer per student. | After successful verification, OpenAI states that $100 (2,500 credits) is automatically added to the ChatGPT account for Codex, not the API. | Check https://chatgpt.com/codex/settings/usage and use the credits within 12 months of the grant date. Service Credit Terms apply.
-### OpenAI API Credits for ChatGPT Pro and Business — Up to $500/Month
-- Provider: OpenAI
-- Category: api_provider
-- Amount: Up to $500 per month in free OpenAI API credits for eligible ChatGPT Pro and Business subscribers; activate from ChatGPT or the API Platform by linking an API organization you own
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://developers.openai.com/api/docs/changelog
-- Page: https://freetokens.custats.info/offers/openai-chatgpt-pro-business-api-credits.html
-- Summary: Per OpenAI's API changelog entry dated Oct 28, 2026, eligible ChatGPT Pro and Business subscribers can claim free monthly API credits. Pro gets $100, $200 or $500 per month depending on tier; Business gets $20 per paid Standard seat or $100 per paid Premium seat, pooled and capped at $500 per workspace per month. The subscription must be paid and at least seven days old: free trials, complimentary subscriptions and ChatGPT Enterprise do not qualify. The ChatGPT account and the API account must use the same email address, and you must own both the subscription (or Business workspace) and the API organization. Credits are issued when the subscription renews; unused credits expire at the end of the billing cycle and do not roll over.
-- Claim steps: Hold a paid ChatGPT Pro or Business subscription that is at least seven days old (not a trial, complimentary plan or Enterprise) | Use the same email address for your ChatGPT account and the API account that owns the receiving organization | Activate the benefit in ChatGPT billing settings or on the API Platform Billing page by linking an API organization you own | Credits are issued automatically when the subscription renews; unused credits expire at the end of each billing cycle
-### OpenAI ChatGPT for Teachers — Free for U.S. K–12 Educators
-- Provider: OpenAI
-- Category: coding
-- Amount: Free ChatGPT for Teachers with unlimited GPT-5.1 Auto messages through June 2028 for verified teachers, staff, school leaders and district administrators employed by accredited U.S. K–12 schools or districts; not for students
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://openai.com/index/chatgpt-for-teachers/
-- Page: https://freetokens.custats.info/offers/openai-chatgpt-for-teachers.html
-- Summary: Official sources accessed 2026-10-07 confirm educator-only eligibility, school/district-email verification and workspace onboarding. The free-service period runs through June 2028, but no exact enrollment deadline is stated, so expiry_date remains null. Payment-card requirements are not stated in the loaded pages. This is workspace access, not API credits. Unlimited applies to GPT-5.1 Auto messages, not every tool or feature.
-- Claim steps: Start educator verification at chatgpt.com/k12-verification using your school or district email address. | After verification, create a workspace or join an existing workspace tied to your district domain. | Follow educator onboarding prompts to set your role, subjects and grade levels.
-### Ona for Open Source — Up to $200/Month in Credits
-- Provider: Ona
-- Category: oss_program
-- Amount: Up to $200/month in free Ona credits for maintainers and core contributors of at least one active, well-established open-source project; amount depends on the degree of open-source contributions; application required
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://ona.com/open-source
-- Page: https://freetokens.custats.info/offers/ona-for-open-source.html
-- Summary: Ona for Open Source gives maintainers and core contributors of active, well-established open-source projects up to $200 per month in Ona credits. The amount granted depends on the degree of the applicant's open-source contributions. Applicants submit a form with their GitHub profile and the repositories they maintain or contribute to; most applications are processed within a few days. No end date is stated.
-- Claim steps: Open the Ona for Open Source page and start the application | Provide your GitHub profile and the repositories you maintain or contribute to | Wait for review (most applications are processed within a few days)
-### NVIDIA NIM Free Trial (Developer Program)
-- Provider: NVIDIA
-- Category: api_provider
-- Amount: $0 hosted trial for prototyping with NVIDIA NIM, rate-limited
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://developer.nvidia.com/nim
-- Page: https://freetokens.custats.info/offers/nvidia-nim-free-trial.html
-- Summary: NVIDIA Developer Program members can access NVIDIA-hosted NIM API endpoints for free development and prototyping. Free access is rate-limited according to the model, use case and current traffic; no fixed numeric allowance is promised here. Hosted prototyping is distinct from paid production deployment or self-hosted infrastructure.
-- Claim steps: Visit https://build.nvidia.com and choose a model exposing an NVIDIA-hosted free endpoint. | On its model page, click Get API Key and sign in or create an NVIDIA account to join the Developer Program. | Use the displayed API example with your key, within the endpoint's current free rate limits. Hosted prototyping is distinct from paid production/self-host infrastructure.
-### NVIDIA Inception Startup Program
-- Provider: NVIDIA
-- Category: startup_program
-- Amount: Free program with cloud credits from NVIDIA and partners, free technical training, SDKs and model libraries, preferred hardware pricing, and investor exposure via Capital Connect; amounts at NVIDIA discretion, rolling applications with no fees or deadlines
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.nvidia.com/en-us/startups/
-- Page: https://freetokens.custats.info/offers/nvidia-inception-startup-program.html
-- Summary: NVIDIA Inception is a free, rolling startup program (verified Sep 13, 2026): free cloud credits from NVIDIA and partners, free self-paced technical courses and discounted expert-led workshops, latest SDKs and model libraries, preferred pricing on NVIDIA hardware/software, investor exposure via Capital Connect, and go-to-market support. Any funding stage may apply; no application or membership fees, equity requirements, deadlines, or cohorts. Members must maintain a working website, be officially incorporated, be less than 10 years old, have a clear use case for NVIDIA technology, and be actively operated by at least one founder. The application requires a company pitch deck. The embedded Sep 13, 2026 X post is historical corroboration; its developer wording is not current official eligibility. Consulting/outsourced-development firms, cryptocurrency-associated companies, cloud providers, resellers/distributors, and public companies are ineligible. Applications are reviewed by NVIDIA; Capital Connect access depends on eligibility. Distinct from the NVIDIA NIM free trial and Inception Labs listings.
-- Claim steps: Confirm an incorporated startup under 10 years old with a working website, a clear NVIDIA-technology use case, and active operation by at least one founder. | Ineligible: consulting/outsourced-development firms, cryptocurrency-associated companies, cloud providers, resellers/distributors, and public companies. | Apply at nvidia.com/en-us/startups with business/product details and a company pitch deck; no fees, deadlines, or cohorts. | If accepted, access free cloud credits, free self-paced courses and discounted expert-led workshops, SDKs, and preferred hardware pricing; Capital Connect investor exposure depends on eligibility.
-### Kimi K3.1 Pro Free on NVIDIA Build
-- Provider: NVIDIA
-- Category: api_provider
-- Amount: Free Kimi K3.1 Pro inference endpoint on build.nvidia.com for NVIDIA Developer Program members (trial service governed by the NVIDIA API Trial Terms of Service; for prototyping)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://build.nvidia.com/moonshotai/kimi-k3_1-pro
-- Page: https://freetokens.custats.info/offers/nvidia-build-kimi-k3-1-pro-free.html
-- Summary: NVIDIA's API catalog at build.nvidia.com lists Kimi K3.1 Pro (added 11/04/2026) among its free inference endpoints. NVIDIA says Developer Program membership enables NVIDIA-hosted NIM APIs for development and testing, with free access for unlimited prototyping. The trial service is governed by the NVIDIA API Trial Terms of Service; the model is governed by the NVIDIA Open Model Agreement and the Kimi K3.1 Pro License.
-- Claim steps: Join the NVIDIA Developer Program | Open the Kimi K3.1 Pro page on build.nvidia.com | Use the hosted free inference endpoint for prototyping
-### Novita AI for Startups
-- Provider: Novita
-- Category: startup_program
-- Amount: Up to $10,000 in Novita Agent Sandbox credits (not usable for Model APIs), granted upfront or unlocked through eligible paid usage; valid up to 6 months; subject to review
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-24 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://startups.novita.ai/
-- Page: https://freetokens.custats.info/offers/novita-ai-for-startups.html
-- Summary: Novita AI for Startups offers up to $10,000 in Novita Agent Sandbox credits, which cannot be used for Model APIs. Depending on the approved credit package, credits are granted upfront or unlocked through eligible paid usage, and are valid for up to six months. The landing lists venture-backed, Series B or earlier, AI-native and new-user criteria. Its linked official application is stricter: pre-seed through early Series B, latest funding round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. Final eligibility and credit amount remain at Novita's discretion; confirm any mismatch before relying on the broader landing criteria.
-- Claim steps: Apply via the Google Form linked from https://startups.novita.ai/ . | Check the linked application: venture-backed pre-seed through early Series B, latest round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. | If the broader landing criteria and stricter application differ for your case, ask startups@novita.ai to confirm eligibility. Final eligibility and credit amount are discretionary. | On approval: receive Agent Sandbox credits upfront or unlock them through eligible paid usage, depending on the approved credit package; valid for up to six months.
 
 ## Community offers (not verified by freetokens)
 
@@ -1313,10 +1303,9 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 ## Deals (discounts on paid plans, not free)
 
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 2 of 232 deals: free offers get the 200KB llms-full budget first.
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 222 deals: free offers get the 200KB llms-full budget first.
 
-- [AVE Pro Lifetime — Year-end sale](https://freetokens.custats.info/deals/ave-pro-lifetime.html): AVE — kind=deal · discount: Save 30% on AVE Pro Lifetime · price: $69.30 once (regular $99 once) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-15 · source: https://www.aivideoeditor.app/pro/
-- [Crisp Video Pro — 50% off until 24 December](https://freetokens.custats.info/deals/crisp-video-pro.html): Crisp Video — kind=deal · discount: 50% off Pro, paid once · price: $9.50 one-time (regular $19 one-time) · occasion=other · category=ai_tool_api · ends 2026-12-24 · last_checked=2026-12-22 · source: https://crispvideo.app/
+- [Apper Team and Company plans — Christmas Sale](https://freetokens.custats.info/deals/apper-all-plans.html): Apper — kind=deal · discount: 50% off all plans for 1 year · price: $8/month billed annually (Team) (regular $15.99/month (Team)) · occasion=christmas_new_year · category=coding_agent · ends 2026-12-25 · last_checked=2026-12-22 · source: https://apper.io/black-friday
 
 
 This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.

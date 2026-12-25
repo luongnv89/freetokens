@@ -1,0 +1,29 @@
+{
+  "summary": "Linkup's startup program offers a one-time credit of up to $20,000, which Linkup equates to more than 4,000,000 search API calls. Additional credits are available case by case. To qualify you need a Linkup account and must tell the team what you are building. If you are a good fit, a team member reaches out within the week. The form asks for a personal LinkedIn profile, company email, company website, amount raised and your own Linkup organization ID; an ID that is not your organization disqualifies the application. The page states no credit expiry date.",
+  "claim_steps": [
+    "Create a free Linkup account and copy the organization ID from your organization settings.",
+    "Open https://www.linkup.so/startups and fill in the application form with your company email, website, LinkedIn profile and amount raised.",
+    "Describe what you are building and submit the application.",
+    "If you are a good fit, a Linkup team member reaches out within the week."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.linkup.so/startups",
+      "title": "Linkup - Startup Program",
+      "text": "Linkup offers free credits to ambitious projects so you can integrate real-time web search into your product from day one. Additional credits are available on a case-by-case basis. One-time credit Up to $20,000"
+    },
+    {
+      "type": "link",
+      "url": "https://www.linkup.so/pricing",
+      "title": "Linkup - Pricing",
+      "text": "Apply for $20,000 in free credits for startups"
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/linkup-startup-program",
+      "title": "Linkup Startup Program",
+      "text": "Approved startups receive a one-time credit of up to $20,000 (roughly 4M+ search calls), with more available case by case. You need a Linkup account and must describe what you're building; the team replies within about a week. No expiry is published. (Text from the aicredits.space JSON feed; the catalog has only the $20 monthly free credit.)"
+    }
+  ]
+}
