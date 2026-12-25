@@ -1,0 +1,13 @@
+# Verified 2026-12-25 against https://gripmcp.com/pricing/ ("Holiday offer 30% off your first year on every annual plan with code GRIPJOY , added at checkout for you." / Creator "$ 39 / year Billed annually"). The page shows a countdown; its data-start is 2026-12-14T00:00:00-05:00 and data-end is 2026-12-31T23:59:59-05:00.
+title: GripMCP annual plans — Holiday offer
+provider: GripMCP
+category: ai_tool_api
+discount: 30% off your first year on every annual plan
+regular_price: $39/year (Creator)
+promo_code: GRIPJOY
+occasion: christmas_new_year
+start_date: 2026-12-14
+expiry_date: 2026-12-31
+source_url: https://gripmcp.com/pricing/
+verified_date: 2026-12-25
+description: MCP server that lets Claude, ChatGPT and other AI assistants manage a WordPress site. Covers Creator, Operator ($149/year) and Fleet ($249/year). Plans renew automatically and only the first year is reduced. Ends 31 Dec, 23:59 US Eastern.
