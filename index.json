@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:28:50Z",
+  "generated_at": "2026-12-25T10:18:37Z",
   "count": 452,
   "active_count": 351,
   "expired_count": 101,
@@ -6868,6 +6868,22 @@
     },
     {
       "kind": "deal",
+      "slug": "briefpic-credit-pack",
+      "title": "BriefPic Starter credit pack — Holiday offer",
+      "provider": "BriefPic",
+      "category": "ai_tool_api",
+      "discount": "Save $2.00 on the Starter credit pack",
+      "regular_price": "$3.99 one-time",
+      "deal_price": "$1.99 one-time",
+      "promo_code": "XMAS50",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-25",
+      "source_url": "https://briefpic.app/en/trial",
+      "verified_date": "2026-12-25",
+      "description": "AI photo repair and print design studio (flyers, menus, signs). The pack has 450 credits that never expire, and one image costs 30 to 60 credits. While pack credits remain, it unlocks HD and print PDF downloads without a watermark. The pack does not renew."
+    },
+    {
+      "kind": "deal",
       "slug": "budgetpixel-plans",
       "title": "BudgetPixel plans — Christmas Sale",
       "provider": "BudgetPixel",
@@ -7294,6 +7310,19 @@
       "source_url": "https://img2img-ai.com/christmas",
       "verified_date": "2026-12-19",
       "description": "AI image editing and generation. Starter is $4.99 instead of $9.99 and Studio $99.99 instead of $199.99. One-time packs with no subscription; the Christmas price applies to purchases started on the sale page."
+    },
+    {
+      "kind": "deal",
+      "slug": "invideo-ai-plans",
+      "title": "InVideo AI plans — Christmas sale",
+      "provider": "InVideo",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off (annual plans)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-26",
+      "source_url": "https://invideo.io/pricing",
+      "verified_date": "2026-12-25",
+      "description": "AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off."
     },
     {
       "kind": "deal",
@@ -7820,8 +7849,8 @@
       "occasion": "christmas_new_year",
       "expiry_date": "2026-12-31",
       "source_url": "https://claudekit.app/pricing",
-      "verified_date": "2026-12-15",
-      "description": "Chrome extension for Claude.ai (not affiliated with Anthropic) that shows your Claude usage limits live. No code needed; $20 is applied at checkout when you choose annual in the extension. Renews at $28/year."
+      "verified_date": "2026-12-25",
+      "description": "Chrome extension for Claude.ai (not affiliated with Anthropic) that shows your Claude usage limits live. No code needed; $20 is applied at checkout when you choose annual in the extension. Ends at 11:59 PM India time (1:29 PM US Eastern). Renews at $28/year while you stay subscribed; new buyers pay $29/year from 1 January."
     },
     {
       "kind": "deal",
@@ -9488,6 +9517,22 @@
     },
     {
       "kind": "deal",
+      "slug": "promptwise-yearly-plans",
+      "title": "PromptWise yearly plans — Christmas & New Year Sale",
+      "provider": "PromptWise",
+      "category": "ai_tool_api",
+      "discount": "60% off every yearly plan (compared with 12 months at full price)",
+      "regular_price": "$159/year (Starter)",
+      "deal_price": "$115/year (Starter)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-23",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://promptwise.com/",
+      "verified_date": "2026-12-25",
+      "description": "AI studio for images, video and audio. The 60% is measured against 12 monthly payments at list price; against the usual yearly prices, Starter drops from $159 to $115, Plus from $327 to $235, Pro from $663 to $475 and Max from $1,251 to $893. Plans start with a 7-day trial and renew at the then-current rate; the terms say fees are non-refundable unless the law requires it. The sale ends at 18:00 UTC on 4 January."
+    },
+    {
+      "kind": "deal",
       "slug": "sumi-studio-annual-plans",
       "title": "Sumi Studio annual plans — Christmas & New Year Sale",
       "provider": "Sumi Studio",
@@ -10175,6 +10220,21 @@
     },
     {
       "kind": "deal",
+      "slug": "crisp-video-pro",
+      "title": "Crisp Video Pro — 27% off until 31 January",
+      "provider": "Crisp Video",
+      "category": "ai_tool_api",
+      "discount": "27% off Pro, paid once",
+      "regular_price": "$19 one-time",
+      "deal_price": "$13.87 one-time",
+      "occasion": "other",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://crispvideo.app/",
+      "verified_date": "2026-12-25",
+      "description": "Offline AI video enhancer (restore, denoise, 4K upscale), made by Kerr & Company. Needs a Mac with an M1 chip or later and macOS 14 or later, or Windows 10 or 11 (64-bit). On Windows, AI upscaling needs Vulkan graphics."
+    },
+    {
+      "kind": "deal",
       "slug": "kindclerk-plans",
       "title": "Kindclerk plans — launch offer",
       "provider": "Kindclerk",
@@ -10187,6 +10247,21 @@
       "source_url": "https://kindclerk.com/",
       "verified_date": "2026-12-15",
       "description": "AI customer service and sales agent for small stores on WhatsApp, Instagram and Messenger."
+    },
+    {
+      "kind": "deal",
+      "slug": "outlier-pro",
+      "title": "Outlier Pro — 27% off until 31 January",
+      "provider": "Outlier",
+      "category": "ai_tool_api",
+      "discount": "27% off Pro",
+      "regular_price": "$39 one-time",
+      "deal_price": "$28.47 one-time",
+      "occasion": "other",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://outlier.host/",
+      "verified_date": "2026-12-25",
+      "description": "Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs."
     },
     {
       "kind": "deal",
