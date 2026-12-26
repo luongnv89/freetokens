@@ -1,12 +1,13 @@
-# Verified 2026-11-27 against https://www.gpu-mart.com/black-friday-gpu-hosting ("Black Friday GPU Deals 2026, up to 60% off" / "Black Friday 2026 · Nov 15 – 28" / GPU VPS-2GB "$11.60/ mo" "was $29.00", 2-year plan)
-title: GPU Mart GPU servers — Black Friday
+# Verified 2026-12-26 against https://www.gpu-mart.com/pricing ("Merry Christmas" label on the plan / "Express GPU VPS - 2GB $ 11.60/mo save 60% (Was $29.00)" with the 24mo term selected; "$ 21.75/mo save 25%" with 1mo). No end date is given, so the window end is used.
+title: GPU Mart GPU servers — Christmas prices
 provider: GPU Mart
 category: agent_compute
-discount: Up to 60% off selected GPU VPS and dedicated servers
+discount: Save 60% on Express GPU VPS-2GB with a 24-month term
 regular_price: $29.00/mo (GPU VPS-2GB)
-deal_price: $11.60/mo (GPU VPS-2GB, 2 years)
-occasion: black_friday
-start_date: 2026-11-15
-expiry_date: 2026-11-28
-source_url: https://www.gpu-mart.com/black-friday-gpu-hosting
-verified_date: 2026-11-27
+deal_price: $11.60/mo (GPU VPS-2GB, 24 months)
+occasion: christmas_new_year
+expiry_date: 2027-01-02
+expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+source_url: https://www.gpu-mart.com/pricing
+verified_date: 2026-12-26
+description: The discount depends on the term. The same VPS is $21.75/mo (save 25%) on a one-month term. Other servers are on sale too, such as the dedicated P1000 at $33.30/mo instead of $74 on 24 months. Not every plan is discounted.
