@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T15:34:06Z",
+  "generated_at": "2026-12-26T15:48:39Z",
   "count": 464,
-  "active_count": 359,
-  "expired_count": 105,
+  "active_count": 358,
+  "expired_count": 106,
   "offers": [
     {
       "slug": "arize-for-startups",
@@ -1090,14 +1090,14 @@
       "provider": "Command Code",
       "category": "coding",
       "amount": "Free Beam 1.0 Contributor and Flint 1.1 in Command Code: $0.00 per million input and output tokens, up to 1000 requests a day per account on each, while the free tier lasts; all customers; needs $1 of credits to start a session; provider may keep and train on prompts and outputs (no CMD_ZDR=1)",
-      "expiry_date": "2026-12-26",
+      "expiry_date": "2026-12-25",
       "source_url": "https://commandcode.ai/docs/resources/pricing-limits",
       "verified_date": "2026-12-26",
       "added_date": "2026-12-12",
       "verification": "social_proof",
       "review_status": "under-review",
       "signup": "required",
-      "status": "active"
+      "status": "expired"
     },
     {
       "slug": "beatapi-free-flash-models",
@@ -2453,7 +2453,7 @@
     },
     {
       "slug": "you-com-api-100-signup-credits",
-      "title": "You.com API — $100 Free Signup Credits",
+      "title": "You.com API — $100 Free Credits for New Accounts",
       "provider": "You.com",
       "category": "api_provider",
       "amount": "$100 in free API credits: $10 at signup, plus $90 more once you verify your account; no credit card required; credits expire 90 days after they are granted",

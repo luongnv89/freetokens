@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-26T15:34:06Z — 130 of 359 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-26T15:48:39Z — 130 of 358 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -17,7 +17,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/zilliz-ai-startup-program-10k-credits.html
 - Summary: The Zilliz AI Startup Program gives credits for Zilliz Cloud, a managed vector database built on Milvus, to early-stage startups building retrieval-powered AI applications such as RAG, semantic search, multimodal search and agents. The Starter tier is up to $1,000 for startups that have raised a Seed round or later; the Partner tier is up to $10,000 for startups that have raised a Series A or later. Credits in both tiers are valid for 12 months, followed by a continued discount on paid use. Applicants must have been founded within the last 3 years, have raised at least a Seed round, be building an AI application and be willing to work with Zilliz on a case study. Both tiers include priority support in a dedicated Slack channel; the Partner tier adds an architecture review and joint marketing. The credits cover Zilliz Cloud usage, not language model tokens. Zilliz's general credits documentation says an organization with no valid payment method is frozen once its credits run out or expire, and that adding one extends credit validity from 30 days to 1 year; the program page itself states 12 months, so confirm on approval whether a payment method is needed.
 - Claim steps: Check that you qualify: founded within the last 3 years, at least a Seed round raised (Series A or later for the Partner tier), building an AI application, and willing to work with Zilliz on a case study. | Apply through the form on https://zilliz.com/zilliz-for-startups . | If approved, confirm your credit amount, the 12-month validity and whether a payment method is needed before building on the credits.
-### You.com API — $100 Free Signup Credits
+### You.com API — $100 Free Credits for New Accounts
 - Provider: You.com
 - Category: api_provider
 - Amount: $100 in free API credits: $10 at signup, plus $90 more once you verify your account; no credit card required; credits expire 90 days after they are granted
@@ -137,15 +137,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/firecrawl-ambassador-program.html
 - Summary: Firecrawl's Founding 100 ambassador program gives approved builders 500K free credits a year across Firecrawl and Firecrawl Alexandria (250K per 6-month term, released monthly while active), growing up to 1M a year based on performance. Active ambassadors qualify for monthly contests and rewards in cash, gear or bonus credits, and approved events get budget reimbursement. A separate affiliate program pays 25% of referred subscriptions for 12 months, then 15% ongoing, and ambassadors can stack it. Approval is required, and applications are reviewed in cohorts as spots open. To keep the monthly credits, ambassadors meet one monthly bar: 2 regular posts or demos, or 3 short posts or memes, or 1 event.
 - Claim steps: Apply on firecrawl.dev/ambassadors with your Firecrawl email, X or GitHub profile, and what you want to build | Wait for selection: applications are reviewed in cohorts as spots open | Once accepted, join the private Slack and claim monthly credits from your 6-month grant with the codes shared there | Meet the monthly bar to keep credits active: 2 regular posts or demos, or 3 short posts or memes, or 1 event per month; share your work in the ambassador Slack | Disclose your Firecrawl Ambassador relationship where required
-### Beam 1.0 Contributor + Flint 1.1 Free on Command Code
-- Provider: Command Code
-- Category: coding
-- Amount: Free Beam 1.0 Contributor and Flint 1.1 in Command Code: $0.00 per million input and output tokens, up to 1000 requests a day per account on each, while the free tier lasts; all customers; needs $1 of credits to start a session; provider may keep and train on prompts and outputs (no CMD_ZDR=1)
-- Status: active — enrollment deadline: 2026-12-26
-- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://commandcode.ai/docs/resources/pricing-limits
-- Page: https://freetokens.custats.info/offers/commandcode-beam-contributor-flint-1-1-free.html
-- Summary: No longer listed as free: starting a session needs $1 of credits in your account, which is a paid balance, so this listing ended on 2026-12-26. Command Code's Pricing & Limits page lists Beam 1.0 Contributor (beam-contributor:free) and Flint 1.1 (flint-v1.1:free) as free models: requests cost no credits, input and output are $0.00 per million tokens (cache reads too for Beam), and each allows 1000 requests a day per account, resetting at midnight UTC. They are available to Go, GOAT, Pro, Max, Ultra and Team Pro customers; an account needs $1 of credits to start a session. The provider may keep prompts and outputs and train on them, so neither runs in a CMD_ZDR=1 session. A free tier can change or end without notice.
 ### CallMissed Free Plan — 1,000 API Credits
 - Provider: CallMissed
 - Category: api_provider
@@ -1271,6 +1262,16 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-muse-ember-1-1-free.html
 - Summary: OpenCode lists Muse Ember 1.1 Free (model ID muse-ember-1.1-free) on its console models page with Free input, output and cached-read pricing. It is free on OpenCode for a limited time, only available in certain regions, and has its own daily request limit. It is not used for model training; data is retained for 30 days. The paid Muse Ember 1.0 is listed separately at $0.10 input / $0.50 output per 1M tokens (up to 200K tokens).
 - Claim steps: Open OpenCode and select the model muse-ember-1.1-free (Muse Ember 1.1 Free)
+### MiMo V2.6 Flash Free on OpenCode
+- Provider: OpenCode
+- Category: coding
+- Amount: Free MiMo V2.6 Flash model access in the OpenCode app (free input, output and cached reads; limited time)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=none
+- Source: https://opencode.ai/v2/docs/console/models
+- Page: https://freetokens.custats.info/offers/opencode-mimo-v2-6-flash-free.html
+- Summary: MiMo-V2.6-Flash Free remains listed on OpenCode Console (formerly Zen) for a limited time. Current Console documentation lists model mimo-v2.6-flash-free at Free/Free/Free, and it appears in the live model catalog. The historical September 21 one-week announcement does not establish a current campaign end date. During the free period, collected data may be used to improve the model. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-21 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed.
+- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select MiMo-V2.6-Flash Free (opencode/mimo-v2.6-flash-free) while it is listed. | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-21), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | During the limited-time free period, collected data may be used to improve the model. Avoid sensitive inputs and check pricing before use.
 
 ## Community offers (not verified by freetokens)
 

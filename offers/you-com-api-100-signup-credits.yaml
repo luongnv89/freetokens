@@ -4,7 +4,7 @@
 # Split stated 2026-12-26 (#988): https://you.com/docs/administration/billing says "New accounts get
 # $10 in free API credit at signup, plus $90 more when you verify your account. No credit card
 # required. Free credits expire 90 days after they’re granted."
-title: You.com API — $100 Free Signup Credits
+title: You.com API — $100 Free Credits for New Accounts
 provider: You.com
 category: api_provider
 amount: "$100 in free API credits: $10 at signup, plus $90 more once you verify your account; no credit card required; credits expire 90 days after they are granted"
