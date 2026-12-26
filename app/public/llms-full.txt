@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-26T15:17:18Z — 130 of 362 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-26T15:34:06Z — 130 of 359 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -17,6 +17,25 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/zilliz-ai-startup-program-10k-credits.html
 - Summary: The Zilliz AI Startup Program gives credits for Zilliz Cloud, a managed vector database built on Milvus, to early-stage startups building retrieval-powered AI applications such as RAG, semantic search, multimodal search and agents. The Starter tier is up to $1,000 for startups that have raised a Seed round or later; the Partner tier is up to $10,000 for startups that have raised a Series A or later. Credits in both tiers are valid for 12 months, followed by a continued discount on paid use. Applicants must have been founded within the last 3 years, have raised at least a Seed round, be building an AI application and be willing to work with Zilliz on a case study. Both tiers include priority support in a dedicated Slack channel; the Partner tier adds an architecture review and joint marketing. The credits cover Zilliz Cloud usage, not language model tokens. Zilliz's general credits documentation says an organization with no valid payment method is frozen once its credits run out or expire, and that adding one extends credit validity from 30 days to 1 year; the program page itself states 12 months, so confirm on approval whether a payment method is needed.
 - Claim steps: Check that you qualify: founded within the last 3 years, at least a Seed round raised (Series A or later for the Partner tier), building an AI application, and willing to work with Zilliz on a case study. | Apply through the form on https://zilliz.com/zilliz-for-startups . | If approved, confirm your credit amount, the 12-month validity and whether a payment method is needed before building on the credits.
+### You.com API — $100 Free Signup Credits
+- Provider: You.com
+- Category: api_provider
+- Amount: $100 in free API credits: $10 at signup, plus $90 more once you verify your account; no credit card required; credits expire 90 days after they are granted
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://you.com/startup-grant
+- Page: https://freetokens.custats.info/offers/you-com-api-100-signup-credits.html
+- Summary: You.com gives new accounts $100 in free API credits: $10 at signup, plus $90 more once you verify your account. No credit card is required, and the credits expire 90 days after they are granted. The startup page describes a separate Startup Grant of up to $1,000 in API credits for AI startups (grant credits expire in six months); the free credits are available before applying.
+### Tripo AI Free API Credits for New Accounts
+- Provider: Tripo AI
+- Category: image
+- Amount: Free credits for new Tripo developer accounts (amount not stated; 300 were advertised until October 2026)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=to-be-verified · verification=social_proof · signup=required
+- Source: https://developers.tripo3d.ai/en/docs/codex-plugin
+- Page: https://freetokens.custats.info/offers/tripo-ai-2000-free-api-credits.html
+- Summary: Tripo's developer docs say new accounts receive free credits; they do not state how many or how long they last. The pricing page advertised 300 free credits until October 2026, and that figure is gone. Generating a model spends Tripo credits. The old docs.tripo3d.ai pricing page now redirects to developers.tripo3d.ai, where current API prices are listed per operation. Whether a card is needed to claim the credits is not stated.
+- Claim steps: Create a Tripo account at https://developers.tripo3d.ai. | Check your credit balance before generating: the docs promise free credits but do not state the amount. | Check current prices at https://developers.tripo3d.ai/en/pricing; usage beyond the free credits is paid.
 ### Tavily for Startups — Up to 100,000 Free API Credits
 - Provider: Tavily
 - Category: startup_program
@@ -77,6 +96,26 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/langchain-langsmith-for-startups.html
 - Summary: The Scale tier of LangSmith for Startups gives $10K in LangSmith credits. The credits arrive within a few days of applying if you are eligible and stay available for 1 year; Y Combinator companies have 2 years to use them. The tier also includes event invites, office hours and cohort sessions with the LangChain team, a private Slack channel and a featured startup spotlight. You must be a first-time customer, at Series A (up to $50M in funding) or earlier, and backed by one of the premier VC partners listed on the page. LangChain reviews each application. The application form says consulting and advisory firms are not accepted, additional criteria apply, and that by participating you agree to LangChain using your company's logo on its website. Startups without a partner VC can only apply for the Build tier. That tier gives discounted seat pricing, not free credits, and needs at least $25K raised and less than $10M in funding.
 - Claim steps: Create a LangSmith account with your startup domain email. | Open the LangSmith for Startups page and choose Apply now under the Scale tier. | Fill in the application with your LangSmith Org ID, funding to date and the premier VC partner that referred you. | If approved, follow the instructions in the confirmation email to activate the credits.
+### Lambda Research Grant
+- Provider: Lambda
+- Category: api_provider
+- Amount: Up to $5,000 Lambda Cloud GPU (on-demand Instance) credits; research-and-mentorship framing on the grant hub
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://lambda.com/research
+- Page: https://freetokens.custats.info/offers/lambda-research-grant.html
+- Summary: Lambda's Research Grant offers qualifying researchers up to $5,000 in credits for Lambda on-demand GPU Instances. The research hub (lambda.com/research, formerly lambda.ai/research) hosts the apply-for-a-grant link, states the up-to-$5,000 figure and describes the program as research and mentorship; Lambda's CVPR 2026 page and ICLR 2026 blog state the same figure. The ICLR post addresses independent researchers who need compute; the official pages reviewed do not require venture backing or state a card requirement. The linked application requires contact name/email, research problem, relevance/novelty, challenges, GPU compute needs, notable achievements, roadmap and publishing plan. Applicants must answer whether they are willing to co-write a Lambda blog; a required yes/no question is not evidence that yes is mandatory. Company, related publications and profile links are optional. No ORCID or institutional affiliation requirement was found in the current form.
+- Claim steps: Review the current grant CTA at https://lambda.com/research and open its linked Research Grant application. | Prepare required first/last name, email, research problem, relevance and novelty, challenges, GPU compute needs, notable achievements, roadmap and publishing plan. | Answer the required yes/no question about willingness to co-write a Lambda blog. Company, related publications, GitHub/Scholar/social profiles and partnerships are optional; do not invent an ORCID or affiliation prerequisite. | Submit only your own accurate research application. If awarded, use the up-to-$5,000 credits on Lambda’s on-demand GPU Instances; exact award and expiry are not guaranteed by the public form.
+### JetBrains Junie Lite — Free AI Coding Agent Model
+- Provider: JetBrains
+- Category: coding
+- Amount: Junie Lite: a free AI model in the Junie coding agent on every JetBrains account (no card needed)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://junie.jetbrains.com/
+- Page: https://freetokens.custats.info/offers/jetbrains-junie-lite-free.html
+- Summary: Junie by JetBrains is a coding agent installed from the terminal. Its homepage describes Junie Lite as a free model on every JetBrains account with no card needed, and its docs call it a standing free tier that does not expire. The homepage FAQ still says the offer is valid until 31 Dec 2026, and JetBrains may change the underlying model. The Free to Start plan is listed as Free, with other AI usage billed separately; bring-your-own-key usage is billed at provider rates with zero markup.
+- Claim steps: Open a terminal and run the install command from junie.jetbrains.com: curl -fsSL https://junie.jetbrains.com/install.sh | bash | Sign in with your JetBrains Account to use the free Junie Lite model
 ### Greptile Startup Discount — 500 Free Code Review Credits/Month for 6 Months
 - Provider: Greptile
 - Category: startup_program
@@ -87,6 +126,36 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/greptile-startup-discount-500-credits-month.html
 - Summary: Greptile gives approved early-stage startups 500 free AI code review credits right away, then 500 more each month for the next 5 months. To qualify, the company must not have raised a Series A, must have made less than $2M in revenue in the past 12 months, and must have 20 or fewer employees. You can apply without a payment card, but a card must be on file before the credits are added; Greptile says the card isn't charged for them. Each month's credits last until the next month's arrive, so unused credits do not roll over. A Base review uses 1 credit, a Plus review 3, an Apex review 10 and a TREX run 3. The credits move the organization to the Pro plan, and it stays on Pro when the program ends; more credits cost $1 each. Separate deals exist for YC companies (10,000 credits in the current batch, 5,000 as alumni) and a16z speedrun founders (5,000 credits that last 3 months). Greptile's terms let it use aggregated, anonymized customer data to train AI models unless an organization admin turns off "Help us improve Greptile" under Organization Settings, Data & Privacy.
 - Claim steps: Check that your company meets the funding, revenue and headcount limits at https://www.greptile.com/pricing/startup-discount. | Select "Apply in Greptile" and sign in; create an organization if you do not have one. | As an organization admin, apply with your company name, website and LinkedIn company page. | Wait for the decision; Greptile says you will hear back within a few days. | Once approved, add a payment card to receive the first 500 credits.
+### Firecrawl Ambassador Program — 500K Free Credits/Year
+- Provider: Firecrawl
+- Category: ambassador
+- Amount: 500K free credits a year (250K per 6-month term, released monthly while active) across Firecrawl and Firecrawl Alexandria, growing up to 1M a year based on performance; plus monthly contests and rewards in cash, gear or bonus credits, and budget reimbursement for approved events
+- Requirements: apply, get selected, then create the content or community work the program asks for (ambassador program, not a no-strings freebie)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.firecrawl.dev/ambassadors
+- Page: https://freetokens.custats.info/offers/firecrawl-ambassador-program.html
+- Summary: Firecrawl's Founding 100 ambassador program gives approved builders 500K free credits a year across Firecrawl and Firecrawl Alexandria (250K per 6-month term, released monthly while active), growing up to 1M a year based on performance. Active ambassadors qualify for monthly contests and rewards in cash, gear or bonus credits, and approved events get budget reimbursement. A separate affiliate program pays 25% of referred subscriptions for 12 months, then 15% ongoing, and ambassadors can stack it. Approval is required, and applications are reviewed in cohorts as spots open. To keep the monthly credits, ambassadors meet one monthly bar: 2 regular posts or demos, or 3 short posts or memes, or 1 event.
+- Claim steps: Apply on firecrawl.dev/ambassadors with your Firecrawl email, X or GitHub profile, and what you want to build | Wait for selection: applications are reviewed in cohorts as spots open | Once accepted, join the private Slack and claim monthly credits from your 6-month grant with the codes shared there | Meet the monthly bar to keep credits active: 2 regular posts or demos, or 3 short posts or memes, or 1 event per month; share your work in the ambassador Slack | Disclose your Firecrawl Ambassador relationship where required
+### Beam 1.0 Contributor + Flint 1.1 Free on Command Code
+- Provider: Command Code
+- Category: coding
+- Amount: Free Beam 1.0 Contributor and Flint 1.1 in Command Code: $0.00 per million input and output tokens, up to 1000 requests a day per account on each, while the free tier lasts; all customers; needs $1 of credits to start a session; provider may keep and train on prompts and outputs (no CMD_ZDR=1)
+- Status: active — enrollment deadline: 2026-12-26
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://commandcode.ai/docs/resources/pricing-limits
+- Page: https://freetokens.custats.info/offers/commandcode-beam-contributor-flint-1-1-free.html
+- Summary: No longer listed as free: starting a session needs $1 of credits in your account, which is a paid balance, so this listing ended on 2026-12-26. Command Code's Pricing & Limits page lists Beam 1.0 Contributor (beam-contributor:free) and Flint 1.1 (flint-v1.1:free) as free models: requests cost no credits, input and output are $0.00 per million tokens (cache reads too for Beam), and each allows 1000 requests a day per account, resetting at midnight UTC. They are available to Go, GOAT, Pro, Max, Ultra and Team Pro customers; an account needs $1 of credits to start a session. The provider may keep prompts and outputs and train on them, so neither runs in a CMD_ZDR=1 session. A free tier can change or end without notice.
+### CallMissed Free Plan — 1,000 API Credits
+- Provider: CallMissed
+- Category: api_provider
+- Amount: 1,000 free API credits on signup (≈US$10.40; 1 credit = ₹1 ≈ US$0.0104), Free plan with 11 free-tier models (6 LLMs, 1 STT, 2 TTS, 2 embedding) at 60 requests per minute; a card or UPI Autopay is needed on the account before using the API
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.callmissed.com/pricing
+- Page: https://freetokens.custats.info/offers/callmissed-free-plan-1000-credits.html
+- Summary: CallMissed is a multi-model API platform (LLM, speech-to-text, text-to-speech, embeddings) billed in prepaid credits. New accounts start with 1,000 free API credits (1 credit = ₹1 ≈ US$0.0104). The Free plan is free forever and includes 11 free-tier models (6 LLMs, 1 speech-to-text, 2 text-to-speech, 2 embedding models; no image model) with a limit of 60 requests per minute. A card or UPI Autopay is needed on the account before you use the API or go live; building and testing agents in the console works without one.
+- Claim steps: Sign up at console.callmissed.com with email or Google | Add a card or UPI Autopay to the account: it is needed before you use the API or go live, but not for building and testing agents in the console | Create an API key under Settings → API Keys
 ### Braintrust for Startups — 6 to 12 Months of Pro Free
 - Provider: Braintrust
 - Category: startup_program
@@ -157,15 +226,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/you-com-startup-grant-1000-credits.html
 - Summary: The You.com Startup Grant Program gives approved startups up to $1,000 in API credits for the Web Search, Contents and Research APIs (Research tiers up to Deep), with elevated rate limits, priority onboarding and a shared Slack channel. Eligible startups have fewer than 25 employees, are pre-seed through Series A, and are building an AI-native product or LLM/agent workflows that need real-time web data. A corporate email is required. Credits expire in six months, and no credit card is needed to apply; after the credits are used, standard usage-based pricing applies. Applications are reviewed on a rolling basis, with most decisions within 48 hours. Companies in YC, Techstars, NVIDIA Inception, AI Grant, or the Georgian or Radical Ventures portfolios get priority review. The form requires you to agree that You.com may feature your company logo on its website and in marketing materials.
 - Claim steps: Open https://you.com/startup-grant and click "Apply Now". | Fill in the form with your corporate email, company website, stage, use case, and expected monthly API usage, and accept the required logo-use and program-terms checkboxes. | Wait for the review; You.com says most decisions come within 48 hours. | If approved, get your elevated API key and use the credits within six months.
-### You.com API — $100 Free Signup Credits
-- Provider: You.com
-- Category: api_provider
-- Amount: $100 in free API credits on signup, no credit card required
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://you.com/startup-grant
-- Page: https://freetokens.custats.info/offers/you-com-api-100-signup-credits.html
-- Summary: You.com gives $100 in free API credits on signup, no credit card required. The same page describes a separate Startup Grant of up to $1,000 in API credits for AI startups (grant credits expire in six months); the signup credit is available before applying.
 ### Yotta Rudra — Up to $100K Cloud Credits for AI Startups
 - Provider: Yotta
 - Category: startup_program
@@ -184,8 +244,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-25 — review_status=to-be-verified · verification=social_proof · signup=required
 - Source: https://deals.ycombinator.com/students
 - Page: https://freetokens.custats.info/offers/y-combinator-ai-stack-student-credits.html
-- Summary: YC's AI Stack gives students who attend an eligible YC event (starting Fall 2025) free credits from 19 partner companies. The deals page lists $5,000 in AWS cloud credits (down from $10,000 as of 2026-10-28), $1,000 in OpenAI API credits and $500 in Anthropic API credits, plus offers from other YC companies such as Langfuse, Firecrawl, Vapi, Browser Use, Deepgram, Supabase and Gumloop. Until 2026-10-28 the page advertised "Over $25,000" in total; it no longer states an overall total. Access lasts one year from the qualifying event. The 2025 launch blog also mentioned Azure credits, but Azure is not listed on the current deals page.
-- Claim steps: Attend an eligible YC event (Fall 2025 onward), RSVPing with your Hacker News account | Watch for the confirmation email after the event | Sign in at deals.ycombinator.com/students with the same Hacker News account to check eligibility | Check each partner's current amount after sign-in: on 2026-10-29 the page listed AWS $5,000 (previously $10,000), OpenAI $1,000, Anthropic $500 and 17 YC-company offers, with no Azure deal and no stated total. | Browse and redeem each partner deal
+- Summary: YC's AI Stack gives students who attend an eligible YC event (starting Fall 2025) free credits from 18 partner companies. The deals page lists $5,000 in AWS cloud credits (down from $10,000 as of 2026-10-28), $1,000 in OpenAI API credits and $500 in Anthropic API credits, plus offers from 15 YC companies such as Langfuse, Firecrawl, Browser Use, Deepgram, Supabase, Greptile and Roboflow. Until 2026-10-28 the page advertised "Over $25,000" in total; it no longer states an overall total. Access lasts one year from the qualifying event. The 2025 launch blog also mentioned Azure credits, but Azure is not listed on the current deals page.
+- Claim steps: Attend an eligible YC event (Fall 2025 onward), RSVPing with your Hacker News account | Watch for the confirmation email after the event | Sign in at deals.ycombinator.com/students with the same Hacker News account to check eligibility | Check each partner's current amount after sign-in: on 2026-12-23 the page listed AWS $5,000, OpenAI $1,000, Anthropic $500 and offers from 15 YC companies, with no Azure deal and no stated total. | Browse and redeem each partner deal
 ### Y-API Daily Shared Free API Key — $20/Day Pool
 - Provider: Y-API
 - Category: api_provider
@@ -434,16 +494,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/ultralytics-for-startups-platform-credits.html
 - Summary: Ultralytics for Startups gives qualified startups up to $10,000 in Ultralytics Platform credits. The credits cover eligible Platform services for organizing datasets, training YOLO26 models and preparing production deployments; they are not general-purpose cloud credits. Eligible companies are privately held, for-profit startups that have raised institutional Seed, Series A, Series B, Series C or later funding, with computer vision central to the product or planned for a concrete use case within the next 90 days. A company website and business email are needed. Ultralytics reviews each application and defines the benefit with qualified startups, so approval and the full amount are not guaranteed. The program also offers a discount on the first year of an Enterprise License and guidance from Ultralytics computer vision experts. The page gives no application deadline.
 - Claim steps: Check that your startup has raised institutional Seed or later funding and has a computer vision product or a concrete use case planned within 90 days. | Open the Ultralytics for Startups page and fill in the application form with your business email, company website, funding stage, capital raised, annual revenue, lead investors and pitch deck link. | Describe what you are building and whether you need Platform credits, Enterprise Licensing, or both. | Wait for the Ultralytics team to review the application and define the benefit and activation path.
-### Tripo AI 300 Free API Credits
-- Provider: Tripo AI
-- Category: image
-- Amount: 300 free API credits (~$3 at 100 credits/$1) previously advertised; current official pricing no longer mentions free credits and describes prepaid API usage, so confirm any grant in your API wallet
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://docs.tripo3d.ai/get-started/pricing.html
-- Page: https://freetokens.custats.info/offers/tripo-ai-2000-free-api-credits.html
-- Summary: Tripo OpenAPI pricing previously advertised 300 free API credits (~$3 at 100 credits per $1) with the wording 'in 2 weeks'. As of 2026-10-25, the official pricing page (English and Chinese) no longer mentions free credits; it says Tripo API generation is a pay-before-you-go product and that you need to purchase API usage before using the API. No end notice was found, so no expiry date is inferred: confirm in your API wallet whether any free allowance is still granted before relying on it. This listing supersedes the historical 2,000-credit first-key launch reward. Credits cover supported image and 3D generation tasks. An earlier docs banner said API V2 would retire on November 1, 2026 at 00:00 Beijing Time (UTC+8); the current pricing page no longer shows that banner, so check the current changelog and migration docs. Grant timing, credit validity and a no-card claim flow remain untested in an account.
-- Claim steps: Create or sign in to a Tripo API account at https://platform.tripo3d.ai. | Check the API wallet for any free-credit allowance before relying on it: current public pricing no longer advertises the earlier 300 free credits and says API usage must be purchased before use. | Generate an API key and follow the current OpenAPI quickstart. Paid usage uses prepaid credits ($1.00 = 100 credits); a no-card claim flow has not been tested.
 ### Together AI — Ternary Bonsai 27B Free Model API
 - Provider: Together AI
 - Category: api_provider
@@ -926,12 +976,12 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 ### PLaMo API Free Plan — PLaMo 3.1 Prime at 20 Requests/Minute
 - Provider: PLaMo
 - Category: api_provider
-- Amount: Free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
+- Amount: Japan only (residents aged 18 or older, or companies in Japan): free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://plamo.preferredai.jp/api
 - Page: https://freetokens.custats.info/offers/plamo-api-free-plan.html
-- Summary: Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The plan comparison marks commercial provision as a generative-AI service as not available on the Free plan. The terms require users to be 18 or older and resident in Japan, or a company in Japan.
+- Summary: Japan only: the terms require users to be 18 or older and resident in Japan, or a company in Japan. Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The plan comparison marks commercial provision as a generative-AI service as not available on the Free plan.
 - Claim steps: Open the PLaMo API page at https://plamo.preferredai.jp/api and choose the Free plan (無料で始める). | Register in the PLaMo API console at https://console.platform.preferredai.jp/. The terms require you to be 18 or older and resident in Japan, or a company in Japan. | Create an API key in the console. | Call the OpenAI-compatible Chat Completions API with the model plamo-3.1-prime.
 ### Pinecone Starter — Free Plan with 5M Embedding Tokens/Month (2x through Dec 31, 2026)
 - Provider: Pinecone
@@ -1221,56 +1271,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-muse-ember-1-1-free.html
 - Summary: OpenCode lists Muse Ember 1.1 Free (model ID muse-ember-1.1-free) on its console models page with Free input, output and cached-read pricing. It is free on OpenCode for a limited time, only available in certain regions, and has its own daily request limit. It is not used for model training; data is retained for 30 days. The paid Muse Ember 1.0 is listed separately at $0.10 input / $0.50 output per 1M tokens (up to 200K tokens).
 - Claim steps: Open OpenCode and select the model muse-ember-1.1-free (Muse Ember 1.1 Free)
-### MiMo V2.6 Flash Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free MiMo V2.6 Flash model access in the OpenCode app (free input, output and cached reads; limited time)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models
-- Page: https://freetokens.custats.info/offers/opencode-mimo-v2-6-flash-free.html
-- Summary: MiMo-V2.6-Flash Free remains listed on OpenCode Console (formerly Zen) for a limited time. Current Console documentation lists model mimo-v2.6-flash-free at Free/Free/Free, and it appears in the live model catalog. The historical September 21 one-week announcement does not establish a current campaign end date. During the free period, collected data may be used to improve the model. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-21 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed.
-- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select MiMo-V2.6-Flash Free (opencode/mimo-v2.6-flash-free) while it is listed. | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-21), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | During the limited-time free period, collected data may be used to improve the model. Avoid sensitive inputs and check pricing before use.
-### Jev 1.13 Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Jev 1.13 model access in the OpenCode app (free input and output; limited time; model ID jev-1.13-free instead of paid jev-1.13)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-jev-1-13-free.html
-- Summary: OpenCode's models page lists Jev 1.13 Free (model ID jev-1.13-free) as available for a limited time, priced free input and output. Use `jev-1.13-free` instead of `jev-1.13` to use the limited-time free model. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Jev 1.13 Free (opencode/jev-1.13-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### Iceman Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Iceman stealth model access in the OpenCode app (free input, output and cached reads; limited time); collected data is retained and used to improve the model
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-iceman-free.html
-- Summary: OpenCode's models page lists Iceman Free (model ID iceman-free) as available for a limited time, priced free input, output and cached reads. Iceman Free: During its free period, collected data is retained and used to improve the model. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Iceman Free (opencode/iceman-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### DeepSeek V4.1 Flash 1214 Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free DeepSeek V4.1 Flash (1214 update) in the OpenCode app (free input, output and cached reads; limited time)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-deepseek-v4-1-flash-free.html
-- Summary: OpenCode made DeepSeek V4.1 Flash free on 2026-10-15, updated it to DeepSeek's 1017 release on 2026-10-19, and on 2026-12-15 announced that "DeepSeek V4.1 Flash 1214 is now free in OpenCode." OpenCode Zen's model API lists the same model ID, deepseek-v4.1-flash-free, as "DeepSeek V4.1 Flash 1214 Free" (release date 2026-12-14; "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"), with input, cache-read and output prices all 0 and a 200,000-token context. OpenCode's Console docs say "DeepSeek V4.1 Flash Free is free on OpenCode for a limited time" and list free input, output and cached reads; no end date is stated. The free tier works only inside the OpenCode app: the Inference API docs say "Free-tier chat models are only available from within OpenCode; other clients receive HTTP 403, even with an API key." No in-app request was tested, and whether the app needs an account is unconfirmed. Per OpenCode's docs, its provider follows a zero-retention policy and does not use your data for model training. The paid DeepSeek V4.1 Flash (deepseek-v4.1-flash, listed at $0.12 input / $0.48 output, 60% off) and its OpenCode Go plan listing are separate, so pick the Free variant.
-- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select DeepSeek V4.1 Flash Free (opencode/deepseek-v4.1-flash-free), not the paid DeepSeek V4.1 Flash. OpenCode's model API serves the 1214 update under this same model ID. | Direct API calls to the free model from outside OpenCode are rejected: the Inference API docs say other clients receive HTTP 403, even with an API key. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | The free period is limited-time; use the exact -free model ID rather than the separately priced paid variant.
-### Big Pickle Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Big Pickle stealth model access in the OpenCode app (free input, output and cached reads; limited time); collected data may be used to improve the model
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-big-pickle-free.html
-- Summary: OpenCode's official Console models page lists Big Pickle, a stealth model, as free for input, output and cached reads for a limited time; during the free period collected data may be used to improve the model. Model ID big-pickle, selectable in OpenCode as opencode/big-pickle. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-21 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed. No end date is stated.
-- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select Big Pickle (opencode/big-pickle). | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-21), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | During the limited-time free period, collected data may be used to improve the model. Avoid sensitive inputs and check pricing before use.
 
 ## Community offers (not verified by freetokens)
 
