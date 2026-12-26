@@ -39,7 +39,9 @@ export const PROVIDERS = {
 function scalar(raw) {
   const value = raw.trim();
   const quoted = /^(["'])(.*?)\1\s*(?:#.*)?$/.exec(value);
-  return quoted ? quoted[2] : value.replace(/(^|\s)#.*$/, "").trim();
+  if (quoted) return quoted[2];
+  const plain = value.replace(/(^|\s)#.*$/, "").trim();
+  return plain === "null" || plain === "~" ? "" : plain;
 }
 
 /** Parse the flat `key: value` file, plus one indented block of hidden_fields. */
@@ -58,6 +60,7 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
     }
     const [, indent, key, raw = ""] = match;
     const value = scalar(raw);
+    if (/^["']/.test(value)) fail(`line ${i + 1}: unbalanced quotes`);
     const id = indent ? `hidden_fields.${key}` : key;
     if (seen.has(id)) fail(`line ${i + 1}: duplicate key ${id}`);
     seen.add(id);
@@ -93,6 +96,9 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
   if (url.protocol !== "https:" || url.username || url.password) {
     fail("form_action must be an https URL without credentials");
   }
+  if (SECRET_NAME.test(url.search)) {
+    fail("form_action looks like it carries a secret; the URL is public");
+  }
   // The origin goes into the CSP, where these characters would end the
   // directive or the attribute.
   if (!/^[a-z0-9.-]+(:\d+)?$/.test(url.host)) {
@@ -110,6 +116,9 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
   }
   const emailField = config.email_field || provider.emailField;
   if (!FIELD_NAME.test(emailField)) fail("email_field is not a field name");
+  if (Object.hasOwn(config.hidden_fields, emailField)) {
+    fail(`hidden field ${emailField} has the same name as the email field`);
+  }
   return {
     provider: config.provider,
     action: url.href,

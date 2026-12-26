@@ -54,9 +54,12 @@ class CreditValueTests(unittest.TestCase):
         self.assertEqual(self.value("Acme", "Up to $2,500 in Acme credits for startups under $5M raised"), 2_500)
         self.assertEqual(self.value("Acme", "$5K–$100K in product credits"), 100_000)
         self.assertEqual(self.value("Acme", "12 months free ($948 value)"), 948)
+        self.assertEqual(self.value("Acme", "Up to $50,000 in Acme.ai usage credits"), 50_000)
 
     def test_money_the_user_must_spend_is_not_value(self):
         self.assertEqual(self.value("Acme", "Free model, needs $1 of credits to start"), 0)
+        self.assertEqual(self.value("Acme", "Free model (requires >=$1 credit balance)"), 0)
+        self.assertEqual(self.value("Acme", "More requests after $9 in purchased credits"), 0)
 
 
 class SelectionTests(unittest.TestCase):
@@ -136,7 +139,7 @@ class RenderTests(unittest.TestCase):
         )
         self.assertIn("Requires an application, selection and content work.", text)
         self.assertIn("## Ending soon", text)
-        self.assertIn("1 offer ended and moved to the [archive]", text)
+        self.assertIn("1 offer ended: gone. Ended offers move to the [archive]", text)
         deals = text.split("## Deals")[1]
         self.assertIn("1 paid discount ", deals)
         self.assertNotRegex(deals.lower().replace("freetokens", ""), r"\bfree\b")

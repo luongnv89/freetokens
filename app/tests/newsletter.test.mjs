@@ -35,6 +35,9 @@ describe("config/newsletter.yaml parsing", () => {
   it("is off while form_action is empty, or the file is missing", () => {
     expect(parseNewsletterConfig(yaml("kit", ""))).toBeNull();
     expect(parseNewsletterConfig("provider: kit\nform_action:\n")).toBeNull();
+    expect(
+      parseNewsletterConfig("provider: kit\nform_action: null # later\n"),
+    ).toBeNull();
     expect(loadNewsletter("/nonexistent/newsletter.yaml")).toBeNull();
   });
 
@@ -71,6 +74,13 @@ describe("config/newsletter.yaml parsing", () => {
     ["relative URL", yaml("other", "/subscribe"), /absolute https/],
     ["unknown key", yaml("kit", KIT, "api_key: abc\n"), /unknown key/],
     ["secret field", yaml("kit", KIT, "hidden_fields:\n  api_key: x\n"), /secret/],
+    ["secret in URL", yaml("other", "https://x.example/s?api_key=1"), /secret/],
+    ["open quote", yaml("kit", KIT, 'email_field: "mail\n'), /quotes/],
+    [
+      "hidden email field",
+      yaml("kit", KIT, "hidden_fields:\n  email_address: x\n"),
+      /same name/,
+    ],
     ["stray indent", yaml("kit", KIT, "  tag: x\n"), /expected/],
     ["duplicate key", yaml("kit", KIT, "provider: kit\n"), /duplicate/],
   ])("rejects %s", (_name, text, message) => {

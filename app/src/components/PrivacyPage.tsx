@@ -412,8 +412,13 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
                 {signup ? (
                   <li>
                     <strong>{recipient}</strong> receives the email address you
-                    type into the newsletter form, and nothing before you press
-                    Subscribe. It keeps the subscriber list for us under its own
+                    type into the newsletter form, plus what any web request
+                    carries (your IP address and browser details), and nothing
+                    before you press Subscribe.
+                    {signup.hidden.length > 0
+                      ? " The form also sends a fixed label that is the same for everyone. "
+                      : " "}
+                    It keeps the subscriber list for us under its own
                     privacy policy. To leave the list, use the unsubscribe link
                     in any issue.
                   </li>

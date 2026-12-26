@@ -46,8 +46,8 @@ LIST_CAPS = (10, 8, 6, 4, 2)
 _MONEY = re.compile(r"(?:\$|\bUSD\s?)(\d[\d,]*(?:\.\d+)?)(?:\s?([KM]\b|million\b))?", re.I)
 # In the free-text amount a dollar figure is often a price or a funding limit,
 # so it counts only when the same clause goes on to call it credit.
-_CREDIT_AFTER = re.compile(r"(?:\s*[–-]\s*\$[\d,.]+[KM]?)?(?:[^;,.()$]{0,60}\bcredits?\b|\s+value\b)", re.I)
-_SPEND_BEFORE = re.compile(r"\b(?:needs?|requires?|purchas\w+|add|paid|spend\w*|at least)\s+$", re.I)
+_CREDIT_AFTER = re.compile(r"(?:\s*[–-]\s*\$[\d,.]+[KM]?)?(?!\s+(?:in\s+)?purchased)(?:(?:[^;,.()$]|\.(?=\w)){0,60}\bcredits?\b|\s+value\b)", re.I)
+_SPEND_BEFORE = re.compile(r"\b(?:needs?|requires?|purchas\w+|add|paid|spend\w*|at least)\s+(?:>=|≥)?\s*$", re.I)
 
 
 def _day(value) -> dt.date | None:
@@ -194,7 +194,7 @@ def _render(index: dict, today: dt.date, cap: int) -> str:
         names = "; ".join(escape(o["title"]) for o in gone[:cap])
         more = f"; and {len(gone) - cap} more" if len(gone) > cap else ""
         noun = "offer" if len(gone) == 1 else "offers"
-        out.append(f"{len(gone)} {noun} ended and moved to the [archive]({SITE}/archive.html): {names}{more}.")
+        out.append(f"{len(gone)} {noun} ended: {names}{more}. Ended offers move to the [archive]({SITE}/archive.html).")
     else:
         out.append("No offers ended this week.")
     deals = running_deals(index.get("deals", []), today)
