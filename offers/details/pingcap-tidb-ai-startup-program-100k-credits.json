@@ -1,0 +1,30 @@
+{
+  "summary": "The TiDB AI Startup Program from PingCAP gives qualified AI startups up to $100,000 in credits for TiDB Cloud, a distributed SQL database with vector search. $100,000 is a ceiling: awards are sized by funding stage, product stage and expected AI workload. The page describes a strong fit as a pre-seed to Series B startup building AI agents, agentic SaaS, RAG applications, knowledge platforms, coding agents, sandboxes or AI infrastructure for markets such as the United States, Southeast Asia, Japan or Europe, with an application running on AWS or Alibaba Cloud. Each award is valid for one year from issue unless the award email states another date, and an extension can be requested. The program offers TiDB Cloud Starter, TiDB Cloud Filesystem and TiDB Cloud Lake; mem9 is priced separately. Starter has a free allowance that needs no card, but to start using the credits you must add a payment method and set a monthly spending limit. Charges are drawn from credits first, and running resources can keep incurring charges after the credits end. Existing TiDB Cloud accounts can apply. The credits cover database usage, not language model tokens.",
+  "claim_steps": [
+    "Create a TiDB Cloud account so credits can be assigned to your organization.",
+    "Apply through the form on https://www.pingcap.com/tidb-ai-startup-program/ ; PingCAP usually replies within three business days and no call is required.",
+    "If awarded, sign in, select the organization named in the award and open Billing → Credits to check the balance and expiry date.",
+    "Add a payment method and set a monthly spending limit to start using the credits; charges are drawn from credits first.",
+    "Check your balance, expiry date and spending settings before the credits end, because running resources can continue to incur charges."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.pingcap.com/tidb-ai-startup-program/",
+      "title": "TiDB AI Startup Program | TiDB",
+      "text": "Each award is valid for one year from the date we issue it, unless your award email states a different date. […] So to start using your credits, add a payment method, set a monthly spending limit and any charges will be drawn from credits first."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.pingcap.com/tidbcloud/tidb-cloud-billing/",
+      "title": "TiDB Cloud Billing | TiDB Docs",
+      "text": "After you set up your payment method, the resource usage fees are first deducted from your unused credits, then from your payment method."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/tidb-ai-startup-program",
+      "title": "TiDB AI Startup Program",
+      "text": "Qualified startups may receive up to $100,000 in TiDB Cloud credits. Open to pre-seed to Series B companies building agents, RAG, coding agents or AI infra for the US, Southeast Asia, Japan or Europe, running on AWS or Alibaba Cloud. Expiry isn't published."
+    }
+  ]
+}

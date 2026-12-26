@@ -1,0 +1,40 @@
+{
+  "summary": "Tavily for Startups gives accepted early-stage, VC-backed startups 100,000 Tavily API credits for 6 months, plus direct engineering support and go-to-market opportunities through the Tavily x Nebius ecosystem. Applications are reviewed on a rolling basis. Tavily says applicants who are not accepted get 10,000 free credits. A basic search costs 1 credit and an advanced search costs 2. The page does not say whether a payment card is needed and states no program end date. Tavily's Platform Terms let it use a customer's name and logo in marketing, and say the customer will cooperate on a quote and case study. VCs can apply separately to extend the program to their portfolio.",
+  "claim_steps": [
+    "Open https://www.tavily.com/startups and go to \"Apply to Tavily for Startups\".",
+    "Choose \"I'm a startup\", say what you are building, and submit the application.",
+    "Wait for the review; applications are reviewed on a rolling basis."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.tavily.com/startups",
+      "title": "Tavily for Startups",
+      "text": "Early-stage, VC backed startups. … 100k Tavily API credits for 6 months, exclusive go to market opportunities, direct support from our engineering team, access to our founder and investor network at Tavily x Nebius to help you scale. … If you are not accepted, we'll give you 10k free credits to get started!"
+    },
+    {
+      "type": "link",
+      "url": "https://www.tavily.com/pricing",
+      "title": "Tavily Pricing",
+      "text": "Building a startup? … Get 100k free API credits, hands-on support from our team, and help bringing your product to market."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.tavily.com/documentation/api-credits",
+      "title": "Credits & Pricing",
+      "text": "$0.008 per credit (allows you to be charged per credit once your plan’s credit limit is reached)."
+    },
+    {
+      "type": "link",
+      "url": "https://www.tavily.com/terms",
+      "title": "Tavily Platform Terms of Services",
+      "text": "Tavily may use Customer’s name and logo to identify Customer as a client … Additionally, Customer will cooperate with Tavily to create a quote and case study for publication on Tavily’s website."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/tavily-for-startups",
+      "title": "Tavily for Startups",
+      "text": "Accepted startups get 100k Tavily API credits valid for 6 months plus engineering support and GTM opportunities; applicants not accepted still get 10k free credits. The program targets early-stage VC-backed startups, and VCs can enroll their portfolios. No USD value is published."
+    }
+  ]
+}

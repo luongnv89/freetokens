@@ -1,0 +1,28 @@
+{
+  "summary": "The Zilliz AI Startup Program gives credits for Zilliz Cloud, a managed vector database built on Milvus, to early-stage startups building retrieval-powered AI applications such as RAG, semantic search, multimodal search and agents. The Starter tier is up to $1,000 for startups that have raised a Seed round or later; the Partner tier is up to $10,000 for startups that have raised a Series A or later. Credits in both tiers are valid for 12 months, followed by a continued discount on paid use. Applicants must have been founded within the last 3 years, have raised at least a Seed round, be building an AI application and be willing to work with Zilliz on a case study. Both tiers include priority support in a dedicated Slack channel; the Partner tier adds an architecture review and joint marketing. The credits cover Zilliz Cloud usage, not language model tokens. Zilliz's general credits documentation says an organization with no valid payment method is frozen once its credits run out or expire, and that adding one extends credit validity from 30 days to 1 year; the program page itself states 12 months, so confirm on approval whether a payment method is needed.",
+  "claim_steps": [
+    "Check that you qualify: founded within the last 3 years, at least a Seed round raised (Series A or later for the Partner tier), building an AI application, and willing to work with Zilliz on a case study.",
+    "Apply through the form on https://zilliz.com/zilliz-for-startups .",
+    "If approved, confirm your credit amount, the 12-month validity and whether a payment method is needed before building on the credits."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://zilliz.com/zilliz-for-startups",
+      "title": "AI Startup Program",
+      "text": "Founded within the last 3 years. Raised at least a Seed round (Series A or later for the Partner tier). Building an AI application, such as RAG, semantic search, agents or multimodal search. Willing to work with Zilliz on a case study."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.zilliz.com/docs/credits",
+      "title": "Credits | Cloud | Zilliz Cloud Developer Hub",
+      "text": "If your credits run out or expire and no other valid payment method is available, your organization will lose access to advanced features and will become frozen."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/zilliz-ai-startup-program",
+      "title": "Zilliz AI Startup Program",
+      "text": "The Starter tier gives up to $1,000 for startups that have raised a seed round, and the Partner tier up to $10,000 for Series A or later; credits last 12 months with a discount afterwards. Startups must be under 3 years old, building an AI app and open to a case study."
+    }
+  ]
+}
