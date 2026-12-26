@@ -1,13 +1,16 @@
 # Hunted 2026-11-11 by offer-hunter; verified against https://you.com/startup-grant
 # ("$100 free credits on signup, no credit card required.")
 # Lead: https://x.com/StudentOffersHQ/status/2092416034993234012
+# Split stated 2026-12-26 (#988): https://you.com/docs/administration/billing says "New accounts get
+# $10 in free API credit at signup, plus $90 more when you verify your account. No credit card
+# required. Free credits expire 90 days after they’re granted."
 title: You.com API — $100 Free Signup Credits
 provider: You.com
 category: api_provider
-amount: $100 in free API credits on signup, no credit card required
+amount: "$100 in free API credits: $10 at signup, plus $90 more once you verify your account; no credit card required; credits expire 90 days after they are granted"
 expiry_date: null
 source_url: https://you.com/startup-grant
-verified_date: 2026-12-25
+verified_date: 2026-12-26
 verification: social_proof
 review_status: under-review
 signup: required
