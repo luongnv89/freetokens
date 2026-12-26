@@ -1,11 +1,14 @@
-# Verified 2026-12-19 against https://www.piclumen.com/christmas-sale-2026/ ("30% OFF ANNUAL PLANS End in Until Dec 25, 2026, 11:59 PM (UTC) Your Christmas Promo Code: PK-PMKQQ-9TC77" / "This offer is available to users without an active PicLumen membership.")
-title: PicLumen annual plans — Christmas Sale
+# Verified 2026-12-23 against https://www.piclumen.com/christmas-sale-2026/ ("Your Christmas Promo Code: HOLIDAY" / "Save up to 50% on your first month or up to 55% on your first year at checkout." / "From Dec 22, 2026, through Jan 3, 2027 (UTC), PicLumen users without an active subscription"). This replaces the 30% code PK-PMKQQ-9TC77, which is no longer on the page.
+title: PicLumen plans — Christmas Sale
 provider: PicLumen
 category: ai_tool_api
-discount: 30% off annual plans
-promo_code: PK-PMKQQ-9TC77
+discount: Up to 55% off your first year, or up to 50% off your first month
+regular_price: US$24.99/mo (Standard)
+deal_price: US$11.25/mo billed yearly (Standard)
+promo_code: HOLIDAY
 occasion: christmas_new_year
-expiry_date: 2026-12-25
+start_date: 2026-12-22
+expiry_date: 2027-01-03
 source_url: https://www.piclumen.com/christmas-sale-2026/
-verified_date: 2026-12-19
-description: AI image and video generator. The code applies to annual plans at checkout for users without an active PicLumen membership; monthly plans are not included. Ends 25 Dec 2026, 11:59 PM UTC.
+verified_date: 2026-12-23
+description: AI image and video generator. For users without an active subscription, one use each; daily and total redemption limits apply. Subscriptions renew at the regular price. Ends 3 Jan 2027, 11:59 PM UTC.

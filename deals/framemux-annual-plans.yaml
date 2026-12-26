@@ -1,11 +1,10 @@
-# Verified 2026-12-20 against https://framemux.com/pricing ("Christmas Special · 50% Off" / "What is the Christmas Special offer? Save 50% on annual plans, including renewals."), no end date stated
+# Verified 2026-12-26 against https://framemux.com/pricing ("Christmas Special · 50% Off | Ends in 1d 21:40:50" / "What is the Christmas Special offer? Save 50% on annual plans, including renewals."). The page's countdown ends at 2026-12-28T07:59:00Z, midnight Pacific, so 27 Dec is the last day.
 title: FrameMux annual plans — Christmas Special
 provider: FrameMux
 category: ai_tool_api
 discount: Save 50% on annual plans, including renewals
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2026-12-27
 source_url: https://framemux.com/pricing
-verified_date: 2026-12-20
+verified_date: 2026-12-26
 description: AI video, image and audio generator with one credit balance across Kling, Seedance, Veo, Seedream, MiniMax H3 and other models. The 50% applies to annual plans at checkout.

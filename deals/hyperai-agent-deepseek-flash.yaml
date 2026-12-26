@@ -1,0 +1,13 @@
+# Verified 2026-12-24 against https://hyper.ai/docs/agent/model-pricing ("HyperAI Holiday Sale: from December 24, 2026, 03:00 to December 31, 2026, 07:00 (UTC+0), DeepSeek Flash token prices are 50% off for all Agent users." / sale "DeepSeek Flash US$0.15 US$0.003 US$0.60" / regular "DeepSeek Flash DeepSeek US$0.30 US$0.006 US$1.20") and https://hyper.ai/en/news/hyperai-holiday-sale-20261224
+title: HyperAI Agent, DeepSeek Flash tokens — Holiday Sale
+provider: HyperAI
+category: ai_tool_api
+discount: 50% off DeepSeek Flash token prices in HyperAI Agent
+regular_price: $0.30 input / $1.20 output per 1M
+deal_price: $0.15 input / $0.60 output per 1M
+occasion: christmas_new_year
+start_date: 2026-12-24
+expiry_date: 2026-12-31
+source_url: https://hyper.ai/docs/agent/model-pricing
+verified_date: 2026-12-24
+description: AI agent that works with containers, files, models and datasets on the HyperAI GPU platform. Cached input is also half price, $0.003 per million tokens. GPU compute and storage are billed separately at their usual rates. Ends 31 Dec 2026, 07:00 UTC.

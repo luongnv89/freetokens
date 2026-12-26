@@ -1,0 +1,12 @@
+# Verified 2026-12-25 against https://vinano.ai/pricing ("Christmas offer: 20% off with code HOLIDAY20 through January 3, large packs excluded" / "Enter the code after choosing “Card · Stripe”. Subscriptions: first payment only. Large packs excluded.") and https://vinano.ai/features ("Get 20% off through January 3 with code HOLIDAY20 on the pricing page"). The page gives no time zone.
+title: ViNano AI plans and credit packs — Christmas offer
+provider: ViNano AI
+category: ai_tool_api
+discount: 20% off your first subscription payment or a credit pack
+regular_price: $29.90 (9,600 credits)
+promo_code: HOLIDAY20
+occasion: christmas_new_year
+expiry_date: 2027-01-03
+source_url: https://vinano.ai/pricing
+verified_date: 2026-12-25
+description: AI image and video generator. Choose Card · Stripe at checkout and enter the code. On monthly or yearly plans only the first payment is reduced; the regular price applies after that. Packs of 120,000 credits and larger are excluded.

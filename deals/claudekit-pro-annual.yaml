@@ -1,4 +1,4 @@
-# Verified 2026-12-15 against https://claudekit.app/pricing ("Holiday price · ends Dec 31 (UTC)" / "Your first year of Pro annual for $20 ( $1.67 /month) instead of $28 Then $28 /year, cancel anytime.")
+# Verified 2026-12-25 against https://claudekit.app/pricing ("Holiday price · ends Dec 31, 11:59 PM India time (1:29 PM US Eastern)" / "Your first year of Pro annual for $20 ($1.67/month) instead of $28 Then $28/year, cancel anytime." / "From 00:00 India time on Jan 1, 2027, new buyers pay $29 a year or $10 a month."). The page gave the end in UTC before.
 title: ClaudeKit Pro annual — Christmas and New Year
 provider: ClaudeKit
 category: ai_tool_api
@@ -8,5 +8,5 @@ deal_price: $20 first year
 occasion: christmas_new_year
 expiry_date: 2026-12-31
 source_url: https://claudekit.app/pricing
-verified_date: 2026-12-15
-description: Chrome extension for Claude.ai (not affiliated with Anthropic) that shows your Claude usage limits live. No code needed; $20 is applied at checkout when you choose annual in the extension. Renews at $28/year.
+verified_date: 2026-12-25
+description: Chrome extension for Claude.ai (not affiliated with Anthropic) that shows your Claude usage limits live. No code needed; $20 is applied at checkout when you choose annual in the extension. Ends at 11:59 PM India time (1:29 PM US Eastern). Renews at $28/year while you stay subscribed; new buyers pay $29/year from 1 January.
