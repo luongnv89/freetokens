@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-26T02:09:34Z — 130 of 360 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-26T02:28:02Z — 130 of 360 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -17,16 +17,16 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/zilliz-ai-startup-program-10k-credits.html
 - Summary: The Zilliz AI Startup Program gives credits for Zilliz Cloud, a managed vector database built on Milvus, to early-stage startups building retrieval-powered AI applications such as RAG, semantic search, multimodal search and agents. The Starter tier is up to $1,000 for startups that have raised a Seed round or later; the Partner tier is up to $10,000 for startups that have raised a Series A or later. Credits in both tiers are valid for 12 months, followed by a continued discount on paid use. Applicants must have been founded within the last 3 years, have raised at least a Seed round, be building an AI application and be willing to work with Zilliz on a case study. Both tiers include priority support in a dedicated Slack channel; the Partner tier adds an architecture review and joint marketing. The credits cover Zilliz Cloud usage, not language model tokens. Zilliz's general credits documentation says an organization with no valid payment method is frozen once its credits run out or expire, and that adding one extends credit validity from 30 days to 1 year; the program page itself states 12 months, so confirm on approval whether a payment method is needed.
 - Claim steps: Check that you qualify: founded within the last 3 years, at least a Seed round raised (Series A or later for the Partner tier), building an AI application, and willing to work with Zilliz on a case study. | Apply through the form on https://zilliz.com/zilliz-for-startups . | If approved, confirm your credit amount, the 12-month validity and whether a payment method is needed before building on the credits.
-### Tavily for Startups — 100,000 Free API Credits
+### Tavily for Startups — Up to 100,000 Free API Credits
 - Provider: Tavily
 - Category: startup_program
-- Amount: 100,000 Tavily API credits for 6 months for accepted early-stage, VC-backed startups (application and approval required); Tavily says applicants not accepted get 10,000 free credits
+- Amount: Up to 100,000 Tavily API credits for 6 months (exact amount set in the acceptance notice) for accepted early-stage, VC-backed startups building AI agents or LLM apps, application required; Tavily says applicants not accepted get 10,000 free credits
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://www.tavily.com/startups
 - Page: https://freetokens.custats.info/offers/tavily-for-startups-100k-credits.html
-- Summary: Tavily for Startups gives accepted early-stage, VC-backed startups 100,000 Tavily API credits for 6 months, plus direct engineering support and go-to-market opportunities through the Tavily x Nebius ecosystem. Applications are reviewed on a rolling basis. Tavily says applicants who are not accepted get 10,000 free credits. A basic search costs 1 credit and an advanced search costs 2. The page does not say whether a payment card is needed and states no program end date. Tavily's Platform Terms let it use a customer's name and logo in marketing, and say the customer will cooperate on a quote and case study. VCs can apply separately to extend the program to their portfolio.
-- Claim steps: Open https://www.tavily.com/startups and go to "Apply to Tavily for Startups". | Choose "I'm a startup", say what you are building, and submit the application. | Wait for the review; applications are reviewed on a rolling basis.
+- Summary: Tavily for Startups gives accepted early-stage, VC-backed startups up to 100,000 Tavily API credits for 6 months, plus direct engineering support and go-to-market opportunities through the Tavily x Nebius ecosystem. The startups page advertises 100k credits, but the program terms make that a ceiling: Tavily sets the actual amount at its discretion and states it in your acceptance notice. Unless the notice says otherwise, credits last 6 months from the activation date, and unused credits do not roll over. The terms say the program is for startups building AI agents or applications on large language models, typically from pre-seed through Series A. Applications are reviewed on a rolling basis. Tavily says applicants who are not accepted get 10,000 free credits. A basic search costs 1 credit and an advanced search costs 2. The page does not say whether a payment card is needed and states no program end date. By applying you accept the program terms, which let Tavily use your company name and logo; a program case study needs written approval from both sides. VCs can apply separately to extend the program to their portfolio.
+- Claim steps: Open https://www.tavily.com/startups and go to "Apply to Tavily for Startups". | Choose "I'm a startup", say what you are building, and submit the application. | Wait for the review; applications are reviewed on a rolling basis. If accepted, check the credit amount and activation date in the acceptance notice.
 ### Supermemory Startup Program — 3 Months of the Scale Plan Free
 - Provider: Supermemory
 - Category: startup_program
@@ -1281,12 +1281,7 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-## Deals (discounts on paid plans, not free)
-
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 2 of 215 deals: free offers get the 200KB llms-full budget first.
-
-- [AI Image Studio plans — Christmas Sale](https://freetokens.custats.info/deals/ai-image-studio-plans.html): AI Image Studio — kind=deal · discount: 50% off every plan · price: $19.90/month (Basic) (regular $39.80/month (Basic)) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-26 · last_checked=2026-12-21 · source: https://ai-image.studio/pricing
-- [AIGenTools Monthly and Yearly plans — Christmas offer](https://freetokens.custats.info/deals/aigentools-plans.html): AIGenTools — kind=deal · discount: Extra 20% off any Monthly or Yearly plan, locked while you stay subscribed · code: SAVE20 · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-26 · last_checked=2026-12-24 · source: https://aigentools.io/christmas-sale-2026
+This export omits all 215 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
 
 
 This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.

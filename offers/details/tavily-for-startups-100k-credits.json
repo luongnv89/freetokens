@@ -1,9 +1,9 @@
 {
-  "summary": "Tavily for Startups gives accepted early-stage, VC-backed startups 100,000 Tavily API credits for 6 months, plus direct engineering support and go-to-market opportunities through the Tavily x Nebius ecosystem. Applications are reviewed on a rolling basis. Tavily says applicants who are not accepted get 10,000 free credits. A basic search costs 1 credit and an advanced search costs 2. The page does not say whether a payment card is needed and states no program end date. Tavily's Platform Terms let it use a customer's name and logo in marketing, and say the customer will cooperate on a quote and case study. VCs can apply separately to extend the program to their portfolio.",
+  "summary": "Tavily for Startups gives accepted early-stage, VC-backed startups up to 100,000 Tavily API credits for 6 months, plus direct engineering support and go-to-market opportunities through the Tavily x Nebius ecosystem. The startups page advertises 100k credits, but the program terms make that a ceiling: Tavily sets the actual amount at its discretion and states it in your acceptance notice. Unless the notice says otherwise, credits last 6 months from the activation date, and unused credits do not roll over. The terms say the program is for startups building AI agents or applications on large language models, typically from pre-seed through Series A. Applications are reviewed on a rolling basis. Tavily says applicants who are not accepted get 10,000 free credits. A basic search costs 1 credit and an advanced search costs 2. The page does not say whether a payment card is needed and states no program end date. By applying you accept the program terms, which let Tavily use your company name and logo; a program case study needs written approval from both sides. VCs can apply separately to extend the program to their portfolio.",
   "claim_steps": [
     "Open https://www.tavily.com/startups and go to \"Apply to Tavily for Startups\".",
     "Choose \"I'm a startup\", say what you are building, and submit the application.",
-    "Wait for the review; applications are reviewed on a rolling basis."
+    "Wait for the review; applications are reviewed on a rolling basis. If accepted, check the credit amount and activation date in the acceptance notice."
   ],
   "social_proof": [
     {
@@ -26,9 +26,9 @@
     },
     {
       "type": "link",
-      "url": "https://www.tavily.com/terms",
-      "title": "Tavily Platform Terms of Services",
-      "text": "Tavily may use Customer’s name and logo to identify Customer as a client … Additionally, Customer will cooperate with Tavily to create a quote and case study for publication on Tavily’s website."
+      "url": "https://www.tavily.com/startup-program-terms",
+      "title": "Tavily for Startups Program Terms",
+      "text": "Tavily may allocate (subject to the Tavily’s sole discretion) up to 100,000 Credits, and the actual allocation will be stated in the Acceptance Notice. … Credits are available for six (6) months from the activation date … Unused Credits do not roll over"
     },
     {
       "type": "link",
