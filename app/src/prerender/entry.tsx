@@ -7,9 +7,11 @@ import App from "../App";
 import indexData from "../data/offers.json";
 import detailsData from "../data/details.json";
 import leadsData from "../data/unverified.json";
+import guidesData from "../data/guides.json";
 import type { OffersIndex } from "../lib/offers";
 import type { DetailsMap } from "../lib/offerDetails";
 import type { LeadsIndex } from "../lib/leads";
+import { startupTitle, type GuidesData } from "../lib/guides";
 import type { Route } from "../routes";
 
 // Shared with prerender.mjs so the lead meta description and its JSON-LD
@@ -22,6 +24,15 @@ export {
 } from "../lib/deals";
 // Same for hackathons (#848).
 export { HACKATHONS_DESCRIPTION as hackathonsPageDescription } from "../lib/hackathons";
+
+// Guide pages (#1016): title and descriptions shared with their JSON-LD.
+export {
+  ENDED_DESCRIPTION as endedPageDescription,
+  ENDED_TITLE as endedPageTitle,
+  STARTUP_DESCRIPTION as startupPageDescription,
+} from "../lib/guides";
+const guides = guidesData as GuidesData;
+export const startupPageTitle = startupTitle(guides);
 
 const index = indexData as OffersIndex;
 // Node-side only: this entry is bundled separately by scripts/prerender.mjs,
@@ -59,6 +70,11 @@ export async function renderRoute(
         leads={
           route.page === "unverified" || route.page === "lead"
             ? leads
+            : undefined
+        }
+        guides={
+          route.page === "startup-credits" || route.page === "ended"
+            ? guides
             : undefined
         }
         route={route}

@@ -1,0 +1,122 @@
+# Layers of the startup credit stack page (/startup-credits.html, #1016).
+#
+# One provider name per line, exactly as in offers/<slug>.yaml `provider:`,
+# under the layer its startup program belongs to. Everything else on the page
+# (which programs are live, amounts, end dates, the total) is computed from
+# the offers at build time, so this list only needs a line when a NEW provider
+# appears. A live startup_program offer whose provider is not listed still
+# shows, under "More programs"; a listed provider with no live offer is ignored.
+#
+# Two lists take offer slugs instead of provider names:
+#   ambassadors  ambassador programs worth showing next to the startup ones
+#                (never counted in the total)
+#   exclude      startup_program offers that are not for startups
+cloud:
+  - Akamai
+  - Alibaba Cloud
+  - Amazon Web Services
+  - Anyscale
+  - Baseten
+  - BytePlus
+  - Cloudflare
+  - Denvr
+  - DigitalOcean
+  - GMI Cloud
+  - Google Cloud
+  - Huawei Cloud
+  - IONOS
+  - Lambda
+  - Microsoft
+  - Modal
+  - Nebius
+  - NVIDIA
+  - OVHcloud
+  - RunPod
+  - Super Protocol
+  - Yotta
+models:
+  - Anthropic
+  - AssemblyAI
+  - Cartesia
+  - Cerebras
+  - Deepgram
+  - DeepInfra
+  - ElevenLabs
+  - Embercloud
+  - fal
+  - Fireworks AI
+  - Fish Audio
+  - Free.ai
+  - Gradium
+  - Hakim AI
+  - Merge
+  - Mistral AI
+  - Moonshot AI
+  - Morph
+  - Murf AI
+  - OpenAI
+  - OpenRouter
+  - Parasail
+  - Photoroom
+  - PyAI
+  - Regolo.ai
+  - Requesty
+  - Resemble AI
+  - Rime
+  - Runware
+  - Runway
+  - Sarvam AI
+  - Smallest.ai
+  - Speechmatics
+  - Telnyx
+  - Together AI
+  - Wiro
+  - Z AI (Zhipu AI)
+data:
+  - Bright Data
+  - Databricks
+  - Exa
+  - Firecrawl
+  - Liner
+  - Linkup
+  - LlamaIndex
+  - Nimble
+  - Parallel
+  - Perplexity
+  - PingCAP
+  - Pinecone
+  - Supermemory
+  - Tavily
+  - You.com
+  - Zilliz
+tools:
+  - Agora
+  - Arize AI
+  - Braintrust
+  - Capy
+  - Cognition (Devin)
+  - Datadog
+  - Daytona
+  - E2B
+  - Future AGI
+  - GitHub
+  - Greptile
+  - Kiro
+  - Kong
+  - LangChain
+  - LiveKit
+  - Notion
+  - Novita
+  - PostHog
+  - Roboflow
+  - Sentry
+  - Ultralytics
+  - Vercel
+ambassadors:
+  - capy-ambassador-program
+  - firecrawl-ambassador-program
+  - gmi-cloud-ambassador-program
+  - kimi-ambassador-program
+  - mistral-ambassador-program
+exclude:
+  - microsoft-azure-grant-for-nonprofits

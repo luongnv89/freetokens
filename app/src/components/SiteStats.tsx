@@ -97,6 +97,12 @@ export function SiteStats({
           </span>
         </>
       ) : null}
+      <span className="stat-sep" aria-hidden="true">
+        &middot;
+      </span>
+      <span className="stat-ended">
+        <a href="ended.html">offers we pulled, and why</a>
+      </span>
     </div>
   );
 }
