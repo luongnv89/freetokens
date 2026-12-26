@@ -325,7 +325,7 @@ function buildLlmsTxt() {
     `- [About](${baseUrl}/about.html): What the site is, how listings are reviewed and checked, and what the numbers mean.`,
   );
   lines.push(
-    `- [Privacy Policy](${baseUrl}/privacy.html): How the site handles data — consent-gated anonymized analytics, no forms, no personal data storage.`,
+    `- [Privacy Policy](${baseUrl}/privacy.html): How the site handles data — consent-gated anonymized analytics, no accounts, no personal data stored on this site.`,
   );
   lines.push(
     `- [Full export](${baseUrl}/llms-full.txt): the long-form companion to this file — every active offer with its summary, claim steps, source and detail links and the same trust fields, plus the build date and any truncation.`,

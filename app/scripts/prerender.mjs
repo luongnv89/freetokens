@@ -27,6 +27,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { buildFeed, DEFAULT_BASE_URL } from "./feed.mjs";
 import { buildSitemap } from "./sitemap.mjs";
 import { envValue } from "./env-file.mjs";
+import { allowFormAction, loadNewsletter } from "./newsletter.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 let distDir = path.join(here, "..", "dist");
@@ -87,6 +88,8 @@ export function resolveSearchConsoleToken(raw) {
   return value;
 }
 
+const newsletter = loadNewsletter();
+
 const outfile = path.join(distDir, ".prerender", "entry.cjs");
 await mkdir(path.dirname(outfile), { recursive: true });
 await build({
@@ -106,6 +109,7 @@ await build({
         envValue("GA_MEASUREMENT_ID", path.join(here, "..")),
       ),
     ),
+    __FT_NEWSLETTER__: JSON.stringify(newsletter),
     __FT_GC_SITE__: JSON.stringify(
       resolveStatsSite(envValue("GOATCOUNTER_SITE_URL", path.join(here, ".."))),
     ),
@@ -157,6 +161,7 @@ try {
     dealMetaDescription,
     dealsPageDescription,
     hackathonsPageDescription,
+    newsletterPageDescription,
   } = await import(
     pathToFileURL(outfile).href
   );
@@ -165,7 +170,19 @@ try {
     console.error(`error: ${indexPath} not found; run \`vite build\` first`);
     process.exit(1);
   }
-  const template = await readFile(indexPath, "utf8");
+  // The signup form posts to its provider, which form-action must allow
+  // (#1015). public/_headers carries the same policy as the meta tag.
+  const template = allowFormAction(
+    await readFile(indexPath, "utf8"),
+    newsletter,
+  );
+  const headersPath = path.join(distDir, "_headers");
+  if (newsletter && existsSync(headersPath)) {
+    await writeFile(
+      headersPath,
+      allowFormAction(await readFile(headersPath, "utf8"), newsletter),
+    );
+  }
   const origin = (baseUrl || DEFAULT_BASE_URL).replace(/\/+$/, "");
   const searchConsoleToken = resolveSearchConsoleToken(
     process.env.SEARCH_CONSOLE_TOKEN,
@@ -424,7 +441,7 @@ try {
       markup: await renderRoute({ page: "privacy" }, origin),
       title: "Privacy Policy · Free AI Credits",
       description:
-        "How the Free AI Credits site handles data: consent-gated anonymized analytics, no forms, no personal data storage.",
+        "How the Free AI Credits site handles data: consent-gated anonymized analytics, no accounts, no personal data stored on this site.",
       canonical: `${origin}/privacy.html`,
       page: "privacy",
       baseUrl: origin,
@@ -448,6 +465,24 @@ try {
     }),
   );
   written.push("about.html");
+
+  // Newsletter (/newsletter.html, #1015): only while a form is configured.
+  const newsletterPath = path.join(distDir, "newsletter.html");
+  await rm(newsletterPath, { force: true });
+  if (newsletter) {
+    await writeFile(
+      newsletterPath,
+      fillPage({
+        markup: await renderRoute({ page: "newsletter" }, origin),
+        title: "Newsletter · Free AI Credits",
+        description: newsletterPageDescription,
+        canonical: `${origin}/newsletter.html`,
+        page: "newsletter",
+        baseUrl: origin,
+      }),
+    );
+    written.push("newsletter.html");
+  }
 
   // One detail page per offer — active AND expired (#60), with summary /
   // claim steps / social proof when details.json has an entry (#128).
@@ -549,7 +584,10 @@ try {
   // Sitemap covers every prerendered route, including expired offers (#205).
   await writeFile(
     path.join(distDir, "sitemap.xml"),
-    buildSitemap(index, baseUrl, { fileMtimes: offerFileMtimes }),
+    buildSitemap(index, baseUrl, {
+      fileMtimes: offerFileMtimes,
+      newsletter: Boolean(newsletter),
+    }),
   );
   written.push("sitemap.xml");
 

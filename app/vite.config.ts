@@ -7,6 +7,7 @@ import {
   resolveStatsSite,
 } from "./src/lib/analyticsEnv.ts";
 import { envValue } from "./scripts/env-file.mjs";
+import { loadNewsletter } from "./scripts/newsletter.mjs";
 
 // Same secret names as scripts/build.py / deploy.yml. Unset or malformed
 // values compile to empty strings so no tracker id reaches the bundle.
@@ -55,6 +56,7 @@ export default defineConfig({
   define: {
     __FT_GA_ID__: JSON.stringify(ftGaId),
     __FT_GC_SITE__: JSON.stringify(ftGcSite),
+    __FT_NEWSLETTER__: JSON.stringify(runningVitest ? null : loadNewsletter()),
   },
   resolve: {
     alias: {

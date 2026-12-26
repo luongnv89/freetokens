@@ -30,6 +30,7 @@ import { CommunityBadge, CommunityPanel } from "./CommunityOffer";
 import { CopyLinkButton } from "./CopyLinkButton";
 import { IconSprite } from "./OfferRow";
 import { SocialProofList } from "./SocialProofList";
+import { NewsletterSignup } from "./NewsletterSignup";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
 import { Breadcrumbs } from "./Breadcrumbs";
@@ -361,6 +362,7 @@ export default function OfferDetailPage({
                 rail has long since scrolled away and this is the button that
                 catches someone who just finished reading how to claim. */}
                 {offer.status !== "expired" ? <ClaimCta offer={offer} /> : null}
+                <NewsletterSignup id="nl-email" depth={1} />
                 {/* Agent apply prompt (#625). Only for claimable offers — like
                 the CTA, an ended offer has nothing left to apply for. */}
                 {offer.status !== "expired" ? (

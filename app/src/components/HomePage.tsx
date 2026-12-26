@@ -52,6 +52,7 @@ import {
 import { IconSprite, OfferRow } from "./OfferRow";
 import { Pager } from "./Pager";
 import { TrustLegend } from "./TrustLegend";
+import { NewsletterSignup } from "./NewsletterSignup";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
 import { SiteStats } from "./SiteStats";
@@ -804,6 +805,7 @@ export default function HomePage({
             archivedCount={archivedCount}
             generatedAt={index.generated_at}
           />
+          <NewsletterSignup id="nl-email" />
           <Breadcrumbs page="home" />
 
           {offers.length > 0 ? (

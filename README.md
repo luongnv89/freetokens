@@ -127,6 +127,19 @@ badge, so the state never relies on color alone. The archive is linked from
 the footer of every page and from the home page's empty state ("browse the
 archive"), and it has its own friendly empty state while nothing has lapsed.
 
+### Newsletter signup and weekly digest
+
+The signup form (#1015) is a plain HTML form that posts to the provider named
+in `config/newsletter.yaml` (Kit, Buttondown, or any https form endpoint). It
+appears on the home page, on every offer page, in the footer and on
+`/newsletter.html`. While `form_action` is empty, the build emits none of
+these. Setting it also adds the provider to the CSP `form-action` list and to
+the privacy page. No keys go in the file: a form URL is public.
+
+`python3 scripts/weekly_digest.py [--date YYYY-MM-DD]` writes the Friday email
+draft to `digests/<date>.md` from `index.json`. It never sends anything. The
+newest file in `digests/` is the sample issue on `/newsletter.html`.
+
 ### RSS feed
 
 The build emits a valid RSS 2.0 document at
@@ -337,6 +350,7 @@ unverified/ # One YAML per unverified lead the offer-hunter could not confirm
            # /unverified.html and its own unverified/<slug>.html page for 3
            # days after the newest post, never as an offer. Often absent or
            # empty.
+digests/   # Friday email drafts written by scripts/weekly_digest.py (#1015)
 app/       # Vite + React source: components, lib, tests, prerender scripts
 scripts/   # offer_model.py + lead_model.py (schema/validation cores) + validate_offers.py
 tests/     # Content-model test suite (unittest)

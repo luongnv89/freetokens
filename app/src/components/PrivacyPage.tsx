@@ -1,4 +1,5 @@
 import { useRef, useState, type ChangeEvent } from "react";
+import { newsletter, newsletterRecipient } from "../lib/newsletter";
 import { IconSprite } from "./OfferRow";
 import { SiteFooter } from "./SiteFooter";
 import { SiteHeader } from "./SiteHeader";
@@ -129,6 +130,8 @@ function LocalDataControls() {
   );
 }
 export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
+  const signup = newsletter();
+  const recipient = signup ? newsletterRecipient(signup) : "";
   return (
     <>
       <IconSprite />
@@ -151,10 +154,18 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
               <ul>
                 <li>
                   No accounts, no logins, and no server &mdash; we have nowhere
-                  to store personal details. The one form, the optional
-                  &ldquo;your details&rdquo; box on offer pages, saves only to
-                  your own browser.
+                  to store personal details. The{" "}
+                  {signup ? "" : "one form, the "}optional &ldquo;your
+                  details&rdquo; box on offer pages saves only to your own
+                  browser.
                 </li>
+                {signup ? (
+                  <li>
+                    If you sign up for the newsletter, your email address goes
+                    straight from your browser to {recipient}, which stores it
+                    and sends the email. Not signing up sends nothing.
+                  </li>
+                ) : null}
                 <li>
                   If visit-counting is switched on, it runs through Google
                   Analytics 4 with IP anonymization (<code>anonymize_ip</code>)
@@ -199,10 +210,11 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
               <p>
                 This site is a hand-built static page: a fixed HTML file served
                 from GitHub Pages. There are no user accounts, no comment forms,
-                no newsletter sign-ups, and no server-side database. Nothing
-                about you is written down on our side &mdash; we couldn&apos;t
-                store your name or email address even by accident, because no
-                form on this site submits anything to a server.
+                {signup ? " " : " no newsletter sign-ups, "}and no server-side
+                database.{" "}
+                {signup
+                  ? "This site itself stores nothing about you: the newsletter form is the only one that submits anything, and it does not pass through us."
+                  : "Nothing about you is written down on our side \u2014 we couldn't store your name or email address even by accident, because no form on this site submits anything to a server."}
               </p>
               <p>
                 Offer pages have an optional &ldquo;your details&rdquo; box
@@ -397,6 +409,15 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
             <section aria-labelledby="privacy-third-parties">
               <h2 id="privacy-third-parties">Who else receives data</h2>
               <ul>
+                {signup ? (
+                  <li>
+                    <strong>{recipient}</strong> receives the email address you
+                    type into the newsletter form, and nothing before you press
+                    Subscribe. It keeps the subscriber list for us under its own
+                    privacy policy. To leave the list, use the unsubscribe link
+                    in any issue.
+                  </li>
+                ) : null}
                 <li>
                   <strong>Google LLC</strong> processes the analytics data under
                   the{" "}
@@ -445,8 +466,10 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
                 </li>
                 <li>
                   We never collect your name, email, or any identifier tied to
-                  you personally &mdash; details you save for the apply prompt
-                  stay in your browser.
+                  you personally
+                  {signup ? ", except the email address you choose to give the newsletter" : ""}{" "}
+                  &mdash; details you save for the apply prompt stay in your
+                  browser.
                 </li>
                 <li>We never collect the text you type into search.</li>
               </ul>

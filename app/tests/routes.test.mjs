@@ -59,6 +59,9 @@ async function runNode(args) {
   // for a bounded time, never indefinitely.
   await execFileAsync(process.execPath, args, {
     cwd: APP_ROOT,
+    // Signup off, whatever config/newsletter.yaml says (#1015): these tests
+    // pin the page set; newsletter.test.mjs covers the signup build.
+    env: { ...process.env, NEWSLETTER_CONFIG: "off" },
     timeout: ROUTE_TEST_TIMEOUT,
     killSignal: "SIGKILL",
   });
@@ -900,7 +903,7 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
       "<title>Privacy Policy · Free AI Credits</title>",
     );
     expect(privacy).toContain(
-      'content="How the Free AI Credits site handles data: consent-gated anonymized analytics, no forms, no personal data storage."',
+      'content="How the Free AI Credits site handles data: consent-gated anonymized analytics, no accounts, no personal data stored on this site."',
     );
     expect(privacy).toContain("<main>");
   });
@@ -1121,7 +1124,7 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
         file: "privacy.html",
         title: "Privacy Policy · Free AI Credits",
         description:
-          "How the Free AI Credits site handles data: consent-gated anonymized analytics, no forms, no personal data storage.",
+          "How the Free AI Credits site handles data: consent-gated anonymized analytics, no accounts, no personal data stored on this site.",
         canonical: `${DEFAULT_BASE_URL}/privacy.html`,
         type: "website",
       },

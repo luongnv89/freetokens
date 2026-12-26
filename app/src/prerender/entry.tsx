@@ -23,6 +23,9 @@ export {
 // Same for hackathons (#848).
 export { HACKATHONS_DESCRIPTION as hackathonsPageDescription } from "../lib/hackathons";
 
+// And for the newsletter page (#1015).
+export { NEWSLETTER_DESCRIPTION as newsletterPageDescription } from "../components/StructuredData";
+
 const index = indexData as OffersIndex;
 // Node-side only: this entry is bundled separately by scripts/prerender.mjs,
 // so the aggregate details map never reaches the client chunk. The client

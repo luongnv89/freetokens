@@ -105,7 +105,8 @@ function normalizeBaseUrl(baseUrl) {
  *
  * @param {object} index generated offers.json data
  * @param {string} baseUrl absolute site URL
- * @param {object} options optional { now, fileMtimes, maxXmlBytes } test/build fallbacks
+ * @param {object} options optional { now, fileMtimes, maxXmlBytes } test/build
+ *   fallbacks, plus { newsletter } when /newsletter.html was built (#1015)
  */
 export function buildSitemap(index, baseUrl = DEFAULT_BASE_URL, options = {}) {
   if (!Array.isArray(index?.offers)) {
@@ -126,6 +127,9 @@ export function buildSitemap(index, baseUrl = DEFAULT_BASE_URL, options = {}) {
     { path: "/hackathons.html", lastmod: generatedDate },
     { path: "/privacy.html", lastmod: generatedDate },
     { path: "/about.html", lastmod: generatedDate },
+    ...(options.newsletter
+      ? [{ path: "/newsletter.html", lastmod: generatedDate }]
+      : []),
     { path: "/brand-showcase.html", lastmod: generatedDate },
     { path: "/feed.xml", lastmod: generatedDate },
   ];

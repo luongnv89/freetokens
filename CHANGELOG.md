@@ -5,6 +5,13 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 
 ## Unreleased
 
+- **Newsletter signup and weekly digest (#1015):** a plain HTML signup form
+  on the home page, offer pages, footer and a new `/newsletter.html` with a
+  sample issue, posting to the provider set in `config/newsletter.yaml`. The
+  form, page, links and CSP / privacy changes appear only once `form_action`
+  is filled in. `scripts/weekly_digest.py` writes the Friday draft
+  (`digests/<date>.md`): top new offers, ending soon, pulled this week and a
+  deals line. It never sends anything.
 - **Ambassador programs (#918):** a new offer category, `ambassador`, for
   AI companies that give free credits or plans (sometimes plus cash) to
   people who apply, are selected and then create content or community work.
