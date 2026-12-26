@@ -1,0 +1,22 @@
+{
+  "summary": "The Supermemory startup program gives qualifying early-stage startups and academic research teams the Scale plan free for three months, including its included usage and dedicated support.\n\nThe pricing page lists Scale at $399 per month with $600 of credits included monthly. API calls such as storing memories, indexing and searching draw from that balance. Unused subscription credits reset each month and do not roll over. Scale also adds advanced PDF extraction, S3 and web crawler connectors, and unlimited team seats.\n\nThe page does not publish exact eligibility limits. The application form asks about your funding, founding date, annual revenue, location, whether you plan to build on the API, and whether you are with a partner VC or program. The page does not say whether a payment card is needed or what happens after the three months, so check this before you accept.",
+  "claim_steps": [
+    "Open the Supermemory pricing page and choose Apply in the Startup program section.",
+    "Fill in the application with your company, funding, founding date, revenue range and how you would use Supermemory.",
+    "If you qualify, the Scale plan is free for three months."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://supermemory.ai/pricing/",
+      "title": "Supermemory pricing: pay when memory is made",
+      "text": "The Scale plan free for three months for qualifying early-stage startups and academic research teams, with its included usage and dedicated support."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/supermemory-startup-program",
+      "title": "Supermemory Startup Program",
+      "text": "Qualifying early-stage startups and research teams get the Scale plan ($399/month, including $600 of usage credits each month) free for three months, plus dedicated help. No other eligibility details are published; value shown is the waived plan fee."
+    }
+  ]
+}

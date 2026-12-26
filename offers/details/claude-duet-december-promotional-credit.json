@@ -1,0 +1,23 @@
+{
+  "summary": "Claude Duet users on a paid Pro, Max, Ultra or Team plan get $500 USD in promotional credit each week from December 10, 2026 to January 8, 2027 at 11:59 PM PT. It is not available on the Free plan. The plan must be billed in a supported country; Claude Duet is not yet available for plans billed in the UK, Switzerland or the EEA. Enterprise plans, Team trials, invoiced or reseller-billed Teams and public sector Teams are excluded, and so are accounts that already have the credit that started November 23, 2026. Plans started from a free gift code generally wait until the free months end. Each person can use one credit. An account may have a limit of $75 USD of this credit per 24-hour period. Unused credit expires at each weekly reset and does not roll over. It covers most work in Claude Duet, including voice calls and coding in its own tasks, but not Claude Cowork sessions, Claude Code sessions that Claude Duet starts, or fast mode. Claude Fable is covered only on Max, Ultra and Team Premium seats, and is being added in stages. The credit has no cash value, and Anthropic may change or end the promotion at any time.",
+  "claim_steps": [
+    "Have an active paid Pro, Max, Ultra or Team plan billed in a country where Claude Duet is available; on a Team plan, Claude Duet must be turned on.",
+    "Open Claude Duet at claude.ai/duet or in the iPhone, Android or Mac app and sign in; the credit applies automatically and may take a few minutes to appear.",
+    "Check Settings > Usage on the web to confirm the credit, your balance, your weekly reset and whether the $75 per 24 hours limit applies.",
+    "Use each week's credit before your weekly reset; the last credit expires January 8, 2027 at 11:59 PM PT."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer",
+      "title": "Claude Duet promotional credit (December offer) | Claude Help Center",
+      "text": "From December 10, 2026 to January 8, 2027 at 11:59 PM PT, eligible Claude Duet users in supported countries get $500 USD in promotional credit each week to use in Claude Duet. It applies automatically when you open Claude Duet."
+    },
+    {
+      "type": "link",
+      "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "title": "Get started with Claude Duet | Claude Help Center",
+      "text": "Your paid plan is billed in the UK, Switzerland, or the EEA. We're working to bring Claude Duet to these regions."
+    }
+  ]
+}

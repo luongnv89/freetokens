@@ -6,6 +6,12 @@
       "url": "https://you.com/startup-grant",
       "title": "You.com | Startup Grant Program",
       "text": "$100 free credits on signup, no credit card required. You also get $100 in credits just for signing up, before you even apply."
+    },
+    {
+      "type": "link",
+      "url": "https://you.com/docs/administration/billing",
+      "title": "Billing & Credits | You.com | Documentation",
+      "text": "New accounts get $10 in free API credit at signup, plus $90 more when you verify your account. No credit card required. Free credits expire 90 days after they’re granted."
     }
   ]
 }

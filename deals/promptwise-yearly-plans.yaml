@@ -1,0 +1,13 @@
+# Verified 2026-12-25 against https://promptwise.com/ ("Christmas & New Year Sale" / "60% off every yearly plan. Ends 4th Jan" / Starter "$159 $115 /year" / "60% off compared with 12 months at full price."). The page's promo script (festive-2026) runs from 1798045200000 to 1799085600000, that is 2026-12-23T17:00Z to 2027-01-04T18:00Z. Renewal from https://promptwise.com/terms/ ("auto-renew at the end of each billing cycle at the then-current rate").
+title: PromptWise yearly plans — Christmas & New Year Sale
+provider: PromptWise
+category: ai_tool_api
+discount: 60% off every yearly plan (compared with 12 months at full price)
+regular_price: $159/year (Starter)
+deal_price: $115/year (Starter)
+occasion: christmas_new_year
+start_date: 2026-12-23
+expiry_date: 2027-01-04
+source_url: https://promptwise.com/
+verified_date: 2026-12-25
+description: AI studio for images, video and audio. The 60% is measured against 12 monthly payments at list price; against the usual yearly prices, Starter drops from $159 to $115, Plus from $327 to $235, Pro from $663 to $475 and Max from $1,251 to $893. Plans start with a 7-day trial and renew at the then-current rate; the terms say fees are non-refundable unless the law requires it. The sale ends at 18:00 UTC on 4 January.

@@ -1,12 +1,11 @@
-# Verified 2026-12-18 against https://otter.ai/pricing ("2027 Head Start Sale: 40% off Pro annual and Business annual."; the claim links carry code BAN2027HS26PROA40OFF for Pro and BAN2027HS26BIZA40OFF for Business; "+ Offer valid for first-time subscribers only"). No end date on the page, so the window end is used.
+# Verified 2026-12-24 against https://otter.ai/pricing ("2027 Head Start Sale: 40% off Pro annual and Business annual."), whose claim links open https://otter.ai/purchase/pro?code=BAN2027HS26PROA40OFF and https://otter.ai/purchase/team?code=BAN2027HS26BIZA40OFF. Both purchase pages say "Offer ends December 28, 2026, at 11:59 p.m. local time. Valid for eligible new subscribers, Basic subscribers, Pro monthly subscribers, and Business monthly subscribers (Business annual plan only). Not available to existing annual or Enterprise subscribers, or to monthly subscribers with a pending annual plan upgrade that has not yet started." / "After the first year, subscriptions automatically renew at the then-current regular annual price unless canceled before renewal."
 title: Otter Pro and Business annual — 2027 Head Start Sale
 provider: Otter.ai
 category: ai_tool_api
 discount: 40% off Pro annual and Business annual
 promo_code: BAN2027HS26PROA40OFF
 occasion: other
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2026-12-28
 source_url: https://otter.ai/pricing
-verified_date: 2026-12-18
-description: AI meeting note taker. Code BAN2027HS26PROA40OFF is for Pro annual; use BAN2027HS26BIZA40OFF for Business annual. First-time subscribers only.
+verified_date: 2026-12-24
+description: AI meeting note taker. Code BAN2027HS26PROA40OFF is for Pro annual; use BAN2027HS26BIZA40OFF for Business annual. The discount covers the first year, then the plan renews at the regular annual price. Open to new and Basic subscribers, Pro monthly subscribers, and Business monthly subscribers (Business annual only); not to existing annual or Enterprise subscribers.

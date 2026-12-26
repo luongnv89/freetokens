@@ -36,6 +36,18 @@
       "url": "https://aistudio.google.com/docs/google-ai-plans",
       "title": "Google AI plans in AI Studio — docs",
       "text": "select image, video, music, and speech models require a paid Google AI Pro or Google AI Ultra subscription"
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/billing",
+      "title": "Billing - Gemini API | Google AI Studio",
+      "text": "AI Studio usage remains free of charge unless users link a paid API key for access to paid features."
+    },
+    {
+      "type": "link",
+      "url": "https://ai.google.dev/gemini-api/docs/billing",
+      "title": "Billing - Gemini API | Google AI Studio",
+      "text": "AI Studio usage remains free of charge unless users link a paid API key for access to paid features."
     }
   ]
 }

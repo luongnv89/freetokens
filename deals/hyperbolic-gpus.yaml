@@ -1,0 +1,10 @@
+# Verified 2026-12-24 against https://www.hyperbolic.ai/marketplace (banner "30% off spot 15% off on-demand Santa Cluster is coming to town · Unwrap holiday prices on spot and on-demand GPUs. Sale ends Jan 11.") and https://app.hyperbolic.ai/ ("Spot 30% off $3.49 Normally $4.99 B200 per GPU-hour" / "On-demand 15% off $3.39 Normally $3.99 H100 per GPU-hour"). No year is printed; the sale is running now, so 2027-01-11.
+title: Hyperbolic GPUs — holiday sale
+provider: Hyperbolic
+category: agent_compute
+discount: 30% off spot GPUs, 15% off on-demand GPUs
+occasion: christmas_new_year
+expiry_date: 2027-01-11
+source_url: https://www.hyperbolic.ai/marketplace
+verified_date: 2026-12-24
+description: GPU cloud renting H100, H200 and B200 instances by the hour. Its app shows spot B200 at $3.49 instead of $4.99 and on-demand H100 at $3.39 instead of $3.99 per GPU-hour.

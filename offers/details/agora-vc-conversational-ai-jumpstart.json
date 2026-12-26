@@ -1,0 +1,28 @@
+{
+  "summary": "Agora's VC Conversational AI Jumpstart program is exclusive to venture capital firms and offers up to $50,000 in credits toward any Agora product, including voice AI agents and real-time video, voice and chat. The credit must be used by portfolio companies of the VC firm that applies, so startups cannot apply directly. Acceptance and the credit amount are at Agora's sole discretion, and acceptance does not guarantee $50,000. Credit has no cash value and cannot be redeemed for cash.",
+  "claim_steps": [
+    "Ask your venture capital firm to apply, because the program is exclusive to VC firms.",
+    "The VC firm submits the application form on the Jumpstart Program page.",
+    "If accepted, the credit granted by Agora is used by the firm's portfolio companies."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://explore.agora.io/vc-ai-jumpstart-program",
+      "title": "VC Conversational AI Jumpstart Program",
+      "text": "Up to $50,000 in credits toward any Agora product, enabling companies to build and integrate voice AI agents"
+    },
+    {
+      "type": "link",
+      "url": "https://www.agora.io/en/agora-for-startups-program/",
+      "title": "Innovate Startup Program",
+      "text": "Receive 3-months of promotional minutes to help kick-start your product build."
+    },
+    {
+      "type": "link",
+      "url": "https://www.aicredits.space/api/credits.json",
+      "title": "Free AI Credits Directory (2026) — data feed",
+      "text": "Through the Jumpstart program, partner VC firms can obtain up to $50k in Agora credits for their portfolio companies, at Agora's discretion. Independently, pre-seed startups with a beta app can apply for 3 months of promotional usage minutes (no amount published)."
+    }
+  ]
+}

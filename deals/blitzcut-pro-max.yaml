@@ -1,0 +1,12 @@
+# Verified 2026-12-25 against https://blitzcutai.com/pricing ("Christmas Sale Up to 50% off Pro and Max" / Pro "$99.99 $69.99 / year ... 30% off your first year" / "$69.99 for the first year after your trial, then $99.99 a year."). The page shows a countdown; its script ends the sale at Date.UTC(2027,0,2) (2027-01-02T00:00Z) and takes 50% off weekly and monthly plans and 30% off yearly plans.
+title: BlitzCut Pro and Max — Christmas Sale
+provider: BlitzCut
+category: ai_tool_api
+discount: Up to 50% off Pro and Max
+regular_price: $99.99/year (Pro)
+deal_price: $69.99 first year (Pro)
+occasion: christmas_new_year
+expiry_date: 2027-01-01
+source_url: https://blitzcutai.com/pricing
+verified_date: 2026-12-25
+description: AI video editor for silence removal and captions. Yearly Pro and Max are 30% off the first year; weekly and monthly plans are 50% off the first week or first month only. All renew at the regular price. The Standard plan is not on sale. Yearly plans start with a 3-day trial. US prices; they differ by region. Ends 2 Jan 2027, 00:00 UTC.

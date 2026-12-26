@@ -1,0 +1,23 @@
+{
+  "summary": "Lambda offers NVIDIA Inception members $1,000 in Lambda Cloud credits for on-demand GPU instances, including NVIDIA B200, H100, A100 and GH200; the credits also cover persistent storage. Lambda reviews every application, and applying does not guarantee credits. The limit is one grant per company, and Lambda decides which instances are eligible. You need a work email on your company's domain and a valid credit card, which Lambda says is to prevent fraud and calculate tax. Credits are valid for 12 months from the date they are applied to an account. Available to users located in, and paying with a card from: Australia, Canada, Chile, European Union (except Lithuania), Iceland, Israel, Japan, New Zealand, Norway, Puerto Rico, Singapore, South Africa, South Korea, Switzerland, Taiwan, Turkey, United Arab Emirates, United Kingdom, United States.",
+  "claim_steps": [
+    "Be a member of NVIDIA Inception; the offer is limited to members.",
+    "Open https://lambda.com/nvidia-inception and fill in the application with a work email on your company's domain, your website, country of residence, and country of your payment card.",
+    "Describe your GPU needs, funding, team, and traction in the form, then submit it.",
+    "Wait for Lambda's review; if approved, the credits are valid for 12 months from the date they are applied to your account. A valid credit card is required."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://lambda.com/nvidia-inception",
+      "title": "NVIDIA Inception | Lambda Cloud",
+      "text": "Get $1,000 in cloud credits to build AI with on-demand GPU instances on Lambda Cloud"
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/lambda-credits-for-nvidia-inception-members",
+      "title": "Lambda Credits for NVIDIA Inception Members",
+      "text": "NVIDIA Inception members can apply for a one-time $1,000 Lambda Cloud credit grant, valid for 12 months after it's applied. Applications reviewed by Lambda; available in the US, UK, Canada, Japan and most of the EU. Requires a company-domain email and a valid credit card. (Text from the aicredits.space JSON feed; the catalog has only the Lambda Research Grant.)"
+    }
+  ]
+}
