@@ -1,0 +1,16 @@
+# Verified 2026-12-23 against https://endangered.dev/hackathon-AI-vibecoding-2027-Online, fetched with curl (source_url; "Sunday 21 – Thursday 25 February 2027 · Online"; "Cohortea runs the hackathon alongside EDF"; prize lines are the seven places of its "Prizes" section in page order; no prize total stated; app submissions close 24 February, winners are announced 25 February; it says applications can be edited "until applications close" but gives no date, so registration_deadline is null)
+title: "AI Vibecoding Hackathon 2027"
+organizer: "Endangered Developers Foundation (EDF) and Cohortea"
+url: https://endangered.dev/hackathon-AI-vibecoding-2027-Online
+format: online
+location: null
+start_date: 2027-02-21
+end_date: 2027-02-25
+registration_deadline: null
+themes: ["Vibe coding", "Ship something that works"]
+prizes: {"lines": ["1st place — $5,000 + Matching AI credits", "2nd place — $2,000 + Matching AI credits", "3rd place — $1,000 + Matching AI credits", "4th place — Finalist AI credit package", "5th place — Finalist AI credit package", "6th place — Finalist AI credit package", "7th place — Finalist AI credit package"], "total": "unknown"}
+credits: "AI credits land in your accounts and your team gets access to its repository."
+eligibility: "Any developer, designer, or builder, anywhere in the world … Teams of 1–4 … You need an endangered.dev account so we can prefill your details and keep your team together, and that is the only membership requirement."
+existing_work_rule: "Bring your idea, not your codebase. Boilerplate, design systems, and libraries are fine; a half-finished product is not."
+source_url: https://endangered.dev/hackathon-AI-vibecoding-2027-Online
+verified_at: 2026-12-23
