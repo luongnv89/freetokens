@@ -59,13 +59,16 @@ _SPEND_BEFORE = re.compile(r"\b(?:needs?|requires?|purchas\w+|add|paid|spend\w*|
 
 # Title or amount wording that limits an offer to enterprises or to people who
 # already pay. "New and existing customers" and "not an existing customer" do
-# not limit it that way.
+# not limit it that way, nor does "plus the Free plan" or a plan that is itself
+# the gift ("Team plan for scientists").
 _RESTRICTED = re.compile(
     r"\benterprise\b"
     r"|\bpaid\b[^;.()]{0,40}\bsubscribers?\b"
     r"|(?<!\bnot )(?<!\bnot an )(?<!\bnew and )(?<!\bnew or )\bexisting (?:paid |paying )?(?:customers?|subscribers?)\b"
     r"|(?<!\bno )\bpaid plan (?:is )?required\b"
-    r"|\brequires an? (?:active )?paid\b",
+    r"|\brequires an? (?:active )?paid\b"
+    r"|(?<!\bno )\b(?:pro|plus(?!\s+(?:the|an?)\b)|max|ultra|team|business)\b(?:[\s,/&+-]+\w+){0,4}?"
+    r"[\s,/&+-]+(?:subscribers?\b|customers?\b|plans?\b(?!\s+for\s+[a-z]))",
     re.I,
 )
 

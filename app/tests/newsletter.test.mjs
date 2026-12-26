@@ -87,6 +87,15 @@ describe("config/newsletter.yaml parsing", () => {
     ["key in path", yaml("other", "https://x.example/key/abc"), /secret/],
     ["key in URL", yaml("other", "https://x.example/s?key=1"), /secret/],
     ["key field", yaml("kit", KIT, "hidden_fields:\n  key: x\n"), /secret/],
+    ["encoded secret name", yaml("other", "https://x.example/s?api%5Fkey=1"), /secret/],
+    ["encoded secret beside a stray %", yaml("other", "https://x.example/s?%6Bey=1&x=%"), /secret/],
+    ["sig in URL", yaml("other", "https://x.example/s?sig=abc"), /secret/],
+    ["access_token in URL", yaml("other", "https://x.example/s?access_token=1"), /secret/],
+    ["access_tokens in URL", yaml("other", "https://x.example/s?access_tokens=1"), /secret/],
+    ["sk_ in path", yaml("other", "https://x.example/f/sk_live_1"), /secret/],
+    ["sk_ in query", yaml("other", "https://x.example/s?id=sk_live_1"), /secret/],
+    ["secret field value", yaml("kit", KIT, "hidden_fields:\n  tag: sk_live_1\n"), /secret/],
+    ["encoded field value", yaml("kit", KIT, 'hidden_fields:\n  next: "/x?api%5Fkey=1"\n'), /secret/],
     ["no privacy_url", `provider: kit\nform_action: ${KIT}\n`, /privacy_url/],
     [
       "another provider's privacy_url",
@@ -111,8 +120,46 @@ describe("config/newsletter.yaml parsing", () => {
     expect(() => parseNewsletterConfig(text)).toThrow(message);
   });
 
-  it("does not mistake a username for a secret", () => {
-    for (const name of ["freetokens", "monkey", "keyboard-fan"]) {
+  it.each([
+    "localhost",
+    "localhost:8443",
+    "app.localhost",
+    "127.0.0.1",
+    "2130706433",
+    "[::1]",
+    "example",
+    "a..example.com",
+    ".example.com",
+    "example.com.",
+    "-a.example.com",
+    "example.c0m",
+  ])("rejects the host %s", (host) => {
+    expect(() =>
+      parseNewsletterConfig(yaml("other", `https://${host}/x`)),
+    ).toThrow(/invalid host|absolute https/);
+    expect(() =>
+      parseNewsletterConfig(yaml("kit", KIT, redirects(`https://${host}`))),
+    ).toThrow(/invalid host|absolute https/);
+  });
+
+  it("accepts subdomains, hyphens and a port", () => {
+    const action = "https://my-list.eu1.example.com:8443/x";
+    expect(parseNewsletterConfig(yaml("other", action)).action).toBe(action);
+  });
+
+  it("does not mistake a username or an ordinary field value for a secret", () => {
+    expect(
+      parseNewsletterConfig(
+        yaml("kit", KIT, 'hidden_fields:\n  tag: "100% freetokens"\n'),
+      ).hidden,
+    ).toEqual([["tag", "100% freetokens"]]);
+    for (const name of [
+      "freetokens",
+      "monkey",
+      "keyboard-fan",
+      "design",
+      "task_list",
+    ]) {
       const action = BUTTONDOWN.replace("example", name);
       expect(parseNewsletterConfig(yaml("buttondown", action)).action).toBe(
         action,

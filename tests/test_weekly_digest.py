@@ -76,6 +76,23 @@ class SelectionTests(unittest.TestCase):
         # Nothing else to list: shorter than five, never a third startup.
         self.assertEqual(slugs(wd.top_new(self.startups(6), TODAY)), ["s0", "s1"])
 
+    def test_without_startups_other_categories_fill_the_slots_after_the_open_picks(self):
+        offers = [
+            offer("stu", category="student", title="$100 credit"),
+            offer("oss", category="oss_program", title="$50 credit"),
+            offer("amb", category="ambassador", added=0),
+            offer("api", category="api_provider", title="$5 credit"),
+            offer("img", category="image", added=-2),
+            offer("voi", category="voice", added=-3),
+            offer("vid", category="video", added=-4),
+        ]
+        self.assertEqual(slugs(wd.top_new(offers, TODAY)), ["api", "img", "voi", "stu", "oss"])
+
+    def test_open_minimum_holds_when_nothing_states_a_value(self):
+        offers = [offer(f"s{n}", category="startup_program", added=0) for n in range(4)]
+        offers += [offer(f"o{n}", added=-3) for n in range(4)]
+        self.assertEqual(slugs(wd.top_new(offers, TODAY)), ["o0", "o1", "o2", "s0", "s1"])
+
     def test_two_slots_go_to_the_newest_offers_without_a_dollar_value(self):
         offers = [offer(f"usd{n}", added=0, title=f"${n}0 credit") for n in range(1, 7)]
         offers += [offer("tok-old", added=-5), offer("tok-mid", added=-2), offer("tok-new", added=-1)]
@@ -89,6 +106,12 @@ class SelectionTests(unittest.TestCase):
             "Credits for existing customers",
             "$5 credit; paid plan required",
             "Credits; requires a paid AI Pro subscription",
+            # openai-chatgpt-pro-business-api-credits
+            "Up to $500 per month in free OpenAI API credits for eligible ChatGPT Pro and Business subscribers",
+            # claude-max-team-monthly-api-credits (its title)
+            "Monthly Claude API credits for Max, Ultra and Team plans",
+            "$10 credit every month (PRO plan)",
+            "Credits for Plus customers",
         ):
             self.assertFalse(wd.is_open(offer("x", amount=amount)), amount)
         for amount in (
@@ -96,6 +119,10 @@ class SelectionTests(unittest.TestCase):
             "For new and existing customers",
             "$5 credit if you are not an existing customer",
             "Free; choose a paid plan when credits run out",
+            "$5 in one-time credits, plus the v0 Free plan",
+            "Acme Team plan for scientists",
+            "$5 credit, no Pro plan needed",
+            "Free access to Acme Pro; plans start at $20",
         ):
             self.assertTrue(wd.is_open(offer("x", amount=amount)), amount)
         self.assertFalse(wd.is_open(offer("x", category="student")))

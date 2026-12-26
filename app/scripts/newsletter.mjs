@@ -23,10 +23,24 @@ const KEYS = [
 ];
 const BLOCKS = ["hidden_fields", "redirect_hosts"];
 const FIELD_NAME = /^[A-Za-z0-9_.[\]-]+$/;
-// "key" alone must be a whole word ("monkey" is a fine username), and the
-// plural "tokens" is allowed because it is part of this site's own name.
-const SECRET_NAME =
-  /(?:api|access|private|auth)[_-]?key|(?<![a-z])key(?![a-z])|secret|token(?!s)|password/i;
+// "key" and "sig" must be whole words ("monkey" is a fine username), "sk_" must
+// start one ("task_list" is fine), and the plural "tokens" is allowed on its own
+// because it is part of this site's name.
+const SECRET =
+  /(?:api|access|private|auth)[_-]?key|(?<![a-z])(?:key|sig)(?![a-z])|(?<![a-z0-9])sk_|secret|access[_-]?tokens|token(?!s)|password/i;
+
+/** Percent-decodes first; a stray "%" is left as it is instead of throwing. */
+const looksSecret = (text) =>
+  SECRET.test(
+    text.replace(/%([0-9a-f]{2})/gi, (_, hex) =>
+      String.fromCharCode(parseInt(hex, 16)),
+    ),
+  );
+
+// Dot-separated, non-empty labels ending in a letters-only TLD: no wildcard,
+// IP address or localhost.
+const PUBLIC_HOST =
+  /^(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+(?!localhost\b)[a-z]{2,}(?::\d+)?$/;
 
 /**
  * Per provider: the default email input name, and the domains its form and
@@ -82,7 +96,7 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
     seen.add(id);
     if (indent) {
       if (!FIELD_NAME.test(key)) fail(`invalid hidden field name ${key}`);
-      if (SECRET_NAME.test(key)) {
+      if (looksSecret(key) || looksSecret(value)) {
         fail(`hidden field ${key} looks like a secret; form fields are public`);
       }
       config.hidden_fields[key] = value;
@@ -113,12 +127,12 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
     if (url.protocol !== "https:" || url.username || url.password) {
       fail(`${name} must be an https URL without credentials`);
     }
-    if (SECRET_NAME.test(url.pathname + url.search + url.hash)) {
+    if (looksSecret(url.pathname + url.search + url.hash)) {
       fail(`${name} looks like it carries a secret; the URL is public`);
     }
     // Origins go into the CSP, where other characters would end the directive
     // or the attribute, and "*" would be a wildcard.
-    if (!/^[a-z0-9.-]+(:\d+)?$/.test(url.host)) {
+    if (!PUBLIC_HOST.test(url.host)) {
       fail(`${name} has an invalid host`);
     }
     return url;
