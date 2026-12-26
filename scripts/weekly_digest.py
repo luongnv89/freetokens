@@ -10,9 +10,12 @@ defaults to today in UTC; run it after the day's hunt so that day's offers
 are in. Every rule below is computed from dates, for the 7 days that end on
 the digest day (``date - 6`` to ``date``):
 
-- Top new offers: added in the window and still live, ranked by the credit
-  value the offer states in dollars, then newest first. Offers with no dollar
-  value rank after those that state one. Community and early (``unverified``)
+- Top new offers: added in the window and still live. Three slots go to offers
+  open to anyone (``is_open``): one to the highest credit value stated in
+  dollars, two to the newest that state none, so token allowances and free
+  models are not buried. The other slots go to the highest values left, with
+  at most two startup programs in all; when that leaves too few, the list is
+  shorter. Open picks are listed first. Community and early (``unverified``)
   offers are left out, because the newsletter promises every pick was checked
   on its official page.
 - Ending soon: live offers whose provider-published end date is within the
@@ -38,6 +41,11 @@ _REPO = os.path.join(_HERE, os.pardir)
 SITE = "https://freetokens.custats.info"
 WINDOW_DAYS = 7
 TOP_COUNT = 5
+MIN_OPEN = 3
+# How many of the MIN_OPEN slots go by recency instead of dollar value.
+RECENT_OPEN = 2
+MAX_STARTUP = 2
+OPEN_CATEGORIES = {"api_provider", "coding", "image", "voice", "video"}
 MAX_WORDS = 600
 LINE_CHARS = 180
 # Longest first; render() steps down until the draft fits MAX_WORDS.
@@ -48,6 +56,18 @@ _MONEY = re.compile(r"(?:\$|\bUSD\s?)(\d[\d,]*(?:\.\d+)?)(?:\s?([KM]\b|million\b
 # so it counts only when the same clause goes on to call it credit.
 _CREDIT_AFTER = re.compile(r"(?:\s*[–-]\s*\$[\d,.]+[KM]?)?(?!\s+(?:in\s+)?purchased)(?:(?:[^;,.()$]|\.(?=\w)){0,60}\bcredits?\b|\s+value\b)", re.I)
 _SPEND_BEFORE = re.compile(r"\b(?:needs?|requires?|purchas\w+|add|paid|spend\w*|at least)\s+(?:>=|≥)?\s*$", re.I)
+
+# Title or amount wording that limits an offer to enterprises or to people who
+# already pay. "New and existing customers" and "not an existing customer" do
+# not limit it that way.
+_RESTRICTED = re.compile(
+    r"\benterprise\b"
+    r"|\bpaid\b[^;.()]{0,40}\bsubscribers?\b"
+    r"|(?<!\bnot )(?<!\bnot an )(?<!\bnew and )(?<!\bnew or )\bexisting (?:paid |paying )?(?:customers?|subscribers?)\b"
+    r"|(?<!\bno )\bpaid plan (?:is )?required\b"
+    r"|\brequires an? (?:active )?paid\b",
+    re.I,
+)
 
 
 def _day(value) -> dt.date | None:
@@ -98,16 +118,35 @@ def _in_window(day: dt.date | None, today: dt.date) -> bool:
     return day is not None and today - dt.timedelta(days=WINDOW_DAYS - 1) <= day <= today
 
 
+def is_open(offer: dict) -> bool:
+    """Anyone can claim it: no program to join, no enterprise or paid plan needed."""
+    return offer.get("category") in OPEN_CATEGORIES and not _RESTRICTED.search(f"{offer['title']}\n{offer['amount']}")
+
+
 def top_new(offers: list, today: dt.date) -> list:
-    picks = [
+    pool = [
         o
         for o in offers
         if officially_checked(o) and is_live(o, today) and _in_window(_day(o.get("added_date")), today)
     ]
-    picks.sort(key=lambda o: o["slug"])
-    picks.sort(key=lambda o: o["added_date"], reverse=True)
-    picks.sort(key=credit_value, reverse=True)
-    return picks[:TOP_COUNT]
+    pool.sort(key=lambda o: o["slug"])
+    pool.sort(key=lambda o: o["added_date"], reverse=True)
+    # Offers with no dollar value first; a stable sort keeps each group newest first.
+    recent = sorted((o for o in pool if is_open(o)), key=lambda o: credit_value(o) > 0)
+    pool.sort(key=credit_value, reverse=True)
+
+    picks = [o for o in pool if is_open(o)][: MIN_OPEN - RECENT_OPEN]
+    picks += [o for o in recent if o not in picks][:RECENT_OPEN]
+    startups = 0
+    for offer in pool:
+        if len(picks) == TOP_COUNT:
+            break
+        startup = offer["category"] == "startup_program"
+        if offer in picks or (startup and startups == MAX_STARTUP):
+            continue
+        startups += startup
+        picks.append(offer)
+    return sorted((o for o in pool if o in picks), key=is_open, reverse=True)
 
 
 def ending_soon(offers: list, today: dt.date) -> list:

@@ -1,0 +1,5 @@
+# Signup switched on with a dummy form URL (#1015): used by newsletter.test.mjs
+# and the signup-on build in .github/workflows/validate.yml.
+provider: kit
+form_action: "https://app.kit.com/forms/123456/subscriptions"
+privacy_url: "https://kit.com/privacy"

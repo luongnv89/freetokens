@@ -13,27 +13,35 @@ const ROOT = path.join(
   "..",
   "..",
 );
-const KEYS = ["provider", "form_action", "email_field", "hidden_fields"];
+const KEYS = [
+  "provider",
+  "form_action",
+  "privacy_url",
+  "email_field",
+  "hidden_fields",
+  "redirect_hosts",
+];
+const BLOCKS = ["hidden_fields", "redirect_hosts"];
 const FIELD_NAME = /^[A-Za-z0-9_.[\]-]+$/;
-const SECRET_NAME = /api[_-]?key|secret|token|password/i;
+// "key" alone must be a whole word ("monkey" is a fine username), and the
+// plural "tokens" is allowed because it is part of this site's own name.
+const SECRET_NAME =
+  /(?:api|access|private|auth)[_-]?key|(?<![a-z])key(?![a-z])|secret|token(?!s)|password/i;
 
 /**
- * Per provider: the default email input name, the domains its form URL may
- * live on, and the extra origins its confirmation redirect may use (Chrome
- * applies CSP form-action to the redirect after a POST as well).
+ * Per provider: the default email input name, and the domains its form and
+ * privacy policy URLs may live on.
  */
 export const PROVIDERS = {
   kit: {
     emailField: "email_address",
     domains: ["kit.com", "convertkit.com"],
-    redirects: ["https://*.kit.com", "https://*.convertkit.com"],
   },
   buttondown: {
     emailField: "email",
     domains: ["buttondown.com", "buttondown.email"],
-    redirects: ["https://buttondown.com", "https://buttondown.email"],
   },
-  other: { emailField: "email", domains: null, redirects: [] },
+  other: { emailField: "email", domains: null },
 };
 
 function scalar(raw) {
@@ -44,18 +52,26 @@ function scalar(raw) {
   return plain === "null" || plain === "~" ? "" : plain;
 }
 
-/** Parse the flat `key: value` file, plus one indented block of hidden_fields. */
+/**
+ * Parse the flat `key: value` file, plus two indented blocks: hidden_fields
+ * (`name: value` lines) and redirect_hosts (`- origin` lines).
+ */
 export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
   const fail = (message) => {
     throw new Error(`${filename}: ${message}`);
   };
-  const config = { hidden_fields: {} };
+  const config = { hidden_fields: {}, redirect_hosts: [] };
   const seen = new Set();
-  let inHidden = false;
+  let block = "";
   text.split(/\r?\n/).forEach((line, i) => {
     if (!line.trim() || line.trim().startsWith("#")) return;
+    const item = /^ {2}- +(.*)$/.exec(line);
+    if (item && block === "redirect_hosts") {
+      config.redirect_hosts.push(scalar(item[1]));
+      return;
+    }
     const match = /^( {2})?([^\s:]+):(?:\s+(.*))?$/.exec(line);
-    if (!match || (match[1] && !inHidden)) {
+    if (!match || (match[1] && block !== "hidden_fields")) {
       fail(`line ${i + 1}: expected "key: value"`);
     }
     const [, indent, key, raw = ""] = match;
@@ -75,10 +91,10 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
     if (!KEYS.includes(key)) {
       fail(`unknown key ${key}; expected ${KEYS.join(", ")}`);
     }
-    inHidden = key === "hidden_fields";
-    if (!inHidden) config[key] = value;
-    else if (value && value !== "{}") {
-      fail("hidden_fields must be an indented list of name: value lines");
+    block = BLOCKS.includes(key) ? key : "";
+    if (!block) config[key] = value;
+    else if (value && value !== (key === "hidden_fields" ? "{}" : "[]")) {
+      fail(`${key} must be a block of lines indented by two spaces`);
     }
   });
 
@@ -87,32 +103,50 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
   const provider = Object.hasOwn(PROVIDERS, config.provider ?? "")
     ? PROVIDERS[config.provider]
     : fail(`provider must be one of ${Object.keys(PROVIDERS).join(", ")}`);
-  let url;
-  try {
-    url = new URL(config.form_action);
-  } catch {
-    fail("form_action must be an absolute https URL");
+  const httpsUrl = (name, value) => {
+    let url;
+    try {
+      url = new URL(value);
+    } catch {
+      fail(`${name} must be an absolute https URL`);
+    }
+    if (url.protocol !== "https:" || url.username || url.password) {
+      fail(`${name} must be an https URL without credentials`);
+    }
+    if (SECRET_NAME.test(url.pathname + url.search + url.hash)) {
+      fail(`${name} looks like it carries a secret; the URL is public`);
+    }
+    // Origins go into the CSP, where other characters would end the directive
+    // or the attribute, and "*" would be a wildcard.
+    if (!/^[a-z0-9.-]+(:\d+)?$/.test(url.host)) {
+      fail(`${name} has an invalid host`);
+    }
+    return url;
+  };
+  const providerUrl = (name, value) => {
+    const url = httpsUrl(name, value);
+    if (
+      provider.domains &&
+      !provider.domains.some(
+        (d) => url.hostname === d || url.hostname.endsWith(`.${d}`),
+      )
+    ) {
+      fail(
+        `${name} must be on ${provider.domains.join(" or ")} for provider ${config.provider}`,
+      );
+    }
+    return url;
+  };
+  const url = providerUrl("form_action", config.form_action);
+  if (!config.privacy_url) {
+    fail("privacy_url is required with form_action; the privacy page links it");
   }
-  if (url.protocol !== "https:" || url.username || url.password) {
-    fail("form_action must be an https URL without credentials");
-  }
-  if (SECRET_NAME.test(url.search)) {
-    fail("form_action looks like it carries a secret; the URL is public");
-  }
-  // The origin goes into the CSP, where these characters would end the
-  // directive or the attribute.
-  if (!/^[a-z0-9.-]+(:\d+)?$/.test(url.host)) {
-    fail("form_action has an invalid host");
-  }
-  if (
-    provider.domains &&
-    !provider.domains.some(
-      (d) => url.hostname === d || url.hostname.endsWith(`.${d}`),
-    )
-  ) {
-    fail(
-      `form_action must be on ${provider.domains.join(" or ")} for provider ${config.provider}`,
-    );
+  const privacyUrl = providerUrl("privacy_url", config.privacy_url);
+  // Any host: a provider can redirect to a thank-you page elsewhere.
+  for (const host of config.redirect_hosts) {
+    if (httpsUrl("redirect_hosts", host).origin !== host) {
+      fail(`redirect_hosts entry ${host} must be an exact origin, no path`);
+    }
   }
   const emailField = config.email_field || provider.emailField;
   if (!FIELD_NAME.test(emailField)) fail("email_field is not a field name");
@@ -122,8 +156,10 @@ export function parseNewsletterConfig(text, filename = "newsletter.yaml") {
   return {
     provider: config.provider,
     action: url.href,
+    privacyUrl: privacyUrl.href,
     emailField,
     hidden: Object.entries(config.hidden_fields),
+    redirectHosts: config.redirect_hosts,
   };
 }
 
@@ -190,12 +226,16 @@ export function loadNewsletter(
   return config && { ...config, sample: latestDigest(digestDir) };
 }
 
-/** Let the signup form, and nothing else, post to the provider. */
+/**
+ * Let the signup form post to the form_action origin and nowhere else.
+ * redirect_hosts are added because Chrome applies form-action to the redirect
+ * after a POST as well.
+ */
 export function allowFormAction(text, newsletter) {
   if (!newsletter) return text;
   const sources = new Set([
     new URL(newsletter.action).origin,
-    ...PROVIDERS[newsletter.provider].redirects,
+    ...newsletter.redirectHosts,
   ]);
   return text.replace(
     /form-action 'self'[^;"\n]*/g,

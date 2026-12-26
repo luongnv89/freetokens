@@ -9,7 +9,14 @@
 #   kit         open the form's HTML embed and copy the <form action="..."> URL,
 #               which looks like https://app.kit.com/forms/<id>/subscriptions
 #   buttondown  https://buttondown.com/api/emails/embed-subscribe/<username>
+#               and add the hidden field Buttondown's own embed sends:
+#                 hidden_fields:
+#                   embed: "1"
 #   other       any https form endpoint that accepts a plain HTML POST
+#
+# privacy_url is the provider's own privacy policy, linked from our privacy
+# page. Required once form_action is set, and on the provider's domain
+# (buttondown: https://buttondown.com/legal/privacy).
 #
 # email_field is the name of the email input. Empty means the provider default
 # (kit: email_address, buttondown and other: email).
@@ -17,7 +24,18 @@
 # hidden_fields (optional) are sent with every signup, one per line, indented
 # by two spaces, for example `  tag: "website"`. They are public in the page
 # source: never put an API key or secret here, or anywhere in this repo.
+#
+# redirect_hosts (optional) are extra origins the browser may be sent to after
+# the form is submitted. The page's CSP allows only the form_action origin, so
+# after switching signup on, do one real test signup with the browser console
+# open. If the browser blocks the redirect ("violates ... form-action"), add
+# the exact origin it names, one per line, and nothing more:
+#   redirect_hosts:
+#     - "https://example.kit.com"
+# Each is an exact https origin: no path, no trailing slash, no wildcard.
 provider: kit
 form_action: ""
+privacy_url: "https://kit.com/privacy"
 email_field: ""
 hidden_fields:
+redirect_hosts:

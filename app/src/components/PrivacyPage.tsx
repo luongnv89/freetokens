@@ -156,14 +156,16 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
                   No accounts, no logins, and no server &mdash; we have nowhere
                   to store personal details. The{" "}
                   {signup ? "" : "one form, the "}optional &ldquo;your
-                  details&rdquo; box on offer pages saves only to your own
-                  browser.
+                  details&rdquo; box on offer pages{signup ? "" : ","} saves only to
+                  your own browser.
                 </li>
                 {signup ? (
                   <li>
                     If you sign up for the newsletter, your email address goes
                     straight from your browser to {recipient}, which stores it
-                    and sends the email. Not signing up sends nothing.
+                    and sends the email. It first sends a confirmation email, and
+                    you are subscribed only once you click the link in it. Not
+                    signing up sends nothing.
                   </li>
                 ) : null}
                 <li>
@@ -418,8 +420,12 @@ export default function PrivacyPage({ baseUrl }: { baseUrl?: string }) {
                     {signup.hidden.length > 0
                       ? " The form also sends a fixed label that is the same for everyone. "
                       : " "}
-                    It keeps the subscriber list for us under its own
-                    privacy policy. To leave the list, use the unsubscribe link
+                    It keeps the subscriber list for us under the{" "}
+                    <a href={signup.privacyUrl} rel="noopener noreferrer">
+                      {recipient} privacy policy
+                    </a>
+                    . Signup is double opt-in: if you never click the link in
+                    the confirmation email, you get no newsletter. To leave the list, use the unsubscribe link
                     in any issue.
                   </li>
                 ) : null}

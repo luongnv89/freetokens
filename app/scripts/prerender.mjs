@@ -479,6 +479,7 @@ try {
         canonical: `${origin}/newsletter.html`,
         page: "newsletter",
         baseUrl: origin,
+        markdownHref: `${origin}/newsletter.md`,
       }),
     );
     written.push("newsletter.html");

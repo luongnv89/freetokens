@@ -8,7 +8,8 @@
 // for CSP). The in-repo approximation this script ships:
 //
 //   * one `<page>.md` twin next to every prerendered route
-//     (index.md, archive.md, about.md, privacy.md, offers/<slug>.md)
+//     (index.md, archive.md, about.md, privacy.md, offers/<slug>.md, and
+//     newsletter.md while signup is configured, #1015)
 //   * prerender.mjs stamps <link rel="alternate" type="text/markdown"> pointing
 //     at that twin, so agents discover it without negotiation
 //   * app/public/_headers carries the equivalent Link: header + a
@@ -17,7 +18,7 @@
 // Twin sources, so the markdown can never drift from what the page renders:
 //   * index.md / archive.md / offers/<slug>.md — generated from offers.json +
 //     details.json, the same data the routes render.
-//   * about.md / privacy.md — converted from the route's own prerendered
+//   * about.md / privacy.md / newsletter.md — converted from the route's own prerendered
 //     <main> markup in dist/, so the twin tracks the JSX copy instead of
 //     duplicating it.
 //
@@ -25,7 +26,7 @@
 //        [--details src/data/details.json] [--dist dist]
 //        [--base-url https://...]
 
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -40,6 +41,7 @@ import {
   trustFieldPairs,
   trustFields,
 } from "./trust-vocabulary.mjs";
+import { loadNewsletter } from "./newsletter.mjs";
 // Category display labels, mirrored from src/lib/offers.ts exactly like
 // feed.mjs does — Node scripts cannot import the TS module.
 const CATEGORY_LABELS = {
@@ -62,6 +64,8 @@ const AMBASSADOR_REQUIREMENTS =
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_BASE_URL = "https://freetokens.custats.info";
+
+const newsletter = loadNewsletter();
 
 let baseUrl = DEFAULT_BASE_URL;
 let dataFile = path.join(here, "..", "src", "data", "offers.json");
@@ -153,7 +157,10 @@ function twinFooter(pagePath) {
     `- Pages: ${mdLink("Home", `${baseUrl}/index.md`)} · ` +
     `${mdLink("Archive", `${baseUrl}/archive.md`)} · ` +
     `${mdLink("About", `${baseUrl}/about.md`)} · ` +
-    `${mdLink("Privacy", `${baseUrl}/privacy.md`)}\n`
+    `${mdLink("Privacy", `${baseUrl}/privacy.md`)}` +
+    (newsletter
+      ? ` · ${mdLink("Newsletter", `${baseUrl}/newsletter.md`)}\n`
+      : "\n")
   );
 }
 
@@ -678,11 +685,22 @@ await emit(
     "privacy.html",
   ),
 );
+await rm(path.join(distDir, "newsletter.md"), { force: true });
+if (newsletter) {
+  await emit(
+    "newsletter.md",
+    await buildPageMarkdown(
+      "newsletter.html",
+      "Newsletter · Free AI Credits",
+      "newsletter.html",
+    ),
+  );
+}
 for (const offer of index.offers) {
   await emit(`offers/${offer.slug}.md`, buildOfferMarkdown(offer));
 }
 
 console.log(
   `generate-markdown: wrote ${written.length} markdown twins -> ${distDir} ` +
-    `(index, archive, about, privacy + ${index.offers.length} offer pages)`,
+    `(index, archive, about, privacy${newsletter ? ", newsletter" : ""} + ${index.offers.length} offer pages)`,
 );

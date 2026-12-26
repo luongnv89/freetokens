@@ -133,12 +133,16 @@ The signup form (#1015) is a plain HTML form that posts to the provider named
 in `config/newsletter.yaml` (Kit, Buttondown, or any https form endpoint). It
 appears on the home page, on every offer page, in the footer and on
 `/newsletter.html`. While `form_action` is empty, the build emits none of
-these. Setting it also adds the provider to the CSP `form-action` list and to
-the privacy page. No keys go in the file: a form URL is public.
+these. Setting it also adds the form's exact origin to the CSP `form-action`
+list (plus any `redirect_hosts`), the page to the llms files and Markdown
+twins, and the provider to the privacy page. No keys go in the
+file: a form URL is public.
 
 `python3 scripts/weekly_digest.py [--date YYYY-MM-DD]` writes the Friday email
-draft to `digests/<date>.md` from `index.json`. It never sends anything. The
-newest file in `digests/` is the sample issue on `/newsletter.html`.
+draft to `digests/<date>.md` from `index.json`. The top five
+hold at least three offers open to anyone, when there are that many, and at
+most two startup programs. It never sends anything. The newest file in
+`digests/` is the sample issue on `/newsletter.html`.
 
 ### RSS feed
 

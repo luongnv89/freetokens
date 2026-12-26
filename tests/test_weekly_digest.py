@@ -63,6 +63,43 @@ class CreditValueTests(unittest.TestCase):
 
 
 class SelectionTests(unittest.TestCase):
+    def startups(self, count):
+        return [offer(f"s{n}", category="startup_program", title=f"${9 - n}K credits") for n in range(count)]
+
+    def test_startup_programs_are_capped_at_two_after_the_open_picks(self):
+        offers = self.startups(6) + [offer(f"o{n}", title=f"${n} credit") for n in range(1, 5)]
+        self.assertEqual(slugs(wd.top_new(offers, TODAY)), ["o4", "o2", "o1", "s0", "s1"])
+
+    def test_backfill_when_open_offers_are_few_keeps_the_cap(self):
+        offers = self.startups(4) + [offer("open"), offer("amb", category="ambassador"), offer("stu", category="student")]
+        self.assertEqual(slugs(wd.top_new(offers, TODAY)), ["open", "s0", "s1", "amb", "stu"])
+        # Nothing else to list: shorter than five, never a third startup.
+        self.assertEqual(slugs(wd.top_new(self.startups(6), TODAY)), ["s0", "s1"])
+
+    def test_two_slots_go_to_the_newest_offers_without_a_dollar_value(self):
+        offers = [offer(f"usd{n}", added=0, title=f"${n}0 credit") for n in range(1, 7)]
+        offers += [offer("tok-old", added=-5), offer("tok-mid", added=-2), offer("tok-new", added=-1)]
+        self.assertEqual(slugs(wd.top_new(offers, TODAY)), ["usd6", "usd5", "usd4", "tok-new", "tok-mid"])
+
+    def test_enterprise_and_paid_customer_offers_are_not_open(self):
+        for amount in (
+            "$50K for Claude Enterprise organizations",
+            "$500 for paid Pro, Max and Team subscribers",
+            "$500 for paid subscribers",
+            "Credits for existing customers",
+            "$5 credit; paid plan required",
+            "Credits; requires a paid AI Pro subscription",
+        ):
+            self.assertFalse(wd.is_open(offer("x", amount=amount)), amount)
+        for amount in (
+            "$5 credit, no paid plan required",
+            "For new and existing customers",
+            "$5 credit if you are not an existing customer",
+            "Free; choose a paid plan when credits run out",
+        ):
+            self.assertTrue(wd.is_open(offer("x", amount=amount)), amount)
+        self.assertFalse(wd.is_open(offer("x", category="student")))
+
     def test_top_ranks_by_value_then_recency_and_stops_at_five(self):
         offers = [
             offer("none-new", added=0),
@@ -72,7 +109,7 @@ class SelectionTests(unittest.TestCase):
             offer("tie-old", added=-3, title="$50 credit"),
             offer("tie-new", added=-2, title="$50 credit"),
         ]
-        self.assertEqual(slugs(wd.top_new(offers, TODAY)), ["big", "tie-new", "tie-old", "small", "none-new"])
+        self.assertEqual(slugs(wd.top_new(offers, TODAY)), ["big", "tie-new", "tie-old", "none-new", "none-old"])
 
     def test_top_window_is_seven_days(self):
         offers = [offer("in", added=-6), offer("out", added=-7), offer("future", added=1)]
