@@ -1,5 +1,5 @@
-# Verified 2026-12-26 against https://heynews.co/pricing ("25% off your first 12 monthly payments with NEWYEAR25." / "Runs Dec 26, 2026 through Jan 5, 2027." / "$29 a month for 90 credits (up to 4 drafts) and 1 publication")
-title: HeyNews monthly plans — New Year
+# Verified 2026-12-26 against https://heynews.co/pricing ("25% off your first 12 monthly payments with NEWYEAR25." / "Runs Dec 26, 2026 through Jan 5, 2027." / "$29 a month for 90 credits (up to 4 drafts) and 1 publication") and https://heynews.co/deals ("NEWYEAR25 takes 25% off your first 12 monthly payments, or yearly payments within the 12-month discount window" / "A code applies when you start a new subscription at Checkout.")
+title: HeyNews plans — New Year
 provider: HeyNews
 category: ai_tool_api
 discount: 25% off your first 12 monthly payments
@@ -10,4 +10,4 @@ start_date: 2026-12-26
 expiry_date: 2027-01-05
 source_url: https://heynews.co/pricing
 verified_date: 2026-12-26
-description: AI writers that draft newsletters in your own voice. The code applies to monthly billing; after the first 12 payments the regular monthly price applies.
+description: AI writers that draft newsletters in your own voice. The code is for new subscriptions only and cannot be combined with the education discount. It also works on yearly billing, on top of the 20% yearly saving. After the 12-month discount window the regular price applies.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:20:39Z",
+  "generated_at": "2026-12-26T10:30:51Z",
   "count": 462,
   "active_count": 360,
   "expired_count": 102,
@@ -7809,14 +7809,14 @@
       "title": "Promeo — Year End Sale",
       "provider": "CyberLink",
       "category": "ai_tool_api",
-      "discount": "30% off Promeo",
-      "regular_price": "$6.67/mo",
-      "deal_price": "$4.67/mo",
+      "discount": "30% off the Promeo annual plan",
+      "regular_price": "$79.99/year ($6.67/mo)",
+      "deal_price": "$55.99/year ($4.67/mo)",
       "occasion": "christmas_new_year",
       "expiry_date": "2026-12-31",
       "source_url": "https://www.cyberlink.com/store/index.html",
       "verified_date": "2026-12-26",
-      "description": "AI design and marketing studio for Windows that turns product photos into ads and campaigns. The same page shows 30% off PhotoDirector 365 and 25% off PowerDirector 365."
+      "description": "AI design and marketing studio for Windows that turns product photos into ads and campaigns. The sale price is for the annual plan, paid as $55.99 at once. The same page shows 30% off PhotoDirector 365 and 25% off PowerDirector 365."
     },
     {
       "kind": "deal",
@@ -9141,7 +9141,7 @@
       "expiry_note": "The page says the offer can end at any time and names no date; the Christmas and New Year window end (2 Jan) is used.",
       "source_url": "https://getoffgridai.co/pro/",
       "verified_date": "2026-12-26",
-      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The page shows a lower price, $29.99, when you buy from an Android phone. The price has changed several times this month."
+      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The page shows lower prices in some cases: $29.99 when you buy from an Android phone, and $21 in 82 countries, including India, Brazil and Indonesia, applied at checkout by location. The price has changed several times this month."
     },
     {
       "kind": "deal",
@@ -9657,7 +9657,7 @@
     {
       "kind": "deal",
       "slug": "heynews-monthly-plans",
-      "title": "HeyNews monthly plans — New Year",
+      "title": "HeyNews plans — New Year",
       "provider": "HeyNews",
       "category": "ai_tool_api",
       "discount": "25% off your first 12 monthly payments",
@@ -9668,7 +9668,7 @@
       "expiry_date": "2027-01-05",
       "source_url": "https://heynews.co/pricing",
       "verified_date": "2026-12-26",
-      "description": "AI writers that draft newsletters in your own voice. The code applies to monthly billing; after the first 12 payments the regular monthly price applies."
+      "description": "AI writers that draft newsletters in your own voice. The code is for new subscriptions only and cannot be combined with the education discount. It also works on yearly billing, on top of the 20% yearly saving. After the 12-month discount window the regular price applies."
     },
     {
       "kind": "deal",
