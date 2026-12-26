@@ -1,12 +1,12 @@
-# Verified 2026-12-23 against https://cuddler.ai/pricing ("First month from $9.95" / "Christmas price: first payment only, Stripe Checkout only." / Plus "$9.95 first month Then $19.90 a month") and https://cuddler.ai/events/christmas-2026 ("Christmas prices on every plan and credit pack, through December 25." / "ENDS DEC 26, 07:59 UTC")
-title: Cuddler plans and credit packs — Christmas Sale
+# Verified 2026-12-26 against https://cuddler.ai/events/new-year-2027 ("New Year prices on every plan and credit pack, through January 5." / "LIVE OFFER · ENDS JAN 6, 2027, 07:59 UTC") and https://cuddler.ai/pricing ("First month from $11.94")
+title: Cuddler plans and credit packs — New Year Sale
 provider: Cuddler
 category: ai_tool_api
-discount: First month of Plus for $9.95 instead of $19.90; every plan is on sale
+discount: First month of Plus for $11.94 instead of $19.90; every plan is on sale
 regular_price: $19.90/month (Plus)
-deal_price: $9.95 first month (Plus)
+deal_price: $11.94 first month (Plus)
 occasion: christmas_new_year
-expiry_date: 2026-12-25
-source_url: https://cuddler.ai/pricing
-verified_date: 2026-12-23
-description: AI video and image studio. The first month of Pro is $19.95 (then $39.90) and Ultra $49.95 (then $99.90). First payment only, for accounts without a running paid membership, through Stripe Checkout on cuddler.ai; quantities are limited. Credit packs are on sale too. Ends 26 Dec, 07:59 UTC (25 Dec Pacific).
+expiry_date: 2027-01-05
+source_url: https://cuddler.ai/events/new-year-2027
+verified_date: 2026-12-26
+description: AI video and image studio. First month of Pro is $23.94 (then $39.90), Ultra $59.94 (then $99.90). First month of a new monthly plan only, for accounts without a running paid membership, through Stripe Checkout on cuddler.ai (not PayPal or in-app). Quantities are limited. Credit packs are on sale too, up to two sale purchases per account, one of them a pack of 25,000 credits or more. Ends 6 Jan, 07:59 UTC (5 Jan Pacific).

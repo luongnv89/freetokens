@@ -1,12 +1,12 @@
-# Verified 2026-11-29 against https://app2.vaideo.org/billing/black-friday ("🖤 Black Friday -50 %" / "Pro for a year for €149" / "After that it renews at €299/year." / "Offer ends December 1, 2026 (Madrid time).")
-title: Vaideo Pro yearly — Black Friday
+# Verified 2026-12-26 against https://app2.vaideo.org/billing/black-friday ("🎄 Fin de Año · hasta el 31 de diciembre" / "-50 % Pro for a year for €149" / "After that it renews at €299/year." / "Oferta hasta el 31/12/2026 (hora de Madrid).")
+title: Vaideo Pro yearly — year-end offer
 provider: Vaideo
 category: ai_tool_api
 discount: Pro for a year for €149
 regular_price: €299/year
 deal_price: €149 first year
-occasion: black_friday
-expiry_date: 2026-12-01
+occasion: christmas_new_year
+expiry_date: 2026-12-31
 source_url: https://app2.vaideo.org/billing/black-friday
-verified_date: 2026-11-29
-description: AI video generator from text, with voice, music and captions.
+verified_date: 2026-12-26
+description: AI video generator from text, with voice, music and captions. You pay €149 once for 12 months of Pro; after that it renews at €299 a year.

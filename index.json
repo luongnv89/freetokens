@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:28:02Z",
+  "generated_at": "2026-12-26T10:39:51Z",
   "count": 462,
   "active_count": 360,
   "expired_count": 102,
@@ -7309,6 +7309,19 @@
     },
     {
       "kind": "deal",
+      "slug": "framemux-annual-plans",
+      "title": "FrameMux annual plans — Christmas Special",
+      "provider": "FrameMux",
+      "category": "ai_tool_api",
+      "discount": "Save 50% on annual plans, including renewals",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://framemux.com/pricing",
+      "verified_date": "2026-12-26",
+      "description": "AI video, image and audio generator with one credit balance across Kling, Seedance, Veo, Seedream, MiniMax H3 and other models. The 50% applies to annual plans at checkout."
+    },
+    {
+      "kind": "deal",
       "slug": "higgsfield-plus-ultra",
       "title": "Higgsfield Plus and Ultra — Christmas",
       "provider": "Higgsfield",
@@ -7789,6 +7802,21 @@
       "source_url": "https://cutfac.com/pricing",
       "verified_date": "2026-12-17",
       "description": "Mac app that makes short-form videos with your coding agent (Claude Code, Codex or OpenCode). One-time licenses end Dec 31 (KST); subscriptions start Jan 1."
+    },
+    {
+      "kind": "deal",
+      "slug": "cyberlink-promeo",
+      "title": "Promeo — Year End Sale",
+      "provider": "CyberLink",
+      "category": "ai_tool_api",
+      "discount": "30% off the Promeo annual plan",
+      "regular_price": "$79.99/year ($6.67/mo)",
+      "deal_price": "$55.99/year ($4.67/mo)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.cyberlink.com/store/index.html",
+      "verified_date": "2026-12-26",
+      "description": "AI design and marketing studio for Windows that turns product photos into ads and campaigns. The sale price is for the annual plan, paid as $55.99 at once. The same page shows 30% off PhotoDirector 365 and 25% off PowerDirector 365."
     },
     {
       "kind": "deal",
@@ -8508,6 +8536,21 @@
     },
     {
       "kind": "deal",
+      "slug": "vaideo-pro-yearly",
+      "title": "Vaideo Pro yearly — year-end offer",
+      "provider": "Vaideo",
+      "category": "ai_tool_api",
+      "discount": "Pro for a year for €149",
+      "regular_price": "€299/year",
+      "deal_price": "€149 first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://app2.vaideo.org/billing/black-friday",
+      "verified_date": "2026-12-26",
+      "description": "AI video generator from text, with voice, music and captions. You pay €149 once for 12 months of Pro; after that it renews at €299 a year."
+    },
+    {
+      "kind": "deal",
       "slug": "venice-credits",
       "title": "Venice credits — Christmas Sale",
       "provider": "Venice",
@@ -8852,6 +8895,22 @@
     },
     {
       "kind": "deal",
+      "slug": "boltai-licenses",
+      "title": "BoltAI licenses — New Year sale",
+      "provider": "BoltAI",
+      "category": "ai_subscription",
+      "discount": "Up to $160 off list price",
+      "regular_price": "$99 (Pro)",
+      "deal_price": "$59 (Pro)",
+      "promo_code": "HNY2027",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "source_url": "https://boltai.com/pricing",
+      "verified_date": "2026-12-26",
+      "description": "Mac AI chat app sold as a one-time licence. Essential (one Mac) is $47 instead of $79, and Lifetime $239 instead of $399. Essential and Pro include one year of updates; Cloud Sync, mobile access and new updates need a renewal after that. Lifetime includes all future updates."
+    },
+    {
+      "kind": "deal",
       "slug": "byteplus-modelark-starter-plan",
       "title": "BytePlus AI Savings Starter Plan — Christmas Sale",
       "provider": "BytePlus",
@@ -8915,6 +8974,21 @@
     },
     {
       "kind": "deal",
+      "slug": "myedit-annual-plans",
+      "title": "MyEdit annual plans — Holiday Sale",
+      "provider": "CyberLink",
+      "category": "ai_tool_api",
+      "discount": "Extra 15% off annual plans",
+      "promo_code": "HOLIDAY26",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://myedit.online/en",
+      "verified_date": "2026-12-26",
+      "description": "Online AI image, video and audio editor from CyberLink. The pricing page lists annual plans at $72 (Audio Pro), $96 (Creator Pro) and $120 (Studio Pro) a year before the code. The page shows no price with the code, so check that the total drops at checkout."
+    },
+    {
+      "kind": "deal",
       "slug": "deepai-plans",
       "title": "DeepAI plans — Holiday sale",
       "provider": "DeepAI",
@@ -8963,20 +9037,6 @@
     },
     {
       "kind": "deal",
-      "slug": "framemux-annual-plans",
-      "title": "FrameMux annual plans — Christmas Special",
-      "provider": "FrameMux",
-      "category": "ai_tool_api",
-      "discount": "Save 50% on annual plans, including renewals",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://framemux.com/pricing",
-      "verified_date": "2026-12-20",
-      "description": "AI video, image and audio generator with one credit balance across Kling, Seedance, Veo, Seedream, MiniMax H3 and other models. The 50% applies to annual plans at checkout."
-    },
-    {
-      "kind": "deal",
       "slug": "geeps-plus",
       "title": "Geeps Plus — Holiday sale",
       "provider": "Geeps",
@@ -8990,6 +9050,22 @@
       "source_url": "https://geeps.app/pricing",
       "verified_date": "2026-12-17",
       "description": "AI chat app that uses your own API keys (OpenAI, Anthropic, Google, OpenRouter and compatible APIs). Plus unlocks image generation, attachments, search tools and unlimited MCP servers; AI provider usage is billed separately."
+    },
+    {
+      "kind": "deal",
+      "slug": "gpu-mart-gpu-servers",
+      "title": "GPU Mart GPU servers — Christmas prices",
+      "provider": "GPU Mart",
+      "category": "agent_compute",
+      "discount": "Save 60% on Express GPU VPS-2GB with a 24-month term",
+      "regular_price": "$29.00/mo (GPU VPS-2GB)",
+      "deal_price": "$11.60/mo (GPU VPS-2GB, 24 months)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-02",
+      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://www.gpu-mart.com/pricing",
+      "verified_date": "2026-12-26",
+      "description": "The discount depends on the term. The same VPS is $21.75/mo (save 25%) on a one-month term. Other servers are on sale too, such as the dedicated P1000 at $33.30/mo instead of $74 on 24 months. Not every plan is discounted. The page says promotions may apply only to the first month, a specific billing term or renewal, so check the renewal price before ordering."
     },
     {
       "kind": "deal",
@@ -9057,15 +9133,15 @@
       "title": "Off Grid AI Pro lifetime — limited price",
       "provider": "Off Grid AI",
       "category": "ai_subscription",
-      "discount": "Pro for life at $41.99 instead of $119",
+      "discount": "Pro for life at $39.99 instead of $119",
       "regular_price": "$119 one-time",
-      "deal_price": "$41.99 one-time",
+      "deal_price": "$39.99 one-time",
       "occasion": "other",
       "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
+      "expiry_note": "The page says the offer can end at any time and names no date; the Christmas and New Year window end (2 Jan) is used.",
       "source_url": "https://getoffgridai.co/pro/",
-      "verified_date": "2026-12-23",
-      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The page shows a lower price, $21, when you buy from an Android phone. The price has changed several times this month."
+      "verified_date": "2026-12-26",
+      "description": "Personal AI assistant running local models on your own hardware, by Wednesday Solutions. The page shows lower prices in some cases: $29.99 when you buy from an Android phone, and $21 in 82 countries, including India, Brazil and Indonesia, applied at checkout by location. The price has changed several times this month. The terms define lifetime as for as long as Pro is offered; fees are non-refundable, except where the law or app store policy requires a refund."
     },
     {
       "kind": "deal",
@@ -9534,6 +9610,21 @@
     },
     {
       "kind": "deal",
+      "slug": "cuddler-plans-credit-packs",
+      "title": "Cuddler plans and credit packs — New Year Sale",
+      "provider": "Cuddler",
+      "category": "ai_tool_api",
+      "discount": "First month of Plus for $11.94 instead of $19.90; every plan is on sale",
+      "regular_price": "$19.90/month (Plus)",
+      "deal_price": "$11.94 first month (Plus)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://cuddler.ai/events/new-year-2027",
+      "verified_date": "2026-12-26",
+      "description": "AI video and image studio. First month of Pro is $23.94 (then $39.90), Ultra $59.94 (then $99.90). First month of a new monthly plan only, for accounts without a running paid membership, through Stripe Checkout on cuddler.ai (not PayPal or in-app). Quantities are limited. Credit packs are on sale too, up to two sale purchases per account, one of them a pack of 25,000 credits or more. Ends 6 Jan, 07:59 UTC (5 Jan Pacific)."
+    },
+    {
+      "kind": "deal",
       "slug": "domoai-yearly-plans",
       "title": "DomoAI yearly plans — Christmas and Year-End Sale",
       "provider": "DomoAI",
@@ -9562,6 +9653,22 @@
       "source_url": "https://fal.ai/flux-3.1-video",
       "verified_date": "2026-12-23",
       "description": "Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, Quality and Fast modes from 720p to 4K. A separate price cut from the one on the Black Forest Labs API."
+    },
+    {
+      "kind": "deal",
+      "slug": "heynews-monthly-plans",
+      "title": "HeyNews plans — New Year",
+      "provider": "HeyNews",
+      "category": "ai_tool_api",
+      "discount": "25% off your first 12 monthly payments",
+      "regular_price": "$29/month (Solo)",
+      "promo_code": "NEWYEAR25",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-26",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://heynews.co/pricing",
+      "verified_date": "2026-12-26",
+      "description": "AI writers that draft newsletters in your own voice. The code is for new subscriptions only and cannot be combined with the education discount. It also works on yearly billing, on top of the 20% yearly saving. After the 12-month discount window the regular price applies."
     },
     {
       "kind": "deal",
