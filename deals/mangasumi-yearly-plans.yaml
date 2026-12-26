@@ -1,0 +1,13 @@
+# Verified 2026-12-26 against https://mangasumi.com/pricing ("New Year sale 25% OFF your first year Ends January 5 (PST)" / Pro "$4.37 $5.83 /month New Year sale: first year only" "$52.49 for the first year, then $69.99 /year" / Pro+ "$112.49 for the first year, then $149.99 /year" / Studio "$299.99 for the first year, then $399.99 /year"). The page's own script runs the sale from 2026-12-23T08:00:00Z to 2027-01-06T08:00:00Z, so 5 January is the last day in Pacific time.
+title: Sumi manga translator yearly plans — New Year sale
+provider: Sumi (mangasumi.com)
+category: ai_tool_api
+discount: 25% off your first year on yearly plans
+regular_price: $69.99/year (Pro)
+deal_price: $52.49 for the first year (Pro)
+occasion: christmas_new_year
+start_date: 2026-12-23
+expiry_date: 2027-01-05
+source_url: https://mangasumi.com/pricing
+verified_date: 2026-12-26
+description: AI translator for manga, manhwa and webtoon pages on the web, in a browser extension and in mobile apps. Pro+ is $112.49 for the first year instead of $149.99, Studio $299.99 instead of $399.99. Plans renew at the regular yearly price. A different company from Sumi Studio (sumistudio.ai).
