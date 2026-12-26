@@ -130,9 +130,9 @@ exclude:
   - microsoft-azure-grant-for-nonprofits
 gated:
   - aws-activate-credits # the $200K Portfolio tier needs a provider's Org ID
+  - openrouter-for-startups # needs a partner referral key (openrouter.ai/startup-program)
 open:
   - fal-startup-program
-  - openrouter-for-startups # decided in the PR #1017 review
   - runpod-startup-starter-tier
 counted_usd:
   exa-startup-program: 5000 # $2.5K-$5K granted; the rest matches reloads 1:1

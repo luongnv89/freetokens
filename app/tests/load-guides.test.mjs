@@ -170,12 +170,12 @@ describe("committed overrides", () => {
     expect(paused.stack.total_usd).toBe(0);
   });
 
-  it("lists RunPod, fal and OpenRouter as open despite their wording", async () => {
+  it("lists RunPod and fal as open despite their wording, and gates OpenRouter", async () => {
     const amount = "$1,000 in credits (VC backing or partner referral)";
     expect(isGated(amount)).toBe(true);
     const slugs = ["runpod-startup-starter-tier", "fal-startup-program", "openrouter-for-startups"];
     const { rows } = await build(slugs.map((slug) => offer(slug, { amount })));
-    expect(rows.map((o) => o.gated)).toEqual([false, false, false]);
+    expect(rows.map((o) => o.gated)).toEqual([false, false, true]);
   });
 
   it("gates the AWS $200K tier and ranks AWS by its self-funded tier", async () => {

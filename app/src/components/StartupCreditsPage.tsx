@@ -98,7 +98,8 @@ export default function StartupCreditsPage({
                   can get all of it. The sum takes the largest US dollar credit
                   amount each program states. The programs have different
                   rules, some exclude each other, and each provider decides who
-                  gets what. Credit you must match or pay for is not counted,
+                  gets what. Matched credit and credit unlocked only by paying are
+                  left out where the terms say so,
                   programs that state no US dollar credit amount are listed but
                   not counted, and monthly credits are counted for one month.
                 </p>
