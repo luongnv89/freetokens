@@ -1,4 +1,4 @@
-# Verified 2026-12-20 against https://venice.ai/lp/christmas-sale ("Venice Christmas Sale Get 25% off your entire credit order when you buy $500 or more. $500 in credits costs $375. Applied automatically at checkout."), no end date stated
+# Verified 2026-12-24 against https://venice.ai/lp/christmas-sale ("Venice Christmas Sale Get 25% off your entire credit order when you buy $500 or more. $500 in credits costs $375. Applied automatically at checkout."), the text states no end date, but the page script stops showing this sale page at 2027-01-01T05:00:00Z, which is midnight Eastern after 31 December
 title: Venice credits — Christmas Sale
 provider: Venice
 category: ai_tool_api
@@ -6,8 +6,7 @@ discount: 25% off your entire credit order when you buy $500 or more
 regular_price: $500 in credits
 deal_price: $375
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2026-12-31
 source_url: https://venice.ai/lp/christmas-sale
-verified_date: 2026-12-20
+verified_date: 2026-12-24
 description: Private AI platform whose credits work across chat, image, video, audio and the API. Applied automatically at checkout on orders of $500 or more.

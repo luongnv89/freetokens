@@ -1,0 +1,28 @@
+{
+  "summary": "The Merge Startup Program gives approved early-stage, venture-backed startups $2,000 in credits for Merge Gateway, which routes many LLMs through one API with spend controls. It also includes $5,000 off Merge Unified and Agent Handler (a discount on paid products) and a dedicated solutions architect for setup or migration. The offer applies only upon approval, and the page does not say how long the credits last. The Gateway Pro plan, which includes all major models, costs the LLM price plus a 5% fee and lists \"Credit card required\".",
+  "claim_steps": [
+    "Open https://www.merge.dev/offers/startup-program.",
+    "Fill in your work email, company size, what you want to accomplish with Merge, your VCs, and your stack. Submitting means you agree to be contacted by a Merge representative.",
+    "Wait for approval; the page says \"Offer applies upon approval.\""
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.merge.dev/offers/startup-program",
+      "title": "Merge Offers - Startup Program",
+      "text": "Approved venture-backed startups get: $2000 in credits Gateway Route every LLM through one API with spend and performance control"
+    },
+    {
+      "type": "link",
+      "url": "https://www.merge.dev/pricing/gateway",
+      "title": "Merge Gateway Pricing",
+      "text": "Pay LLM cost plus a 5% fee."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/merge-startup-program",
+      "title": "Merge Startup Program",
+      "text": "Approved venture-backed teams get $2k in credits for Merge Gateway and $5k off Unified API and Agent Handler, plus a dedicated solutions architect. Validity is not stated. (Text from the aicredits.space JSON feed; the catalog has only the $10/month Gateway credit.)"
+    }
+  ]
+}

@@ -23,6 +23,12 @@
       "url": "https://opencode.ai/docs/console/models/",
       "title": "Console models | OpenCode",
       "text": "Tidepool Alpha Free is a stealth model that’s free on OpenCode for a limited time. The team is using this time to collect feedback and improve the model."
+    },
+    {
+      "type": "link",
+      "url": "https://github.com/anomalyco/models.dev/pull/16991",
+      "title": "fix(opencode): mark tidepool-alpha-free deprecated by adamdotdevin · Pull Request #16991 · anomalyco/models.dev · GitHub",
+      "text": "The gateway no longer serves it, so clients that still list it get errors on every call; OpenCode skips deprecated models when listing them."
     }
   ]
 }

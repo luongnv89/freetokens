@@ -1,12 +1,10 @@
-# Verified 2026-12-01 against https://www.lalal.ai/blog/black-friday-sale-2026/ ("The annual PRO subscription is 40% off , and the first year comes to $108 rather than $180." / "Black Friday prices stay on until December 4, 2026 .")
-title: LALAL.AI annual PRO — Black Friday
+# Verified 2026-12-24 against https://www.lalal.ai/blog/christmas-sale-2026/ ("From December 21 to January 6, annual Lite and Pro subscriptions are 30% off , and so are our Premium and Enterprise top-ups ." / "After January 6, 2027, prices go back to normal.") and https://www.lalal.ai/pricing/ ("XMAS SALE: 30% OFF LITE, PRO, AND TOP-UPS UNTIL JAN 6"). The post also says "December 23 to January 6", so no start date is set.
+title: LALAL.AI annual Lite and Pro, and top-ups — Christmas Sale
 provider: LALAL.AI
 category: ai_tool_api
-discount: 40% off the first year of annual PRO and the Premium and Enterprise packs
-regular_price: $180/year
-deal_price: $108 for the first year
-occasion: black_friday
-expiry_date: 2026-12-04
-source_url: https://www.lalal.ai/blog/black-friday-sale-2026/
-verified_date: 2026-12-01
-description: AI stem splitter and vocal remover, with API access on PRO.
+discount: 30% off annual Lite and Pro, and Premium and Enterprise top-ups
+occasion: christmas_new_year
+expiry_date: 2027-01-06
+source_url: https://www.lalal.ai/blog/christmas-sale-2026/
+verified_date: 2026-12-24
+description: AI stem splitter and vocal remover, with API access on Pro. The cut covers the first year of the annual plans, which then renew at the standard rate. Prices show in your local currency.

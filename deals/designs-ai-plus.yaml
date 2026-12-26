@@ -1,4 +1,4 @@
-# Verified 2026-12-22 against https://designs.ai/en/pricing ("Limited Time Offers More credits. More creative power. Available until December 31." / "PLUS PLAN 50% OFF Price drop $39.00 per month $19.50 per month Save 50% on your plan."). No holiday wording. The end moved from 30 to 31 December.
+# Verified 2026-12-25 against https://designs.ai/en/pricing ("Limited Time Offers More credits. More creative power. Available until December 30." / "PLUS PLAN 50% OFF Price drop $39.00 per month $19.50 per month Save 50% on your plan."). No holiday wording. The page's campaign data (api.designs.ai/v1/campaigns/active) ends the sale at 2026-12-31T00:00:00Z, so the last day is 30 December; the page prints that time in the viewer's timezone, so it can read December 31. The data also has an unexplained renewalMonth of 3.
 title: Designs.ai Plus — 50% off
 provider: Designs.ai
 category: ai_tool_api
@@ -6,7 +6,7 @@ discount: 50% off the Plus plan
 regular_price: $39.00/month (Plus)
 deal_price: $19.50/month (Plus)
 occasion: other
-expiry_date: 2026-12-31
+expiry_date: 2026-12-30
 source_url: https://designs.ai/en/pricing
-verified_date: 2026-12-22
-description: AI design suite by Pixlr for branding, images, video, slides and audio. Plus has 2,500 credits a month and 2 users.
+verified_date: 2026-12-25
+description: AI design suite by Pixlr for branding, images, video, slides and audio. Plus has 2,500 credits a month and 2 users. The page does not say how long the lower price lasts after you subscribe.
