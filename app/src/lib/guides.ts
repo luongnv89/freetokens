@@ -21,6 +21,8 @@ export type StackOffer = {
   paused: boolean;
   /** US dollars counted in the total; null when no such figure is stated. */
   usd: number | null;
+  /** What a self-funded startup can get from a gated program, if anything. */
+  open_usd: number | null;
 };
 
 export type EndedOffer = {
@@ -67,11 +69,21 @@ export function usdLabel(usd: number): string {
   return `$${String(usd).replace(/\B(?=(\d{3})+$)/g, ",")}`;
 }
 
-/** Page heading and document title; no figure when nothing states one. */
+/**
+ * The total rounded down for the headline: whole millions, or whole $100K
+ * steps below $1M. Null when even one step would overstate it.
+ */
+export function roundedUsdLabel(usd: number): string | null {
+  if (usd >= 1_000_000) return `$${Math.floor(usd / 1_000_000)}M+`;
+  if (usd >= 100_000) return `$${Math.floor(usd / 100_000) * 100}K+`;
+  return null;
+}
+
+/** Page heading and document title; no figure when the total is too small. */
 export function startupTitle(guides: GuidesData): string {
-  const { total_usd: total } = guides.startup;
-  return total > 0
-    ? `How to stack up to ${usdLabel(total)} in free credits for an AI startup`
+  const total = roundedUsdLabel(guides.startup.total_usd);
+  return total
+    ? `${total} in startup credits listed: how to stack them for an AI startup`
     : "How to stack free credits for an AI startup";
 }
 

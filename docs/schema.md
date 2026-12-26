@@ -318,7 +318,13 @@ to `index.json`.
   `exclude` list offer slugs.
 - **Total:** the sum of the largest US dollar credit figure each live program
   states in `amount`. Funding limits, plan prices, "value", matched or bought
-  credit and other currencies never count.
+  credit and other currencies never count. The headline rounds it down (whole
+  millions, or $100K steps below $1M); the page body states the exact sum.
+- **Overrides** (same file, by offer slug): `counted_usd` sets the counted
+  dollars when the headline amount includes matched or paid credit; `gated` /
+  `open` correct whether a program needs an investor, accelerator or partner;
+  `open_tier_usd` is the part of a gated program a self-funded startup can get.
+  Re-check an entry when its offer's `amount` changes.
 - **End reason:** start a comment in the offer file with `# Ended:` (or
   `# Expired:`) and the page quotes its first sentence. Without one it shows
   "Reached the end date listed on the offer" when the date was listed before

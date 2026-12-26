@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { existsSync } from "node:fs";
 import path from "node:path";
 import {
   REASON_COMMUNITY,
@@ -144,6 +145,64 @@ describe("buildStartupStack", () => {
   });
 });
 
+// The committed overrides against the amounts they were written for, so the
+// cases stay fixed when an offer later changes or ends.
+describe("committed overrides", () => {
+  const offersDir = path.resolve(import.meta.dirname, "..", "..", "offers");
+  const build = async (offers) => {
+    const layers = await loadLayers(defaultLayersPath(offersDir));
+    const stack = buildStartupStack({ offers }, {}, layers);
+    return { stack, rows: stack.layers.flatMap((l) => l.offers) };
+  };
+
+  it.each([
+    ["exa-startup-program", "Up to $15,000 in Exa API credits for eligible startups; $2.5k starting credits on approval plus a 1:1 reload match up to $5,000, or $5k starting plus a match up to $10k with a partner code", 5_000],
+    ["ionos-cloud-startup-program", "SPARK: up to $5,000 in credits for 12 months; ACCELERATE: up to $100,000 for up to 24 months (first $10,000 applied in full, then 50% of each further invoice)", 10_000],
+    ["gmi-cloud-scale-startup-program", "Up to $40K+ in structured credits for accepted AI-native startups: $500 MaaS credits on acceptance, 1:1 credit matching up to $4,500, plus partner credits", 500],
+  ])("counts only the granted part of %s", async (slug, amount, usd) => {
+    expect(statedCreditUsd(amount)).toBeGreaterThan(usd);
+    const { stack, rows } = await build([offer(slug, { amount })]);
+    expect(rows[0].usd).toBe(usd);
+    expect(stack.total_usd).toBe(usd);
+    const paused = await build([
+      offer(slug, { amount: `${amount}; no new applications` }),
+    ]);
+    expect(paused.stack.total_usd).toBe(0);
+  });
+
+  it("lists RunPod, fal and OpenRouter as open despite their wording", async () => {
+    const amount = "$1,000 in credits (VC backing or partner referral)";
+    expect(isGated(amount)).toBe(true);
+    const slugs = ["runpod-startup-starter-tier", "fal-startup-program", "openrouter-for-startups"];
+    const { rows } = await build(slugs.map((slug) => offer(slug, { amount })));
+    expect(rows.map((o) => o.gated)).toEqual([false, false, false]);
+  });
+
+  it("gates the AWS $200K tier and ranks AWS by its self-funded tier", async () => {
+    const { rows } = await build([
+      offer("aws-activate-credits", {
+        amount: "Activate Founders (self-funded): start with $1,000, up to $5,000; Activate Portfolio (pre-Series B): up to $200,000",
+      }),
+      offer("bigger", { amount: "$6,000 in credits" }),
+      offer("smaller", { amount: "$4,000 in credits" }),
+      offer("backed", { amount: "$9,000 in credits for accelerator members" }),
+    ]);
+    expect(rows.map((o) => o.slug)).toEqual([
+      "bigger", "aws-activate-credits", "smaller", "backed",
+    ]);
+    expect(rows[1]).toMatchObject({ gated: true, usd: 200_000, open_usd: 5_000 });
+  });
+
+  it("names only offers that exist", async () => {
+    const layers = await loadLayers(defaultLayersPath(offersDir));
+    const slugs = [
+      ...layers.gated, ...layers.open,
+      ...Object.keys(layers.counted_usd), ...Object.keys(layers.open_tier_usd),
+    ];
+    expect(slugs.filter((s) => !existsSync(path.join(offersDir, `${s}.yaml`)))).toEqual([]);
+  });
+});
+
 describe("eligibility and gating", () => {
   it("quotes the eligibility step, then the summary, else nothing", () => {
     expect(
@@ -173,6 +232,16 @@ describe("parseLayersText", () => {
     expect(() => parseLayersText("clouds:\n", "f")).toThrow(/f:1/);
     expect(() => parseLayersText("- Acme\n", "f")).toThrow(/outside a section/);
     expect(() => parseLayersText("cloud:\n- A\nmodels:\n- A\n", "f")).toThrow(/f:4.*twice/);
+  });
+
+  it("reads dollar overrides and rejects anything but slug: dollars", () => {
+    const parsed = parseLayersText("counted_usd:\n  acme: 500 # granted\nopen:\n  - acme\n", "f");
+    expect(parsed.counted_usd).toEqual({ acme: 500 });
+    expect(parsed.open).toEqual(["acme"]);
+    expect(() => parseLayersText("counted_usd:\n  acme: $500\n", "f")).toThrow(/f:2.*whole US dollars/);
+    expect(() => parseLayersText("counted_usd:\n  - acme\n", "f")).toThrow(/f:2/);
+    expect(() => parseLayersText("counted_usd:\n  a: 5\n  a: 6\n", "f")).toThrow(/f:3.*twice/);
+    expect(() => parseLayersText("gated:\n- a\nopen:\n- a\n", "f")).toThrow(/f:4.*twice/);
   });
 
   it("parses the committed config", async () => {

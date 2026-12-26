@@ -6,11 +6,12 @@ regenerated on every deploy; entries here cover behavior, not content edits.
 ## Unreleased
 
 - **Startup credit stack and ended-offers log (#1016):** two pages built from
-  the offers on every rebuild. `/startup-credits.html` ("How to stack up to $X
-  in free credits for an AI startup") groups the live startup programs into
+  the offers on every rebuild. `/startup-credits.html` ("$XM+ in startup credits
+  listed: how to stack them for an AI startup") groups the live startup programs into
   layers (cloud, model APIs, data, dev tools) with the amount quoted from the
   offer, who can apply and the end date; X is the sum of the US dollar credit
-  amounts the offers state, never an estimate. The provider-to-layer map is
+  amounts the offers state, rounded down, without matched or paid credit. The
+  provider-to-layer map and the per-offer corrections are in
   `config/startup-layers.yaml`. `/ended.html` ("Offers we pulled, and why")
   lists what ended in the last 60 days with the reason recorded in the offer
   file. Both are in the sitemap, `llms.txt` and the Markdown twins; the first

@@ -60,7 +60,7 @@ for (const route of ROUTES) {
     } else if (route === "/hackathons.html") {
       await expect(page.locator("h1")).toHaveText("Upcoming hackathons");
     } else if (route === "/startup-credits.html") {
-      await expect(page.locator("h1")).toContainText("How to stack");
+      await expect(page.locator("h1")).toContainText(/how to stack/i);
     } else if (route === "/ended.html") {
       await expect(page.locator("h1")).toHaveText("Offers we pulled, and why");
     } else if (route.startsWith("/unverified/")) {

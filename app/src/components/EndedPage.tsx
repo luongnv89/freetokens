@@ -35,7 +35,7 @@ export default function EndedPage({
               offer gone.
             </p>
             <p className="count">
-              <strong>{rechecked}</strong> offers re-checked every night &middot;{" "}
+              <strong>{rechecked}</strong> offers in the nightly re-check &middot;{" "}
               <strong>{pulled}</strong> pulled in the last 30 days
             </p>
           </header>

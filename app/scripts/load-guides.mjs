@@ -13,7 +13,10 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 
 export const LAYER_IDS = ["cloud", "models", "data", "tools"];
-const SECTIONS = [...LAYER_IDS, "ambassadors", "exclude"];
+const LIST_SECTIONS = [...LAYER_IDS, "ambassadors", "exclude", "gated", "open"];
+// Sections of `slug: dollars` lines instead of `- item` lines.
+const USD_SECTIONS = ["counted_usd", "open_tier_usd"];
+const SECTIONS = [...LIST_SECTIONS, ...USD_SECTIONS];
 /** Layer of a live program whose provider the config does not list yet. */
 export const OTHER_LAYER = "other";
 
@@ -32,14 +35,35 @@ export function defaultLayersPath(offersDir) {
   return path.join(offersDir, "..", "config", "startup-layers.yaml");
 }
 
-/** Parse the `section:` + `- item` lists; anything else fails the build. */
+/**
+ * Parse the `section:` + `- item` lists and the `slug: dollars` sections;
+ * anything else fails the build.
+ */
 export function parseLayersText(text, filename) {
-  const config = Object.fromEntries(SECTIONS.map((s) => [s, []]));
+  const config = Object.fromEntries([
+    ...LIST_SECTIONS.map((s) => [s, []]),
+    ...USD_SECTIONS.map((s) => [s, {}]),
+  ]);
   const seen = new Set();
   let section = null;
   text.split(/\r?\n/).forEach((line, i) => {
     const stripped = line.replace(/(^|\s)#.*$/, "").trim();
     if (!stripped) return;
+    if (USD_SECTIONS.includes(section) && /^\s/.test(line)) {
+      const entry = /^([a-z0-9-]+):\s*([1-9]\d*)$/.exec(stripped);
+      if (!entry) {
+        throw new Error(
+          `${filename}:${i + 1}: expected "slug: whole US dollars" in ${section}, got ${JSON.stringify(stripped)}`,
+        );
+      }
+      if (entry[1] in config[section]) {
+        throw new Error(
+          `${filename}:${i + 1}: ${JSON.stringify(entry[1])} is listed twice`,
+        );
+      }
+      config[section][entry[1]] = Number(entry[2]);
+      return;
+    }
     const item = /^-\s+(.+)$/.exec(stripped);
     if (!item) {
       const name = stripped.replace(/:$/, "");
@@ -51,7 +75,7 @@ export function parseLayersText(text, filename) {
       section = name;
       return;
     }
-    if (!section) {
+    if (!section || USD_SECTIONS.includes(section)) {
       throw new Error(`${filename}:${i + 1}: item outside a section`);
     }
     if (seen.has(item[1])) {
@@ -183,6 +207,10 @@ export function buildStartupStack(index, details, layers) {
   const layerOf = new Map(
     LAYER_IDS.flatMap((id) => layers[id].map((provider) => [provider, id])),
   );
+  // A slug override beats the wording-based guess (config/startup-layers.yaml).
+  const gatedOf = (slug, text) =>
+    layers.gated.includes(slug) ||
+    (!layers.open.includes(slug) && isGated(text));
   const groups = new Map([...LAYER_IDS, OTHER_LAYER].map((id) => [id, []]));
   let total = 0;
   let counted = 0;
@@ -197,7 +225,10 @@ export function buildStartupStack(index, details, layers) {
     if (!startup && !ambassador) continue;
     const paused = isPaused(offer.amount);
     const eligibility = eligibilityGist(details[offer.slug]);
-    const usd = startup && !paused ? statedCreditUsd(offer.amount) : null;
+    const usd =
+      startup && !paused
+        ? (layers.counted_usd[offer.slug] ?? statedCreditUsd(offer.amount))
+        : null;
     if (startup) programs += 1;
     if (usd !== null) {
       total += usd;
@@ -211,20 +242,24 @@ export function buildStartupStack(index, details, layers) {
       expiry_date: offer.expiry_date,
       eligibility,
       ambassador,
-      gated: isGated(`${offer.amount} ${eligibility ?? ""}`),
+      gated: gatedOf(offer.slug, `${offer.amount} ${eligibility ?? ""}`),
       paused,
       usd,
+      open_usd: layers.open_tier_usd[offer.slug] ?? null,
     });
   }
   // The order the guide recommends: open programs, then gated ones, then
   // ambassador programs, then anything paused; bigger stated amounts first.
+  // A gated program with an open tier sits with the open ones, at the amount
+  // anyone can apply for.
   const rank = (o) =>
-    o.paused ? 3 : o.ambassador ? 2 : o.gated ? 1 : 0;
+    o.paused ? 3 : o.ambassador ? 2 : o.gated && o.open_usd === null ? 1 : 0;
+  const reach = (o) => o.open_usd ?? o.usd ?? 0;
   for (const list of groups.values()) {
     list.sort(
       (a, b) =>
         rank(a) - rank(b) ||
-        (b.usd ?? 0) - (a.usd ?? 0) ||
+        reach(b) - reach(a) ||
         (a.slug < b.slug ? -1 : 1),
     );
   }

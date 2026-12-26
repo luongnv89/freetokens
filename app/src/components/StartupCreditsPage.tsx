@@ -45,7 +45,9 @@ function StackRow({ offer }: { offer: StackOffer }) {
       ) : null}
       {offer.gated && !offer.ambassador ? (
         <p className="guide-muted">
-          Terms mention an investor, accelerator or partner.
+          {offer.open_usd !== null && offer.usd !== null
+            ? `Up to ${usdLabel(offer.open_usd)} self-funded, ${usdLabel(offer.usd)} via a provider.`
+            : "Terms mention an investor, accelerator or partner."}
         </p>
       ) : null}
     </li>
@@ -91,13 +93,14 @@ export default function StartupCreditsPage({
               <section aria-labelledby="stack-total">
                 <h2 id="stack-total">What the total means</h2>
                 <p>
-                  Up to {usdLabel(total)} is the sum of the largest US dollar
-                  credit amount stated by each of {counted} programs. It is a
-                  ceiling, not a promise: the programs have different rules,
-                  some exclude each other, and each provider decides who gets
-                  what. Programs that state no US dollar credit amount are
-                  listed but not counted, and monthly credits are counted for
-                  one month.
+                  {usdLabel(total)} listed across {counted}{" "}
+                  {counted === 1 ? "program" : "programs"}; no single startup
+                  can get all of it. The sum takes the largest US dollar credit
+                  amount each program states. The programs have different
+                  rules, some exclude each other, and each provider decides who
+                  gets what. Credit you must match or pay for is not counted,
+                  programs that state no US dollar credit amount are listed but
+                  not counted, and monthly credits are counted for one month.
                 </p>
               </section>
             ) : null}
@@ -107,7 +110,7 @@ export default function StartupCreditsPage({
               <ol className="guide-steps">
                 <li>
                   Start with the open programs. In each layer below they come
-                  first, largest stated amount first.
+                  first, largest amount first.
                 </li>
                 <li>
                   Pick one cloud, then add model APIs, data and tools you will
@@ -119,8 +122,8 @@ export default function StartupCreditsPage({
                   new customers, so check before you open a paid plan.
                 </li>
                 <li>
-                  Leave the gated programs for last: the ones that mention an
-                  investor, an accelerator or a partner. Ask your investor or
+                  Leave the gated programs for last: the ones marked as
+                  mentioning an investor, an accelerator or a partner. Ask your investor or
                   accelerator which ones it can refer you to.
                 </li>
               </ol>
