@@ -1,0 +1,29 @@
+{
+  "summary": "The Scale tier of LangSmith for Startups gives $10K in LangSmith credits. The credits arrive within a few days of applying if you are eligible and stay available for 1 year; Y Combinator companies have 2 years to use them. The tier also includes event invites, office hours and cohort sessions with the LangChain team, a private Slack channel and a featured startup spotlight.\n\nYou must be a first-time customer, at Series A (up to $50M in funding) or earlier, and backed by one of the premier VC partners listed on the page. LangChain reviews each application. The application form says consulting and advisory firms are not accepted, additional criteria apply, and that by participating you agree to LangChain using your company's logo on its website.\n\nStartups without a partner VC can only apply for the Build tier. That tier gives discounted seat pricing, not free credits, and needs at least $25K raised and less than $10M in funding.",
+  "claim_steps": [
+    "Create a LangSmith account with your startup domain email.",
+    "Open the LangSmith for Startups page and choose Apply now under the Scale tier.",
+    "Fill in the application with your LangSmith Org ID, funding to date and the premier VC partner that referred you.",
+    "If approved, follow the instructions in the confirmation email to activate the credits."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.langchain.com/startups",
+      "title": "LangSmith for Startups",
+      "text": "LangSmith Credits: $10K in credits, available for 1 year"
+    },
+    {
+      "type": "link",
+      "url": "https://airtable.com/app8ZrGLtHAtFVO1o/pagiUnIov2Rs0gW0r/form",
+      "title": "LangSmith for Startups: Scale Tier Application",
+      "text": "By participating in the program, you agree to use of your company's logo on LangChain’s website at www.langchain.com."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/langsmith-for-startups",
+      "title": "LangSmith for Startups",
+      "text": "The Scale tier gives $10K in LangSmith credits for 1 year (2 years for YC) to first-time customers at Series A or earlier backed by a LangChain premier VC partner. The Build tier offers discounted seats to first-time customers with $25K-$10M raised."
+    }
+  ]
+}

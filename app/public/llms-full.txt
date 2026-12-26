@@ -2,11 +2,111 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-25T18:27:00Z — 133 of 351 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-26T02:52:32Z — 130 of 360 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Zilliz AI Startup Program — Up to $10,000 in Zilliz Cloud Credits
+- Provider: Zilliz
+- Category: startup_program
+- Amount: Up to $1,000 (raised Seed or later) or up to $10,000 (raised Series A or later) in Zilliz Cloud vector database credits, valid 12 months; for AI startups founded within the last 3 years and willing to work on a case study; application required
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://zilliz.com/zilliz-for-startups
+- Page: https://freetokens.custats.info/offers/zilliz-ai-startup-program-10k-credits.html
+- Summary: The Zilliz AI Startup Program gives credits for Zilliz Cloud, a managed vector database built on Milvus, to early-stage startups building retrieval-powered AI applications such as RAG, semantic search, multimodal search and agents. The Starter tier is up to $1,000 for startups that have raised a Seed round or later; the Partner tier is up to $10,000 for startups that have raised a Series A or later. Credits in both tiers are valid for 12 months, followed by a continued discount on paid use. Applicants must have been founded within the last 3 years, have raised at least a Seed round, be building an AI application and be willing to work with Zilliz on a case study. Both tiers include priority support in a dedicated Slack channel; the Partner tier adds an architecture review and joint marketing. The credits cover Zilliz Cloud usage, not language model tokens. Zilliz's general credits documentation says an organization with no valid payment method is frozen once its credits run out or expire, and that adding one extends credit validity from 30 days to 1 year; the program page itself states 12 months, so confirm on approval whether a payment method is needed.
+- Claim steps: Check that you qualify: founded within the last 3 years, at least a Seed round raised (Series A or later for the Partner tier), building an AI application, and willing to work with Zilliz on a case study. | Apply through the form on https://zilliz.com/zilliz-for-startups . | If approved, confirm your credit amount, the 12-month validity and whether a payment method is needed before building on the credits.
+### Tavily for Startups — Up to 100,000 Free API Credits
+- Provider: Tavily
+- Category: startup_program
+- Amount: Up to 100,000 Tavily API credits for 6 months (exact amount set in the acceptance notice) for accepted early-stage, VC-backed startups building AI agents or LLM apps, application required; Tavily says applicants not accepted get 10,000 free credits
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.tavily.com/startups
+- Page: https://freetokens.custats.info/offers/tavily-for-startups-100k-credits.html
+- Summary: Tavily for Startups gives accepted early-stage, VC-backed startups up to 100,000 Tavily API credits for 6 months, plus direct engineering support and go-to-market opportunities through the Tavily x Nebius ecosystem. The startups page advertises 100k credits, but the program terms make that a ceiling: Tavily sets the actual amount at its discretion and states it in your acceptance notice. Unless the notice says otherwise, credits last 6 months from the activation date, and unused credits do not roll over. The terms say the program is for startups building AI agents or applications on large language models, typically from pre-seed through Series A. Applications are reviewed on a rolling basis. Tavily says applicants who are not accepted get 10,000 free credits. A basic search costs 1 credit and an advanced search costs 2. The page does not say whether a payment card is needed and states no program end date. By applying you accept the program terms, which let Tavily use your company name and logo; a program case study needs written approval from both sides. Tavily's Platform Terms, which also govern the credits, let Tavily and its third-party AI providers use inputs to and outputs from its generative AI features to train AI models. VCs can apply separately to extend the program to their portfolio.
+- Claim steps: Open https://www.tavily.com/startups and go to "Apply to Tavily for Startups". | Choose "I'm a startup", say what you are building, and submit the application. | Wait for the review; applications are reviewed on a rolling basis. If accepted, check the credit amount and activation date in the acceptance notice.
+### Supermemory Startup Program — 3 Months of the Scale Plan Free
+- Provider: Supermemory
+- Category: startup_program
+- Amount: Supermemory Scale plan free for 3 months (listed at $399/month, with $600 of credits included each month, reset monthly) plus dedicated support, for qualifying early-stage startups and academic research teams; by application
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://supermemory.ai/pricing/
+- Page: https://freetokens.custats.info/offers/supermemory-startup-program.html
+- Summary: The Supermemory startup program gives qualifying early-stage startups and academic research teams the Scale plan free for three months, including its included usage and dedicated support. The pricing page lists Scale at $399 per month with $600 of credits included monthly. API calls such as storing memories, indexing and searching draw from that balance. Unused subscription credits reset each month and do not roll over. Scale also adds advanced PDF extraction, S3 and web crawler connectors, and unlimited team seats. The page does not publish exact eligibility limits. The application form asks about your funding, founding date, annual revenue, location, whether you plan to build on the API, and whether you are with a partner VC or program. The page does not say whether a payment card is needed or what happens after the three months, so check this before you accept.
+- Claim steps: Open the Supermemory pricing page and choose Apply in the Startup program section. | Fill in the application with your company, funding, founding date, revenue range and how you would use Supermemory. | If you qualify, the Scale plan is free for three months.
+### Render — $15 Credit for Agent Sandboxes and Hosting (GITPUSH2027)
+- Provider: Render
+- Category: coding
+- Amount: $15 in Render credits with code GITPUSH2027 for new or free-tier workspaces, usable on agent Sandboxes, Workflows and hosting; payment method required and overage charged; expires 2 months after redemption; one per person, total redemptions limited
+- Status: active — enrollment deadline: 2027-01-02
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://render.com/blog/git-push-into-2027
+- Page: https://freetokens.custats.info/offers/render-git-push-2027-15-credit.html
+- Summary: Render gives $15 in credits with the code GITPUSH2027, redeemable until January 2, 2027 at 11:59 p.m. PT. It is for workspaces that are new or on the free tier, one redemption per person, and the total number of redemptions is limited. Render is a hosting platform and does not sell model access with this credit; for AI work, Render suggests spending it on Sandboxes, which give an agent its own computer to run code, or Workflows for long-running jobs. The credit also covers web services, databases and bandwidth. You must have a payment method on file. Credits are applied at the end of each monthly billing period and expire two months after redemption. Usage above the credit, or after it expires, is charged to your payment method, so suspend or delete paid services you no longer need.
+- Claim steps: Open the Render Dashboard at https://dashboard.render.com/ and create a workspace, or switch to one on the free tier. | Click Billing in the left pane and add a payment method if none is on file. | Scroll to Credit Balance, enter GITPUSH2027 and click Apply before January 2, 2027 at 11:59 p.m. PT.
+### TiDB AI Startup Program — Up to $100,000 in TiDB Cloud Credits
+- Provider: PingCAP
+- Category: startup_program
+- Amount: Up to $100,000 in TiDB Cloud database credits for approved AI startups (pre-seed to Series B); award sized by funding stage, product stage and expected AI workload; valid one year from issue by default; payment method required to start using credits
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.pingcap.com/tidb-ai-startup-program/
+- Page: https://freetokens.custats.info/offers/pingcap-tidb-ai-startup-program-100k-credits.html
+- Summary: The TiDB AI Startup Program from PingCAP gives qualified AI startups up to $100,000 in credits for TiDB Cloud, a distributed SQL database with vector search. $100,000 is a ceiling: awards are sized by funding stage, product stage and expected AI workload. The page describes a strong fit as a pre-seed to Series B startup building AI agents, agentic SaaS, RAG applications, knowledge platforms, coding agents, sandboxes or AI infrastructure for markets such as the United States, Southeast Asia, Japan or Europe, with an application running on AWS or Alibaba Cloud. Each award is valid for one year from issue unless the award email states another date, and an extension can be requested. The program offers TiDB Cloud Starter, TiDB Cloud Filesystem and TiDB Cloud Lake; mem9 is priced separately. Starter has a free allowance that needs no card, but to start using the credits you must add a payment method and set a monthly spending limit. Charges are drawn from credits first, and running resources can keep incurring charges after the credits end. Existing TiDB Cloud accounts can apply. The credits cover database usage, not language model tokens.
+- Claim steps: Create a TiDB Cloud account so credits can be assigned to your organization. | Apply through the form on https://www.pingcap.com/tidb-ai-startup-program/ ; PingCAP usually replies within three business days and no call is required. | If awarded, sign in, select the organization named in the award and open Billing → Credits to check the balance and expiry date. | Add a payment method and set a monthly spending limit to start using the credits; charges are drawn from credits first. | Check your balance, expiry date and spending settings before the credits end, because running resources can continue to incur charges.
+### Nimble for Startups — Up to $20,000 in Web Data API Credits
+- Provider: Nimble
+- Category: startup_program
+- Amount: Up to $20,000 in Nimble usage credits for approved early-stage AI teams (bootstrapped to Series A): $2,500 on acceptance, +$7,500 once a first workflow runs in production, up to +$10,000 against a reviewed scale plan; credit expiry is set in the terms sent on acceptance
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.nimbleway.com/startups
+- Page: https://freetokens.custats.info/offers/nimble-for-startups-20k-credits.html
+- Summary: Nimble for Startups gives accepted teams up to $20,000 in Nimble usage credits, unlocked in three stages: $2,500 on acceptance, issued to one verified company workspace; $7,500 more once the first workflow is running in production; and up to $10,000 more against a scale plan reviewed with Nimble. Only the first $2,500 comes with acceptance. It is open to early-stage teams building an AI product that needs fresh web data, including bootstrapped founders and companies at pre-seed, seed or Series A; the product can be an idea, in beta or live. Applications are reviewed for fit. The public page does not say when credits expire or which APIs they cover: the credit terms sent on acceptance list the eligible APIs, the expiry and what happens when credits run out. The program also includes a technical kickoff, private Slack (or email) support and a quarterly call with a Nimble product manager.
+- Claim steps: Open https://www.nimbleway.com/startups and fill in the application form with your name, work email and company name; a website is optional and no Nimble account is needed. | Wait for the review; Nimble replies by email. Never share API keys in the application. | If accepted, read the credit terms for eligible APIs and expiry, and have one company workspace verified to receive the $2,500 starting grant. | Get your first workflow running in production to unlock $7,500 more, then review a scale plan with Nimble for up to $10,000 more.
+### LangSmith for Startups (Scale Tier) — $10,000 in Credits
+- Provider: LangChain
+- Category: startup_program
+- Amount: $10,000 in LangSmith credits, available for 1 year (2 years for Y Combinator companies), for approved first-time customers at Series A (up to $50M in funding) or earlier that are backed by a LangChain premier VC partner; joining lets LangChain use your company logo on its website
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.langchain.com/startups
+- Page: https://freetokens.custats.info/offers/langchain-langsmith-for-startups.html
+- Summary: The Scale tier of LangSmith for Startups gives $10K in LangSmith credits. The credits arrive within a few days of applying if you are eligible and stay available for 1 year; Y Combinator companies have 2 years to use them. The tier also includes event invites, office hours and cohort sessions with the LangChain team, a private Slack channel and a featured startup spotlight. You must be a first-time customer, at Series A (up to $50M in funding) or earlier, and backed by one of the premier VC partners listed on the page. LangChain reviews each application. The application form says consulting and advisory firms are not accepted, additional criteria apply, and that by participating you agree to LangChain using your company's logo on its website. Startups without a partner VC can only apply for the Build tier. That tier gives discounted seat pricing, not free credits, and needs at least $25K raised and less than $10M in funding.
+- Claim steps: Create a LangSmith account with your startup domain email. | Open the LangSmith for Startups page and choose Apply now under the Scale tier. | Fill in the application with your LangSmith Org ID, funding to date and the premier VC partner that referred you. | If approved, follow the instructions in the confirmation email to activate the credits.
+### Greptile Startup Discount — 500 Free Code Review Credits/Month for 6 Months
+- Provider: Greptile
+- Category: startup_program
+- Amount: 500 AI code review credits per month for 6 months (3,000 total, no rollover) for approved startups: no Series A, under $2M revenue in the past 12 months, 20 or fewer employees; payment card required to receive the credits
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.greptile.com/pricing/startup-discount
+- Page: https://freetokens.custats.info/offers/greptile-startup-discount-500-credits-month.html
+- Summary: Greptile gives approved early-stage startups 500 free AI code review credits right away, then 500 more each month for the next 5 months. To qualify, the company must not have raised a Series A, must have made less than $2M in revenue in the past 12 months, and must have 20 or fewer employees. You can apply without a payment card, but a card must be on file before the credits are added; Greptile says the card isn't charged for them. Each month's credits last until the next month's arrive, so unused credits do not roll over. A Base review uses 1 credit, a Plus review 3, an Apex review 10 and a TREX run 3. The credits move the organization to the Pro plan, and it stays on Pro when the program ends; more credits cost $1 each. Separate deals exist for YC companies (10,000 credits in the current batch, 5,000 as alumni) and a16z speedrun founders (5,000 credits that last 3 months). Greptile's terms let it use aggregated, anonymized customer data to train AI models unless an organization admin turns off "Help us improve Greptile" under Organization Settings, Data & Privacy.
+- Claim steps: Check that your company meets the funding, revenue and headcount limits at https://www.greptile.com/pricing/startup-discount. | Select "Apply in Greptile" and sign in; create an organization if you do not have one. | As an organization admin, apply with your company name, website and LinkedIn company page. | Wait for the decision; Greptile says you will hear back within a few days. | Once approved, add a payment card to receive the first 500 credits.
+### Braintrust for Startups — 6 to 12 Months of Pro Free
+- Provider: Braintrust
+- Category: startup_program
+- Amount: 6 months of the Pro plan ($249/month) free for new customers at Series A or earlier with at least $100K in VC funding, or 12 months if funded by a partner VC; application and approval required
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.braintrust.dev/startups
+- Page: https://freetokens.custats.info/offers/braintrust-for-startups-pro-plan.html
+- Summary: Braintrust for Startups gives new customers free access to the Pro plan of its AI evaluation and tracing platform. Startups at Series A or earlier with at least $100K in VC funding can get 6 months; those funded by a partner VC firm can get 12 months. Partners named on the page include Accel, Founders Fund, Khosla Ventures, Kleiner Perkins and Y Combinator. Existing Braintrust customers cannot apply. Pro lists at $249 per month and includes 100 Braintrust credits, 5 GB of processed data and 50,000 scores a month, with unit prices for usage above that. The benefit does not roll over after the program period ends. The program also includes office hours and startup events. The startups page does not say whether a payment card is needed, whether usage above the included amounts is covered, or what happens to the plan afterwards.
+- Claim steps: Open https://www.braintrust.dev/startups and go to "Apply to get started". | Enter your full name, work email, company website and total VC funding raised, and agree to the terms. | Submit the application; approvals are on a rolling basis. | If approved, use the Pro plan for the 6 or 12 months granted.
+### Arize for Startups — 6 Months of AX Pro Free
+- Provider: Arize AI
+- Category: startup_program
+- Amount: 6 months of Arize AX Pro free (listed at $50/month: 50k trace spans and 10 GB ingestion per month) plus beta access and founder events, for approved first-time Arize customers building an AI-native product; the form asks you to confirm Series A or earlier and less than $15M raised
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-26 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://arize.com/arize-for-startups/
+- Page: https://freetokens.custats.info/offers/arize-for-startups.html
+- Summary: Arize for Startups gives approved startups 6 months of AX Pro, the paid plan of the Arize AX observability and evaluation platform. It also includes first access to new betas and founder events. The pricing page lists AX Pro at $50 per month, with 50k trace spans and 10 GB of ingestion per month, 30-day retention and unlimited users. The AX Free plan includes 25k spans and 1 GB per month with 15-day retention. The program is for first-time Arize customers building an AI-native product; existing customers cannot apply. The FAQ says you must be Series A or earlier, or have raised less than $15M, while the application form requires you to confirm both. Arize replies within 24 hours with a promo code or a note on what is missing, and can withdraw the offer if the application information is inaccurate. After 6 months you keep your account and can discuss discount options. The Google for Startups offer from Arize (3 months of AX Pro) is a separate program.
+- Claim steps: Sign up for a free Arize AX account with your work email. | Fill out the form on the Arize for Startups page with the same email. | Wait for a reply within 24 hours. | If eligible, use the promo code to upgrade to AX Pro.
 ### Zed Student Plan
 - Provider: Zed
 - Category: student
@@ -1091,16 +1191,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/openhands-cloud-oss-credit-program.html
 - Summary: OpenHands Cloud credits for open-source maintainers. Eligibility: you have maintainer/write access on the repo and the repo has at least 100 GitHub stars; the repo shows at least 20 merged PRs total (all contributors) in the last 90 days; you personally authored at least 5 merged PRs across the repo/org in the last 90 days. Grants are sized during review, typically $100 to $500. After using OpenHands Cloud for maintenance work, maintainers can request refills, typically $100 to $300 scaled by usage. Applications are reviewed weekly with decisions emailed within about 7 days.
 - Claim steps: Confirm you have maintainer/write access to a public GitHub repo with 100+ stars and 20+ merged PRs in the last 90 days, and that you authored 5+ merged PRs in that period | Apply through the application form linked from the official OpenHands blog post | Wait for the weekly review; the decision is emailed within about 7 days | After using the credits for maintenance work, request a refill (typically $100 to $300, scaled by usage)
-### Tidepool Alpha Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Tidepool Alpha stealth model access in the OpenCode app (free input, output and cached reads; limited time); collected data is retained and used to improve the model
-- Status: active — enrollment deadline: 2026-12-25
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-tidepool-alpha-free.html
-- Summary: Tidepool Alpha Free is a stealth model that's free on OpenCode for a limited time; the team is using this time to collect feedback and improve the model. Model ID tidepool-alpha-free, OpenAI-compatible endpoint https://opencode.ai/inference/openai/v1/chat/completions. Free input, output and cached reads. Free-tier chat models require OpenCode. During its free period, collected data is retained and used to improve the model.
-- Claim steps: Open the OpenCode app | Select the Tidepool Alpha Free model (model ID tidepool-alpha-free)
 ### Nemotron 3.5 Super VL Free on OpenCode
 - Provider: OpenCode
 - Category: coding
@@ -1181,126 +1271,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/opencode-big-pickle-free.html
 - Summary: OpenCode's official Console models page lists Big Pickle, a stealth model, as free for input, output and cached reads for a limited time; during the free period collected data may be used to improve the model. Model ID big-pickle, selectable in OpenCode as opencode/big-pickle. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-21 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed. No end date is stated.
 - Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select Big Pickle (opencode/big-pickle). | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-21), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | During the limited-time free period, collected data may be used to improve the model. Avoid sensitive inputs and check pricing before use.
-### OpenAI Startup Program
-- Provider: OpenAI
-- Category: startup_program
-- Amount: Free OpenAI API credits + rate-limit upgrades + solutions-engineer support (dollar amount not published; requires referral code from an eligible VC partner)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://openai.com/startups/
-- Page: https://freetokens.custats.info/offers/openai-startup-program.html
-- Summary: OpenAI's startup program gives portfolio companies of eligible VC partners (e.g. Thrive Capital, Sequoia, a16z, Kleiner Perkins, Conviction) free API credits, rate-limit upgrades, time with solutions engineers, and event access. The dollar amount is not published; applying requires a unique referral code from the VC, a product description, company contacts and basic funding details. Once credits run out, continued usage automatically switches to standard billing; monitor usage and billing controls.
-- Claim steps: Confirm your VC is in OpenAI's partner network and obtain your unique referral code. | Create an OpenAI account and find your Organization ID (Settings → Organization settings). | Apply for credits via openai.com/startups with the referral code, product description, business email and funding details. | Monitor credit usage and billing controls: continued usage automatically switches to standard billing once credits run out.
-### OpenAI Researcher Access Program — Up to $1,000 API Credits
-- Provider: OpenAI
-- Category: api_provider
-- Amount: Up to $1,000 in OpenAI API credits for approved research projects (responsible AI, risk, societal impact); valid 12 months, not extendable; early-stage researchers in API-supported countries; applications reviewed quarterly (March, June, September, December)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openai.com/form/researcher-access-program/
-- Page: https://freetokens.custats.info/offers/openai-researcher-access-program.html
-- Summary: OpenAI's Researcher Access Program offers subsidized API access for research on responsible AI deployment, risk mitigation and societal impact. Researchers can apply for up to $1,000 of API credits, valid for 12 months on any publicly available model; credits cannot be extended or renewed. OpenAI encourages early-stage researchers in API-supported countries, especially those with limited financial and institutional resources. Applications are reviewed in March, June, September and December.
-- Claim steps: Open the Researcher Access Program application page on openai.com | Review OpenAI's sharing and publication policy and Usage Policies | Click Apply and submit the application describing your research question and planned use of OpenAI products | Wait for the quarterly review (March, June, September, December); credits arrive 4–6 weeks after a decision
-### OpenAI API Data Sharing — Complimentary Daily Tokens
-- Provider: OpenAI
-- Category: api_provider
-- Amount: Up to 250K tokens/day (Build orgs) or 1M (Launch/Grow orgs) on large models like gpt-5.5 and gpt-5.2, plus 2.5M or 10M on mini models, for eligible orgs that opt in to share API traffic with OpenAI; refreshes 00:00 UTC; excludes fine-tuned models, fine-tuning, evals and tool use
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://help.openai.com/en/articles/10306912-sharing-feedback-evaluation-and-fine-tuning-data-and-api-inputs-and-outputs-with-openai
-- Page: https://freetokens.custats.info/offers/openai-data-sharing-complimentary-daily-tokens.html
-- Summary: OpenAI gives daily complimentary tokens to some organizations on API traffic they share with OpenAI. If an org qualifies, the offer shows on its data sharing settings page, and the tokens apply automatically to shared traffic on the listed models. Only Org Owners can turn sharing on or off. Orgs with Zero Data Retention cannot opt in. Build organizations get up to 250,000 tokens/day for the first model group and 2.5 million for the second. Launch and Grow organizations get 1 million and 10 million. Limits are shared across the models in each group. A request that would go over the daily limit is billed at normal rates. Tokens refresh daily at 00:00 UTC. Fine-tuned models, fine-tuning training, evals and tool use are not included. OpenAI will give 30 days notice before ending the program.
-- Claim steps: As an Org Owner, open the organization's data sharing settings page on the OpenAI API Platform | Check that the complimentary daily tokens offer is shown (if not, the org is not eligible at this time) | Turn on sharing of API inputs and outputs for the organization or for selected projects | Use the listed models on shared projects; complimentary tokens apply automatically and refresh daily at 00:00 UTC
-### OpenAI Codex Free Tier
-- Provider: OpenAI
-- Category: coding
-- Amount: Limited free Codex access on the ChatGPT Free plan, incl. GPT-6 Luna in the desktop app (subject to rollout; no credit card)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=verified · verification=social_proof · signup=required
-- Source: https://learn.chatgpt.com/docs/pricing
-- Page: https://freetokens.custats.info/offers/openai-codex-free-tier.html
-- Summary: OpenAI's current official pricing lists ChatGPT Free at $0/month for exploring Codex on quick coding tasks, with GPT-6 Luna at Standard speed in the desktop app, subject to rollout. This is not a promise of Free access in every Codex client or to other models. The pricing page does not specify a numeric Free quota. Earlier community posts and the GPT-5.6 Luna screenshot below are historical corroboration, not evidence of today's client/model availability or a supported hidden reasoning setting.
-- Claim steps: Create or sign in to a ChatGPT Free account at https://chatgpt.com. | Use the official desktop app and sign in with your ChatGPT account; the advertised Free Codex access is subject to rollout. | If available to your account, use GPT-6 Luna at Standard speed for quick coding tasks. Do not assume the Free offer includes CLI, IDE, web or other-model access. | Check the app's current usage limits and availability; the official pricing page publishes no numeric Free quota.
-### OpenAI Codex for Students — $100 ChatGPT Credits
-- Provider: OpenAI
-- Category: student
-- Amount: $100 (2,500 ChatGPT credits) for Codex, not API credits; verified university students enrolled and residing in US/Canada only; one offer per student; credits expire 12 months after grant
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://developers.openai.com/community/students
-- Page: https://freetokens.custats.info/offers/openai-codex-for-students.html
-- Summary: OpenAI offers verified university students $100 in ChatGPT credits (2,500 credits) for Codex. Students must be currently enrolled at a degree-granting university in the United States or Canada and reside in the United States or Canada when claiming. One offer per student. These are not OpenAI API credits. Credits expire 12 months after the grant; no claim deadline is stated. The official page links to an active claim flow, but a bot challenge prevented completing it. Enrollment verification and credit delivery were not tested.
-- Claim steps: Confirm current enrollment at a degree-granting university in the United States or Canada and residence in either country when claiming. | Open https://chatgpt.com/codex/offers/students and sign in with a ChatGPT Free, Go, Plus, or Pro account; a personal account is permitted. | Use your university email in the student-verification flow. Successful verification is required; one offer per student. | After successful verification, OpenAI states that $100 (2,500 credits) is automatically added to the ChatGPT account for Codex, not the API. | Check https://chatgpt.com/codex/settings/usage and use the credits within 12 months of the grant date. Service Credit Terms apply.
-### OpenAI API Credits for ChatGPT Pro and Business — Up to $500/Month
-- Provider: OpenAI
-- Category: api_provider
-- Amount: Up to $500 per month in free OpenAI API credits for eligible ChatGPT Pro and Business subscribers; activate from ChatGPT or the API Platform by linking an API organization you own
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://developers.openai.com/api/docs/changelog
-- Page: https://freetokens.custats.info/offers/openai-chatgpt-pro-business-api-credits.html
-- Summary: Per OpenAI's API changelog entry dated Oct 28, 2026, eligible ChatGPT Pro and Business subscribers can claim free monthly API credits. Pro gets $100, $200 or $500 per month depending on tier; Business gets $20 per paid Standard seat or $100 per paid Premium seat, pooled and capped at $500 per workspace per month. The subscription must be paid and at least seven days old: free trials, complimentary subscriptions and ChatGPT Enterprise do not qualify. The ChatGPT account and the API account must use the same email address, and you must own both the subscription (or Business workspace) and the API organization. Credits are issued when the subscription renews; unused credits expire at the end of the billing cycle and do not roll over.
-- Claim steps: Hold a paid ChatGPT Pro or Business subscription that is at least seven days old (not a trial, complimentary plan or Enterprise) | Use the same email address for your ChatGPT account and the API account that owns the receiving organization | Activate the benefit in ChatGPT billing settings or on the API Platform Billing page by linking an API organization you own | Credits are issued automatically when the subscription renews; unused credits expire at the end of each billing cycle
-### OpenAI ChatGPT for Teachers — Free for U.S. K–12 Educators
-- Provider: OpenAI
-- Category: coding
-- Amount: Free ChatGPT for Teachers with unlimited GPT-5.1 Auto messages through June 2028 for verified teachers, staff, school leaders and district administrators employed by accredited U.S. K–12 schools or districts; not for students
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://openai.com/index/chatgpt-for-teachers/
-- Page: https://freetokens.custats.info/offers/openai-chatgpt-for-teachers.html
-- Summary: Official sources accessed 2026-10-07 confirm educator-only eligibility, school/district-email verification and workspace onboarding. The free-service period runs through June 2028, but no exact enrollment deadline is stated, so expiry_date remains null. Payment-card requirements are not stated in the loaded pages. This is workspace access, not API credits. Unlimited applies to GPT-5.1 Auto messages, not every tool or feature.
-- Claim steps: Start educator verification at chatgpt.com/k12-verification using your school or district email address. | After verification, create a workspace or join an existing workspace tied to your district domain. | Follow educator onboarding prompts to set your role, subjects and grade levels.
-### Ona for Open Source — Up to $200/Month in Credits
-- Provider: Ona
-- Category: oss_program
-- Amount: Up to $200/month in free Ona credits for maintainers and core contributors of at least one active, well-established open-source project; amount depends on the degree of open-source contributions; application required
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://ona.com/open-source
-- Page: https://freetokens.custats.info/offers/ona-for-open-source.html
-- Summary: Ona for Open Source gives maintainers and core contributors of active, well-established open-source projects up to $200 per month in Ona credits. The amount granted depends on the degree of the applicant's open-source contributions. Applicants submit a form with their GitHub profile and the repositories they maintain or contribute to; most applications are processed within a few days. No end date is stated.
-- Claim steps: Open the Ona for Open Source page and start the application | Provide your GitHub profile and the repositories you maintain or contribute to | Wait for review (most applications are processed within a few days)
-### NVIDIA NIM Free Trial (Developer Program)
-- Provider: NVIDIA
-- Category: api_provider
-- Amount: $0 hosted trial for prototyping with NVIDIA NIM, rate-limited
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://developer.nvidia.com/nim
-- Page: https://freetokens.custats.info/offers/nvidia-nim-free-trial.html
-- Summary: NVIDIA Developer Program members can access NVIDIA-hosted NIM API endpoints for free development and prototyping. Free access is rate-limited according to the model, use case and current traffic; no fixed numeric allowance is promised here. Hosted prototyping is distinct from paid production deployment or self-hosted infrastructure.
-- Claim steps: Visit https://build.nvidia.com and choose a model exposing an NVIDIA-hosted free endpoint. | On its model page, click Get API Key and sign in or create an NVIDIA account to join the Developer Program. | Use the displayed API example with your key, within the endpoint's current free rate limits. Hosted prototyping is distinct from paid production/self-host infrastructure.
-### NVIDIA Inception Startup Program
-- Provider: NVIDIA
-- Category: startup_program
-- Amount: Free program with cloud credits from NVIDIA and partners, free technical training, SDKs and model libraries, preferred hardware pricing, and investor exposure via Capital Connect; amounts at NVIDIA discretion, rolling applications with no fees or deadlines
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.nvidia.com/en-us/startups/
-- Page: https://freetokens.custats.info/offers/nvidia-inception-startup-program.html
-- Summary: NVIDIA Inception is a free, rolling startup program (verified Sep 13, 2026): free cloud credits from NVIDIA and partners, free self-paced technical courses and discounted expert-led workshops, latest SDKs and model libraries, preferred pricing on NVIDIA hardware/software, investor exposure via Capital Connect, and go-to-market support. Any funding stage may apply; no application or membership fees, equity requirements, deadlines, or cohorts. Members must maintain a working website, be officially incorporated, be less than 10 years old, have a clear use case for NVIDIA technology, and be actively operated by at least one founder. The application requires a company pitch deck. The embedded Sep 13, 2026 X post is historical corroboration; its developer wording is not current official eligibility. Consulting/outsourced-development firms, cryptocurrency-associated companies, cloud providers, resellers/distributors, and public companies are ineligible. Applications are reviewed by NVIDIA; Capital Connect access depends on eligibility. Distinct from the NVIDIA NIM free trial and Inception Labs listings.
-- Claim steps: Confirm an incorporated startup under 10 years old with a working website, a clear NVIDIA-technology use case, and active operation by at least one founder. | Ineligible: consulting/outsourced-development firms, cryptocurrency-associated companies, cloud providers, resellers/distributors, and public companies. | Apply at nvidia.com/en-us/startups with business/product details and a company pitch deck; no fees, deadlines, or cohorts. | If accepted, access free cloud credits, free self-paced courses and discounted expert-led workshops, SDKs, and preferred hardware pricing; Capital Connect investor exposure depends on eligibility.
-### Kimi K3.1 Pro Free on NVIDIA Build
-- Provider: NVIDIA
-- Category: api_provider
-- Amount: Free Kimi K3.1 Pro inference endpoint on build.nvidia.com for NVIDIA Developer Program members (trial service governed by the NVIDIA API Trial Terms of Service; for prototyping)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://build.nvidia.com/moonshotai/kimi-k3_1-pro
-- Page: https://freetokens.custats.info/offers/nvidia-build-kimi-k3-1-pro-free.html
-- Summary: NVIDIA's API catalog at build.nvidia.com lists Kimi K3.1 Pro (added 11/04/2026) among its free inference endpoints. NVIDIA says Developer Program membership enables NVIDIA-hosted NIM APIs for development and testing, with free access for unlimited prototyping. The trial service is governed by the NVIDIA API Trial Terms of Service; the model is governed by the NVIDIA Open Model Agreement and the Kimi K3.1 Pro License.
-- Claim steps: Join the NVIDIA Developer Program | Open the Kimi K3.1 Pro page on build.nvidia.com | Use the hosted free inference endpoint for prototyping
-### Novita AI for Startups
-- Provider: Novita
-- Category: startup_program
-- Amount: Up to $10,000 in Novita Agent Sandbox credits (not usable for Model APIs), granted upfront or unlocked through eligible paid usage; valid up to 6 months; subject to review
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-25 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://startups.novita.ai/
-- Page: https://freetokens.custats.info/offers/novita-ai-for-startups.html
-- Summary: Novita AI for Startups offers up to $10,000 in Novita Agent Sandbox credits, which cannot be used for Model APIs. Depending on the approved credit package, credits are granted upfront or unlocked through eligible paid usage, and are valid for up to six months. The landing lists venture-backed, Series B or earlier, AI-native and new-user criteria. Its linked official application is stricter: pre-seed through early Series B, latest funding round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. Final eligibility and credit amount remain at Novita's discretion; confirm any mismatch before relying on the broader landing criteria.
-- Claim steps: Apply via the Google Form linked from https://startups.novita.ai/ . | Check the linked application: venture-backed pre-seed through early Series B, latest round within 12 months, founded within three years, AI central to the product and active sandbox usage in production, and a new Novita user. | If the broader landing criteria and stricter application differ for your case, ask startups@novita.ai to confirm eligibility. Final eligibility and credit amount are discretionary. | On approval: receive Agent Sandbox credits upfront or unlock them through eligible paid usage, depending on the approved credit package; valid for up to six months.
 
 ## Community offers (not verified by freetokens)
 
@@ -1311,7 +1281,7 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-This export omits all 236 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+This export omits all 215 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
 
 
 This export omits all 13 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.

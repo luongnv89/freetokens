@@ -1,0 +1,29 @@
+{
+  "summary": "Arize for Startups gives approved startups 6 months of AX Pro, the paid plan of the Arize AX observability and evaluation platform. It also includes first access to new betas and founder events.\n\nThe pricing page lists AX Pro at $50 per month, with 50k trace spans and 10 GB of ingestion per month, 30-day retention and unlimited users. The AX Free plan includes 25k spans and 1 GB per month with 15-day retention.\n\nThe program is for first-time Arize customers building an AI-native product; existing customers cannot apply. The FAQ says you must be Series A or earlier, or have raised less than $15M, while the application form requires you to confirm both. Arize replies within 24 hours with a promo code or a note on what is missing, and can withdraw the offer if the application information is inaccurate.\n\nAfter 6 months you keep your account and can discuss discount options. The Google for Startups offer from Arize (3 months of AX Pro) is a separate program.",
+  "claim_steps": [
+    "Sign up for a free Arize AX account with your work email.",
+    "Fill out the form on the Arize for Startups page with the same email.",
+    "Wait for a reply within 24 hours.",
+    "If eligible, use the promo code to upgrade to AX Pro."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://arize.com/arize-for-startups/",
+      "title": "Arize for Startups - Arize AI",
+      "text": "6 months of Free AX Pro [...] First-time Arize customers building an AI-native product who are Series A or earlier, or have raised less than $15M."
+    },
+    {
+      "type": "link",
+      "url": "https://arize.com/pricing/",
+      "title": "Arize AX Pricing: AI agent observability and evaluation - Arize AI",
+      "text": "Trace spans 50k spans per month"
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/arize-for-startups",
+      "title": "Arize for Startups",
+      "text": "Approved startups get a code for 6 months of AX Pro (listed at $50/month), beta access and founder events. For first-time Arize customers at Series A or earlier with under $15M raised; responses arrive within 24 hours."
+    }
+  ]
+}

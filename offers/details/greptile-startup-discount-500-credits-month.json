@@ -1,0 +1,36 @@
+{
+  "summary": "Greptile gives approved early-stage startups 500 free AI code review credits right away, then 500 more each month for the next 5 months. To qualify, the company must not have raised a Series A, must have made less than $2M in revenue in the past 12 months, and must have 20 or fewer employees. You can apply without a payment card, but a card must be on file before the credits are added; Greptile says the card isn't charged for them. Each month's credits last until the next month's arrive, so unused credits do not roll over. A Base review uses 1 credit, a Plus review 3, an Apex review 10 and a TREX run 3. The credits move the organization to the Pro plan, and it stays on Pro when the program ends; more credits cost $1 each. Separate deals exist for YC companies (10,000 credits in the current batch, 5,000 as alumni) and a16z speedrun founders (5,000 credits that last 3 months). Greptile's terms let it use aggregated, anonymized customer data to train AI models unless an organization admin turns off \"Help us improve Greptile\" under Organization Settings, Data & Privacy.",
+  "claim_steps": [
+    "Check that your company meets the funding, revenue and headcount limits at https://www.greptile.com/pricing/startup-discount.",
+    "Select \"Apply in Greptile\" and sign in; create an organization if you do not have one.",
+    "As an organization admin, apply with your company name, website and LinkedIn company page.",
+    "Wait for the decision; Greptile says you will hear back within a few days.",
+    "Once approved, add a payment card to receive the first 500 credits."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.greptile.com/pricing/startup-discount",
+      "title": "Startup Discount | Greptile - Free AI Code Review Credits for Startups",
+      "text": "Approved organizations add a card and get 500 credits right away, then 500 more each month for the next 5 months. … Your company hasn't raised a Series A, made less than $2M in revenue in the past 12 months, and has 20 or fewer employees. … The credits are free and your card isn't charged for them. … Each month's credits last until the next month's arrive."
+    },
+    {
+      "type": "link",
+      "url": "https://www.greptile.com/pricing",
+      "title": "Greptile Pricing - Pro, Core, and Enterprise Plans",
+      "text": "Pre-Series A startups with 20 or fewer employees and under $2M revenue in the past 12 months get 500 free credits a month for 6 months."
+    },
+    {
+      "type": "link",
+      "url": "https://www.greptile.com/terms-of-service",
+      "title": "Greptile Terms of Service",
+      "text": "if Customer does not desire to permit Company to engage in AI training, an organization admin may open Organization Settings, go to Data & Privacy, and turn off Help us improve Greptile."
+    },
+    {
+      "type": "link",
+      "url": "https://aicredits.directory/credits/greptile-startup-discount",
+      "title": "Greptile Startup Discount",
+      "text": "Approved organizations receive 500 credits up front and 500 more each month for five months (3,000 total; unused credits don't roll over). For pre-Series A companies with under $2M trailing-12-month revenue and 20 or fewer employees. YC and a16z speedrun companies have separate, larger allotments."
+    }
+  ]
+}

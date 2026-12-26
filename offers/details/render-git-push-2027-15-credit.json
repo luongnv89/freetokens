@@ -1,0 +1,34 @@
+{
+  "summary": "Render gives $15 in credits with the code GITPUSH2027, redeemable until January 2, 2027 at 11:59 p.m. PT. It is for workspaces that are new or on the free tier, one redemption per person, and the total number of redemptions is limited. Render is a hosting platform and does not sell model access with this credit; for AI work, Render suggests spending it on Sandboxes, which give an agent its own computer to run code, or Workflows for long-running jobs. The credit also covers web services, databases and bandwidth. You must have a payment method on file. Credits are applied at the end of each monthly billing period and expire two months after redemption. Usage above the credit, or after it expires, is charged to your payment method, so suspend or delete paid services you no longer need.",
+  "claim_steps": [
+    "Open the Render Dashboard at https://dashboard.render.com/ and create a workspace, or switch to one on the free tier.",
+    "Click Billing in the left pane and add a payment method if none is on file.",
+    "Scroll to Credit Balance, enter GITPUSH2027 and click Apply before January 2, 2027 at 11:59 p.m. PT."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://render.com/blog/git-push-into-2027",
+      "title": "git push into 2027 with $15 in Render credits",
+      "text": "git push into 2027 with $15 in Render credits"
+    },
+    {
+      "type": "link",
+      "url": "https://render.com/blog/git-push-into-2027.md",
+      "title": "git push into 2027 with $15 in Render credits (Markdown)",
+      "text": "If your usage goes over your credit value, or continues after the credits expire, we charge your payment method."
+    },
+    {
+      "type": "link",
+      "url": "https://render.com/docs/credits.md",
+      "title": "Redeeming Render Credits",
+      "text": "Unless a particular promotion indicates otherwise, Render applies credits to any costs accrued by your workspace."
+    },
+    {
+      "type": "link",
+      "url": "https://render.com/docs/sandboxes.md",
+      "title": "Intro to Render Sandboxes",
+      "text": "Use sandboxes for AI agents, code interpreters, builds, tests, and other workloads that need an isolated OS environment."
+    }
+  ]
+}
