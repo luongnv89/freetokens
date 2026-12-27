@@ -1,12 +1,13 @@
-# Verified 2026-12-22 against https://predis.ai/pricing/ ("Christmas Sale: up to 50% off annual plans. Ends Dec 26" / Rise "$79 $474 Billed Yearly" "You save $474 a year" "Choose 50% off").
-title: Predis.ai annual plans — Christmas Sale
+# Verified 2026-12-27 against https://predis.ai/pricing/ (page's sale schedule: "New Year Sale" "Ends Jan 7", "Jan 7, 11:59 PM Pacific"; Rise "$79 $474 Billed Yearly"). It follows the Christmas Sale ("Ends Dec 26", Pacific time) with the same cuts and no gap.
+title: Predis.ai annual plans — New Year Sale
 provider: Predis.ai
 category: ai_tool_api
 discount: Up to 50% off annual plans
 regular_price: $79/month (Rise)
 deal_price: $474/year, about $40/month (Rise)
 occasion: christmas_new_year
-expiry_date: 2026-12-26
+start_date: 2026-12-27
+expiry_date: 2027-01-07
 source_url: https://predis.ai/pricing/
-verified_date: 2026-12-22
+verified_date: 2026-12-27
 description: AI ad, video and social post generator. Rise is 50% off, Core 40% off ($230 a year) and Enterprise+ 15% off, compared with paying monthly.

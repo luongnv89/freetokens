@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:27:27Z",
+  "generated_at": "2026-12-27T03:19:27Z",
   "count": 473,
   "active_count": 371,
   "expired_count": 102,
@@ -7284,6 +7284,20 @@
     },
     {
       "kind": "deal",
+      "slug": "aigentools-plans",
+      "title": "AIGenTools Monthly and Yearly plans — Christmas offer",
+      "provider": "AIGenTools",
+      "category": "ai_tool_api",
+      "discount": "Extra 20% off any Monthly or Yearly plan, locked while you stay subscribed",
+      "promo_code": "SAVE20",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-28",
+      "source_url": "https://aigentools.io/christmas-sale-2026",
+      "verified_date": "2026-12-27",
+      "description": "AI image and video generation plans (Lite, Basic, Pro, Max). One-time credit packs are excluded."
+    },
+    {
+      "kind": "deal",
       "slug": "audjust-ai-plans",
       "title": "Audjust AI plans — Christmas 2026",
       "provider": "Audjust AI",
@@ -7495,6 +7509,21 @@
       "source_url": "https://artistly.ai/go/",
       "verified_date": "2026-12-20",
       "description": "AI image, logo and design generator with text rendering, sold for a one-time payment with a commercial licence."
+    },
+    {
+      "kind": "deal",
+      "slug": "atelier-social-annual-plans",
+      "title": "Atelier Social annual plans — Black Friday offer",
+      "provider": "Atelier Social",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off your first year",
+      "regular_price": "$348/year (Starter)",
+      "deal_price": "$158 for the first year (Starter)",
+      "occasion": "black_friday",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://ateliersocial.io/black-friday",
+      "verified_date": "2026-12-27",
+      "description": "AI social media studio. First year of an annual plan, paid upfront. Starter is about 55% off, Agency $458 instead of $1,788, Scale $898 instead of $3,588. Renews at the regular yearly price. Non-refundable; one per account; taxes extra."
     },
     {
       "kind": "deal",
@@ -8573,6 +8602,22 @@
     },
     {
       "kind": "deal",
+      "slug": "zebracat-yearly-plans",
+      "title": "Zebracat yearly plans — Year-End Sale",
+      "provider": "Zebracat",
+      "category": "ai_tool_api",
+      "discount": "Up to 65% off yearly plans",
+      "regular_price": "$99/month (Super Cat)",
+      "deal_price": "$44/month, billed yearly (Super Cat)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-27",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.zebracat.ai/pricing",
+      "verified_date": "2026-12-27",
+      "description": "AI video generator that turns text, scripts and blog posts into short videos. Cat Mode 50% off, Super Cat 55% off, Unlimited Cat 65% off, yearly plans only, compared with paying monthly (Super Cat is usually $59 a month when paid yearly). Renews at the same price until you cancel."
+    },
+    {
+      "kind": "deal",
       "slug": "ai-teleprompter-pro",
       "title": "AI Teleprompter Pro — Black Friday",
       "provider": "AI Teleprompter",
@@ -9331,6 +9376,23 @@
     },
     {
       "kind": "deal",
+      "slug": "axforge-coder-plans",
+      "title": "AxForge Coder plans — New Year offer",
+      "provider": "AxForge",
+      "category": "ai_tool_api",
+      "discount": "Up to 40% off your first payment",
+      "regular_price": "€12/month (Coder)",
+      "deal_price": "€86.40 for 12 months, €7.20/month",
+      "promo_code": "NewYear2027",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-26",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://axforge.ai/new-year/",
+      "verified_date": "2026-12-27",
+      "description": "Monthly token plans (Noob, Coder, Pro) for open models in coding tools, hosted in the EU. 40% off when you pay for 12 months, 30% for 6, 20% for 3 and 10% for 1, measured on the full monthly price. Paying ahead normally saves 5% to 20%. It then renews at the usual price for the same months. List prices are in euros and exclude VAT."
+    },
+    {
+      "kind": "deal",
       "slug": "bemusic-ai-plans",
       "title": "BeMusic AI plans — Christmas Sale",
       "provider": "BeMusic AI",
@@ -9562,6 +9624,21 @@
     },
     {
       "kind": "deal",
+      "slug": "sandscale-pro-team",
+      "title": "Sandscale Pro and Team — Christmas offer",
+      "provider": "Sandscale",
+      "category": "agent_compute",
+      "discount": "25% off Pro or Team for the first 3 months",
+      "regular_price": "$25/month (Pro)",
+      "promo_code": "XMAS25",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://sandscale.dev/holiday",
+      "verified_date": "2026-12-27",
+      "description": "Isolated microVM sandboxes for AI agents. Monthly billing only, for organizations that have not paid before; one per organization, with a limited number of redemptions. Team is $50 per member a month before the discount. Switching to yearly billing, Max or Business ends the discount."
+    },
+    {
+      "kind": "deal",
       "slug": "transcriptyt-plans-packs",
       "title": "TranscriptYT plans and credit packs — Holiday deal",
       "provider": "TranscriptYT",
@@ -9733,6 +9810,22 @@
       "source_url": "https://hyper3d.ai/pricing",
       "verified_date": "2026-12-18",
       "description": "Rodin AI text- and image-to-3D generator. The page does not list which plans and billing periods get the 50%."
+    },
+    {
+      "kind": "deal",
+      "slug": "predis-ai-annual-plans",
+      "title": "Predis.ai annual plans — New Year Sale",
+      "provider": "Predis.ai",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off annual plans",
+      "regular_price": "$79/month (Rise)",
+      "deal_price": "$474/year, about $40/month (Rise)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-27",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://predis.ai/pricing/",
+      "verified_date": "2026-12-27",
+      "description": "AI ad, video and social post generator. Rise is 50% off, Core 40% off ($230 a year) and Enterprise+ 15% off, compared with paying monthly."
     },
     {
       "kind": "deal",
@@ -10124,6 +10217,23 @@
       "source_url": "https://loomacord.com/pricing",
       "verified_date": "2026-12-24",
       "description": "One workspace for AI chat, images, video, voice, code and Office files, using many models. No code needed. Joining by 14 January, 11:59 pm Eastern, locks the price for up to 2 years. From 15 January new members pay $35 for Standard and $60 for Pro; the page gives no later price for Ultra and compares it with $199 in July 2026."
+    },
+    {
+      "kind": "deal",
+      "slug": "voksha-plans",
+      "title": "Voksha AI receptionist — New Year deal",
+      "provider": "Voksha",
+      "category": "ai_tool_api",
+      "discount": "30% off your first 3 months",
+      "regular_price": "$14/month (Starter)",
+      "deal_price": "$9.80/month for 3 months (Starter)",
+      "promo_code": "NEWYEAR30",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-26",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://voksha.com/new-year/",
+      "verified_date": "2026-12-27",
+      "description": "AI receptionist that answers business calls 24/7 and sends call summaries. New customers only, on the Starter or Premium plan; enter the code at checkout. Starter includes 15 calls a month, then $1 per call. Premium is $69.30 a month instead of $99 for the first 3 months."
     },
     {
       "kind": "deal",
