@@ -1,11 +1,11 @@
-# Verified 2026-12-18 against https://budgetpixel.com/pricing ("Christmas Sale Enter the code at checkout. Ends Dec 25, 11:59 PM ET." / "Any plan 30 % off Your first month, or your whole first year on yearly billing. XMAS30" / "Credit packs 10 % off Any credit pack, any size. PACKS10")
-title: BudgetPixel plans — Christmas Sale
+# Verified 2026-12-27 against https://budgetpixel.com/pricing ("End of Year Sale" / "Ends Jan 1, 11:59 PM ET." / "Any plan 20 % off Your first month or whole first year. NEWYEAR20" / "Credit packs 10 % off Any credit pack, any size. PACKS10"). Follows the 30% Christmas Sale (XMAS30) that ended 25 December.
+title: BudgetPixel plans — End of Year Sale
 provider: BudgetPixel
 category: ai_tool_api
-discount: 30% off any plan (first month, or first year on yearly billing)
-promo_code: XMAS30
+discount: 20% off any plan (first month, or first year on yearly billing)
+promo_code: NEWYEAR20
 occasion: christmas_new_year
-expiry_date: 2026-12-25
+expiry_date: 2027-01-01
 source_url: https://budgetpixel.com/pricing
-verified_date: 2026-12-18
-description: AI image, video and music generator with credit-based pricing. Credit packs are 10% off with code PACKS10 during the same sale.
+verified_date: 2026-12-27
+description: AI image, video and music generator with credit-based pricing. Enter the code at checkout. Credit packs are 10% off with code PACKS10 during the same sale.
