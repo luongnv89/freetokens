@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:19:22Z",
+  "generated_at": "2026-12-27T10:31:56Z",
   "count": 473,
   "active_count": 371,
   "expired_count": 102,
@@ -7337,7 +7337,7 @@
       "expiry_date": "2026-12-28",
       "source_url": "https://invideo.io/pricing",
       "verified_date": "2026-12-27",
-      "description": "AI video creation platform. The 75% applies to the first year of Max and Ultra annual plans; Starter shows 50% off."
+      "description": "AI video creation platform. The sale is the 75% off the first year of Max and Ultra annual plans. The 50% shown on Starter and Plus annual is their usual annual discount, not part of the sale."
     },
     {
       "kind": "deal",
@@ -10018,22 +10018,6 @@
       "source_url": "https://www.musicful.ai/pricing/",
       "verified_date": "2026-12-22",
       "description": "AI music generator for songs, covers, music videos and lyric videos. Plan prices load at checkout."
-    },
-    {
-      "kind": "deal",
-      "slug": "ai-image-studio-plans",
-      "title": "AI Image Studio plans — New Year Sale",
-      "provider": "AI Image Studio",
-      "category": "ai_tool_api",
-      "discount": "50% off every plan",
-      "regular_price": "$39.80/month (Basic)",
-      "deal_price": "$19.90/month (Basic)",
-      "occasion": "christmas_new_year",
-      "start_date": "2026-12-27",
-      "expiry_date": "2027-01-10",
-      "source_url": "https://ai-image.studio/pricing",
-      "verified_date": "2026-12-27",
-      "description": "AI image and video generation with GPT Image, Grok Imagine and other models on one credit balance. Basic, Standard and Pro plans, monthly or yearly, are half off. Ends 10 Jan at 11:59 PM PST."
     },
     {
       "kind": "deal",
