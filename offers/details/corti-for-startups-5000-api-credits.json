@@ -1,0 +1,34 @@
+{
+  "summary": "Corti for Startups gives accepted founders up to $5,000 in credits for Corti Models and its speech-to-text, medical coding, text generation and agent APIs, for development, testing and production. The startups page is aimed at pre-seed through Series B companies building AI for critical industries, with a clear product thesis, a working prototype or MVP, and a path to commercialization; the application form itself speaks of early-stage teams building in healthcare.\n\nCorti sets the credit value and approves, denies or revokes grants at its sole discretion. Each eligible entity can receive the grant once. Credits expire 12 months after they are issued, can't be extended, transferred or cashed out, and don't cover Activation Support. No payment method is needed: when credits run out, access is suspended rather than billed.\n\nParticipants must let Corti use their name and logo to identify them as program members while they take part; case studies and press releases need written approval. Corti's terms say it will not use customer data to train or improve AI models provided to other customers unless you opt in through a separate addendum. Processing health data requires a signed data processing addendum or business associate agreement first. No application deadline is stated.",
+  "claim_steps": [
+    "Sign up for Corti Console; the application asks for your console email address.",
+    "Fill in the application form on the Corti for Startups page with your company, funding stage and what you are building, and accept the grant terms.",
+    "Wait for the reply, stated as within two weeks. Credits land in your account the day you are accepted."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://corti.ai/startups",
+      "title": "Corti for Startups | Up to $5,000 in credits",
+      "text": "Up to $5,000, valid for 12 months, usable across any combination of APIs."
+    },
+    {
+      "type": "link",
+      "url": "https://corti.ai/legal/startup-acceleration-program-agreement",
+      "title": "Startup Acceleration Program Agreement | Legal | Corti",
+      "text": "Customer is not required to provide a payment method in order to receive or use Grant Credits."
+    },
+    {
+      "type": "link",
+      "url": "https://corti.ai/legal/master-terms-of-service",
+      "title": "Master Terms of Service",
+      "text": "You acknowledge that Corti will not use Customer Data (including Personal Information and PHI) to train or improve AI models provided to other customers unless you have expressly opted in through a separate Model Training and Improvement Addendum."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/corti-for-startups",
+      "title": "Corti: Corti for Startups",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: clinical AI models plus speech, coding and agent APIs. For pre-seed to Series B startups with a working prototype or MVP. Rolling review, reply within two weeks."
+    }
+  ]
+}

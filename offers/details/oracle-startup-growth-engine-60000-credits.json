@@ -1,0 +1,37 @@
+{
+  "summary": "Oracle Startup Growth Engine gives selected startups USD 5,000 to USD 60,000 in Universal Credits, usable only on Oracle Cloud Infrastructure (OCI). Selected companies may also be offered technical support, one year of Oracle PartnerNetwork Level 1 membership funding, and Oracle Marketplace help; Oracle does not promise these to everyone.\n\nWho can apply: legally registered technology companies with a digital product and a workload to run on OCI. This application form covers EMEA and asks for one EMEA country. Oracle's page looks for a product validated with customers or active pilots. Oracle's launch announcement describes the program as designed for venture-backed companies, but the terms do not list venture funding as a requirement. The form says to have an up-to-date Dealroom profile, and asks for a tax ID, revenue, customer samples and cloud spend. Existing OCI customers may be included with a substantial growth case. Public entities are not eligible.\n\nLimits: Oracle selects companies and amounts at its sole discretion and may change or end the program at any time. Credits last 12 months from the date they are made available; unused credits expire. If the credits run out earlier, the account moves automatically to pay-as-you-go billing at OCI list prices. No resale or cryptocurrency mining. Oracle may name participants as customers in its marketing.\n\nData: the program terms do not say whether inputs are used to train models; cloud use is governed by the Oracle Cloud Services Agreement and, for AI features, the Oracle AI Terms.",
+  "claim_steps": [
+    "Read the program terms on the Oracle Startup Growth Engine page.",
+    "Check that your company has an up-to-date Dealroom profile, which Oracle uses to assess the application.",
+    "Prepare company details, tax ID, funding stage, revenue, customer samples, cloud spend and a short description of the OCI workload.",
+    "Select \"Start your application\" and submit one application per legal entity (about 10 minutes).",
+    "If selected, complete the onboarding and sign any Oracle order document required.",
+    "Use the credits in your OCI account within 12 months, and watch usage: it switches to pay-as-you-go when the credits run out."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.oracle.com/europe/artificial-intelligence/startup-growth-engine/",
+      "title": "Oracle Startup Growth Engine | Build Scale Go to Market | Oracle Europe",
+      "text": "Access credits or other approved incentives to help validate and advance workloads."
+    },
+    {
+      "type": "link",
+      "url": "https://www.oracle.com/europe/artificial-intelligence/startup-growth-engine/terms/",
+      "title": "Oracle Startup Growth Engine Terms and Conditions | Oracle Europe",
+      "text": "The value of Universal Credits available under the Program ranges from USD 5,000 to USD 60,000."
+    },
+    {
+      "type": "link",
+      "url": "https://go.oracle.com/LP=154990?elqCampaignId=679925",
+      "title": "EMEA Startup & Digital Native Growth Engine",
+      "text": "Submission does not guarantee acceptance, eOPN funding, OCI credits, Marketplace support or a specific benefit amount."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/oracle-startup-growth-engine",
+      "title": "Oracle: Oracle Startup Growth Engine",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: for legally registered technology companies that plan to run workloads on OCI. Terms do not require venture backing; amount is at Oracle's discretion. The aicredits.space feed also lists it, at up to $60k. The catalog has only Oracle's $300 trial."
+    }
+  ]
+}
