@@ -1,13 +1,14 @@
-# Verified 2026-12-15 against https://vid.ai/ ("55% off your first month on Starter, Plus and Pro, or 30% off your first year. New customers, then the usual price. Ends Dec 26" / "Code, already applied XMAS55" / "Christmas: 55 % off your first month $26.55 , then $59/mo")
-title: Vid.AI Starter, Plus and Pro — Christmas
+# Verified 2026-12-27 against https://vid.ai/ ("55% off your first month on Starter, Plus and Pro, or 30% off your first year. New customers, then the usual price. Ends Jan 5" / "Code, already applied NEWYEAR55"). The page data gives the sale as 2026-12-27T08:00Z to 2027-01-06T07:59:59Z (5 Jan, 11:59 PM Pacific) and the Starter first payment as $26.55, then $59. Follows the Christmas sale (XMAS55) that ended 26 December.
+title: Vid.AI Starter, Plus and Pro — New Year
 provider: Vid.AI
 category: ai_tool_api
 discount: 55% off your first month, or 30% off your first year
 regular_price: $59/month (Starter)
 deal_price: $26.55 first month (Starter)
-promo_code: XMAS55
+promo_code: NEWYEAR55
 occasion: christmas_new_year
-expiry_date: 2026-12-26
+start_date: 2026-12-27
+expiry_date: 2027-01-05
 source_url: https://vid.ai/
-verified_date: 2026-12-15
-description: AI video generation for YouTube and short-form content. New customers only; the code is already applied and the usual price follows. The page prints no year for Dec 26.
+verified_date: 2026-12-27
+description: AI video generation for YouTube and short-form content. New customers only; the code is already applied and the usual price follows.

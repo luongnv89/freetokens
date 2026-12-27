@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:09:18Z",
+  "generated_at": "2026-12-27T10:43:57Z",
   "count": 473,
   "active_count": 371,
   "expired_count": 102,
@@ -7197,6 +7197,21 @@
     },
     {
       "kind": "deal",
+      "slug": "getgenie-ai-plans",
+      "title": "GetGenie AI plans — Holiday Savings",
+      "provider": "GetGenie AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off GetGenie AI plans",
+      "regular_price": "$10/month (Starter, billed annually)",
+      "deal_price": "$5.00/month (Starter, billed annually)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://www.getgenie.ai/pricing/",
+      "verified_date": "2026-12-27",
+      "description": "AI writing and SEO assistant for WordPress. The 50% cut is on annual billing. The page prints no end date; its countdown ends on 27 Dec (US Eastern) but restarts for 24 hours each time it runs out, so the sale may continue."
+    },
+    {
+      "kind": "deal",
       "slug": "higgsfield-plus-ultra",
       "title": "Higgsfield Plus and Ultra — Christmas",
       "provider": "Higgsfield",
@@ -7310,6 +7325,19 @@
       "source_url": "https://audjust.ai/pricing",
       "verified_date": "2026-12-18",
       "description": "AI audio tool for music generation, editing, looping and song extension. Pro is $210 for the first year instead of $300; applied automatically."
+    },
+    {
+      "kind": "deal",
+      "slug": "invideo-ai-plans",
+      "title": "InVideo AI plans — Christmas sale",
+      "provider": "InVideo",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off (annual plans)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-28",
+      "source_url": "https://invideo.io/pricing",
+      "verified_date": "2026-12-27",
+      "description": "AI video creation platform. The sale is the 75% off the first year of Max and Ultra annual plans. The 50% shown on Starter and Plus annual is their usual annual discount, not part of the sale."
     },
     {
       "kind": "deal",
@@ -8649,6 +8677,20 @@
     },
     {
       "kind": "deal",
+      "slug": "budgetpixel-plans",
+      "title": "BudgetPixel plans — End of Year Sale",
+      "provider": "BudgetPixel",
+      "category": "ai_tool_api",
+      "discount": "20% off any plan (first month, or first year on yearly billing)",
+      "promo_code": "NEWYEAR20",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://budgetpixel.com/pricing",
+      "verified_date": "2026-12-27",
+      "description": "AI image, video and music generator with credit-based pricing. Enter the code at checkout. Credit packs are 10% off with code PACKS10 during the same sale."
+    },
+    {
+      "kind": "deal",
       "slug": "crayo-hobby",
       "title": "Crayo plans — End of Year Sale",
       "provider": "Crayo",
@@ -9669,6 +9711,23 @@
     },
     {
       "kind": "deal",
+      "slug": "vid-ai-plans",
+      "title": "Vid.AI Starter, Plus and Pro — New Year",
+      "provider": "Vid.AI",
+      "category": "ai_tool_api",
+      "discount": "55% off your first month, or 30% off your first year",
+      "regular_price": "$59/month (Starter)",
+      "deal_price": "$26.55 first month (Starter)",
+      "promo_code": "NEWYEAR55",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-27",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://vid.ai/",
+      "verified_date": "2026-12-27",
+      "description": "AI video generation for YouTube and short-form content. New customers only; the code is already applied and the usual price follows."
+    },
+    {
+      "kind": "deal",
       "slug": "vidu-api-credit-packs",
       "title": "Vidu API credit packs — Christmas",
       "provider": "Vidu",
@@ -10217,6 +10276,22 @@
       "source_url": "https://loomacord.com/pricing",
       "verified_date": "2026-12-24",
       "description": "One workspace for AI chat, images, video, voice, code and Office files, using many models. No code needed. Joining by 14 January, 11:59 pm Eastern, locks the price for up to 2 years. From 15 January new members pay $35 for Standard and $60 for Pro; the page gives no later price for Ultra and compares it with $199 in July 2026."
+    },
+    {
+      "kind": "deal",
+      "slug": "reepl-yearly-plans",
+      "title": "Reepl Pro, Premium and Max — New Year offer",
+      "provider": "Reepl",
+      "category": "ai_tool_api",
+      "discount": "50% off yearly plans, or 50% off the first 3 months on monthly plans",
+      "regular_price": "$300/year (Premium)",
+      "deal_price": "$150/year (Premium)",
+      "promo_code": "NEWYEAR2027",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://reepl.io/new-year",
+      "verified_date": "2026-12-27",
+      "description": "AI assistant that drafts LinkedIn, X and Reddit posts in your voice and schedules them. For new accounts and accounts not yet on a paid plan. Yearly plans renew at the discounted price while you stay subscribed; monthly plans return to the normal price after 3 payments. Taxes may apply."
     },
     {
       "kind": "deal",
