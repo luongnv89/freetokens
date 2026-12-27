@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-27T02:26:44Z — 123 of 372 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-27T02:27:27Z — 124 of 371 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -27,16 +27,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/wafer-for-startups-10000-credits.html
 - Summary: Wafer for Startups gives approved startups $1,000 to $10,000 in free credits for Wafer's inference of open models. The program is built around model evaluation: your coding agent runs your evals and shows how open models compare with your current model on quality, latency and cost. Who gets it: Wafer prioritizes venture-backed startups where AI is core to the product, usage is growing quickly, and the team has evals ready to run. The form also lets you choose "No funding". Wafer reviews each application and replies by email. The page does not state how long the credits last or any country limit. Terms: users must be at least 18. Outputs may not be used to train or develop a competing inference or model-hosting service. Wafer may suspend or refuse service to any account at its sole discretion. Data: Wafer's docs say every serverless request uses zero data retention by default, so request and response content is not logged or saved to disk. The terms allow Wafer to process prompts and completions solely as needed to operate, secure and bill the service. Request metadata is kept.
 - Claim steps: Open https://www.wafer.ai/startups. | Fill in the form: work email, company website, one-line description, funding round and total raised, AI usage growth, what would make you switch models, and roughly how many examples are in your evals. | Submit the application and wait for an email from Wafer about next steps. | If approved, you get Wafer credits and a prompt tailored to your evals.
-### Sybil — Free Open-Model Chat and API Until January 1
-- Provider: Sybil
-- Category: api_provider
-- Amount: Free chat and API use of every Sybil model (DeepSeek V4.1 Flash, GLM 5.3 Flash, MiniMax M3.1 Flash and more) until January 1, 2027, 9:00 AM Pacific; free accounts are rate-limited, and new ones may have API access held and get a daily input-token allowance; prompts and responses may be stored
-- Status: active — enrollment deadline: 2026-12-31
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://sybil.com/pricing
-- Page: https://freetokens.custats.info/offers/sybil-free-open-models-api-preview.html
-- Summary: Sybil, run by Manifold Labs, serves open-weight models through web chat and an OpenAI-compatible API. During its preview every available model is free until January 1, 2027 at 9:00 AM Pacific Time. Models include DeepSeek V4.1 Flash 1214 and GLM 5.3 Flash (256K context), MiniMax M3.1 Flash (512K), Nemotron 3.5 Super VL (1M) and gpt-oss 120B. After that there is no free plan: plans start at $20 a month, or prepaid credits from $10. Accounts with no plan and no credits then get a 402 error. Limits: free accounts have a cap on requests per minute and on requests running at once, and free accounts on one network also share a limit. In their first days, new free accounts have extra limits: free API access may not be open yet or may be held (chat still works), there is an input-token allowance per 24 hours, and requests can be refused when shared capacity for new accounts is full. The docs give no figures; responses carry the current ones in X-RateLimit headers. Models that have been idle can take minutes to wake. It is a preview service, and models and availability can change without notice. Data: during the free promotion Sybil may store prompts and responses, and may keep them even after you delete your account, so do not send private data. The Privacy Policy does not say whether stored text is used for training. The terms that apply until January 1, 2027 (dated February 21, 2024) license your content to Sybil for operating, promoting and improving its service and developing new ones, and allow personal, non-commercial use only. The Privacy Policy says the service is only for people 18 and older.
-- Claim steps: Create a Sybil account at sybil.com with email or Google. | Open API keys, name a key and select Create key; copy it, as it is shown only once. | Point an OpenAI-compatible client at https://api.hub.sybil.com/v1 with that key. | Pick a model ID from the models page, such as zai-org/GLM-5.3-Flash.
 ### Sail for Startups — Up to $10,000 in Free Credits
 - Provider: Sail Research
 - Category: startup_program
@@ -1203,6 +1193,25 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/openrouter-lfm-3-1-7b-free.html
 - Summary: LiquidAI's LFM3-1.7B is listed on OpenRouter as a free variant (liquid/lfm-3-1.7b:free), served by Liquid at $0 per prompt and completion token, with a 262,144-token context and up to 8,192 completion tokens. Free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased. OpenRouter notes prompts and outputs may be retained and used by the provider.
 - Claim steps: Create an OpenRouter account and an API key | Call the model id liquid/lfm-3-1.7b:free via the OpenRouter API
+### INTELLECT-4 Free (OpenRouter)
+- Provider: OpenRouter
+- Category: api_provider
+- Amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits); prompts are retained and used for training
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://openrouter.ai/prime-intellect/intellect-4:free
+- Page: https://freetokens.custats.info/offers/openrouter-intellect-4-free.html
+- Summary: OpenRouter serves INTELLECT-4 (free), Prime Intellect's 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, at $0 for prompt and completion tokens. It has a 1,048,576-token context window, up to 131,072 completion tokens, tool calling and structured outputs. OpenRouter's :free limits apply: 20 requests per minute, and 50 requests per day (1,000 per day once at least 10 credits have been purchased). OpenRouter marks this free endpoint as retaining prompts and training on them, so do not send private code or secrets; if your OpenRouter privacy settings opt out of training on free models, requests are not routed to it. It is served by one provider, Prime Intellect, and is not currently available through EU in-region routing. The page states no end date. The paid variant is a separate model ID.
+- Claim steps: Sign up for or sign in to OpenRouter and create an API key. | Call the model ID prime-intellect/intellect-4:free (keep the :free suffix; the ID without it is paid). | Stay within 20 requests per minute and 50 requests per day, or 1,000 per day after purchasing at least 10 credits.
+### GLM 5.3 Free (OpenRouter)
+- Provider: OpenRouter
+- Category: api_provider
+- Amount: Free z-ai/glm-5.3:free inference at $0 prompt and completion (1,048,576-token context, up to 943,718 completion tokens; Z.ai reasoning model for software engineering and long-horizon agent tasks)
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-25 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints
+- Page: https://freetokens.custats.info/offers/openrouter-glm-5-3-free.html
+- Summary: OpenRouter lists Z.ai: GLM 5.3 (free) as z-ai/glm-5.3:free, served by one endpoint (Decart) at $0 per prompt and completion token, with a 1,048,576-token context and up to 943,718 completion tokens. OpenRouter describes GLM-5.3 as a large-scale reasoning model from Z.ai built for complex software engineering and long-horizon agent tasks.
 
 ## Community offers (not verified by freetokens)
 
