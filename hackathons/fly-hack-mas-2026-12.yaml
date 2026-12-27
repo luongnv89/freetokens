@@ -9,6 +9,7 @@ end_date: 2027-01-01
 registration_deadline: null
 themes: ["Build a personal agent with Fly.io"]
 prizes: {"lines": ["The Grand Prize — $2,500", "Second Place — $1,500", "The Ugliest Sweater Award — $1,000", "Partner Prizes — $1,500 — From Box.", "Apple AirPods Pro 3 — From Pinecone.", "M5Stack StopWatch — From WorkOS.", "Deepgram Startup Program — Acceptance into the program, from Deepgram.", "Limited-edition stickers for the top 100 entries!"], "total": "unknown"}
+credits: "Your hackathon compute is on us with Fly's Free plan … Special challenge winners get credits and more."
 eligibility: "Developers everywhere are welcome, and you can submit multiple projects. … the Hackathon is not open to individuals residing in, or submissions originating from, the following jurisdictions: Cuba … Iran … North Korea … Syria … Russia … Belarus … Venezuela … Afghanistan … Iraq … Libya …"
 existing_work_rule: "Your project must be built during Hack-mas."
 source_url: https://fly.io/hackmas/

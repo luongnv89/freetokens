@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:46:25Z",
+  "generated_at": "2026-12-27T10:00:05Z",
   "count": 473,
   "active_count": 371,
   "expired_count": 102,
@@ -10388,6 +10388,7 @@
         ],
         "total": "unknown"
       },
+      "credits": "Your hackathon compute is on us with Fly's Free plan … Special challenge winners get credits and more.",
       "verified_at": "2026-12-27"
     },
     {
@@ -10722,9 +10723,9 @@
       ],
       "prizes": {
         "lines": [
-          "Build a Subnet — 1st Place: $7,000 USD + Bitstarter Incubation Fast Track",
-          "2nd Place: $2,000 USD + Bitstarter Incubation Fast Track",
-          "3rd Place: $1,000 USD + Bitstarter Incubation Fast Track",
+          "Build a Subnet — 1st Place: $7,000 USD + Bitstarter Incubation Fast Track*",
+          "2nd Place: $2,000 USD + Bitstarter Incubation Fast Track*",
+          "3rd Place: $1,000 USD + Bitstarter Incubation Fast Track*",
           "Community Prizes (10 winners): $100 USD each ($1,000 USD total)",
           "Developer Tools & Infrastructure — 1st Place: $1,500 USD · 2nd Place: $1,000 USD · Community Prizes (5 winners): $100 USD each ($500 USD total)",
           "Build with Bittensor Subnets — 1st Place: $1,500 USD · 2nd Place: $1,000 USD · Community Prizes (5 winners): $100 USD each ($500 USD total)"
@@ -10999,7 +11000,7 @@
         ],
         "total": "€12,000 Total Prize Pool"
       },
-      "credits": "OpenAI API credits for every team",
+      "credits": "OpenAI API credits for every team … complimentary access to: OpenAI's latest models, Codex and agent tooling … AWS cloud infrastructure",
       "verified_at": "2026-12-27"
     },
     {
