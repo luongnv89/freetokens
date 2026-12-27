@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-27T04:01:37Z — 129 of 371 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-27T04:09:18Z — 129 of 371 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -153,7 +153,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://wiro.ai/startups
 - Page: https://freetokens.custats.info/offers/wiro-for-startups-5000-credits.html
-- Summary: Wiro for Startups gives approved startups up to $5,000 in Wiro API credits, placed by a human reviewer into one of three tiers: Ignition ($200, pre-revenue startups and hobbyists), Velocity ($1,000, funded teams shipping to production) and Hyperdrive ($5,000, live products with real monthly AI spend). The page asks for a company or a product with users behind it, and says Wiro replies within 24 hours. Nothing charges automatically and there is no subscription behind the grant; after the credits, you top up at list prices.
+- Summary: Wiro for Startups gives approved startups up to $5,000 in Wiro API credits, placed by a human reviewer into one of three tiers: Ignition ($200, registered startups with a live product), Velocity ($1,000, funded teams shipping to production) and Hyperdrive ($5,000, live products with real monthly AI spend). The page asks for a company or a product with users behind it, and says Wiro replies within 24 hours. Nothing charges automatically and there is no subscription behind the grant; after the credits, you top up at list prices.
 - Claim steps: Sign up for a Wiro account with your own email, your work email if you have one | On wiro.ai/startups press Apply; the chat opens with the questions already in it | Say where the product is today and name the models and the feature you will build with them | A person reviews the application and places you in a tier ($200, $1,000 or $5,000 in credits)
 ### Wafer for Startups — $1,000 to $10,000 in Inference Credits
 - Provider: Wafer
@@ -562,7 +562,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-27 — review_status=unverified · verification=social_proof · signup=required
 - Source: https://siliconflow.cn/pricing
 - Page: https://freetokens.custats.info/offers/siliconflow-free-models.html
-- Summary: SiliconFlow's API pricing page marks selected models free. Free examples include tencent/Hunyuan-MT-7B and PaddlePaddle/PaddleOCR-VL-1.5 (chat input/output), BAAI bge-m3 / bge-reranker-v2-m3 / bge-large-zh-v1.5 / bge-large-en-v1.5 (embedding/reranker models), Kwai-Kolors/Kolors (image), and XingChenAGI XingChenGSR-V1.0 / XingChenASR-V3.2 / XingChenASR-V3.2-Ultra / XingChenASR-Diarize-V3.0 and FunAudioLLM/SenseVoiceSmall (speech). Qwen/Qwen3-ASR-1.7B is paid, currently listed at ¥0.00022 per audio second, and is not a free-model example. Historical checks also removed GLM-Z1-9B-0414 from the free examples.
+- Summary: SiliconFlow's API pricing page marks selected models free. Free examples include tencent/Hunyuan-MT-7B and PaddlePaddle/PaddleOCR-VL-1.5 (chat input/output), BAAI bge-m3 / bge-reranker-v2-m3 / bge-large-zh-v1.5 / bge-large-en-v1.5 (embedding/reranker models), Kwai-Kolors/Kolors (image), and FunAudioLLM/SenseVoiceSmall (speech). Qwen/Qwen3-ASR-1.7B is paid, currently listed at ¥0.00022 per audio second, and is not a free-model example. Historical checks also removed GLM-Z1-9B-0414 from the free examples.
 - Claim steps: Sign in to SiliconFlow Cloud. | Choose a model marked 免费/free in the current API pricing catalog. Qwen/Qwen3-ASR-1.7B is paid; do not select it expecting free speech recognition. | Use the selected free model through SiliconFlow's API; recheck the model's current price before making requests.
 ### SiliconFlow — $1 Signup Credits
 - Provider: SiliconFlow
@@ -592,7 +592,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://www.sensenova.cn/token-plan
 - Page: https://freetokens.custats.info/offers/sensenova-token-plan-free-beta.html
-- Summary: SenseNova's Token Plan page lists a Free · 公测 (public beta) plan at ¥0 per month, labelled 限时放量 (time-limited expanded volume). It covers SenseNova 6.9 Flash and SenseNova U1.6 Lite, supports up to 20 API keys, and the page says the plan is completely free during the public beta while paid tiers are coming soon. No quota, rate limit, or end date is published.
+- Summary: SenseNova's Token Plan page lists a Free · 公测 (public beta) plan at ¥0 per month, labelled 限时放量 (time-limited expanded volume). It covers SenseNova 6.9 Flash and SenseNova U1.6 Lite, supports up to 20 API keys, and the page says the plan is completely free during the public beta while paid tiers are coming soon. The platform docs give a general-pool quota of 120,000 credits per rolling 5 hours and 1,200,000 per rolling week. No rate limit or end date is published.
 - Claim steps: Open the SenseNova Token Plan page | Click 立即开始 on the Free · 公测 plan to go to the console API keys page | Sign in or register and create an API key
 ### SCNet MaaS New-User Pack — 10M GLM-5.3-Flash Tokens
 - Provider: SCNet
