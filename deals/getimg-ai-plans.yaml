@@ -1,13 +1,12 @@
-# Verified 2026-12-25 against https://getimg.ai/pricing ("Holiday offer: 25% off your first payment"); prices and terms from https://getimg.ai/blog/getimg-ai-holiday-offer-2026 ("The getimg.ai holiday offer takes 25% off your first payment on any plan: the first month if you pay monthly, or the whole first year if you pay yearly." / "Entry $15 $11.25 $180 $135"). The blog post still says "until December 24, 2026", but the pricing page data for the running offer has endsAt 1798358340 (2026-12-27T07:59:00Z), so the last full day is 26 Dec (US Pacific).
-title: getimg.ai plans — Holiday offer
+# Verified 2026-12-27 against https://getimg.ai/pricing ("New Year offer: 25% off your first payment"; rendered in the EU: Entry "€16 €12 /month for the first month, then €16 monthly, incl. tax", yearly "€144 for the first year, then €192 yearly"). The page data for this offer ("new-year-2027") has endsAt 1798808340 (2027-01-01T12:59:00Z, 04:59 US Pacific), so the last full day is 31 Dec. US prices from https://getimg.ai/blog/getimg-ai-holiday-offer-2026, the same 25% discount in December: "Entry $15 $11.25 $180 $135"; the pricing page data still lists Entry at $15 USD a month.
+title: getimg.ai plans — New Year offer
 provider: getimg.ai
 category: ai_tool_api
 discount: 25% off your first payment on any plan
 regular_price: $15/month or $180/year (Entry)
 deal_price: $11.25 first month or $135 first year
 occasion: christmas_new_year
-start_date: 2026-12-08
-expiry_date: 2026-12-26
+expiry_date: 2026-12-31
 source_url: https://getimg.ai/pricing
-verified_date: 2026-12-25
-description: Creative AI studio for image, video, music and speech generation. Covers Entry, Core, Plus and Ultra; applied automatically at checkout for new subscriptions, not upgrades. The offer was announced until 24 Dec and still runs on the pricing page, whose data ends it on 26 Dec, 23:59 US Pacific.
+verified_date: 2026-12-27
+description: Creative AI studio for image, video, music and speech generation. The discount covers the first month on monthly billing or the first year on yearly billing, then the regular price applies. It follows the holiday offer, which was for new subscriptions and not upgrades. Prices are for the US, before tax. The page data ends the offer early on 1 Jan (04:59 US Pacific), so 31 Dec is the last full day.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:43:57Z",
+  "generated_at": "2026-12-27T18:17:14Z",
   "count": 473,
   "active_count": 371,
   "expired_count": 102,
@@ -7184,6 +7184,21 @@
     },
     {
       "kind": "deal",
+      "slug": "cutfac-licenses",
+      "title": "Cutfac one-time licenses — year-end sale",
+      "provider": "Cutfac",
+      "category": "ai_tool_api",
+      "discount": "40% off one-time licenses, applied automatically",
+      "regular_price": "$49 one-time",
+      "deal_price": "$29.40 one-time",
+      "occasion": "other",
+      "expiry_date": "2026-12-27",
+      "source_url": "https://cutfac.com/pricing",
+      "verified_date": "2026-12-27",
+      "description": "Mac app that makes short-form videos with your coding agent (Claude Code, Codex or OpenCode). The sale ended early, on 27 Dec, when Cutfac replaced one-time licenses with subscriptions."
+    },
+    {
+      "kind": "deal",
       "slug": "framemux-annual-plans",
       "title": "FrameMux annual plans — Christmas Special",
       "provider": "FrameMux",
@@ -7737,21 +7752,6 @@
     },
     {
       "kind": "deal",
-      "slug": "cutfac-licenses",
-      "title": "Cutfac one-time licenses — year-end sale",
-      "provider": "Cutfac",
-      "category": "ai_tool_api",
-      "discount": "40% off one-time licenses, applied automatically",
-      "regular_price": "$49 one-time",
-      "deal_price": "$29.40 one-time",
-      "occasion": "other",
-      "expiry_date": "2026-12-31",
-      "source_url": "https://cutfac.com/pricing",
-      "verified_date": "2026-12-17",
-      "description": "Mac app that makes short-form videos with your coding agent (Claude Code, Codex or OpenCode). One-time licenses end Dec 31 (KST); subscriptions start Jan 1."
-    },
-    {
-      "kind": "deal",
       "slug": "cyberlink-promeo",
       "title": "Promeo — Year End Sale",
       "provider": "CyberLink",
@@ -7852,6 +7852,21 @@
       "source_url": "https://fish.audio/plan/",
       "verified_date": "2026-12-22",
       "description": "AI text to speech and voice cloning. Covers the Plus, Pro and Max plans billed yearly. Prices are in EUR because the page was read from France."
+    },
+    {
+      "kind": "deal",
+      "slug": "getimg-ai-plans",
+      "title": "getimg.ai plans — New Year offer",
+      "provider": "getimg.ai",
+      "category": "ai_tool_api",
+      "discount": "25% off your first payment on any plan",
+      "regular_price": "$15/month or $180/year (Entry)",
+      "deal_price": "$11.25 first month or $135 first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://getimg.ai/pricing",
+      "verified_date": "2026-12-27",
+      "description": "Creative AI studio for image, video, music and speech generation. The discount covers the first month on monthly billing or the first year on yearly billing, then the regular price applies. It follows the holiday offer, which was for new subscriptions and not upgrades. Prices are for the US, before tax. The page data ends the offer early on 1 Jan (04:59 US Pacific), so 31 Dec is the last full day."
     },
     {
       "kind": "deal",
@@ -10111,6 +10126,22 @@
       "source_url": "https://scifig.ai/pricing",
       "verified_date": "2026-12-22",
       "description": "AI scientific figure generator for researchers. Plus is $201.6 and Pro $288 for the first year. Renewals bill at the regular price; not combinable with the education discount."
+    },
+    {
+      "kind": "deal",
+      "slug": "sleek-pro-yearly",
+      "title": "Sleek Pro yearly — New Year sale",
+      "provider": "Sleek",
+      "category": "ai_tool_api",
+      "discount": "59% off Pro for a year",
+      "regular_price": "$360/year",
+      "deal_price": "$149/year",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-27",
+      "expiry_date": "2027-01-10",
+      "source_url": "https://sleek.design/",
+      "verified_date": "2026-12-27",
+      "description": "AI designer for iOS and Android app screens, with export to Figma or code. The pricing page says Pro renews at $149, not $360. The sale also adds 20,000 bonus credits, and cuts Starter yearly from $240 to $119. Payments are final, so there are no refunds except where the law requires them."
     },
     {
       "kind": "deal",

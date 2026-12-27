@@ -1,4 +1,4 @@
-# Verified 2026-12-17 against https://cutfac.com/pricing ("One-time purchases end Dec 31 (KST)." / Pro "$29.40 $49 once" / "40% off, applied automatically") and https://cutfac.com/ ("40% off through Dec 31 (KST). Pay once, from $29.40.")
+# Checked 2026-12-27: https://cutfac.com/pricing no longer sells one-time licenses. It lists only "Monthly $29 /month" and "Yearly Save 28% $20.75 /month", and says of past buyers: "One-time licenses still cover the same number of Macs and include a year of updates." The page script starts the subscriptions at 2026-12-28T00:00:00+09:00 (27 Dec, 15:00 UTC), so the sale ended before the stated Dec 31 (KST). Verified 2026-12-17 as "One-time purchases end Dec 31 (KST)." / Pro "$29.40 $49 once" / "40% off, applied automatically".
 title: Cutfac one-time licenses — year-end sale
 provider: Cutfac
 category: ai_tool_api
@@ -6,7 +6,7 @@ discount: 40% off one-time licenses, applied automatically
 regular_price: $49 one-time
 deal_price: $29.40 one-time
 occasion: other
-expiry_date: 2026-12-31
+expiry_date: 2026-12-27
 source_url: https://cutfac.com/pricing
-verified_date: 2026-12-17
-description: Mac app that makes short-form videos with your coding agent (Claude Code, Codex or OpenCode). One-time licenses end Dec 31 (KST); subscriptions start Jan 1.
+verified_date: 2026-12-27
+description: Mac app that makes short-form videos with your coding agent (Claude Code, Codex or OpenCode). The sale ended early, on 27 Dec, when Cutfac replaced one-time licenses with subscriptions.
