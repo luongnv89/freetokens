@@ -1,0 +1,15 @@
+# Verified 2026-12-27 against https://luma.com/x8j5yv7s via https://api.lu.ma/url?url=x8j5yv7s (source_url; "Schedule, Sunday Jan 10, Eastern time"; "Prizes (one prize per team, regardless of team size)", hardware only, no cash or total stated; themes are the page's build brief; "150 places, rolling acceptance"; registration open, needs approval, no deadline stated) and https://builderbase.com/event/dell-x-nvidia-ai-hackathon-miami, the full-details page it links to (existing-work rule)
+title: "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 -- Miami"
+organizer: "Dell Technologies and NVIDIA"
+url: https://luma.com/x8j5yv7s
+format: in-person
+location: {"city": "Miami", "country": "United States", "region": "north-america"}
+start_date: 2027-01-10
+end_date: 2027-01-10
+registration_deadline: null
+themes: ["Build an always-on agent for work"]
+prizes: {"lines": ["1st: Dell Pro Max with GB10", "2nd: Dell 14\" portable monitor (P1425)", "3rd: Dell keyboard and mouse"], "total": "unknown"}
+eligibility: "In person only, 18+. Free for accepted builders, food and drinks included … Teams of 2 to 5, everyone registers individually. Solo builders get matched in the morning … 150 places, rolling acceptance"
+existing_work_rule: "Build on the day … On site, on the provided GB10. Scaffolds and libraries are fine; anything substantially pre-built is disqualified."
+source_url: https://luma.com/x8j5yv7s
+verified_at: 2026-12-27

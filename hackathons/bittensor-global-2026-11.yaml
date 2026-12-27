@@ -1,0 +1,15 @@
+# Verified 2026-12-27 against https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon, fetched with curl (source_url; "Dates: 27 November – 19 January 2027 All schedules and deadlines are in UTC+8."; "compete for a $17,000 total prize pool!"; registration shown as live, "23 days left", closing with submissions on Jan 19; themes are the three track names; the lines for tracks 2 and 3 join their places in page order; the proposal and prototype checkpoints listed for December have passed, the submission window has not)
+title: "2026 Bittensor Global Hackathon"
+organizer: "Federation"
+url: https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon
+format: online
+location: null
+start_date: 2026-11-27
+end_date: 2027-01-19
+registration_deadline: 2027-01-19
+themes: ["Build a Subnet", "Developer Tools & Infrastructure", "Build with Bittensor Subnets"]
+prizes: {"lines": ["Build a Subnet — 1st Place: $7,000 USD + Bitstarter Incubation Fast Track", "2nd Place: $2,000 USD + Bitstarter Incubation Fast Track", "3rd Place: $1,000 USD + Bitstarter Incubation Fast Track", "Community Prizes (10 winners): $100 USD each ($1,000 USD total)", "Developer Tools & Infrastructure — 1st Place: $1,500 USD · 2nd Place: $1,000 USD · Community Prizes (5 winners): $100 USD each ($500 USD total)", "Build with Bittensor Subnets — 1st Place: $1,500 USD · 2nd Place: $1,000 USD · Community Prizes (5 winners): $100 USD each ($500 USD total)"], "total": "$17,000 total prize pool"}
+eligibility: "Open worldwide to builders aged 18+, subject to local laws and sanctions. Organizers, judges, and host staff are not eligible for prizes. … 1–5 members per team."
+existing_work_rule: "Allowed only with clear disclosure in your README and submission form. Judges will evaluate only new code, features, or subnet/testnet work built during the hackathon. Previously awarded hackathon projects are not eligible without substantial new development."
+source_url: https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon
+verified_at: 2026-12-27
