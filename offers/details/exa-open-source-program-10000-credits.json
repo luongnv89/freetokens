@@ -1,0 +1,37 @@
+{
+  "summary": "Exa for Open Source gives selected open-source projects Exa API credits of up to $10,000 per project per month. Exa may also offer select projects cash grants of up to $1,000 per month, at its sole discretion.\n\nWho can apply: maintainers of a public GitHub repository with an OSI-approved license. Forks, archived and disabled repositories do not qualify. There is no minimum number of stars or commits. Exa looks at project size, contribution frequency and growth, reviews every application, and picks projects and amounts at its discretion.\n\nLimits: credits expire one month after they are added and do not carry over. Exa may renew an award each month, but renewal is not guaranteed, and it may reduce or revoke unused credits at any time. Credits cover Exa API usage only and cannot be sold, transferred or used to resell API access. The credit balance is not a spending cap: if paid usage is enabled, you pay for usage the credits do not cover.\n\nWhat you owe: while in the program, name Exa as a sponsor in the project's main README with the custom link Exa provides, and disclose the free credits in any public recommendation of Exa. Where a default web search provider is relevant and you can honestly recommend Exa, the terms ask you to recommend it as the default.\n\nData: Exa's privacy policy says query data is used to improve its products, including by training and fine-tuning models, and asks users not to put personal information in queries. Exa's docs list Zero Data Retention only for Growth and Enterprise plans.",
+  "claim_steps": [
+    "Check that your GitHub repository is public, has an OSI-approved license, and is not a fork, archived or disabled.",
+    "Open https://exa.ai/oss and log in or sign up for an Exa account.",
+    "Fill in the form: your name and role, the repository URL, how you plan to use the credits and cash grant, and whether you want to integrate Exa.",
+    "Read and accept the program terms and Exa Terms of Service, then apply.",
+    "If selected, Exa adds the credits to your Exa team and emails you the amount.",
+    "Add Exa as a sponsor in the project's main README with the link Exa provides."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://exa.ai/oss",
+      "title": "Exa for Open Source",
+      "text": "Up to $10,000 in Exa API credits per project, per month"
+    },
+    {
+      "type": "link",
+      "url": "https://exa.ai/oss/terms",
+      "title": "Exa for Open Source Program Terms",
+      "text": "Credits expire one month after they are added, on the same day of the following month or, if that month is shorter, on its last day. Unused credits do not carry over. Exa may renew an award each month, but renewal is not guaranteed."
+    },
+    {
+      "type": "link",
+      "url": "https://exa.ai/privacy-policy",
+      "title": "Exa Privacy Policy",
+      "text": "Query Data is used to improve our products and technology, including by training and fine-tuning models that power our Services"
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/exa-for-open-source",
+      "title": "Exa: Exa for Open Source",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: for maintainers of a public GitHub repository with an OSI-approved license, no minimum commits or stars. Application based; amount depends on project size and activity. Separate from the catalog's exa-free-tier and exa-startup-program."
+    }
+  ]
+}

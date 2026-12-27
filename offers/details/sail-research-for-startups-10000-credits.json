@@ -1,0 +1,35 @@
+{
+  "summary": "Sail for Startups gives approved startups up to $10,000 in free credits. One balance covers both Sail's pay-per-token inference API for open models and Sailboxes, its cloud VMs for agents. The program also includes a shared Slack channel with the Sail team, founder events and swag; coworking at the Sail office is by approval.\n\nWho can apply: bootstrapped and funded startups building with Sail. The team reviews every application individually. Applying does not guarantee approval or the maximum amount. The page does not state how long the credits last or any country limit.\n\nTerms: users must be at least 18. Sail's pricing page says free credits can be used across all Sail products. Sail will not use your name or logo in marketing without prior written consent.\n\nData: Sail's terms say it will not use inputs or outputs to train or improve AI models, except with your express opt-in consent or to provide the service at your direction. Sail may store responses, and the terms say this storage cannot currently be disabled.",
+  "claim_steps": [
+    "Create a Sail account; the application asks for your Sail account email.",
+    "Open https://www.sailresearch.com/startups and complete the application (about 6 minutes).",
+    "Tell Sail about your company and how you will use Sail.",
+    "If approved, Sail adds the credits to your account and notifies you by email."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.sailresearch.com/startups",
+      "title": "Sail for Startups | Sail Research",
+      "text": "The program offers up to $10,000 in free credits; applying does not guarantee approval or the maximum amount."
+    },
+    {
+      "type": "link",
+      "url": "https://www.sailresearch.com/pricing",
+      "title": "Pricing | Sail Research",
+      "text": "All credits, including paid, promotional bonus, and free credits, can be used across all Sail products."
+    },
+    {
+      "type": "link",
+      "url": "https://www.sailresearch.com/terms",
+      "title": "Terms of Service | Sail Research",
+      "text": "Sail will not use Customer Data (including Inputs and Outputs) to train, fine-tune, or improve any artificial intelligence or machine-learning model, except (a) with Customer’s express opt-in consent"
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/sail-research-for-startups",
+      "title": "Sail Research: Sail for Startups",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: up to $10,000 shared between an OpenAI- and Anthropic-compatible inference API and Sailboxes. Apply with your Sail account email. Different from the catalog's $5 monthly credit (sail-research-free-monthly-credits)."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "summary": "Sybil, run by Manifold Labs, serves open-weight models through web chat and an OpenAI-compatible API. During its preview every available model is free until January 1, 2027 at 9:00 AM Pacific Time. Models include DeepSeek V4.1 Flash 1214 and GLM 5.3 Flash (256K context), MiniMax M3.1 Flash (512K), Nemotron 3.5 Super VL (1M) and gpt-oss 120B.\n\nAfter that there is no free plan: plans start at $20 a month, or prepaid credits from $10. Accounts with no plan and no credits then get a 402 error.\n\nLimits: free accounts have a cap on requests per minute and on requests running at once, and free accounts on one network also share a limit. The docs give no figures; responses carry the current ones in X-RateLimit headers. Models that have been idle can take minutes to wake. It is a preview service, and models and availability can change without notice.\n\nData: during the free promotion Sybil may store prompts and responses, and may keep them even after you delete your account, so do not send private data. The Privacy Policy does not say whether stored text is used for training. The terms that apply until January 1, 2027 (dated February 21, 2024) license your content to Sybil for operating, promoting and improving its service and developing new ones, and allow personal, non-commercial use only. The Privacy Policy says the service is only for people 18 and older.",
+  "claim_steps": [
+    "Create a Sybil account at sybil.com with email or Google.",
+    "Open API keys, name a key and select Create key; copy it, as it is shown only once.",
+    "Point an OpenAI-compatible client at https://api.hub.sybil.com/v1 with that key.",
+    "Pick a model ID from the models page, such as zai-org/GLM-5.3-Flash."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://sybil.com/pricing",
+      "title": "Pricing | Sybil",
+      "text": "Usage is free until January 1, 2027 at 9:00 AM Pacific Time. From then, a plan or credits pay for usage; there is no free plan."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.sybil.com/guides/billing",
+      "title": "Billing & Credits | Sybil Documentation",
+      "text": "Every model is free, in chat and from the API."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.sybil.com/guides/errors",
+      "title": "Errors & Limits | Sybil Documentation",
+      "text": "a rate limit on requests per minute, and a limit on requests running at once. Subscribing or adding credits lifts it."
+    },
+    {
+      "type": "link",
+      "url": "https://sybil.com/privacy",
+      "title": "Sybil's Privacy Policy",
+      "text": "While a free promotion is running, Sybil may store the prompts and responses of requests that are not paid for, such as requests covered by free promotional usage, made through the API or in chat on sybil.com."
+    },
+    {
+      "type": "link",
+      "url": "https://sybil.com/terms",
+      "title": "Sybil's Terms of Service",
+      "text": "Before then, usage is free as a promotion. There is no free plan after billing starts."
+    }
+  ]
+}
