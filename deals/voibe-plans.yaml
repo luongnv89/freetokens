@@ -1,13 +1,13 @@
-# Verified 2026-11-29 against https://www.getvoibe.com/pricing ("Black Friday: up to 50% off every plan. 52 of 100 spots left." / Voibe Dictation "$99.50 one time $199 Black Friday: save 50%" / lifetime checkout code BFCM26LTD, monthly and annual code BFCM26) and the vendor article at https://www.getvoibe.com/resources/best-black-friday-ai-saas-deals-2026/ ("It takes 25% off every plan until Cyber Monday, 30 November 2026.")
-title: Voibe plans — Black Friday
+# Verified 2026-12-28 against https://www.getvoibe.com/pricing ("Holiday offer 40% off Every Dictation and Work plan Ends January 3 The discount stays on when you renew. Coupon code HOLIDAYS40" / Voibe Dictation "$59.40 / year $99 Save 40%" / Voibe Work "$89.40 / year $149 Save 40%"). The countdown ends at 2027-01-04T07:59:00Z, 3 Jan, 11:59 PM Pacific. The page's price data has the lifetime seats at 119.4 (was 199) and 239.4 (was 399).
+title: Voibe Dictation and Work — Holiday offer
 provider: Voibe
 category: ai_tool_api
-discount: Up to 50% off every plan; lifetime half price (first 100 buyers)
-regular_price: $199 one-time (Dictation lifetime)
-deal_price: $99.50 one-time (Dictation lifetime)
-promo_code: BFCM26LTD
-occasion: black_friday
-expiry_date: 2026-11-30
+discount: 40% off every Dictation and Work plan; the discount stays on when you renew
+regular_price: $99/year (Dictation)
+deal_price: $59.40/year (Dictation)
+promo_code: HOLIDAYS40
+occasion: christmas_new_year
+expiry_date: 2027-01-03
 source_url: https://www.getvoibe.com/pricing
-verified_date: 2026-11-29
-description: AI dictation and meeting notes for Mac and Windows. The code BFCM26LTD covers the lifetime plans; monthly and annual plans use BFCM26. Limited to the first 100 buyers.
+verified_date: 2026-12-28
+description: AI dictation and meeting notes for Mac and Windows, priced per seat. Covers monthly, annual and one-time lifetime plans. Voibe Work is $89.40 a year instead of $149. The code is applied at checkout.
