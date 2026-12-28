@@ -1,5 +1,5 @@
 {
-  "summary": "Cohere evaluation/trial keys are free for testing and proofs of concept, limited to 1,000 API calls per month with Chat models at 20 requests per minute. Official pricing explicitly says trial keys are not permitted for production or commercial purposes. When an account is created, a Trial API key is automatically created and available on the dashboard/API Keys page. Production access is paid and requires the Go to Production workflow.",
+  "summary": "Cohere trial keys are free for testing and proofs of concept, limited to 1,000 API calls per month with Chat models at 20 requests per minute. Official pricing explicitly says trial keys are not permitted for production or commercial purposes. When an account is created, a Trial API key is automatically created and available on the dashboard/API Keys page. Production access is paid and requires the Go to Production workflow.",
   "claim_steps": [
     "Sign up at https://dashboard.cohere.com.",
     "Retrieve the automatically created Trial API key from the dashboard or API Keys page.",
@@ -22,8 +22,8 @@
     {
       "type": "link",
       "url": "https://cohere.com/pricing",
-      "title": "Pricing | Secure and Scalable Enterprise AI | Cohere",
-      "text": "API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes."
+      "title": "Automatically created Trial API key",
+      "text": "When an account is created, we automatically create an Trial API key for you."
     }
   ]
 }
