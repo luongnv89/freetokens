@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:30:36Z",
+  "generated_at": "2026-12-28T02:53:36Z",
   "count": 483,
   "active_count": 377,
   "expired_count": 106,
@@ -7430,6 +7430,22 @@
     },
     {
       "kind": "deal",
+      "slug": "higgsfield-plus-ultra",
+      "title": "Higgsfield Plus and Ultra — New Year",
+      "provider": "Higgsfield",
+      "category": "ai_tool_api",
+      "discount": "Up to 69% off premium plans",
+      "regular_price": "$387/mo (Ultra, 9,000 credits)",
+      "deal_price": "$119/mo billed yearly (Ultra, 9,000)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-28",
+      "expiry_date": "2026-12-29",
+      "source_url": "https://higgsfield.ai/",
+      "verified_date": "2026-12-28",
+      "description": "AI video and image generator. Plus is $30/mo billed yearly against a $59/mo list price. Prices are for customers in the United States and can differ elsewhere. Subscriptions renew automatically at Higgsfield's then-current fee."
+    },
+    {
+      "kind": "deal",
       "slug": "designs-ai-plus",
       "title": "Designs.ai Plus — 50% off",
       "provider": "Designs.ai",
@@ -10099,6 +10115,22 @@
       "source_url": "https://dictiq.app/licence/",
       "verified_date": "2026-12-17",
       "description": "Dictation for Windows and Mac that turns speech into text on your PC or Mac with downloaded language models. The code is for copies bought from the site; the Microsoft Store needs no code."
+    },
+    {
+      "kind": "deal",
+      "slug": "krea-yearly-plans",
+      "title": "Krea yearly plans — New Year's Sale",
+      "provider": "Krea",
+      "category": "ai_tool_api",
+      "discount": "Up to 70% off yearly plans (Max 70%, Pro 50%, Business 52%)",
+      "regular_price": "Pro $42/month, billed yearly",
+      "deal_price": "Pro $21/month, billed yearly",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-28",
+      "expiry_date": "2027-01-10",
+      "source_url": "https://www.krea.ai/christmas",
+      "verified_date": "2026-12-28",
+      "description": "AI image and video generation platform. The sale covers Pro, Max ($28 instead of $94 a month) and Business ($24 instead of $50) when you start a yearly plan or switch from monthly to yearly. Basic is not included. Krea's terms renew plans at the then-current non-promotional rate."
     },
     {
       "kind": "deal",
