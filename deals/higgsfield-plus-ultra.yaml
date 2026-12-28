@@ -1,12 +1,13 @@
-# Verified 2026-12-25 against https://higgsfield.ai/ ("Christmas Sale Up to 70% off Save on premium plans until Dec 27"); prices from https://higgsfield.ai/pricing.md (Ultra, 9,000 credits: "$115/mo, billed $1,380 yearly (list price $387/mo)"). The page data ends the sale at 2026-12-28T00:00:00Z. This replaces the 69% sale that ran to Dec 24.
-title: Higgsfield Plus and Ultra — Christmas
+# Verified 2026-12-28 against https://higgsfield.ai/ ("New Year Sale Up to 69% off Save on premium plans until Dec 29"); prices from https://higgsfield.ai/pricing.md (Ultra, 9,000 credits: "$119/mo, billed $1,428 yearly (list price $387/mo)"). The page data runs the sale from 2026-12-28T00:00:00Z to 2026-12-30T00:00:00Z. This follows the 70% Christmas sale that ran to Dec 27. An archived pricing.md of 2026-12-11 has this Ultra plan at $150/mo billed yearly.
+title: Higgsfield Plus and Ultra — New Year
 provider: Higgsfield
 category: ai_tool_api
-discount: Up to 70% off premium plans
+discount: Up to 69% off premium plans
 regular_price: $387/mo (Ultra, 9,000 credits)
-deal_price: $115/mo billed yearly (Ultra, 9,000)
+deal_price: $119/mo billed yearly (Ultra, 9,000)
 occasion: christmas_new_year
-expiry_date: 2026-12-27
+start_date: 2026-12-28
+expiry_date: 2026-12-29
 source_url: https://higgsfield.ai/
-verified_date: 2026-12-25
-description: AI video and image generator. Plus is $30/mo billed yearly against a $59/mo list price. Prices are for customers in the United States and can differ elsewhere.
+verified_date: 2026-12-28
+description: AI video and image generator. Plus is $30/mo billed yearly against a $59/mo list price. The 69% is measured against Higgsfield's list prices; billed monthly, the 9,000-credit Ultra plan is $225 for the first month, then $375. Prices are for customers in the United States and can differ elsewhere. Subscriptions renew automatically at Higgsfield's then-current fee.
