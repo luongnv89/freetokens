@@ -2,11 +2,112 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-27T18:27:18Z — 129 of 371 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-28T02:30:36Z — 122 of 377 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Grok Campus Leads — One Year of X Ultra for Student Ambassadors
+- Provider: SpaceX Super Intelligence (Grok)
+- Category: ambassador
+- Amount: One year of X Ultra (listed at $2,000/year) for selected university students who commit 5 hours/week to campus events and workshops; also a paid San Francisco kick-off trip and travel reimbursement for one hackathon; application and take-home assignment required
+- Requirements: apply, get selected, then create the content or community work the program asks for (ambassador program, not a no-strings freebie)
+- Status: active — enrollment deadline: 2027-01-05
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://grok.com/campus-leads
+- Page: https://freetokens.custats.info/offers/spacexsi-grok-campus-leads.html
+- Summary: Grok Campus Leads is SpaceXSI's student ambassador program: you apply, get selected, then do community work at your university. It is not a free plan for every student. Selected leads get one year of the X Ultra subscription, an all-expenses-paid trip to the SpaceXSI office in San Francisco for the kick-off, reimbursement to travel to one hackathon from a verified list, swag, early access to new features, a private Slack workspace and monthly AMAs. Official pricing docs list Ultra at $200/month or $2,000/year; third-party models in Grok Build are not part of its included usage. You must be a current university student, complete the application, accept the Code of Conduct and commit 5 hours per week to running workshops, events, hackathons and meetups and giving product feedback. Applications for Spring 2027 close January 5; the form says "January 5th at midnight PST", which is ambiguous, so apply by January 4 to be safe. The form asks for a 2-minute video, contact details and consent to program emails. Those who pass the first round are told January 6 and get a take-home assignment due "Monday, January 10th" (that date is a Sunday). Offers go out the week of January 11-17, the San Francisco kick-off is January 29-31 and the program starts February 1. The page's overview and FAQ still say applications "will open on December 14th", but its Apply now button leads to the open form. The page does not say what happens to Ultra after the year or if a lead leaves early. The consumer terms let logged-in users choose whether their content is used to train models.
+- Claim steps: Open the Grok Campus Leads page and select Apply now. | Complete the Spring 2027 application, including the 2-minute video, by January 5, and accept the Code of Conduct. | If you reach the next round, complete the take-home assignment. | If selected, commit 5 hours per week to workshops, events and product feedback at your university.
+### Runta — $50 Free Credit for AI Agent Runtimes
+- Provider: Runta
+- Category: coding
+- Amount: $50 one-time trial credit per organization, no credit card; pays for usage only (vCPU, memory, disk), not the Starter or Pro plans; trial accounts share limits of 32 vCPU and 64 GiB memory
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://runta.com/pricing/
+- Page: https://freetokens.custats.info/offers/runta-50-free-credits.html
+- Summary: Runta runs AI agents in persistent cloud runtimes. A new account gets a $50 trial balance with no payment method. The credit pays for usage only: vCPU at $0.0504 per vCPU-hour, memory at $0.0162 per GiB-hour and disk at $0.000108 per GiB-hour. It cannot pay for the Starter ($30/month) or Pro ($50/month) plans, and plans add no monthly credit. The pricing page says $50 is enough to run an agent for a month, but the terms say the credit does not entitle you to free use for any specified period. Trial accounts share limits of 32 vCPU and 64 GiB of memory across their runtimes; adding a payment method raises them. Terms: Runta may provide the credit once per organization; it is promotional, has no cash value, is non-transferable and non-refundable, and is forfeited if the account is closed. When the balance reaches zero, usage is restricted until you add funds. Users must be 18 or older, use is for internal business purposes only, and Runta may restrict access from some jurisdictions. The privacy policy says data captured by its optional Token Analyze feature is not used to train AI models. No credit expiry date or offer end date is stated.
+- Claim steps: Create a Runta account from "Start free trial" on the pricing page. | Receive the $50 trial balance and start a runtime without adding a payment method.
+### Replit Holiday Promo — Two Free Months of Replit Pro
+- Provider: Replit
+- Category: coding
+- Amount: 2 months of Replit Pro free ($100/month list price) for sign-ups with a business email at a company domain Replit deems eligible; no personal emails or emails with an existing subscription; one per person; no credit card
+- Status: active — enrollment deadline: 2026-12-31
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://replit.com/holiday-promo-2026
+- Page: https://freetokens.custats.info/offers/replit-holiday-promo-two-months-pro.html
+- Summary: People who sign up for Replit between December 10 and December 31, 2026 (11:59 p.m. PST) with a business email get two months of Replit Pro free, starting when they verify the email. No credit card is required. Eligibility: Replit decides which company domains are eligible. Personal emails, and emails already linked to a Replit account with an existing subscription, do not qualify. The limit is one per person. The offer is non-transferable, has no cash value, may be revoked for fraud, misuse or error, and is void where prohibited. You are responsible for following your employer's policies. What you get: the promo page lists up to 15 builders, up to 10 parallel Agent tasks, multiple Agent modes and pooled credits that roll over into the next month. Pro lists at $100 a month on monthly billing, and the paid plan includes $100 towards the most powerful models. The promo page does not state the credit amount for the free months or what happens when they end. Replit's docs say the free Starter plan is no longer available to new builders, so you may need a paid plan afterwards. Data use: Replit may use your content, including prompts and responses, to develop, train and improve its models. Pro users can opt out under Settings > Personalization > Model Improvement. The Pro Agreement also lets Replit show a customer's name and logo in customer listings and marketing presentations until the customer gives 30 days' written notice.
+- Claim steps: Open replit.com/holiday-promo-2026 and choose "Claim two free months". | Sign up with a business email at your company domain by December 31, 2026, 11:59 p.m. PST. | Verify the email; the two months start at verification. | Optional: opt out of Model Improvement under Settings > Personalization.
+### Reducto Standard — $150 Free Document AI Credits
+- Provider: Reducto
+- Category: api_provider
+- Amount: $150 in free credits (15,000 credits) for first-time users whose email domain has not already used them, on the pay-as-you-go Standard plan; uploaded documents are used to train Reducto's AI models
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://reducto.ai/pricing
+- Page: https://freetokens.custats.info/offers/reducto-standard-150-free-credits.html
+- Summary: New Reducto customers on the pay-as-you-go Standard plan get $150 in free credits (15,000 credits) for its document APIs: Parse, Extract, Split, Classify and Edit. At list prices r-1 Parse costs $10 per 1,000 pages, r-1 mini Parse $1, and Extract $20 with parsing included; standard rates apply after the free $150. Eligibility: the pricing page's FAQ limits the credits to first-time users from a unique domain that hasn't already used them, so if a colleague's account at your email domain has used them, you don't get another grant. Reducto's signup guide for agents describes the grant as for "a new user at a new company", sends people at existing companies to Studio instead, and says some email addresses can be refused. The terms say new accounts "may receive" free usage credits, that Reducto may change the free credit amounts at any time, and that creating multiple accounts to get around usage limits is not allowed. The pages checked state no credit expiry and do not say whether a card is needed to start. If a payment method is on file, usage beyond the free credits may be charged. Data use: on the Standard plan, including free usage, Reducto uses uploaded content and output to train and evaluate its AI models, its staff can see that content, and it is not treated as confidential. Keeping content out of training needs the Growth plan or a signed agreement. Sensitive data such as government ID numbers, payment card numbers or health data may not be uploaded on Standard. The service may not be used to build a competing document-processing product. Users must be at least 18.
+- Claim steps: If your email domain has not already used the free credits, sign up at https://studio.reducto.ai/ for 15,000 free credits. | Agree to Reducto's terms, which allow training on content uploaded on the Standard plan. | Use the API key with the Reducto API, or run documents in Studio.
+### pyannoteAI Startup Program — Up to $3,000 in API Credits
+- Provider: pyannoteAI
+- Category: startup_program
+- Amount: Up to $3,000 in API credits, valid 12 months, for accepted early-stage Voice AI startups with fewer than 25 employees; not for existing customers, agencies or consultancies
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.pyannote.ai/startup-program
+- Page: https://freetokens.custats.info/offers/pyannoteai-startup-program-3000-credits.html
+- Summary: Accepted startups get up to $3,000 in API credits, valid for 12 months on the pyannoteAI API: diarization with Precision-3, speaker identification, speaker separation, speech overlap and STT orchestration. The program also includes an onboarding session with a solution engineer, guided support, and market exposure such as customer stories and joint content. A company can apply if it is at pre-seed, seed, or Series B stage (the page does not list Series A), has fewer than 25 employees, has a product in production or launching within 6 months, and builds a Voice AI product where voice is the core of the offer, not a side feature. Not open to agencies and consultancies, existing pyannoteAI customers (including companies under an enterprise contract), short-term or one-off projects, or more than one application per company. Credits are activated only after a form, a 20-minute call and acceptance. No application deadline is stated, and the program page does not say whether a card is needed. General terms: the services are for professional use, not consumers, and you must register with a professional email address; excess credit usage is billed pay-as-you-go; results may not be used to train a similar or competing diarization product. By using the service, customers let pyannoteAI show their name and logo as a customer reference during the contract and for three years after. Data use: pyannoteAI says it never uses customer audio, outputs or other customer data to train its AI models; the terms allow it only with explicit consent.
+- Claim steps: Submit the application form on the program page (about five minutes): say what you are building and how you plan to use pyannoteAI. | Join a 20-minute call with a solution architect about your use case, your audio and your expected volume. | Once accepted, your credits are activated and a solution engineer schedules your onboarding session.
+### Oumi Free Plan — Up to $50 in Credits to Build a Custom Model
+- Provider: Oumi
+- Category: api_provider
+- Amount: Up to $50 in credits for 3 months: $50 with a corporate email, $25 with a personal email; some actions need a payment method on file
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://oumi.ai/pricing
+- Page: https://freetokens.custats.info/offers/oumi-free-plan-up-to-50-credits.html
+- Summary: Oumi is a hosted platform for building custom AI models. The Free plan costs $0 and includes up to $50 in credits for 3 months: $50 when you sign up with a corporate email, $25 with a personal email. The Free plan covers the Oumi agent, data synthesis, data analysis and curation, model evaluation, and SFT and PEFT (LoRA, QLoRA) training. On-policy distillation, multiple concurrent jobs, one model weight download per month and production inference are listed from the Pro plan ($25/month). Credits pay for platform usage, for example supervised fine-tuning from $0.49 per 1M training tokens for models up to 16B, and 1,000 evaluation judgments or 1,000 synthesized rows for $1. The billing docs say Oumi blocks new work when free credits run out, until the Owner adds a payment method or chooses a plan, and that some actions need a valid payment method on file even on a free plan. The terms forbid registering more than one account, and bar direct competitors without written consent. Oumi says it will not use Customer Content to train, fine-tune or improve any model. Oumi may name you as a customer on its website unless you opt out in writing; it will not use your logo without consent.
+- Claim steps: Sign up with a corporate email for $50 in credits, or a personal email for $25.
+### Extend for Startups — $3,000 in Document AI Credits
+- Provider: Extend
+- Category: startup_program
+- Amount: $3,000 in credits for accepted venture- or angel-backed startups; one redemption per startup, credits do not expire, no card to start
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.extend.ai/startups
+- Page: https://freetokens.custats.info/offers/extend-startups-program-3000-credits.html
+- Summary: Accepted startups get $3,000 in credits for Extend's document processing APIs (parse, extract, split, classify, edit and verify). The program also lists a private Slack channel with document engineers, early access to beta features, zero data retention and a BAA at no extra cost, higher rate limits for fast-growing teams, and Extend events. Who can apply: "Venture- or angel-backed startups that have not previously redeemed the Startup deal." The application form also has a "Bootstrapped" (no outside funding yet) choice, which conflicts with that rule, so bootstrapped teams should not count on approval. Existing Extend customers can apply if they match the criteria and have not redeemed the deal before. Each application is reviewed case by case, with contact within 24–48 hours. No credit card is required to start, and credits do not expire once added. No application deadline is stated. This is separate from the 10,000 free credits ($100) every pay-as-you-go account gets; the list rate is $0.01 per credit. Y Combinator companies have their own Extend deal of up to $5,000. Terms: under the self-service agreement, Extend may use a customer's name and logo on its website and customer lists, and the services may not be used to develop a competing product or be resold. Data use: Extend says it never trains on customer data; zero data retention must be requested from the team.
+- Claim steps: Create an Extend account with your work email. | Apply on the startups page with the same work email: how you are backed, company name, total funding to date and what you are building. | Wait for the team's reply within 24–48 hours; if accepted, Extend adds $3,000 in credits to your account.
+### Epochal for Open Source — Up to $1,000 in API Credits
+- Provider: Epochal
+- Category: oss_program
+- Amount: Up to $1,000 in API credits per maintainer after review, for active, public, OSI-licensed GitHub projects; max 3 maintainers per repository or 10 per organization; credits valid for 12 months; results for internal use only
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://epochal.com/open-source
+- Page: https://freetokens.custats.info/offers/epochal-open-source-api-credits.html
+- Summary: Epochal gives maintainers and organization members of active, public, OSI-licensed open-source projects on GitHub up to $1,000 each in credits for its web search, fetch and sandbox APIs. Every application is reviewed. Up to 3 maintainers per repository, or 10 per organization, can receive credits, which go to their personal organization. Epochal asks for read-only GitHub access (read:user and read:org) and says it discards the token right after verification. Credits cover every product on the self-serve plan and come on top of the $10 monthly credit everyone gets. They are promotional and expire 12 months after they are granted. Limits in Epochal's terms: you must be at least 18 and reside in the United States or a country Epochal lists as supported; credits are personal to your account, may not be transferred or sold, and have no cash value. Search results are licensed for research, analysis and other internal purposes: you may not offer others a product or service that uses them without an Order Form, and you may not use them to train AI models. Data use: the privacy policy says Epochal uses query data to improve its products, including by training and fine-tuning its models; the product terms limit this to de-identified, aggregated data, and sandbox content is not used for training. No application deadline is stated.
+- Claim steps: Use the "Apply, login with GitHub" button on the open-source page to sign in and connect your GitHub account. | Choose one of your verified GitHub organizations, or enter your public, OSI-licensed repository, and say briefly how you'll use Epochal. | Once the application is reviewed, Epochal adds up to $1,000 in credits to your personal organization.
+### Epochal for Students and Researchers — $100 to $1,000 in API Credits
+- Provider: Epochal
+- Category: student
+- Amount: $100 in API credits for students (instant at qualifying universities, otherwise after review); up to $1,000 for researchers on application; .edu or qualifying school email required; credits expire 12 months after grant; results for internal use only
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://epochal.com/education
+- Page: https://freetokens.custats.info/offers/epochal-education-api-credits.html
+- Summary: Epochal gives students and researchers at universities and colleges free credits for its web search, fetch and sandbox APIs. Students get $100, right away at qualifying universities and after a review of the application elsewhere. Researchers can apply for up to $1,000. You must sign up with a .edu or other qualifying school email. Credits cover every product on the self-serve plan and come on top of the $10 monthly credit everyone gets. They are promotional and expire 12 months after they are granted. Limits in Epochal's terms: you must be at least 18 and reside in the United States or a country Epochal lists as supported; credits are personal to your account, may not be transferred or sold, and have no cash value. Search results are licensed for research, analysis and other internal purposes: you may not offer others a product or service that uses them without an Order Form, and you may not use them to train AI models. Data use: the privacy policy says Epochal uses query data to improve its products, including by training and fine-tuning its models; the product terms limit this to de-identified, aggregated data, and sandbox content is not used for training. No application deadline is stated.
+- Claim steps: Sign in to the Epochal API console with your .edu or other qualifying school email, then open the Billing tab. | Pick Student or Researcher and describe your project, your institution and how you'll use Epochal. | Students at qualifying universities get $100 right away; everyone else gets credits once Epochal has reviewed the application.
+### Alibaba Cloud — $200 Instant Credit for New Users
+- Provider: Alibaba Cloud
+- Category: api_provider
+- Amount: $200 cloud credit, no minimum spend, valid 60 days once redeemed; staff-approved application (business phone, company name, website, project intro); phone-verified accounts registered after April 1, 2025 that never paid; one per user; no resellers or partners; payment method needed to order services
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-28 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.alibabacloud.com/en/campaign/smb-coupon
+- Page: https://freetokens.custats.info/offers/alibaba-cloud-200-instant-credit.html
+- Summary: Alibaba Cloud's international site gives new users a $200 credit after an application. It has no minimum spend, works on prepaid and pay-as-you-go orders, and is valid for 60 days once redeemed. Eligibility: the account must have been registered after April 1, 2025, have a verified phone number and have never made a payment, so claim before your first purchase. Resellers, channel partners and accounts classed as KA/KP are excluded. Each user can claim only once, and you are not eligible if you or your organization create more than one account to get the offer. Approval is not automatic. You must give a business phone number, company name, company or project website and a project or business introduction. Alibaba Cloud staff confirm each application with you, review takes up to 3 working days, and the page asks for a real business demand. Most Alibaba Cloud products are eligible. The list that does not accept general-purpose coupons includes CDN, domain names, SMS, Qoder, QwenWork and third-party Marketplace products. Model Studio, which the campaign page promotes for Qwen, DeepSeek, Kimi, GLM and MiniMax models, is not on that list. Orders paid with credits can't be refunded, and credits don't cover services bought through agents, distributors or resellers. Alibaba Cloud's registration guide says you must add a payment method, such as a bank card or PayPal, before you can order paid services. Pay-as-you-go use the credit does not cover is charged to it automatically. The international site does not accept mainland China phone numbers or entities. The monthly rewards on the campaign page need at least $800 of monthly spend and are not part of the free credit. Model Studio's privacy notice says Alibaba Cloud never uses your data for model training. Alibaba Cloud can cancel claimed credits for rule violations and can change the rules or end the campaign at any time without notice; no end date is stated for the $200 credit.
+- Claim steps: Register an Alibaba Cloud international account and verify your phone number. Do not place a paid order first. | Add a payment method in your account; orders are blocked until your account information is complete. Use beyond the credit is charged to it. | Open the campaign page and choose "Apply for $200 Credits"; the form needs you to log in. | Provide your business phone number, company name, company or project website, and a project or business introduction. | Keep your phone and email reachable: staff confirm the application and review eligibility within 3 working days. | After approval, check the credit in your account console and use it within 60 days.
 ### Zoom AI Launchpad — Up to $150,000 in AI Services Credits
 - Provider: Zoom
 - Category: startup_program
@@ -1093,174 +1194,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/openrouter-lfm-3-1-7b-free.html
 - Summary: LiquidAI's LFM3-1.7B is listed on OpenRouter as a free variant (liquid/lfm-3-1.7b:free), served by Liquid at $0 per prompt and completion token, with a 262,144-token context and up to 8,192 completion tokens. Free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased. OpenRouter notes prompts and outputs may be retained and used by the provider.
 - Claim steps: Create an OpenRouter account and an API key | Call the model id liquid/lfm-3-1.7b:free via the OpenRouter API
-### INTELLECT-4 Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits); prompts are retained and used for training
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/prime-intellect/intellect-4:free
-- Page: https://freetokens.custats.info/offers/openrouter-intellect-4-free.html
-- Summary: OpenRouter serves INTELLECT-4 (free), Prime Intellect's 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, at $0 for prompt and completion tokens. It has a 1,048,576-token context window, up to 131,072 completion tokens, tool calling and structured outputs. OpenRouter's :free limits apply: 20 requests per minute, and 50 requests per day (1,000 per day once at least 10 credits have been purchased). OpenRouter marks this free endpoint as retaining prompts and training on them, so do not send private code or secrets; if your OpenRouter privacy settings opt out of training on free models, requests are not routed to it. It is served by one provider, Prime Intellect, and is not currently available through EU in-region routing. The page states no end date. The paid variant is a separate model ID.
-- Claim steps: Sign up for or sign in to OpenRouter and create an API key. | Call the model ID prime-intellect/intellect-4:free (keep the :free suffix; the ID without it is paid). | Stay within 20 requests per minute and 50 requests per day, or 1,000 per day after purchasing at least 10 credits.
-### GLM 5.3 Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free z-ai/glm-5.3:free inference at $0 prompt and completion (1,048,576-token context, up to 943,718 completion tokens; Z.ai reasoning model for software engineering and long-horizon agent tasks)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints
-- Page: https://freetokens.custats.info/offers/openrouter-glm-5-3-free.html
-- Summary: OpenRouter lists Z.ai: GLM 5.3 (free) as z-ai/glm-5.3:free, served by one endpoint (Decart) at $0 per prompt and completion token, with a 1,048,576-token context and up to 943,718 completion tokens. OpenRouter describes GLM-5.3 as a large-scale reasoning model from Z.ai built for complex software engineering and long-horizon agent tasks.
-### Gemma 4 31B Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free google/gemma-4-31b-it:free inference at $0 input and output (262K context)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/google/gemma-4-31b-it:free
-- Page: https://freetokens.custats.info/offers/openrouter-gemma-4-31b-free.html
-- Summary: Free google/gemma-4-31b-it:free inference at $0 input and output (262K context).
-- Claim steps: Create or sign in to an OpenRouter account and create an API key. | Call the OpenRouter chat-completions API with model google/gemma-4-31b-it:free.
-### Gemma 4 26B A4B Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free google/gemma-4-26b-a4b-it:free inference at $0 input and output (262K context)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/google/gemma-4-26b-a4b-it:free
-- Page: https://freetokens.custats.info/offers/openrouter-gemma-4-26b-a4b-free.html
-- Summary: Free google/gemma-4-26b-a4b-it:free inference at $0 input and output (262K context).
-- Claim steps: Create or sign in to an OpenRouter account and create an API key. | Call the OpenRouter chat-completions API with model google/gemma-4-26b-a4b-it:free.
-### OpenRouter Free Models Router
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free openrouter/free auto-router to $0 models ($0 prompt/completion)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=verified · verification=social_proof · signup=required
-- Source: https://openrouter.ai/openrouter/free
-- Page: https://freetokens.custats.info/offers/openrouter-free-router.html
-- Summary: OpenRouter's openrouter/free router automatically selects a $0 free model matching request features (tools/vision/structured outputs); $0 prompt and completion.
-- Claim steps: Create an OpenRouter account and API key. | Set model to openrouter/free in chat-completion requests. | Free models carry default 50 req/day limits; no purchase required for free usage.
-### OpenRouter Free Models
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free :free model variants — 50 requests/day at 20 req/min (1,000/day after approximately $9 in purchased credits all-time, per the current threshold qualification)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=verified · verification=social_proof · signup=required
-- Source: https://openrouter.ai/docs/api-reference/limits
-- Page: https://freetokens.custats.info/offers/openrouter-free-models.html
-- Summary: OpenRouter offers model variants ending in ':free' with zero token pricing, limited to 20 requests per minute and ordinarily 50 requests per day. The daily tier depends on all-time credits purchased, not the current held balance or the is_free_tier flag. The table lists a $10 purchase threshold for 1,000 requests/day, but the documented rounding/top-up-fee buffer grants that ceiling one credit below it (currently $9 in all-time purchases). Free access does not require buying credits to use the lower daily allowance. Model-specific restrictions still apply.
-- Claim steps: Create a free account at openrouter.ai and open the Keys page. | Create an API key. | Browse models filtered to the :free variants at openrouter.ai/models. | Call the OpenAI-compatible endpoint with your key, respecting model-specific restrictions and the 20 requests/minute and 50 requests/day lower allowance. | For the 1,000 requests/day tier, check all-time credits purchased rather than your held balance. The documented buffer starts it at one credit below the $10 table threshold, currently $9; purchases are optional for the lower tier.
-### OpenRouter for Startups
-- Provider: OpenRouter
-- Category: startup_program
-- Amount: Up to $5,000 promotional inference credits (most expire 6 months after issuance) plus 0% processing fees for 12 months if approved; amount/duration at OpenRouter discretion
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/startup-program
-- Page: https://freetokens.custats.info/offers/openrouter-for-startups.html
-- Summary: OpenRouter for Startups grants approved pre-Series B venture-scalable startups building AI-native products full-time up to $5,000 in universal inference credits across 500+ models, plus waived processing fees (platform and BYOK) for 12 months. Marketing and FAQ state those figures; program terms say amounts and duration are at OpenRouter's discretion, with a ceiling of $5,000 and/or fee waivers up to 12 months. Most credits expire 6 months after issuance. Applications require an approved-partner referral, a public company website, a professional company-domain email associated with an individual (not admin@, support@, ops@ or similar generic aliases), a valid OpenRouter account with under $500 lifetime spend, and no prior startup-program credits.
-- Claim steps: Confirm you are a pre-Series B venture-scalable startup building an AI-native product full-time, with a public company website and approved-partner referral. | Use an individual company-domain email, not a generic alias, and a valid OpenRouter account with under $500 lifetime spend and no prior startup-program credits. | Submit the application on openrouter.ai/startup-program (rolling review). | If approved, credits and fee waivers are applied to the OpenRouter account tied to the applicant email. | Use credits across OpenRouter models; BYOK processing fees are also waived for 12 months if approved. Most credits expire 6 months after issuance.
-### Recursive Flint 1.1 Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free recursive/flint-v1.1:free inference at $0 prompt and completion (262,144-token context, up to 235,929 completion tokens; ~2.5B-active / 39.8B-total MoE for coding agents); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/api/v1/models/recursive/flint-v1.1:free/endpoints
-- Page: https://freetokens.custats.info/offers/openrouter-flint-v1-1-free.html
-- Summary: OpenRouter serves Recursive's Flint 1.1 as the free model ID recursive/flint-v1.1:free at $0 prompt and completion, with a 262,144-token context and up to 235,929 completion tokens. Flint 1.1 is an open-weight mixture-of-experts model (about 2.5B active of 39.8B total parameters) built for coding agents. OpenRouter's :free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased.
-### OpenHands Cloud OSS Credit Program — $100 to $500 Cloud Credits for Maintainers
-- Provider: OpenHands
-- Category: oss_program
-- Amount: $100 to $500 in OpenHands Cloud credits per maintainer (sized at review), with refills typically $100 to $300 scaled by usage; for maintainers with write access to a public GitHub repo with 100+ stars and 20+ merged PRs in the last 90 days, who personally authored 5+ merged PRs in that period
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.openhands.dev/blog/openhands-cloud-oss-credit-program-supporting-open-source-maintainers
-- Page: https://freetokens.custats.info/offers/openhands-cloud-oss-credit-program.html
-- Summary: OpenHands Cloud credits for open-source maintainers. Eligibility: you have maintainer/write access on the repo and the repo has at least 100 GitHub stars; the repo shows at least 20 merged PRs total (all contributors) in the last 90 days; you personally authored at least 5 merged PRs across the repo/org in the last 90 days. Grants are sized during review, typically $100 to $500. After using OpenHands Cloud for maintenance work, maintainers can request refills, typically $100 to $300 scaled by usage. Applications are reviewed weekly with decisions emailed within about 7 days.
-- Claim steps: Confirm you have maintainer/write access to a public GitHub repo with 100+ stars and 20+ merged PRs in the last 90 days, and that you authored 5+ merged PRs in that period | Apply through the application form linked from the official OpenHands blog post | Wait for the weekly review; the decision is emailed within about 7 days | After using the credits for maintenance work, request a refill (typically $100 to $300, scaled by usage)
-### Nemotron 3.5 Super VL Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free NVIDIA Nemotron 3.5 Super VL model access in the OpenCode app (free input, output and cached reads; limited time; NVIDIA free endpoint, trial use only, do not submit personal or confidential data; use is logged)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-nemotron-3-5-super-vl-free.html
-- Summary: OpenCode's models page lists Nemotron 3.5 Super VL Free (model ID nemotron-3.5-super-vl-free) as available for a limited time, priced free input, output and cached reads. Nemotron 3.5 Super VL Free (NVIDIA free endpoints): Trial use only — do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Nemotron 3.5 Super VL Free (opencode/nemotron-3.5-super-vl-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### Nemotron 3.5 Lightning Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free NVIDIA Nemotron 3.5 Lightning model access in the OpenCode app (free input, output and cached reads; limited time; NVIDIA free endpoint, trial use only, do not submit personal or confidential data; use is logged)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-nemotron-3-5-lightning-free.html
-- Summary: OpenCode's models page lists Nemotron 3.5 Lightning Free (model ID nemotron-3.5-lightning-free) as available for a limited time, priced free input, output and cached reads. Nemotron 3.5 Lightning Free (NVIDIA free endpoints): Trial use only — do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Nemotron 3.5 Lightning Free (opencode/nemotron-3.5-lightning-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### Muse Ember 1.1 Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Muse Ember 1.1 model access in the OpenCode app (model ID muse-ember-1.1-free; free input, output and cached reads; limited time; only in certain regions with its own daily request limit); not used for model training, data retained for 30 days
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-muse-ember-1-1-free.html
-- Summary: OpenCode lists Muse Ember 1.1 Free (model ID muse-ember-1.1-free) on its console models page with Free input, output and cached-read pricing. It is free on OpenCode for a limited time, only available in certain regions, and has its own daily request limit. It is not used for model training; data is retained for 30 days. The paid Muse Ember 1.0 is listed separately at $0.10 input / $0.50 output per 1M tokens (up to 200K tokens).
-- Claim steps: Open OpenCode and select the model muse-ember-1.1-free (Muse Ember 1.1 Free)
-### MiMo V2.6 Flash Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free MiMo V2.6 Flash model access in the OpenCode app (free input, output and cached reads; limited time)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models
-- Page: https://freetokens.custats.info/offers/opencode-mimo-v2-6-flash-free.html
-- Summary: MiMo-V2.6-Flash Free remains listed on OpenCode Console (formerly Zen) for a limited time. Current Console documentation lists model mimo-v2.6-flash-free at Free/Free/Free, and it appears in the live model catalog. The historical September 21 one-week announcement does not establish a current campaign end date. During the free period, collected data may be used to improve the model. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-21 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed.
-- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select MiMo-V2.6-Flash Free (opencode/mimo-v2.6-flash-free) while it is listed. | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-21), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | During the limited-time free period, collected data may be used to improve the model. Avoid sensitive inputs and check pricing before use.
-### Jev 1.13 Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Jev 1.13 model access in the OpenCode app (free input and output; limited time; model ID jev-1.13-free instead of paid jev-1.13)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-jev-1-13-free.html
-- Summary: OpenCode's models page lists Jev 1.13 Free (model ID jev-1.13-free) as available for a limited time, priced free input and output. Use `jev-1.13-free` instead of `jev-1.13` to use the limited-time free model. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Jev 1.13 Free (opencode/jev-1.13-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### Iceman Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Iceman stealth model access in the OpenCode app (free input, output and cached reads; limited time); collected data is retained and used to improve the model
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-iceman-free.html
-- Summary: OpenCode's models page lists Iceman Free (model ID iceman-free) as available for a limited time, priced free input, output and cached reads. Iceman Free: During its free period, collected data is retained and used to improve the model. Free-tier chat models only work from within OpenCode. OpenCode's product FAQ says its free models can be used without creating an account. No end date is published.
-- Claim steps: Open OpenCode and run /models | Select Iceman Free (opencode/iceman-free) | Use it while the limited-time free period lasts; free-tier models work only from within OpenCode
-### DeepSeek V4.1 Flash 1214 Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free DeepSeek V4.1 Flash (1214 update) in the OpenCode app (free input, output and cached reads; limited time)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-deepseek-v4-1-flash-free.html
-- Summary: OpenCode made DeepSeek V4.1 Flash free on 2026-10-15, updated it to DeepSeek's 1017 release on 2026-10-19, and on 2026-12-15 announced that "DeepSeek V4.1 Flash 1214 is now free in OpenCode." OpenCode Zen's model API lists the same model ID, deepseek-v4.1-flash-free, as "DeepSeek V4.1 Flash 1214 Free" (release date 2026-12-14; "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building"), with input, cache-read and output prices all 0 and a 200,000-token context. OpenCode's Console docs say "DeepSeek V4.1 Flash Free is free on OpenCode for a limited time" and list free input, output and cached reads; no end date is stated. The free tier works only inside the OpenCode app: the Inference API docs say "Free-tier chat models are only available from within OpenCode; other clients receive HTTP 403, even with an API key." No in-app request was tested, and whether the app needs an account is unconfirmed. Per OpenCode's docs, its provider follows a zero-retention policy and does not use your data for model training. The paid DeepSeek V4.1 Flash (deepseek-v4.1-flash, listed at $0.12 input / $0.48 output, 60% off) and its OpenCode Go plan listing are separate, so pick the Free variant.
-- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select DeepSeek V4.1 Flash Free (opencode/deepseek-v4.1-flash-free), not the paid DeepSeek V4.1 Flash. OpenCode's model API serves the 1214 update under this same model ID. | Direct API calls to the free model from outside OpenCode are rejected: the Inference API docs say other clients receive HTTP 403, even with an API key. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | The free period is limited-time; use the exact -free model ID rather than the separately priced paid variant.
-### Big Pickle Free on OpenCode
-- Provider: OpenCode
-- Category: coding
-- Amount: Free Big Pickle stealth model access in the OpenCode app (free input, output and cached reads; limited time); collected data may be used to improve the model
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-27 — review_status=under-review · verification=social_proof · signup=none
-- Source: https://opencode.ai/v2/docs/console/models/
-- Page: https://freetokens.custats.info/offers/opencode-big-pickle-free.html
-- Summary: OpenCode's official Console models page lists Big Pickle, a stealth model, as free for input, output and cached reads for a limited time; during the free period collected data may be used to improve the model. Model ID big-pickle, selectable in OpenCode as opencode/big-pickle. The free tier works only inside the OpenCode app: a keyless direct API call on 2026-10-21 was rejected with "OpenCode's free tier can only be used from within OpenCode," although the Inference API docs still say free chat models can be called without an Authorization header. No in-app request was tested, and whether the app needs an account is unconfirmed. No end date is stated.
-- Claim steps: Install the OpenCode app from https://opencode.ai. | Run /models and select Big Pickle (opencode/big-pickle). | Direct API calls to the free model from outside OpenCode are rejected (HTTP 403 FreeTierError, tested 2026-10-21), despite older wording in the Inference API docs. | Whether the in-app free tier needs an OpenCode account or billing details was not tested. | During the limited-time free period, collected data may be used to improve the model. Avoid sensitive inputs and check pricing before use.
 
 ## Community offers (not verified by freetokens)
 
@@ -1271,7 +1204,7 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-This export omits all 218 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+This export omits all 208 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
 
 
 This export omits all 19 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.

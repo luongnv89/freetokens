@@ -1,0 +1,50 @@
+{
+  "summary": "Alibaba Cloud's international site gives new users a $200 credit after an application. It has no minimum spend, works on prepaid and pay-as-you-go orders, and is valid for 60 days once redeemed.\n\nEligibility: the account must have been registered after April 1, 2025, have a verified phone number and have never made a payment, so claim before your first purchase. Resellers, channel partners and accounts classed as KA/KP are excluded. Each user can claim only once, and you are not eligible if you or your organization create more than one account to get the offer.\n\nApproval is not automatic. You must give a business phone number, company name, company or project website and a project or business introduction. Alibaba Cloud staff confirm each application with you, review takes up to 3 working days, and the page asks for a real business demand.\n\nMost Alibaba Cloud products are eligible. The list that does not accept general-purpose coupons includes CDN, domain names, SMS, Qoder, QwenWork and third-party Marketplace products. Model Studio, which the campaign page promotes for Qwen, DeepSeek, Kimi, GLM and MiniMax models, is not on that list. Orders paid with credits can't be refunded, and credits don't cover services bought through agents, distributors or resellers.\n\nAlibaba Cloud's registration guide says you must add a payment method, such as a bank card or PayPal, before you can order paid services. Pay-as-you-go use the credit does not cover is charged to it automatically. The international site does not accept mainland China phone numbers or entities. The monthly rewards on the campaign page need at least $800 of monthly spend and are not part of the free credit. Model Studio's privacy notice says Alibaba Cloud never uses your data for model training. Alibaba Cloud can cancel claimed credits for rule violations and can change the rules or end the campaign at any time without notice; no end date is stated for the $200 credit.",
+  "claim_steps": [
+    "Register an Alibaba Cloud international account and verify your phone number. Do not place a paid order first.",
+    "Add a payment method in your account; orders are blocked until your account information is complete. Use beyond the credit is charged to it.",
+    "Open the campaign page and choose \"Apply for $200 Credits\"; the form needs you to log in.",
+    "Provide your business phone number, company name, company or project website, and a project or business introduction.",
+    "Keep your phone and email reachable: staff confirm the application and review eligibility within 3 working days.",
+    "After approval, check the credit in your account console and use it within 60 days."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.alibabacloud.com/en/campaign/smb-coupon",
+      "title": "Unlock $200 in Credits for Your AI Workloads",
+      "text": "After the submission is approved, a $200 credit will be issued to your Alibaba Cloud account."
+    },
+    {
+      "type": "link",
+      "url": "https://www.alibabacloud.com/en/campaign/ai-offer-bundle",
+      "title": "AI Offer Bundle",
+      "text": "After the submission is approved, a $200 coupon will be sent to your Alibaba account. Start to use it freely."
+    },
+    {
+      "type": "link",
+      "url": "https://www.alibabacloud.com/help/en/user-center/how-to-use-coupons",
+      "title": "Use and manage coupons - Alibaba Cloud",
+      "text": "Cloud communication products, domain names, physical goods, and all third-party products in Alibaba Cloud Marketplace do not support general-purpose coupons."
+    },
+    {
+      "type": "link",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/privacy-notice",
+      "title": "Security certifications and privacy - Alibaba Cloud",
+      "text": "Alibaba Cloud strictly protects your data privacy and will never use your data for model training."
+    },
+    {
+      "type": "link",
+      "url": "https://www.alibabacloud.com/help/en/account/step-1-register-an-alibaba-cloud-account",
+      "title": "Step 1: Register an Alibaba Cloud account - Alibaba Cloud",
+      "text": "After you create an account, you must also complete security authentication and add payment information before you can buy paid cloud services in regions outside the Chinese mainland or activate the free trial of most paid services."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/calbuldelis69/status/2137049639870439857",
+      "author": "0xYAS",
+      "text": "3. Alibaba Cloud International → $200 free credits for Model Studio AI APIs and cloud servers → works on Qwen, DeepSeek, Kimi, GLM, and MiniMax, valid for 60 days catch: new accounts with no paid orders only. form asks for business phone, company name, and project site, with staff review up to 3 working days.",
+      "handle": "@calbuldelis69"
+    }
+  ]
+}
