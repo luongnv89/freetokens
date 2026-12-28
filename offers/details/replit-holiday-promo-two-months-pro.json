@@ -1,0 +1,41 @@
+{
+  "summary": "People who sign up for Replit between December 10 and December 31, 2026 (11:59 p.m. PST) with a business email get two months of Replit Pro free, starting when they verify the email. No credit card is required.\n\nEligibility: Replit decides which company domains are eligible. Personal emails, and emails already linked to a Replit account with an existing subscription, do not qualify. The limit is one per person. The offer is non-transferable, has no cash value, may be revoked for fraud, misuse or error, and is void where prohibited. You are responsible for following your employer's policies.\n\nWhat you get: the promo page lists up to 15 builders, up to 10 parallel Agent tasks, multiple Agent modes and pooled credits that roll over into the next month. Pro lists at $100 a month on monthly billing, and the paid plan includes $100 towards the most powerful models. The promo page does not state the credit amount for the free months or what happens when they end.\n\nData use: Replit may use your content, including prompts and responses, to develop, train and improve its models. Pro users can opt out under Settings > Personalization > Model Improvement. The Pro Agreement also lets Replit show a customer's name and logo in customer listings and marketing presentations until the customer gives 30 days' written notice.",
+  "claim_steps": [
+    "Open replit.com/holiday-promo-2026 and choose \"Claim two free months\".",
+    "Sign up with a business email at your company domain by December 31, 2026, 11:59 p.m. PST.",
+    "Verify the email; the two months start at verification.",
+    "Optional: opt out of Model Improvement under Settings > Personalization."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://replit.com/holiday-promo-2026",
+      "title": "Two free months of Replit Pro | Replit",
+      "text": "Open only to users who sign up during the Offer Period with a business email at an eligible company domain, as determined by Replit. Personal emails and emails already linked to a Replit account with an existing subscription are not eligible. Valid December 10, 2026 through December 31, 2026, 11:59 p.m. PST."
+    },
+    {
+      "type": "link",
+      "url": "https://replit.com/pricing",
+      "title": "Pricing and Plans",
+      "text": "$100 towards most powerful models"
+    },
+    {
+      "type": "link",
+      "url": "https://replit.com/pro-agreement",
+      "title": "Pro Agreement | Replit",
+      "text": "Replit may also use Customer Content to develop, train, and improve its models and AI Features. Customers can opt out of the use of Customer Content to develop, train, and improve models and AI Features through the settings page."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.replit.com/legal-and-security-info/model-improvement",
+      "title": "Model improvement - Replit",
+      "text": "Pro users can opt out from their content being used to develop and improve our models."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/replit-holiday-promo-two-months-pro",
+      "title": "Replit: Replit holiday promo: two months of Replit Pro free",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: for sign-ups from December 10 to December 31, 2026 with a business email at a company domain Replit deems eligible. Personal emails and accounts with an existing subscription are excluded. One per person. Not the Replit Free Mode lead rejected in earlier runs."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "summary": "Runta runs AI agents in persistent cloud runtimes. A new account gets a $50 trial balance with no payment method. The credit pays for usage only: vCPU at $0.0504 per vCPU-hour, memory at $0.0162 per GiB-hour and disk at $0.000108 per GiB-hour. It cannot pay for the Starter ($30/month) or Pro ($50/month) plans, and plans add no monthly credit. The pricing page says $50 is enough to run an agent for a month, but the terms say the credit does not entitle you to free use for any specified period. Trial accounts share limits of 32 vCPU and 64 GiB of memory across their runtimes; adding a payment method raises them. Terms: Runta may provide the credit once per organization; it is promotional, has no cash value, is non-transferable and non-refundable, and is forfeited if the account is closed. When the balance reaches zero, usage is restricted until you add funds. Users must be 18 or older, use is for internal business purposes only, and Runta may restrict access from some jurisdictions. The privacy policy says data captured by its optional Token Analyze feature is not used to train AI models. No credit expiry date or offer end date is stated.",
+  "claim_steps": [
+    "Create a Runta account from \"Start free trial\" on the pricing page.",
+    "Receive the $50 trial balance and start a runtime without adding a payment method."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://runta.com/pricing/",
+      "title": "Pricing — Runta",
+      "text": "You can create an account, receive the $50 trial balance, and start a runtime without adding a payment method."
+    },
+    {
+      "type": "link",
+      "url": "https://runta.com/terms-of-use/",
+      "title": "Terms of Service — Runta",
+      "text": "We may provide each organization with a one-time grant of fifty dollars ($50) in promotional credits (the \"Trial Credits\") to use toward paid portions of the Services. Each organization may receive Trial Credits only once. Trial Credits do not entitle you to use the Services free of charge for any specified period."
+    },
+    {
+      "type": "link",
+      "url": "https://runta.com/docs/runtime/runtime-basic/",
+      "title": "Runtime Basics | Runta",
+      "text": "Free trial organizations share aggregate limits of 32 vCPU and 64 GiB of memory across their runtimes."
+    },
+    {
+      "type": "link",
+      "url": "https://runta.com/privacy-policy/",
+      "title": "Privacy Policy — Runta",
+      "text": "Runta does not use captured data to train or fine-tune Runta or third-party AI models."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/runta",
+      "author": "Runta",
+      "text": "Every new account starts with $50 in free credits, enough to run an agent for a month, with no credit card needed.",
+      "handle": "@runta"
+    }
+  ]
+}

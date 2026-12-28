@@ -1,0 +1,40 @@
+{
+  "summary": "New Reducto customers on the pay-as-you-go Standard plan get $150 in free credits (15,000 credits) for its document APIs: Parse, Extract, Split, Classify and Edit. At list prices r-1 Parse costs $10 per 1,000 pages, r-1 mini Parse $1, and Extract $20 with parsing included; standard rates apply after the free $150. Reducto's signup guide for agents describes the grant as for \"a new user at a new company\", sends people at existing companies to Studio instead, and says some email addresses can be refused. The terms say new accounts \"may receive\" free usage credits, that Reducto may change the free credit amounts at any time, and that creating multiple accounts to get around usage limits is not allowed. The pages checked state no credit expiry and do not say whether a card is needed to start. If a payment method is on file, usage beyond the free credits may be charged. Data use: on the Standard plan, including free usage, Reducto uses uploaded content and output to train and evaluate its AI models, its staff can see that content, and it is not treated as confidential. Keeping content out of training needs the Growth plan or a signed agreement. Sensitive data such as government ID numbers, payment card numbers or health data may not be uploaded on Standard. The service may not be used to build a competing document-processing product. Users must be at least 18.",
+  "claim_steps": [
+    "Sign up at https://studio.reducto.ai/ for 15,000 free credits.",
+    "Agree to Reducto's terms, which allow training on content uploaded on the Standard plan.",
+    "Use the API key with the Reducto API, or run documents in Studio."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://reducto.ai/pricing",
+      "title": "Reducto Pricing | Agentic document platform for parsing and extraction",
+      "text": "Standard accounts include $150 in free credits."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.reducto.ai/reference/pricing-migration",
+      "title": "Pricing Migration Guide | Reducto Documentation",
+      "text": "Yes. New customers will still have 15,000 credits to use."
+    },
+    {
+      "type": "link",
+      "url": "https://reducto.ai/terms",
+      "title": "Terms of Service | Reducto",
+      "text": "On the Standard plan, including any free usage, we use the content you upload to train and evaluate our AI models and to improve the Services for all of our customers"
+    },
+    {
+      "type": "link",
+      "url": "https://reducto.ai/auth.md",
+      "title": "Reducto Authentication",
+      "text": "Reducto supports direct HTTP signup for a new user at a new company. It grants the standard 15,000 free credits and an API key."
+    },
+    {
+      "type": "link",
+      "url": "https://reducto.ai/privacy",
+      "title": "Privacy Policy | Reducto",
+      "text": "Our team reviews Content and selects it for training and evaluation based on document characteristics such as format, complexity, and layout, so Reducto personnel can see Content and any personal information in it."
+    }
+  ]
+}

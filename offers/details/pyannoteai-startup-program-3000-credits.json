@@ -1,0 +1,40 @@
+{
+  "summary": "Accepted startups get up to $3,000 in API credits, valid for 12 months on the pyannoteAI API: diarization with Precision-3, speaker identification, speaker separation, speech overlap and STT orchestration. The program also includes an onboarding session with a solution engineer, guided support, and market exposure such as customer stories and joint content. A company can apply if it is at pre-seed, seed, or Series B stage (the page does not list Series A), has fewer than 25 employees, has a product in production or launching within 6 months, and builds a Voice AI product where voice is the core of the offer, not a side feature. Not open to agencies and consultancies, existing pyannoteAI customers (including companies under an enterprise contract), short-term or one-off projects, or more than one application per company. Credits are activated only after a form, a 20-minute call and acceptance. No application deadline is stated, and the program page does not say whether a card is needed. General terms: the services are for professional use, not consumers; excess credit usage is billed pay-as-you-go; results may not be used to train a similar or competing diarization product. By using the service, customers let pyannoteAI show their name and logo as a customer reference during the contract and for three years after. Data use: pyannoteAI says it never uses customer audio, outputs or other customer data to train its AI models; the terms allow it only with explicit consent.",
+  "claim_steps": [
+    "Submit the application form on the program page (about five minutes): say what you are building and how you plan to use pyannoteAI.",
+    "Join a 20-minute call with a solution architect about your use case, your audio and your expected volume.",
+    "Once accepted, your credits are activated and a solution engineer schedules your onboarding session."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.pyannote.ai/startup-program",
+      "title": "Voice AI startup program: $3,000 in credits | pyannoteAI",
+      "text": "Up to $3,000 in API credits over 12 months, with onboarding by our solution engineers. For early-stage teams whose product depends on understanding conversations."
+    },
+    {
+      "type": "link",
+      "url": "https://www.pyannote.ai/terms-of-use",
+      "title": "Terms of Use ⎮ pyannoteAI Speaker Intelligence Platform",
+      "text": "The Customer hereby authorizes the Company to cite and use as appropriate a reproduction of its name, trademark, logo and commercial denomination as a customer reference, especially at events, in its business documents and on its internet site, or in any form whatsoever for the duration of the contractual relationship and for a period of three (3) years thereafter."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.pyannote.ai/data-retention.md",
+      "title": "Data retention",
+      "text": "We never use your audio data, outputs produced by jobs or streams, or any other customer data to train our AI models."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.pyannote.ai/administration/billing.md",
+      "title": "Billing",
+      "text": "Once your included usage is consumed, additional usage is billed at the same per-unit rate (pay-as-you-go)."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/pyannoteai-startup-program",
+      "title": "pyannoteAI: pyannoteAI Startup Program",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: up to $3,000 in API credits valid 12 months plus a solution-engineer onboarding session. For Voice AI startups (listed as pre-seed, seed or Series B) with fewer than 25 employees and a product in production or launching within 6 months. Not open to agencies, consultancies or existing customers."
+    }
+  ]
+}

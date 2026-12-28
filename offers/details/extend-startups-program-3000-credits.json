@@ -1,0 +1,46 @@
+{
+  "summary": "Accepted startups get $3,000 in credits for Extend's document processing APIs (parse, extract, split, classify, edit and verify). The program also lists a private Slack channel with document engineers, early access to beta features, zero data retention and a BAA at no extra cost, higher rate limits for fast-growing teams, and Extend events. Who can apply: \"Venture- or angel-backed startups that have not previously redeemed the Startup deal.\" The application form also has a \"Bootstrapped\" (no outside funding yet) choice, which conflicts with that rule, so bootstrapped teams should not count on approval. Existing Extend customers can apply if they match the criteria and have not redeemed the deal before. Each application is reviewed case by case, with contact within 24–48 hours. No credit card is required to start, and credits do not expire once added. No application deadline is stated. This is separate from the 10,000 free credits ($100) every pay-as-you-go account gets; the list rate is $0.01 per credit. Y Combinator companies have their own Extend deal of up to $5,000. Terms: under the self-service agreement, Extend may use a customer's name and logo on its website and customer lists, and the services may not be used to develop a competing product or be resold. Data use: Extend says it never trains on customer data; zero data retention must be requested from the team.",
+  "claim_steps": [
+    "Create an Extend account with your work email.",
+    "Apply on the startups page with the same work email: how you are backed, company name, total funding to date and what you are building.",
+    "Wait for the team's reply within 24–48 hours; if accepted, Extend adds $3,000 in credits to your account."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.extend.ai/startups",
+      "title": "Startups Program | Extend",
+      "text": "Venture- or angel-backed startups that have not previously redeemed the Startup deal."
+    },
+    {
+      "type": "link",
+      "url": "https://www.extend.ai/startups.md",
+      "title": "Startups Program | Extend (Markdown version)",
+      "text": "Our team reviews each application on a case-by-case basis and will contact you within 24–48 hours."
+    },
+    {
+      "type": "link",
+      "url": "https://www.extend.ai/service-agreement",
+      "title": "Extend Service Agreement (Self-service)",
+      "text": "Extend may identify Customer as an Extend customer and use Customer’s name and logo on Extend’s website and customer lists."
+    },
+    {
+      "type": "link",
+      "url": "https://www.extend.ai/resources/dont-pay-the-zdr-tax",
+      "title": "Don’t pay the ZDR tax | Extend",
+      "text": "Unlike some of the other document processing providers out there, Extend never trains on customer data."
+    },
+    {
+      "type": "link",
+      "url": "https://www.extend.ai/pricing",
+      "title": "Extend Pricing | Free Self-Serve Pay As You Go, No Contract",
+      "text": "10k credits ($100) free, then pay-as-you-go."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/extend-startups-api-credits",
+      "title": "Extend: Extend for Startups: $3,000 API credits",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: $3,000 in credits for document processing APIs, reply within 24-48 hours, no card to start, credits do not expire once added. FAQ says venture- or angel-backed startups only, though the form also lists Bootstrapped."
+    }
+  ]
+}

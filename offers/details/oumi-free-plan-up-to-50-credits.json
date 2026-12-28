@@ -1,0 +1,32 @@
+{
+  "summary": "Oumi is a hosted platform for building custom AI models. The Free plan costs $0 and includes up to $50 in credits for 3 months: $50 when you sign up with a corporate email, $25 with a personal email. The Free plan covers the Oumi agent, data synthesis, data analysis and curation, model evaluation, and SFT and PEFT (LoRA, QLoRA) training. On-policy distillation, multiple concurrent jobs, one model weight download per month and production inference are listed from the Pro plan ($25/month). Credits pay for platform usage, for example supervised fine-tuning from $0.49 per 1M training tokens for models up to 16B, and 1,000 evaluation judgments or 1,000 synthesized rows for $1. The billing docs say Oumi blocks new work when free credits run out, until the Owner adds a payment method or chooses a plan, and that some actions need a valid payment method on file even on a free plan. The terms forbid registering more than one account, and bar direct competitors without written consent. Oumi says it will not use Customer Content to train, fine-tune or improve any model. Oumi may name you as a customer on its website unless you opt out in writing; it will not use your logo without consent.",
+  "claim_steps": [
+    "Sign up with a corporate email for $50 in credits, or a personal email for $25."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://oumi.ai/pricing",
+      "title": "Oumi Pricing: Plans for Owning Your AI",
+      "text": "Sign up today with a corporate email for $50 in credits, or a personal email for $25."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.oumi.ai/admin/billing",
+      "title": "BILLING - Oumi",
+      "text": "Some actions also need a valid payment method on file, even on a free plan."
+    },
+    {
+      "type": "link",
+      "url": "https://oumi.ai/terms-of-use",
+      "title": "Oumi - Terms of Use",
+      "text": "We will not use your logo, or use your name in press releases or case studies, without your prior written consent."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/oumi-free-plan",
+      "title": "Oumi: Oumi Free Plan",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: Free plan is $0 with up to $50 in credits for 3 months to build a first custom model (data synthesis, evaluation, SFT/LoRA training). Usage beyond the balance is billed. Billing docs say some actions may need a payment method even on Free."
+    }
+  ]
+}
