@@ -25,6 +25,12 @@
       "url": "https://cloud.sambanova.ai/plans",
       "title": "Plan and Billing | SambaNova Cloud",
       "text": "Free — Start exploring SambaNova Cloud. Add a payment method and purchase credits to run your first requests."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.sambanova.ai/docs/en/models/rate-limits.md",
+      "title": "SambaNova model rate limits",
+      "text": "Applied when there is no payment method linked with your account ... | `gpt-oss-120b` | 20 | 20 | 200000 |"
     }
   ]
 }
