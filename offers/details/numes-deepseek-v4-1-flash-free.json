@@ -1,0 +1,48 @@
+{
+  "summary": "Numes is an OpenAI-compatible API gateway that routes requests to independent providers. Its model ID deepseek/deepseek-v4.1-flash:free lists input and output as Free, with a 1,048,576-token context and up to 65,536 output tokens. The docs say :free IDs route only to zero-priced endpoints, are never charged and never fall back to paid supply; the plain model ID without :free needs a paid balance. Free requests require a verified email and may be rate limited separately, returning a 429 error with a Retry-After header. The limits page gives no numeric rate, says limits may change, and says extra keys do not raise account limits.\n\nThe model page shows one endpoint, run by amazee.ai. If no free endpoint serves the model, the request fails at no cost. The terms say a model available today may later be unavailable.\n\nNumes says it does not store prompts or responses and does not use them to train models. The provider that serves the request does receive the content. Each provider declares whether it collects data (for example for training) and how long it keeps it; those terms are shown in Compare providers in the dashboard. Requests allow data collection by default; setting provider.data_collection to deny or provider.zdr to true excludes endpoints that do not qualify, and the request fails if none is left. The terms make no warranty about how a provider retains, trains on or secures data.\n\nYou must be at least 18 and not in an embargoed or sanctioned jurisdiction. The terms forbid creating multiple accounts to avoid limits. The operator is Floating Point Systems, Inc., Newark, Delaware.",
+  "claim_steps": [
+    "Create a Numes account and verify your email.",
+    "Create an inference key on the Keys page.",
+    "Point an OpenAI-compatible client at https://api.numes.ai/api/v1 with that key.",
+    "Send requests with the model ID deepseek/deepseek-v4.1-flash:free."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://numes.ai/models/deepseek/deepseek-v4.1-flash:free",
+      "title": "Numes",
+      "text": "amazee.ai · token-factory deepseek-v4.1-flash 1,048,576 tokens 65,536 tokens Free Free"
+    },
+    {
+      "type": "link",
+      "url": "https://numes.ai/docs/models",
+      "title": "Models · Numes docs",
+      "text": "Routes only to zero-priced endpoints. Never charged and never falls back to paid supply."
+    },
+    {
+      "type": "link",
+      "url": "https://numes.ai/docs/api-reference/limits",
+      "title": "Limits · Numes docs",
+      "text": "Requests are subject to account and key rate limits. On HTTP 429, wait at least Retry-After seconds before retrying (or use exponential backoff with jitter when absent)."
+    },
+    {
+      "type": "link",
+      "url": "https://numes.ai/docs/privacy/provider-data-policies",
+      "title": "Provider data policies · Numes docs",
+      "text": "Every provider endpoint declares its data handling terms—whether it collects data, how long it retains it, and where it processes requests."
+    },
+    {
+      "type": "link",
+      "url": "https://numes.ai/legal/privacy",
+      "title": "Privacy Policy · Numes",
+      "text": "We do not sell your personal data, and we do not use your prompts or responses to train models."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/ThrexeL/status/2136762569163513926",
+      "author": "ThrexeL",
+      "text": "Numes: free DeepSeek V4.1 Flash API with 1M context. Model ID deepseek/deepseek-v4.1-flash:free. 1,048,576 token context, 65,536 max output. $0 input and $0 output. Catch: No card for :free endpoints. Needs a verified email, and free requests may be rate limited. Deadline: Ongoing, no end date listed.",
+      "handle": "@ThrexeL"
+    }
+  ]
+}
