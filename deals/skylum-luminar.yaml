@@ -1,10 +1,10 @@
-# Verified 2026-12-25 against https://skylum.com/ ("Holiday Sale 🔥 up to 69% off" with a countdown). The countdown script runs from 2026-12-21T21:00:00+02:00 for 7 days, to 28 December 21:00 (UTC+2), then hides the sale. License terms from https://skylum.com/luminar/pricing ("AI Tools renewable after 365 days with Luminar Prime" / Max: "1 year included in Max Renews every year, cancel anytime").
+# Verified 2026-12-29 against https://skylum.com/ ("Holiday Sale 🔥 up to 69% off" with a countdown). Extended: the countdown data starts at 2026-12-21T19:00:00Z and extends 7 days, 2 times, and the timer showed 6 days left on 29 December, so the sale ends 2027-01-04 at 19:00 UTC. License terms from https://skylum.com/pricing ("*365 days access to AI tools." / Max, Luminar Prime: "1 year included in Max Renews every year, cancel anytime").
 title: Luminar — Holiday Sale
 provider: Skylum
 category: ai_tool_api
 discount: Up to 69% off Luminar
 occasion: christmas_new_year
-expiry_date: 2026-12-28
+expiry_date: 2027-01-04
 source_url: https://skylum.com/
-verified_date: 2026-12-25
+verified_date: 2026-12-29
 description: AI photo editor for desktop, web and mobile with generative and AI masking tools. One-time licenses include 365 days of the generative AI tools; on the Max plan, Luminar Prime then renews every year unless cancelled. Prices shown vary by region.
