@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-29T03:14:33Z — 125 of 386 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-29T03:27:00Z — 125 of 386 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -663,8 +663,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-29 — review_status=to-be-verified · verification=social_proof · signup=required
 - Source: https://docs.sambanova.ai/docs/en/models/rate-limits
 - Page: https://freetokens.custats.info/offers/sambanova-cloud-free-tier.html
-- Summary: SambaNova's official rate limits policy still defines a Free Tier applied automatically to accounts with no linked payment method: 20 requests/minute, 20 requests/day, 200,000 tokens/day per model for production models (DeepSeek-V3.1, Meta-Llama-3.3-70B-Instruct, gpt-oss-120b) and preview models (DeepSeek-V3.2, gemma-4-31B-it). Preview models are evaluation/developer-experimentation only, not for production, and may be removed at short notice. However, as of 2026-09-18 the cloud plans page describes the Free plan as 'Add a payment method and purchase credits to run your first requests' — it is unconfirmed whether requests still run without a linked card. Curator decision needed before merge.
-- Claim steps: Go to https://cloud.sambanova.ai/ and create an account via Login/Signup. | Per the rate limits policy, the Free Tier is applied when there is no payment method linked — but the plans page now asks you to add a payment method and purchase credits to run first requests (conflict flagged 2026-09-18). | From the dashboard, open API Keys and create an API key. | Call https://api.sambanova.ai/v1/chat/completions with your bearer key. Documented Free limits: 20 RPM, 20 RPD and 200,000 tokens/day per model. Cardless inference remains unconfirmed; an authenticated no-payment test or provider clarification is needed to resolve the conflict. | Use preview models DeepSeek-V3.2 and gemma-4-31B-it only for evaluation and developer experimentation, not production; they have limited capacity and may be removed at short notice.
+- Summary: SambaNova Cloud's free tier has ended as of 2026-12-29. The official rate limits page now applies the Developer Tier to every account, and calling the API needs a linked payment method and purchased credits. Requests from an account without them return HTTP 402 with the error code PAYMENT_METHOD_REQUIRED. The page lists two models, gpt-oss-120b and gemma-4-31B-it, both Preview: for evaluation and developer experimentation only, not production, and they may be removed at short notice.
+- Claim steps: The free tier has ended, so there is nothing left to claim. Using the SambaNova Cloud API now requires a linked payment method and purchased credits.
 ### Sakana Code — $10 Launch Credits
 - Provider: Sakana AI
 - Category: coding
@@ -1233,7 +1233,12 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-This export omits all 212 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+## Deals (discounts on paid plans, not free)
+
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 2 of 212 deals: free offers get the 200KB llms-full budget first.
+
+- [Higgsfield Plus and Ultra — New Year](https://freetokens.custats.info/deals/higgsfield-plus-ultra.html): Higgsfield — kind=deal · discount: Up to 69% off premium plans · price: $119/mo billed yearly (Ultra, 9,000) (regular $387/mo (Ultra, 9,000 credits)) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-29 · last_checked=2026-12-28 · source: https://higgsfield.ai/
+- [Designs.ai Plus — 50% off](https://freetokens.custats.info/deals/designs-ai-plus.html): Designs.ai — kind=deal · discount: 50% off the Plus plan · price: $19.50/month (Plus) (regular $39.00/month (Plus)) · occasion=other · category=ai_tool_api · ends 2026-12-30 · last_checked=2026-12-25 · source: https://designs.ai/en/pricing
 
 
 This export omits all 19 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.

@@ -1,11 +1,7 @@
 {
-  "summary": "SambaNova's official rate limits policy still defines a Free Tier applied automatically to accounts with no linked payment method: 20 requests/minute, 20 requests/day, 200,000 tokens/day per model for production models (DeepSeek-V3.1, Meta-Llama-3.3-70B-Instruct, gpt-oss-120b) and preview models (DeepSeek-V3.2, gemma-4-31B-it). Preview models are evaluation/developer-experimentation only, not for production, and may be removed at short notice. However, as of 2026-09-18 the cloud plans page describes the Free plan as 'Add a payment method and purchase credits to run your first requests' — it is unconfirmed whether requests still run without a linked card. Curator decision needed before merge.",
+  "summary": "SambaNova Cloud's free tier has ended as of 2026-12-29. The official rate limits page now applies the Developer Tier to every account, and calling the API needs a linked payment method and purchased credits. Requests from an account without them return HTTP 402 with the error code PAYMENT_METHOD_REQUIRED. The page lists two models, gpt-oss-120b and gemma-4-31B-it, both Preview: for evaluation and developer experimentation only, not production, and they may be removed at short notice.",
   "claim_steps": [
-    "Go to https://cloud.sambanova.ai/ and create an account via Login/Signup.",
-    "Per the rate limits policy, the Free Tier is applied when there is no payment method linked — but the plans page now asks you to add a payment method and purchase credits to run first requests (conflict flagged 2026-09-18).",
-    "From the dashboard, open API Keys and create an API key.",
-    "Call https://api.sambanova.ai/v1/chat/completions with your bearer key. Documented Free limits: 20 RPM, 20 RPD and 200,000 tokens/day per model. Cardless inference remains unconfirmed; an authenticated no-payment test or provider clarification is needed to resolve the conflict.",
-    "Use preview models DeepSeek-V3.2 and gemma-4-31B-it only for evaluation and developer experimentation, not production; they have limited capacity and may be removed at short notice."
+    "The free tier has ended, so there is nothing left to claim. Using the SambaNova Cloud API now requires a linked payment method and purchased credits."
   ],
   "social_proof": [
     {
