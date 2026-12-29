@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:42:39Z",
+  "generated_at": "2026-12-29T18:20:49Z",
   "count": 493,
   "active_count": 386,
   "expired_count": 107,
@@ -7469,6 +7469,20 @@
   "deals": [
     {
       "kind": "deal",
+      "slug": "gostudio-ai-plans",
+      "title": "GoStudio.ai yearly and Ultra monthly plans — Christmas Sale",
+      "provider": "GoStudio.ai",
+      "category": "ai_tool_api",
+      "discount": "30% off all yearly plans and Ultra Plus, Ultra Pro and Ultra Max monthly plans",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-16",
+      "expiry_date": "2026-12-29",
+      "source_url": "https://www.gostudio.ai/product-updates/christmas-sale-2026",
+      "verified_date": "2026-12-29",
+      "description": "AI photo and headshot studio. The discount covers the first payment only (first month or first year), then the plan renews at the regular price. Available in selected countries only, one use per subscription."
+    },
+    {
+      "kind": "deal",
       "slug": "higgsfield-plus-ultra",
       "title": "Higgsfield Plus and Ultra — New Year",
       "provider": "Higgsfield",
@@ -9706,6 +9720,22 @@
     },
     {
       "kind": "deal",
+      "slug": "popcraft-pro-max",
+      "title": "Popcraft Pro and Max — Christmas & New Year",
+      "provider": "Popcraft",
+      "category": "ai_tool_api",
+      "discount": "40% off your first month of Pro or Max",
+      "regular_price": "$25/month (Pro)",
+      "deal_price": "$15 first month (Pro)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-24",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://popcraft.ai/pricing",
+      "verified_date": "2026-12-29",
+      "description": "AI video, image and audio models on one platform. For new monthly subscriptions only; annual plans are not part of the sale. Max is $41.40 for the first month, then $69. Renews every month at full price until cancelled."
+    },
+    {
+      "kind": "deal",
       "slug": "promptwise-yearly-plans",
       "title": "PromptWise yearly plans — Christmas & New Year Sale",
       "provider": "PromptWise",
@@ -9719,6 +9749,19 @@
       "source_url": "https://promptwise.com/",
       "verified_date": "2026-12-25",
       "description": "AI studio for images, video and audio. The 60% is measured against 12 monthly payments at list price; against the usual yearly prices, Starter drops from $159 to $115, Plus from $327 to $235, Pro from $663 to $475 and Max from $1,251 to $893. Plans start with a 7-day trial and renew at the then-current rate; the terms say fees are non-refundable unless the law requires it. The sale ends at 18:00 UTC on 4 January."
+    },
+    {
+      "kind": "deal",
+      "slug": "skylum-luminar",
+      "title": "Luminar — Holiday Sale",
+      "provider": "Skylum",
+      "category": "ai_tool_api",
+      "discount": "Up to 69% off Luminar",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://skylum.com/",
+      "verified_date": "2026-12-29",
+      "description": "AI photo editor for desktop, web and mobile with generative and AI masking tools. One-time licenses include 365 days of the generative AI tools; on the Max plan, Luminar Prime then renews every year unless cancelled. Prices shown vary by region."
     },
     {
       "kind": "deal",
@@ -9794,6 +9837,22 @@
       "source_url": "https://aiven.io/ai-gateway-26",
       "verified_date": "2026-12-24",
       "description": "One endpoint for coding agents and apps, serving open-weight models from DeepSeek, Kimi, GLM, Qwen and others. The pass is limited to one per organization, does not renew, and its credits last 12 months from purchase. Later top-ups are at list price."
+    },
+    {
+      "kind": "deal",
+      "slug": "arteza-plans",
+      "title": "Arteza plans — New Year Sale",
+      "provider": "Arteza",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off your first month, quarter or year",
+      "regular_price": "€22.99/month (Creator)",
+      "deal_price": "€18 first month (Creator)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-26",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://arteza.ai/pricing",
+      "verified_date": "2026-12-29",
+      "description": "AI image, video and audio studio. The 60% is for a year of the Studio plan, measured against 12 monthly payments; the cut from the regular yearly price is smaller. First month is 21% off on Creator, 31% on Pro and 40% on Studio; Starter has no monthly cut. Renews at the regular price. Prices exclude VAT and vary by region."
     },
     {
       "kind": "deal",
@@ -10141,6 +10200,22 @@
     },
     {
       "kind": "deal",
+      "slug": "renderforest-annual-plans",
+      "title": "Renderforest Pro and Business annual plans — New Year Sale",
+      "provider": "Renderforest",
+      "category": "ai_tool_api",
+      "discount": "50% off the first year of annual Pro and Business plans",
+      "regular_price": "€17/month, billed yearly (Pro)",
+      "deal_price": "€8.50/month, billed yearly (Pro)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-25",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://www.renderforest.com/subscription",
+      "verified_date": "2026-12-29",
+      "description": "AI video, image and voice tools. Business is €19.50 a month for the first year instead of €39, billed yearly. Monthly plans and the Lite plan are not part of the sale. Subscriptions renew automatically, and paid fees are not refunded except where the law requires it. Prices vary by region."
+    },
+    {
+      "kind": "deal",
       "slug": "teamily-ai-personal-plans",
       "title": "Teamily AI personal plans — Holiday Sale",
       "provider": "Teamily AI",
@@ -10258,20 +10333,6 @@
       "source_url": "https://flowith.io/pricing/",
       "verified_date": "2026-12-22",
       "description": "AI canvas for generating images, video and text. Yearly plans renew at the same price. The sale stops at 04:00 UTC on 9 January."
-    },
-    {
-      "kind": "deal",
-      "slug": "gostudio-ai-plans",
-      "title": "GoStudio.ai yearly and Ultra monthly plans — Christmas Sale",
-      "provider": "GoStudio.ai",
-      "category": "ai_tool_api",
-      "discount": "30% off all yearly plans and Ultra Plus, Ultra Pro and Ultra Max monthly plans",
-      "occasion": "christmas_new_year",
-      "start_date": "2026-12-16",
-      "expiry_date": "2027-01-09",
-      "source_url": "https://www.gostudio.ai/product-updates/christmas-sale-2026",
-      "verified_date": "2026-12-24",
-      "description": "AI photo and headshot studio. The discount covers the first payment only (first month or first year), then the plan renews at the regular price. Available in selected countries only, one use per subscription."
     },
     {
       "kind": "deal",
