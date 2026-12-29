@@ -1,5 +1,9 @@
 {
   "summary": "Gemini Helium (gemini-helium) was released on December 18, 2026 on both the free and paid tiers of the Gemini API. On the Free Tier, standard input, output (including thinking tokens) and context caching are free of charge. The paid tier costs $1.50 input and $7.50 output per 1M tokens. The context window is 1,048,576 tokens, with a default maximum output of 65,536 tokens per request. Grounding with Google Search or Google Maps, Batch and Flex are not available on the Free Tier. Rate limits depend on your usage tier, apply per project, and can be viewed in Google AI Studio. You must be 18 or older and in an available region. Google uses Free Tier prompts and responses to improve its products and machine learning technologies, and human reviewers may read them; do not submit sensitive, confidential or personal information. Paid-tier data terms apply to users in the European Economic Area, Switzerland and the United Kingdom, and apps made available to users there may use only Paid Services. Some free tier projects and accounts need mobile device verification.",
+  "claim_steps": [
+    "Sign in to Google AI Studio and create a Gemini API key on the Free Tier; complete mobile device verification if asked.",
+    "Call the model ID gemini-helium; check your rate limits in Google AI Studio."
+  ],
   "social_proof": [
     {
       "type": "link",
