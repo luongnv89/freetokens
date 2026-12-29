@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:27:00Z",
+  "generated_at": "2026-12-29T10:42:39Z",
   "count": 493,
   "active_count": 386,
   "expired_count": 107,
@@ -7500,6 +7500,19 @@
     },
     {
       "kind": "deal",
+      "slug": "invideo-ai-plans",
+      "title": "InVideo AI plans — Christmas sale",
+      "provider": "InVideo",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off (annual plans)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-30",
+      "source_url": "https://invideo.io/pricing",
+      "verified_date": "2026-12-29",
+      "description": "AI video creation platform. The sale is the 75% off the first year of Max annual plans, in every credit size. After that year Max renews at the full yearly price. The 50% shown on Starter and Plus annual is their usual annual discount, not part of the sale. Refunds only within 24 hours of purchase and before any credits or premium features are used."
+    },
+    {
+      "kind": "deal",
       "slug": "kreatorflow-plans",
       "title": "KreatorFlow yearly plans — Christmas",
       "provider": "KreatorFlow",
@@ -8297,6 +8310,19 @@
     },
     {
       "kind": "deal",
+      "slug": "picsart-ultra-annual",
+      "title": "Picsart Ultra annual — Holiday Sale",
+      "provider": "Picsart",
+      "category": "ai_tool_api",
+      "discount": "Up to 70% off the first year of Ultra annual",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://picsart.com/holiday-sale-terms/",
+      "verified_date": "2026-12-29",
+      "description": "AI photo, image and video tools. The cut depends on the credit pack and shows at checkout, no code. For new Ultra annual subscribers, Pro to Ultra annual upgrades and larger Ultra annual packs, once per account, on the Picsart website only. On multi-seat plans it covers the admin seat only. Renews at the regular price; purchases are non-refundable except where the law requires. Ends 1 January, 11:59 GMT+4 (31 December, 11:59 p.m. PT). May not be available in every region."
+    },
+    {
+      "kind": "deal",
       "slug": "pixai-annual-membership",
       "title": "PixAI annual membership — Christmas event",
       "provider": "PixAI",
@@ -8540,6 +8566,21 @@
       "source_url": "https://www.trinka.ai/blog/trinka-year-end-sale-2026-get-40-off-annual-plans/",
       "verified_date": "2026-12-23",
       "description": "AI grammar checker and writing assistant for academic and technical writing. The Confidential Data Plan is US $300 instead of US $500. Applied automatically at checkout."
+    },
+    {
+      "kind": "deal",
+      "slug": "tunee-annual-plans",
+      "title": "Tunee annual plans — New Year Offer",
+      "provider": "Tunee",
+      "category": "ai_tool_api",
+      "discount": "Up to 42% off annual plans (Ultra 42%, Pro 40%, Plus 24%)",
+      "regular_price": "$89/month (Pro, monthly list price)",
+      "deal_price": "$53/month (Pro, $636 billed yearly)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.tunee.ai/pricing",
+      "verified_date": "2026-12-29",
+      "description": "AI music and music video generator. Tunee counts the 42% from its monthly list prices. Against its yearly prices in early December, Ultra drops from $1,548 to $1,380, Pro from $816 to $636 and Plus from $360 to $348; Basic stays at $180. Its Christmas offer had the same yearly prices. Monthly billing is also cut, to $159 for Ultra, $75 for Pro and $34 for Plus. Plans renew automatically at the then-current price. Refunds can be requested within 7 days (14 in the EU, UK and Türkiye)."
     },
     {
       "kind": "deal",
@@ -9696,6 +9737,21 @@
     },
     {
       "kind": "deal",
+      "slug": "visualgpt-pro-annual",
+      "title": "VisualGPT Pro annual — New Year Sale",
+      "provider": "VisualGPT",
+      "category": "ai_tool_api",
+      "discount": "Save $36 on the regular annual price of Pro",
+      "deal_price": "$204/year",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-28",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://visualgpt.io/pricing",
+      "verified_date": "2026-12-29",
+      "description": "AI image and video generator and editor. Pro includes 2,000 credits a month. The page's \"Up to 92% OFF\" compares with a $200 monthly list price, so the saving on the regular annual price is used here. Discounted purchases are not refundable, and annual plans do not renew automatically. The sale ends during 4 January, at 17:00."
+    },
+    {
+      "kind": "deal",
       "slug": "wise-imagex-plans",
       "title": "Wise ImageX — WiseCleaner Christmas Sale",
       "provider": "WiseCleaner",
@@ -10612,6 +10668,21 @@
       "source_url": "https://kindclerk.com/",
       "verified_date": "2026-12-15",
       "description": "AI customer service and sales agent for small stores on WhatsApp, Instagram and Messenger."
+    },
+    {
+      "kind": "deal",
+      "slug": "modelrunner-google-models",
+      "title": "Google models on ModelRunner — 50% off",
+      "provider": "ModelRunner",
+      "category": "ai_tool_api",
+      "discount": "50% off 21 Google models (Gemini, Nano Banana, Veo and more)",
+      "regular_price": "$4 in / $20 out per 1M (Gemini 4 Carbon)",
+      "deal_price": "$2 in / $10 out per 1M (Gemini 4 Carbon)",
+      "occasion": "other",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://modelrunner.ai/pricing",
+      "verified_date": "2026-12-29",
+      "description": "Pay-per-use API for image, video, audio and text models. The cut is already in the listed prices and covers only the Google models marked with it, such as Gemini 4, Nano Banana 3 and Veo 3.1. Usage is paid from credits bought in advance, which expire 365 days after they are added and are non-refundable apart from the vendor's refund policy. Prices exclude taxes and can change without notice."
     },
     {
       "kind": "deal",
