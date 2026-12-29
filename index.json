@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:20:33Z",
+  "generated_at": "2026-12-29T02:55:13Z",
   "count": 493,
   "active_count": 386,
   "expired_count": 107,
@@ -8061,6 +8061,21 @@
     },
     {
       "kind": "deal",
+      "slug": "leafyapp-pro",
+      "title": "LeafyApp Pro — Holiday sale",
+      "provider": "LeafyApp",
+      "category": "ai_tool_api",
+      "discount": "83% off the first year, or €1.50 for the first month (usually €6.99)",
+      "regular_price": "€59.99/year",
+      "deal_price": "€9.99 for the first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://getleafyapp.com/pricing",
+      "verified_date": "2026-12-29",
+      "description": "Mac app that uses AI to explain a word in the sentence where you met it, including text inside images. Needs macOS 14 or later on Apple silicon, and is for personal, non-commercial use. Renews at €59.99 a year or €6.99 a month. Prices depend on your country; these are the euro prices. Looked-up text may be processed in China. The sale stops at 00:00 UTC on 1 January."
+    },
+    {
+      "kind": "deal",
       "slug": "luma-ai-plans",
       "title": "Luma AI plans — Christmas offer",
       "provider": "Luma AI",
@@ -9849,6 +9864,20 @@
     },
     {
       "kind": "deal",
+      "slug": "transcriptsocial-plans-packs",
+      "title": "TranscriptSocial plans and credit packs — Holiday offer",
+      "provider": "TranscriptSocial",
+      "category": "ai_tool_api",
+      "discount": "20% off credit packs and the first 3 months of any plan",
+      "regular_price": "$9/month (Starter, 10,000 credits)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://transcriptsocial.io/pricing",
+      "verified_date": "2026-12-29",
+      "description": "TikTok, Instagram Reel and YouTube transcripts through an API, an MCP server or the website. The holiday banner links to billing after sign-in. The pricing page still lists regular prices and names no code, so check that the 20% shows at checkout before you pay. Plans go back to the regular price after 3 months. The offer stops at 18:00 UTC on 5 January."
+    },
+    {
+      "kind": "deal",
       "slug": "transcriptyt-plans-packs",
       "title": "TranscriptYT plans and credit packs — Holiday deal",
       "provider": "TranscriptYT",
@@ -10598,6 +10627,22 @@
       "source_url": "https://outlier.host/",
       "verified_date": "2026-12-25",
       "description": "Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs."
+    },
+    {
+      "kind": "deal",
+      "slug": "unifab-all-in-one-japan",
+      "title": "UniFab All-In-One (Japan) — New Year Sale",
+      "provider": "UniFab",
+      "category": "ai_tool_api",
+      "discount": "36% off All-In-One for Windows, plus a gift coupon of up to ¥2,760",
+      "regular_price": "¥69,000 one-time",
+      "deal_price": "¥44,160 one-time",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-28",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://ja.unifab.ai/promotion.htm",
+      "verified_date": "2026-12-29",
+      "description": "AI video enhancer suite, sold on UniFab's Japanese pages and paid in yen. The 36% is for new Windows purchases; the Mac version is ¥31,740 instead of ¥44,160. Coupons come from a three-draw lottery on the page. The largest, ¥2,760, needs no earlier UniFab order; past buyers get up to ¥2,070. Coupons lapse when the sale ends."
     },
     {
       "kind": "deal",
