@@ -9,14 +9,14 @@
     {
       "type": "link",
       "url": "https://jina.ai/en-US/reader/",
-      "title": "Reader | Jina AI",
-      "text": "Don't panic! Every new API key comes with 10M free tokens! ... New users get an auto-generated API key with free tokens usable across any of our models."
+      "title": "Reader",
+      "text": "Create a key at jina.ai/api-key: it comes with 10M free tokens for all our models. … A system recognizes keys created by bots, scripts and AI agents, and those keys do not get the tokens. … Keys created in the dashboard start without tokens. And there is a daily limit on free keys"
     },
     {
       "type": "link",
       "url": "https://api.jina.ai/openapi.json",
-      "title": "Jina Search Foundation API (OpenAPI spec)",
-      "text": "OpenAPI version 2026.10.13.1624 lists free limits of 500 RPM / 1M TPM for /v1/embeddings and /v1/rerank, and 100 RPM / 500K TPM for /v1/chat/completions. The current Reader page separately states embeddings/rerank 100 RPM / 100K TPM; this official-source conflict remains unresolved."
+      "title": "Jina Search Foundation API",
+      "text": "`/v1/embeddings` 500 RPM · 1M TPM … `/v1/rerank` 500 RPM · 1M TPM"
     }
   ]
 }

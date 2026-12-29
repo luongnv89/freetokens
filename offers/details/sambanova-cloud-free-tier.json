@@ -31,6 +31,12 @@
       "url": "https://docs.sambanova.ai/docs/en/models/rate-limits.md",
       "title": "SambaNova model rate limits",
       "text": "Applied when there is no payment method linked with your account ... | `gpt-oss-120b` | 20 | 20 | 200000 |"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/api-error-codes.md",
+      "title": "API error codes",
+      "text": "The SambaCloud account has no linked payment method or no credits left. ... Link a payment method and purchase credits on the [Billing page]"
     }
   ]
 }
