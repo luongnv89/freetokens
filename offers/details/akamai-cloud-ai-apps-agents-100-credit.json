@@ -1,0 +1,40 @@
+{
+  "summary": "Akamai gives eligible new customers US$100 in promotional cloud credit after they create an account through its AI apps and agents page. The page has guided projects for an AI agent, an LLM chatbot, an MCP server and a RAG application. This is cloud infrastructure credit, not model API credit.\n\nLimits: a valid payment method is required, and credits expire 60 days after activation. GPU services are not eligible, although the chatbot project runs a model on dedicated GPU compute. Your card is charged once the credit is used up, and for any active services after the credit window expires.\n\nThe linked redemption rules say each individual business can redeem one promo code, anyone who redeemed one before cannot redeem another, and promo codes are nontransferable. They also say promo codes do not apply to Marketplace products or third-party services, and that credit amounts are \"granted at the sole discretion of the Akamai sales team\".\n\nAkamai's older Promotional Policy (August 2021) limits promotional credit to people who are not already customers and to one credit per person or account. It excludes taxes, lets the company modify or cancel a credit at any time, and caps use at ten combined instances of listed services. That list does not name Akamai Functions or LKE, which some of the guided projects use, so check that a project's services are covered before deploying.",
+  "claim_steps": [
+    "Open https://www.akamai.com/lp/build-ai-apps-agents and choose a project.",
+    "Select \"Sign up\" on that page, then set up and verify your Akamai Cloud account with a valid payment method.",
+    "Follow the project guide to deploy, and check it for services the credit does not cover."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.akamai.com/lp/build-ai-apps-agents",
+      "title": "Build AI Apps and Agents on Akamai Cloud | Akamai",
+      "text": "Eligible new customers receive US$100 in promotional cloud credit after creating an account through this page. A valid payment method is required. Credits expire 60 days after activation. See the Promotion Redemption Rules and Conditions for complete terms."
+    },
+    {
+      "type": "link",
+      "url": "https://www.akamai.com/legal/promotion-redemption-rules-conditions",
+      "title": "Promotion Redemption Rules and Conditions | Akamai",
+      "text": "Credit amounts are nonstandard and granted at the sole discretion of the Akamai sales team."
+    },
+    {
+      "type": "link",
+      "url": "https://www.akamai.com/legal/promotional-policy",
+      "title": "Promotional Policy | Akamai",
+      "text": "Each person and/or account may only redeem a Linode promotional offer or promotional credit once. A Linode promotional credit may not be combined with any other Linode promotional offer or promotional credit."
+    },
+    {
+      "type": "link",
+      "url": "https://www.akamai.com/cloud/pricing",
+      "title": "Cloud Computing Pricing",
+      "text": "Your credit card gets charged after you have exhausted the promotional credit amount or after the promotional credit window expires."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/akamai-cloud-100-credit",
+      "title": "Akamai Cloud $100 credit for AI projects",
+      "text": "US$100 in cloud credit to deploy a first eligible AI project. Eligible new customers who create an Akamai Cloud account through the AI apps and agents page. A valid payment method is required. Credits expire 60 days after activation. GPU services are not eligible for this promotional credit."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "summary": "Steel is browser infrastructure for AI agents. The Launch plan costs $0 per month plus usage and includes $30 of credits, one time, with no credit card needed. The docs say the Launch credits end 90 days after you get them. Credits pay for browser hours ($0.10 per hour), proxy bandwidth ($10 per GB), CAPTCHA solves ($3 per 1,000) and /scrape calls ($5 per 1,000, plus browser time); $30 spent only on browser time is about 300 hours. Your model provider bills model calls separately. Launch limits: 10 concurrent sessions, sessions up to 1 hour, up to 3 seats, 60 session creates per minute, 20 scrape, screenshot or PDF calls per minute each, and 7 days of data retention. Steel proxies, CAPTCHA solving and Stealth Browser need a verified account: add at least $10 of paid credits once (free credits do not count). When the balance reaches zero, new sessions are refused until you add credits; auto top-up is optional. The terms require users to be at least 18, let Steel deny access at its sole discretion, limit use to \"personal, non-commercial use or internal business purpose\", and bar commercial endeavors that Steel has not endorsed or approved. The terms also still describe a 14-day free trial that is charged at the end according to the chosen subscription; the current pricing page and docs instead describe Launch as $0 with no card. Servers are in the United States.",
+  "claim_steps": [
+    "Sign up at app.steel.dev.",
+    "Create an API key in API Keys and put it in the STEEL_API_KEY environment variable."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://steel.dev/pricing",
+      "title": "Steel | Pricing: Browser Infrastructure for AI Agents",
+      "text": "Start for free with $30 of credits, and pay only for what your agents run."
+    },
+    {
+      "type": "link",
+      "url": "https://steel.dev/docs/platform/pricing",
+      "title": "Pricing | Steel Docs",
+      "text": "| Launch | $30, one time | 90 days after you get them |"
+    },
+    {
+      "type": "link",
+      "url": "https://steel.dev/docs/platform/billing-and-usage",
+      "title": "Billing and usage | Steel Docs",
+      "text": "When the balance runs out, Steel refuses new sessions with a `402` error and the code `insufficient_funds`."
+    },
+    {
+      "type": "link",
+      "url": "https://steel.dev/docs/platform/limits",
+      "title": "Limits | Steel Docs",
+      "text": "The limits apply to the whole organization, across all its projects."
+    },
+    {
+      "type": "link",
+      "url": "https://steel.dev/terms",
+      "title": "Steel | Terms of Service",
+      "text": "The Services may not be used in connection with any commercial endeavors except those that are specifically endorsed or approved by us."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/steel-30-free-credits",
+      "title": "Steel: Steel $30 free credits",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: Steel is browser infrastructure for AI agents. The Launch plan is $0 per month and starts with $30 of one-time credits; you pay only for usage after that, and no credit card is needed."
+    }
+  ]
+}

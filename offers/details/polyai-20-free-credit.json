@@ -1,0 +1,46 @@
+{
+  "summary": "PolyAI gives new accounts $20 of free credit for its voice AI. Official pages differ on where they list it: the pricing page puts it under the pay-as-you-go Platform (from 9.5c per minute, so $20 covers about 211 minutes), while poly.ai/pricing.md puts it under the Dialog-RSN-1 API (2c per connected minute plus text tokens at $2.00 input, $0.20 cached input and $5.00 output per 1M). The API docs say new accounts receive a launch credit at sign-up that does not expire while the account is active. On that credit an account can run 2 concurrent API sessions, and 10 once a card is on file; adding a card does not add credit. When it is spent, new API connections are refused until you top up. The pricing page introduces pay-as-you-go with \"Add your card and pay as you go\". The API does not include telephony. Self-serve API keys run in the US; UK and EU workspaces are available on request. The terms require you to be at least 18 and an authorised representative of your company or organisation. Credits are non-transferable and cannot be exchanged for money, and promotional credits may carry extra restrictions. Data use: the terms say Model API content is not used to train models, except as aggregated or synthetic data that cannot be attributed to you, and is kept for 30 days. For conversations handled through the wider service, the privacy policy says PolyAI may, where the client and the law permit, use voice snippets and conversation turns for model training. The terms bar benchmarking and building competing products, and let PolyAI use your name and company logo to identify you as a client.",
+  "claim_steps": [
+    "Go to studio.poly.ai and sign up.",
+    "For the API, open the API Keys tab in your workspace's top bar, then select API key.",
+    "Give the key a name, select Create, then copy the key. It is only shown once."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://poly.ai/pricing",
+      "title": "Pricing: plans from $49 a month, API from 2c a minute | PolyAI",
+      "text": "$20 of free credit to get started"
+    },
+    {
+      "type": "link",
+      "url": "https://poly.ai/pricing.md",
+      "title": "PolyAI pricing",
+      "text": "The free credit never expires."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.poly.ai/api-reference/dialog-rsn-1/limits",
+      "title": "Dialog-RSN-1 limits and pricing - PolyAI Platform",
+      "text": "New accounts receive a launch credit at sign-up that does not expire while the account is active. Adding a card does not add credit. When the balance is spent, new connections are refused with `402` until you top up."
+    },
+    {
+      "type": "link",
+      "url": "https://poly.ai/terms-of-service",
+      "title": "Terms of Service - PolyAI",
+      "text": "Promotional credits are subject to clause I.3 above and may be subject to additional restrictions as set out in the relevant offer terms, including limitations on use, expiration, or eligibility."
+    },
+    {
+      "type": "link",
+      "url": "https://poly.ai/privacy-policy",
+      "title": "PolyAI Privacy Notice | PolyAI",
+      "text": "We extract snippets of voice recordings and/or conversation turns to improve our virtual assistant (including model training)."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/polyai-platform-20-free-credit",
+      "title": "PolyAI: PolyAI $20 free credit",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: $20 of free credit to get started. Official pages differ on scope: the pricing page lists it under Platform, while poly.ai/pricing.md lists it under the Dialog-RSN-1 API and says it never expires. API docs say new accounts receive a launch credit at sign-up."
+    }
+  ]
+}
