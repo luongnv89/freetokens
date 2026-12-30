@@ -28,6 +28,8 @@ export function SiteFooter({
     | "unverified"
     | "deals"
     | "hackathons"
+    | "startup-credits"
+    | "ended"
     | "privacy"
     | "about";
 }) {
@@ -75,6 +77,20 @@ export function SiteFooter({
           aria-current={current === "hackathons" ? "page" : undefined}
         >
           Hackathons
+        </a>
+        <span aria-hidden="true">&middot;</span>
+        <a
+          href={`${up}startup-credits.html`}
+          aria-current={current === "startup-credits" ? "page" : undefined}
+        >
+          Startup credits
+        </a>
+        <span aria-hidden="true">&middot;</span>
+        <a
+          href={`${up}ended.html`}
+          aria-current={current === "ended" ? "page" : undefined}
+        >
+          Ended offers
         </a>
         <span aria-hidden="true">&middot;</span>
         <a
