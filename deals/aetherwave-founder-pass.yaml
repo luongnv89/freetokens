@@ -1,12 +1,12 @@
-# Verified 2026-12-30 against https://aetherwavestudio.com/kb/billing/plans-and-credits ("Founder Starter $49 for the year (800 credits every month)" / "The pass closes Thursday, December 31, 2026 at 11:59 PM MT, or when number 250 is taken, whichever comes first." / "Changing plan later ends the founder price"), https://aetherwavestudio.com/founders ("245 of 250 Founder Passes left") and https://aetherwavestudio.com/pricing (annual Starter "$80 /yr"; "Holiday prices are on the cards below and apply at checkout, no code needed." / Starter "$8 $6 /mo First month on sale, then $8/mo"). The holiday sale data (/api/flash-sale) ends at 2027-01-01T06:59:59Z, the same moment as the pass. Refund terms from https://aetherwavestudio.com/terms.
+# Verified 2026-12-30 against https://aetherwavestudio.com/kb/billing/plans-and-credits ("Founder Starter $49 for the year (800 credits every month)" / "The pass closes Thursday, December 31, 2026 at 11:59 PM MT, or when number 250 is taken, whichever comes first." / "Changing plan later ends the founder price"), https://aetherwavestudio.com/founders ("245 of 250 Founder Passes left") and https://aetherwavestudio.com/pricing (annual Starter "$80 /yr"; "Holiday prices are on the cards below and apply at checkout, no code needed." / Starter "$8 $6 /mo First month on sale, then $8/mo"). The holiday sale data (/api/flash-sale) ends at 2027-01-01T06:59:59Z, the same moment as the pass. Refund terms from https://aetherwavestudio.com/terms ("Unused credits may be refunded within 14 days of purchase") and https://aetherwavestudio.com/kb/billing/cancel-subscription ("Do not expect a refund as a matter of course.").
 title: AetherWave Studio Founder Pass and holiday prices
 provider: AetherWave Studio
 category: ai_tool_api
-discount: One-year Founder Pass from $49; monthly plans about 25% off the first month
+discount: One-year Founder Pass from $49; monthly plans about 25% off month one only
 regular_price: $80/year (Starter)
 deal_price: $49/year (Founder Starter)
 occasion: christmas_new_year
 expiry_date: 2026-12-31
 source_url: https://aetherwavestudio.com/kb/billing/plans-and-credits
 verified_date: 2026-12-30
-description: AI music, image and video studio. Pass against the usual annual price - Studio $99 ($150), Artist $249 ($350), Producer $381 ($600), Mogul $762 ($1,000), Ultimate $1,778 ($2,000). Only 250 passes, one per member; 245 were left on 30 December. It closes 31 December, 11:59 PM Mountain Time, or earlier if sold out. The pass price holds while you keep it; changing plan ends it. Monthly plans return to full price after the first month.
+description: AI music, image and video studio. Pass against the usual annual price - Studio $99 ($150), Artist $249 ($350), Producer $381 ($600), Mogul $762 ($1,000), Ultimate $1,778 ($2,000). Only 250 passes, one per member; 245 were left on 30 December. Closes 31 December, 11:59 PM Mountain Time, or when sold out. The pass price holds while you keep it; changing plan ends it. The terms allow refunds of unused credits within 14 days; the help page says not to expect one.
