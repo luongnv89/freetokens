@@ -1,7 +1,7 @@
 # Hunted 2026-10-13 by offer-hunter; verified against https://novita.ai/pricing
 # ("Apodex 1.1 Mini | 256K | Free | Free")
 # Lead: https://x.com/novita_labs/status/2105671708686659717
-# Ended: rechecked 2026-12-23 (#988). Novita no longer serves the model: apodex/apodex-1.1-mini is
+# Ended: Novita no longer serves this model. Rechecked 2026-12-23 (#988): apodex/apodex-1.1-mini is
 # not among the 43 models returned by https://api.novita.ai/v3/openai/models, its model page
 # returns 404 and https://novita.ai/pricing has no row for it. The launch post said "This is a
 # current launch promotion, not a guarantee of permanent free access." No end date was published;

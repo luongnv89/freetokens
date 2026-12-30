@@ -1,7 +1,8 @@
 # Hunted 2026-11-14 by offer-hunter; verified against https://cloud.mara.com/plans
 # ("All Developers will get $5 of Free Credit to start testing and building with MARA Inference Service.")
 # Lead: https://cloud.mara.com/plans
-# Ended: rechecked 2026-12-23 (#988). https://cloud.mara.com/plans redirects to
+# Ended: MARA took its inference service pages offline.
+# Rechecked 2026-12-23 (#988): https://cloud.mara.com/plans redirects to
 # https://www.mara.com/plans, which returns "404: Not Found"; https://cloud.mara.com/ and /docs
 # also redirect to the corporate site, whose home page and sitemap list no inference service; the
 # API host api.cloud.mara.com/v1/models also lands on a mara.com 404. Left over: MARA Cloud terms at

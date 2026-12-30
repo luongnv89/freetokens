@@ -1,7 +1,7 @@
 # Hunted 2026-12-10 by offer-hunter; verified against https://commandcode.ai/docs/resources/pricing-limits
 # ("Flint 1.1 is free. Requests cost no credits: Input and output are both $0.00 per million tokens. 1000 requests a day, per account: the quota resets at midnight UTC.")
 # Lead: https://x.com/CommandCodeAI/status/2129788873949794761
-# Expired 2026-12-26 (#988, Luong's decision): starting a session needs a paid balance, so it is not
+# Expired 2026-12-25 (#988, Luong's decision): starting a session needs a paid balance, so it is not
 # free; same rule as the Kimi API trial. https://commandcode.ai/docs/resources/pricing-limits, for
 # both models: "Need to have $1 of credits in your account to start a session." No end date was
 # published.
