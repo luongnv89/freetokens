@@ -41,6 +41,12 @@
       "url": "https://that.promo/polyai-platform-20-free-credit",
       "title": "PolyAI: PolyAI $20 free credit",
       "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: $20 of free credit to get started. Official pages differ on scope: the pricing page lists it under Platform, while poly.ai/pricing.md lists it under the Dialog-RSN-1 API and says it never expires. API docs say new accounts receive a launch credit at sign-up."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.poly.ai/api-reference/dialog-rsn-1/limits.md",
+      "title": "Dialog-RSN-1 limits and pricing",
+      "text": "New accounts receive a launch credit at sign-up that does not expire while the account is active. … **2** concurrent sessions per account on the sign-up credit."
     }
   ]
 }

@@ -36,6 +36,12 @@
       "url": "https://friendlyai.dev/blog/everything-we-shipped-in-hive-from-december-1-to-17/",
       "title": "Everything we shipped in Hive from December 1 to 17",
       "text": "Everyone who signs in gets $20 of free Hive credits. You don't need a card or a GitHub account."
+    },
+    {
+      "type": "link",
+      "url": "https://hive.codes/docs/account/usage-and-billing.md",
+      "title": "Usage and billing - Hive Docs",
+      "text": "Each person who signs in with Google or GitHub can get up to $20 of Hive credits, with no card and no API key. You start with $5, and each of your first 15 [missions](#earn-more-with-missions) adds $1."
     }
   ]
 }

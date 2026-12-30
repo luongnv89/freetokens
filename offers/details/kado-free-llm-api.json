@@ -29,6 +29,12 @@
       "url": "https://kado.so/blog",
       "title": "Blog — Kado",
       "text": "Image inputs are live on Kado and more free usage on DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "type": "link",
+      "url": "https://kado.so/overview",
+      "title": "Kado Overview: Model, Limits, and API Facts",
+      "text": "The managed chat model ID is kado (DeepSeek-V4.1-Flash-1017, 128K context)."
     }
   ]
 }

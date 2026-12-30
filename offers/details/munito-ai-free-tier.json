@@ -10,7 +10,7 @@
       "type": "link",
       "url": "https://docs.munito.ai/rate-limits",
       "title": "API rate limits, 429 and 503 · Munito AI",
-      "text": "`deepseek-ai/deepseek-v4.1-flash-1214`, `deepseek-ai/deepseek-v4.1-flash-1017` and `zai-org/glm-5.3-flash`: 1,000,000 tokens a day each. Each other chat model: 4,000,000 tokens a day."
+      "text": "deepseek-ai/deepseek-v4.1-flash-1214 and deepseek-ai/deepseek-v4.1-flash-1017: 1,000,000 tokens a day each. Each other chat model: 4,000,000 tokens a day."
     },
     {
       "type": "link",
@@ -28,7 +28,7 @@
       "type": "link",
       "url": "https://docs.munito.ai/changelog",
       "title": "Changelog · Munito AI",
-      "text": "DeepSeek-V4.1-Flash-1214 (`deepseek-ai/deepseek-v4.1-flash-1214`) replaces DeepSeek-V4-Flash (`deepseek-ai/deepseek-v4-flash`). The old ID stays as a permanent alias"
+      "text": "DeepSeek-V4.1-Flash-1214 (deepseek-ai/deepseek-v4.1-flash-1214) replaces GLM-5.3-Flash (zai-org/glm-5.3-flash)."
     },
     {
       "type": "link",

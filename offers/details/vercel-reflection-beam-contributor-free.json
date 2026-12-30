@@ -28,6 +28,12 @@
       "url": "https://vercel.com/ai-gateway/models/reflection/beam-contributor",
       "title": "Beam 1.0 Contributor API, Pricing & Playground | Vercel AI Gateway",
       "text": "Beam 1.0 Contributor is Reflection's Beam reasoning model for coding and agentic workflows, offered free under contributor terms: Reflection may use prompts and outputs to improve its models. ... model : 'reflection/beam-contributor'"
+    },
+    {
+      "type": "link",
+      "url": "https://vercel.com/ai-gateway/models/reflection/beam-contributor.md",
+      "title": "Beam 1.0 Contributor",
+      "text": "Yes. Beam 1.0 Contributor currently has no usage charge on Vercel AI Gateway."
     }
   ]
 }

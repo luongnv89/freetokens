@@ -17,6 +17,12 @@
       "url": "https://api.jina.ai/openapi.json",
       "title": "Jina Search Foundation API",
       "text": "`/v1/embeddings` 500 RPM · 1M TPM … `/v1/rerank` 500 RPM · 1M TPM"
+    },
+    {
+      "type": "link",
+      "url": "https://jina.ai/api-key/",
+      "title": "Free Jina AI API key",
+      "text": "The free tokens are for people who open the page and create the key themselves. Keys created by a bot, script or AI agent do not get them"
     }
   ]
 }

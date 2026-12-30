@@ -29,7 +29,13 @@
       "type": "link",
       "url": "https://freepi.ai/pricing",
       "title": "Freepi pricing: free tier, subscriptions, and top-up credits — Freepi",
-      "text": "Signed-in CLI and Desktop users get unlimited free DeepSeek V4.1 Flash for a limited time … Other models draw on a server-set free daily allowance that refills at UTC midnight. … Terminal ads and free-tier session traces pay for free inference."
+      "text": "Signed-in CLI and Desktop users get unlimited free Particle-1 for a limited time. DeepSeek V4.1 Flash and GLM 5.3 Flash are free too, and use your daily free credits. ... Other models draw on a server-set free daily allowance that refills at UTC midnight."
+    },
+    {
+      "type": "link",
+      "url": "https://freepi.ai/docs/models-and-limits",
+      "title": "Models and limits — Freepi docs",
+      "text": "DeepSeek V4.1 Flash and GLM 5.3 Flash are free too. They use your daily allowance, and they may be busy."
     }
   ]
 }
