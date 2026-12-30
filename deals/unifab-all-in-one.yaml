@@ -1,10 +1,13 @@
-# Verified 2026-12-15 against https://www.unifab.ai/promotion.htm ("Christmas Sale Save 36% on All-In-One, plus up to $20 off with a gift box coupon."; campaign data "unifab_xmas_2026" endTime "2026-12-30T23:59:59+08:00")
-title: UniFab All-In-One — Christmas Sale
+# Verified 2026-12-30 against https://www.unifab.ai/promotion.htm ("36% OFF Start your new year with the all-new UniFab 5.0!" / "UniFab All-In-One License for 5 computers $30 Amazon Gift Card 4,000 FabCloud Credits $319.99 $499.99" / "Save $180.00 · USD"). The page shows a countdown, not a date; at 18:09 UTC it read 31 days 21:50:53, which ends at 2027-01-31T16:00Z, the end of 31 January in UTC+8. The site script gives the start (newYearStandardStartsAt 2026-12-30T00:00+08:00). This replaces the Christmas Sale, which ended on 30 December in UTC+8.
+title: UniFab All-In-One — New Year sale
 provider: UniFab
 category: ai_tool_api
-discount: 36% off All-In-One, plus up to $20 off with a gift box coupon
+discount: 36% off All-In-One
+regular_price: $499.99 lifetime licence
+deal_price: $319.99 lifetime licence
 occasion: christmas_new_year
-expiry_date: 2026-12-30
+start_date: 2026-12-30
+expiry_date: 2027-01-31
 source_url: https://www.unifab.ai/promotion.htm
-verified_date: 2026-12-15
-description: UniFab All-In-One, a 30-in-1 AI video enhancer suite (upscaling, denoising, frame interpolation) for desktop.
+verified_date: 2026-12-30
+description: Lifetime licence for a 30-in-1 AI video enhancer suite (upscaling, denoising, frame interpolation) for Windows and Mac, on up to 5 computers. The Christmas Sale had the same 36% off. The page also lists a $30 Amazon gift card and 4,000 FabCloud credits with the purchase; check at checkout how the gift card is given. Cloud tools use credits even with a lifetime licence. The sale ends at 16:00 UTC on 31 January.

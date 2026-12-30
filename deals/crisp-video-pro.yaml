@@ -1,12 +1,11 @@
-# Verified 2026-12-25 against https://crispvideo.app/ ("Crisp Pro $13.87 once 27% off, only $13.87 until January 31. Then $19."; page data priceValidUntil 2027-01-31). This replaces the 50% sale that ended on 24 December.
-title: Crisp Video Pro — 27% off until 31 January
+# Verified 2026-12-30 against https://crispvideo.app/ ("Crisp Pro $9.99 once Only $9.99 until January 31. Then $29.99."). The sale script on the page names the end "January 31 at midnight Eastern" (2027-02-01T04:59:59Z) and fixes the price at 999 cents. This replaces the 27% cut ($13.87, then $19) listed on 25 December; on that day the page gave $19, not $29.99, as the price after the sale. Refund terms from https://crispvideo.app/support/.
+title: Crisp Video Pro — New Year sale, $9.99 until 31 January
 provider: Crisp Video
 category: ai_tool_api
-discount: 27% off Pro, paid once
-regular_price: $19 one-time
-deal_price: $13.87 one-time
-occasion: other
+discount: Pro for $9.99, paid once ($29.99 after the sale)
+deal_price: $9.99 one-time
+occasion: christmas_new_year
 expiry_date: 2027-01-31
 source_url: https://crispvideo.app/
-verified_date: 2026-12-25
-description: Offline AI video enhancer (restore, denoise, 4K upscale), made by Kerr & Company. Needs a Mac with an M1 chip or later and macOS 14 or later, or Windows 10 or 11 (64-bit). On Windows, AI upscaling needs Vulkan graphics.
+verified_date: 2026-12-30
+description: Offline AI video enhancer (restore, denoise, 4K upscale), made by Kerr & Company. The page says Pro costs $29.99 after the sale; on 25 December it still gave $19 as the usual price. One key works on up to 3 computers. Needs a Mac with an M1 chip or later and macOS 14 or later, or Windows 10 or 11 (64-bit). On Windows, AI upscaling needs Vulkan graphics. Refund within 30 days. Any local tax is shown at checkout.

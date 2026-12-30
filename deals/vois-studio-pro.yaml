@@ -1,12 +1,12 @@
-# Verified 2026-12-24 against https://vois.so/pricing ("Holiday offer: Vois Studio Pro for $15 a month." / "$15 a month with the Holiday offer. The usual price is $49 a month. You keep this price while your subscription continues."), the text states no end date, but the holiday offer data in the page script gives endsAt 2027-01-01T08:00:00Z, which is midnight Pacific after 31 December
-title: Vois Studio Pro — Holiday offer
+# Verified 2026-12-30 against https://vois.so/pricing ("Happy New Year: Vois Studio Pro for $15 a month. You keep this price while your subscription continues. Ends Friday, 1 January 2027 at 11:59 PM Pacific Time" / "The usual price is $49 a month." / yearly "$180 a year with the New Year offer. The usual price is $264 a year."). The page script gives endsAt 2027-01-02T08:00:00Z. The offer was extended from 31 December. Refund terms from https://vois.so/legal/terms.
+title: Vois Studio Pro — New Year offer
 provider: Vois
 category: ai_tool_api
 discount: Vois Studio Pro for $15 a month, kept while subscribed
 regular_price: $49/month
 deal_price: $15/month
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-01
 source_url: https://vois.so/pricing
-verified_date: 2026-12-24
-description: Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. The holiday price stays while the subscription continues.
+verified_date: 2026-12-30
+description: Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. Yearly billing is $180 instead of the usual $264. The offer price stays while the subscription continues. Subscription payments are non-refundable except where the law requires it. Ends 1 January at 11:59 pm Pacific Time.
