@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:26:06Z",
+  "generated_at": "2026-12-30T10:46:44Z",
   "count": 503,
   "active_count": 395,
   "expired_count": 108,
@@ -8942,22 +8942,6 @@
     },
     {
       "kind": "deal",
-      "slug": "ai-teleprompter-pro",
-      "title": "AI Teleprompter Pro — Black Friday",
-      "provider": "AI Teleprompter",
-      "category": "ai_tool_api",
-      "discount": "50% off Pro (first year of Annual, or Lifetime)",
-      "regular_price": "$39.99 first year (Annual)",
-      "deal_price": "$19.99 first year (Annual)",
-      "occasion": "black_friday",
-      "start_date": "2026-11-20",
-      "expiry_date": "2027-01-01",
-      "source_url": "https://aiteleprompterapp.com/holiday-sale/",
-      "verified_date": "2026-12-02",
-      "description": "Teleprompter app whose Voice Sync scrolls the script as you speak. Lifetime is $24.99 one-time (was $49.99). Ends 1 Jan 2027, Beijing time."
-    },
-    {
-      "kind": "deal",
       "slug": "blitzcut-pro-max",
       "title": "BlitzCut Pro and Max — Christmas Sale",
       "provider": "BlitzCut",
@@ -9057,6 +9041,22 @@
       "expiry_date": "2027-01-01",
       "source_url": "https://fluentmac.app/",
       "verified_date": "2026-12-02"
+    },
+    {
+      "kind": "deal",
+      "slug": "genflick-plans",
+      "title": "Genflick plans — Green Light sale",
+      "provider": "Genflick",
+      "category": "ai_tool_api",
+      "discount": "30% off the first term of Starter and Creator, 10% off Pro",
+      "regular_price": "€187/year (Starter)",
+      "deal_price": "€131 first year (Starter)",
+      "occasion": "other",
+      "start_date": "2026-12-27",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://genflick.com/pricing",
+      "verified_date": "2026-12-30",
+      "description": "AI film and video studio. Creator is €336 for the first year, then €480; Pro is €1,710, then €1,910. On monthly billing the cut covers the first month only (Starter €13, then €18.50). Prices in euros; they can differ by country. Ends 1 January, 9 am Pacific; the site's data lists it again from 6 January, and a bigger one-day sale on 15 January. For a first plan only; current subscribers get credit-pack cuts. Refund requests within 7 days of a first subscription are reviewed case by case."
     },
     {
       "kind": "deal",
@@ -9572,6 +9572,22 @@
       "source_url": "https://zxclip.com/",
       "verified_date": "2026-12-22",
       "description": "Mac app that edits audio and video by editing the transcript, using AI models that run on your device."
+    },
+    {
+      "kind": "deal",
+      "slug": "ai-teleprompter-pro",
+      "title": "AI Teleprompter Pro — Black Friday through New Year",
+      "provider": "AI Teleprompter",
+      "category": "ai_tool_api",
+      "discount": "50% off Pro (first year of Annual, or Lifetime)",
+      "regular_price": "$39.99 first year (Annual)",
+      "deal_price": "$19.99 first year (Annual)",
+      "occasion": "black_friday",
+      "start_date": "2026-11-20",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://aiteleprompterapp.com/holiday-sale/",
+      "verified_date": "2026-12-30",
+      "description": "Teleprompter app for iPhone and iPad whose Voice Sync scrolls the script as you speak. Lifetime is $24.99 one-time (was $49.99). The annual price is for people who have not used an introductory offer on these plans before, and renews at $39.99 a year unless cancelled at least 24 hours before. US prices. Ends 3 Jan 2027, 23:59 Beijing time."
     },
     {
       "kind": "deal",
@@ -10822,6 +10838,21 @@
     },
     {
       "kind": "deal",
+      "slug": "samplab-pro-plans-credit-packs",
+      "title": "SampLab Pro plans and credit packs — New Year Sale",
+      "provider": "SampLab Pro",
+      "category": "ai_tool_api",
+      "discount": "Up to 50% off plans, up to 33% off credit packs",
+      "regular_price": "$8.99 (300 credits)",
+      "deal_price": "$5.99 (300 credits)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://samplab.pro/pricing/",
+      "verified_date": "2026-12-30",
+      "description": "Browser audio and MIDI tools with paid AI song generation and cloud stem separation. Basic is $9.99 a month (was $19.99) or $99.99 billed once a year; the 1,000-credit pack is $14.99 instead of $19.99. The same prices have been shown since at least 21 December. The 30-minute countdown on the page restarts; the sale date is 15 January. Within 48 hours, unused credits are refunded less the card processing fee."
+    },
+    {
+      "kind": "deal",
       "slug": "voksha-plans",
       "title": "Voksha AI receptionist — New Year deal",
       "provider": "Voksha",
@@ -10866,6 +10897,36 @@
       "source_url": "https://vidiq.com/pricing/",
       "verified_date": "2026-12-24",
       "description": "AI tools for growing a YouTube channel, with idea, thumbnail and title help and an AI coach. Monthly plans get 25% off the first 3 months. Prices vary by country; US list prices before the offer are $199 a year for Boost and $468 a year for MAX. Not combinable with other codes."
+    },
+    {
+      "kind": "deal",
+      "slug": "aetherwave-founder-pass",
+      "title": "AetherWave Studio Founder Pass",
+      "provider": "AetherWave Studio",
+      "category": "ai_tool_api",
+      "discount": "One-year Founder Pass from $49 instead of $80",
+      "regular_price": "$80/year (Starter)",
+      "deal_price": "$49/year (Founder Starter)",
+      "occasion": "other",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://aetherwavestudio.com/founders",
+      "verified_date": "2026-12-30",
+      "description": "AI music, image and video studio. Other passes against the usual annual price - Studio $99 ($150), Artist $249 ($350), Producer $381 ($600), Mogul $762 ($1,000), Ultimate $1,778 ($2,000). 250 passes, one per member; may sell out before 31 January. The price holds while you keep the pass; changing plan ends it. Terms allow refunds of unused credits within 14 days; the help page says not to expect one. Monthly plans are about 25% off the first month until 31 December."
+    },
+    {
+      "kind": "deal",
+      "slug": "createvision-ai-plans",
+      "title": "CreateVision AI plans — New Year Sale",
+      "provider": "CreateVision AI",
+      "category": "ai_tool_api",
+      "discount": "First year of Basic $114, then $180; monthly plans 20% off the first month",
+      "regular_price": "$180/year (Basic)",
+      "deal_price": "$114 first year (Basic)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://createvision.ai/pricing",
+      "verified_date": "2026-12-30",
+      "description": "AI image and video generator. The page's \"50% off\" compares with paying monthly. First year, then renewal - Premium $174, then $240; Ultimate $348, then $468; Max $714, then $948. New subscriptions only, and not with other promo codes. The offer runs in weekly rounds at the same prices until 31 January. Refund only within 7 days, with no credits used, less processing fees (14 days, in full, for unused purchases in the EU and UK)."
     },
     {
       "kind": "deal",
@@ -10926,6 +10987,22 @@
       "source_url": "https://outlier.host/",
       "verified_date": "2026-12-25",
       "description": "Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs."
+    },
+    {
+      "kind": "deal",
+      "slug": "qten-ai-plans",
+      "title": "Qten AI plans — New Year Sale",
+      "provider": "Qten AI",
+      "category": "ai_tool_api",
+      "discount": "Up to 51% off for your first 12 months",
+      "regular_price": "$39/month (Starter)",
+      "deal_price": "$19/month for 12 months (Starter)",
+      "promo_code": "CREATENY19",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://qten.ai/pricing",
+      "verified_date": "2026-12-30",
+      "description": "AI video maker with scheduling to social accounts. Each plan has its own code. Monthly - Starter CREATENY19, Standard CREATENY39 ($39, then $69), Premium CREATENY69 ($69, then $129). Annual - CREATENY190, CREATENY390 or CREATENY690 for $190, $390 or $690, then $390, $690 or $1,290 a year. Payments are not refundable unless the law requires it. The terms let Qten change or withdraw promotional pricing at any time."
     },
     {
       "kind": "deal",
