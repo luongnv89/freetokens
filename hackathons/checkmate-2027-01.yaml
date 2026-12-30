@@ -1,4 +1,4 @@
-# Verified 2026-12-30 against https://www.wemakedevs.org/hackathons/checkmate, fetched with curl (source_url; "Jan 28 to 31, 2027 Online"; prizes changed since 2026-12-27: the top three now choose a trip or device "or" the cash, "each winning team takes the prize or the cash", and a best blog post prize and the optional Firedrill side track are listed; prize lines in page order, all six quoted; themes are the three track names; no registration deadline stated) and https://www.wemakedevs.org/hackathons/checkmate/rules (existing-work rule)
+# Verified 2026-12-30 against https://www.wemakedevs.org/hackathons/checkmate, fetched with curl (source_url; "Jan 28 to 31, 2027 Online"; prizes changed since 2026-12-27: the top three now choose a trip or device "or" the cash, "each winning team takes the prize or the cash", and a best blog post prize and the optional Firedrill side track are listed; prize lines in page order, the six cash, product and swag prizes quoted — left out: "The catalogue" and "A call with Chainguard"; credits quoted from the FAQ; themes are the three track names; no registration deadline stated) and https://www.wemakedevs.org/hackathons/checkmate/rules (existing-work rule)
 title: "Checkmate: The Chainguard Checks Hackathon"
 organizer: "WeMakeDevs"
 url: https://www.wemakedevs.org/hackathons/checkmate
@@ -9,6 +9,7 @@ end_date: 2027-01-31
 registration_deadline: null
 themes: ["Build Your Own Check", "Keep Your Agent in Check", "Secure Your Project with Checks"]
 prizes: {"lines": ["1st place / Grandmaster — Fly to Barcelona with your team — Fully paid … KubeCon Barcelona … Cloud Native Hackathon. Get a seat on March 15, 2027. — or $5,000 in cash", "2nd place / Master — iPhone 18 Pro — One for each member of the team. — or $3,000 in cash", "3rd place / Challenger — PS5 GTA 6 bundle — One for each member of the team. — or $2,000 in cash", "Best blog post — Apple iPad", "Optional side track — Interview call with the Firedrill team — $1,000 in cash prizes", "Top 20 teams — Swag"], "total": "$10,000 cash including a trip to KubeCon Barcelona"}
+credits: "How do I get my Firedrill credits? Sign up with our link and they're added automatically, with no credit card needed."
 eligibility: "Anyone, from anywhere in the world. You don't need a particular job title, and it's free to enter. … You can take part solo or in a team of up to 4."
 existing_work_rule: "Existing projects are welcome, but you have to make significant changes and updates during the hackathon week. Mention them clearly when you submit, because we only judge the new work."
 source_url: https://www.wemakedevs.org/hackathons/checkmate
