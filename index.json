@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:26:06Z",
+  "generated_at": "2026-12-30T09:38:28Z",
   "count": 503,
   "active_count": 395,
   "expired_count": 108,
@@ -10985,11 +10985,17 @@
       ],
       "prizes": {
         "lines": [
-          "$5000 — Cash Prize Pool"
+          "$1,500 — Overall winner",
+          "$1,000 — Runner-up",
+          "$500 — Best agent for a real job",
+          "$500 — Best agent that remembers",
+          "$500 — Beat our agent",
+          "$500 — Best use of TrajectDB",
+          "$500 — Best RL environment"
         ],
         "total": "$5,000"
       },
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-30"
     },
     {
       "kind": "hackathon",
@@ -11369,6 +11375,37 @@
     },
     {
       "kind": "hackathon",
+      "slug": "dell-nvidia-washington-dc-2027-01",
+      "title": "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 -- Washington DC",
+      "organizer": "Dell Technologies and NVIDIA",
+      "eligibility": "Free for accepted builders. Food and drinks included. In person only, 18+. … Teams are 1 to 4 people and we match solo builders in the morning. … 150 places, rolling acceptance.",
+      "existing_work_rule": "Build on the day On site, on the provided GB10. Scaffolds and libraries are fine; anything substantially pre-built is disqualified.",
+      "url": "https://builderbase.com/event/dell-x-nvidia-hackathon-local-ai-on-dell-pro-max-with-gb10-washington-dc",
+      "source_url": "https://builderbase.com/event/dell-x-nvidia-hackathon-local-ai-on-dell-pro-max-with-gb10-washington-dc",
+      "format": "in-person",
+      "location": {
+        "city": "Washington DC",
+        "country": "unknown",
+        "region": "north-america"
+      },
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-24",
+      "registration_deadline": null,
+      "themes": [
+        "Build an always-on agent for work"
+      ],
+      "prizes": {
+        "lines": [
+          "1st: Dell Pro Max with GB10",
+          "2nd: Dell 14\" portable monitor P1425",
+          "3rd: Dell keyboard and mouse"
+        ],
+        "total": "unknown"
+      },
+      "verified_at": "2026-12-30"
+    },
+    {
+      "kind": "hackathon",
       "slug": "twilio-voice-ai-hackathon-2026-12",
       "title": "Twilio Voice AI Hackathon",
       "organizer": "Twilio",
@@ -11452,14 +11489,16 @@
       ],
       "prizes": {
         "lines": [
-          "1st place — Grandmaster — $5,000 in cash",
-          "2nd place — Master — $3,000 in cash",
-          "3rd place — Challenger — $2,000 in cash",
+          "1st place / Grandmaster — Fly to Barcelona with your team — Fully paid … KubeCon Barcelona … Cloud Native Hackathon. Get a seat on March 15, 2027. — or $5,000 in cash",
+          "2nd place / Master — iPhone 18 Pro — One for each member of the team. — or $3,000 in cash",
+          "3rd place / Challenger — PS5 GTA 6 bundle — One for each member of the team. — or $2,000 in cash",
+          "Best blog post — Apple iPad",
+          "Optional side track — Interview call with the Firedrill team — $1,000 in cash prizes",
           "Top 20 teams — Swag"
         ],
-        "total": "$10,000 in cash for the top three projects"
+        "total": "$10,000 cash including a trip to KubeCon Barcelona"
       },
-      "verified_at": "2026-12-27"
+      "verified_at": "2026-12-30"
     },
     {
       "kind": "hackathon",
@@ -11591,15 +11630,15 @@
           "DeveloperWeek 2027 Overall Winner — 1 winner - $12,500 USD value",
           "Crusoe: Challenge — $1,000 in cash — 1 winner",
           "Databricks: Challenge — $1,000 in cash — 1 winner",
+          "RoMADE: Challenge — $1,000 in cash — 1 winner",
           "Spotify: Challenge — $1,000 in cash — 1 winner",
           "Red Hat: Challenge — $1,000 in cash — 2 winners",
           "MESCIUS: Challenge — $1,000 in cash — 2 winners",
-          "Mirador: Challenge — $1,000 in cash — 1 winner",
-          "Playerzero: Challenge — $1,000 in cash — 1 winner"
+          "Mirador: Challenge — $1,000 in cash — 1 winner"
         ],
-        "total": "$13,000+ in prizes"
+        "total": "$15,000+ in prizes"
       },
-      "verified_at": "2026-12-23"
+      "verified_at": "2026-12-30"
     },
     {
       "kind": "hackathon",
