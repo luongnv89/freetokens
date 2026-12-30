@@ -1,0 +1,30 @@
+{
+  "summary": "Cognition gives approved indie game developers $1,337 in Devin credits. Applications are reviewed in rounds, and approval is not automatic. The form asks for a link to the game, your role, the work you want Devin to do and a 2 to 3 minute video that shows you speaking and the game running. Fast-growing games can earn up to $65K with any one of these: 10,000 Steam wishlists or Discord members, 100,000 downloads, or $100,000 in game revenue. Raising an institutional VC round may also qualify. The form asks for proof of each. Separately, weekly social media challenges offer a prize of $7,500 in bonus credits: posting a clip of Devin building your game and tagging @devinai is an entry, not a guaranteed credit. The page does not state how long the credits last or a closing date. Under Cognition's terms it may use customer data for model training; the opt-out is offered to paid service tiers.",
+  "claim_steps": [
+    "Open devin.ai/gaming-credits and go to the application form.",
+    "Fill in your studio, game link, role and the work you want Devin to do.",
+    "Upload a 2 to 3 minute video that shows you, your game, the tasks for Devin and why you want to join.",
+    "For the growth tier, upload proof for each threshold you select.",
+    "Wait for the review; if you move to the next round, Cognition emails you a Discord invite."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://devin.ai/gaming-credits",
+      "title": "Devin for Indie Devs",
+      "text": "We run weekly social media challenges for a prize of $7,500 in bonus credits. Post a clip of Devin building your game and tag @devinai to enter."
+    },
+    {
+      "type": "link",
+      "url": "https://cognition.com/legal/platform-terms-of-service",
+      "title": "Platform Terms of Service | Cognition",
+      "text": "Cognition may use Customer Data for model training purposes and to improve and enhance the Services. If you subscribe to a paid Service Tier, you may opt out of this use (“Opt-Out”)."
+    },
+    {
+      "type": "link",
+      "url": "https://tally.so/r/EqQQAo?source=indie",
+      "title": "Devin for Gaming — Apply",
+      "text": "Record a 2 to 3 minute video of you and your game (we watch each one)"
+    }
+  ]
+}

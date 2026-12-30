@@ -1,0 +1,35 @@
+{
+  "summary": "New and existing individual Devin Free accounts can claim a one-time $200 in Devin Cloud credit, plus access to Devin Bots, by January 3, 2027. No card is needed and availability is limited. You must connect a paid ChatGPT plan (Go, Plus, Pro or Business) with sharing enabled, and a GitHub account. ChatGPT Free and Enterprise plans are not supported. On Business, an organization admin must first allow plan sharing. Your ChatGPT plan pays for GPT model usage. The $200 covers Devin Cloud usage on Standard Linux machines, mainly machine time, and not non-GPT models, Devin Review, or local Devin Desktop and CLI usage. If you hit your ChatGPT limit, sessions pause and do not fall back to the credit. The credit lasts 30 days from redemption or until it is used up; then sessions stop, Bots pause and the account stays on the Free plan with no charge. Under Cognition's terms it may use customer data for model training; the opt-out is offered to paid service tiers.",
+  "claim_steps": [
+    "Go to app.devin.ai/chatgpt and sign up or log in with an individual Free account.",
+    "Connect a paid ChatGPT plan (Go, Plus, Pro or Business) with sharing enabled.",
+    "Connect a GitHub account and claim the credit by January 3, 2027. Linking ChatGPT in Settings > Connections alone does not grant it."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://docs.devin.ai/admin/billing/chatgpt",
+      "title": "Use Your ChatGPT Plan in Devin - Devin Docs",
+      "text": "Limited-time offer (redeem by January 3, 2027): Eligible new and existing individual Free accounts can claim the one-time Free with ChatGPT promotion with no card needed. Availability is limited."
+    },
+    {
+      "type": "link",
+      "url": "https://cognition.com/legal/platform-terms-of-service",
+      "title": "Platform Terms of Service | Cognition",
+      "text": "Cognition may use Customer Data for model training purposes and to improve and enhance the Services. If you subscribe to a paid Service Tier, you may opt out of this use (“Opt-Out”)."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/damianweb/status/2136884291753636132",
+      "author": "Damian 🧸",
+      "text": "devin is giving new users $200 in free cloud credits for the holidays > link your paid chatgpt account and github to devin > claim $200 in credits before jan 3 > you get 30 days to burn through it easy free compute if you want to test autonomous coding agents over the holiday…",
+      "handle": "@damianweb"
+    },
+    {
+      "type": "link",
+      "url": "https://devin.ai/pricing",
+      "title": "Plans and Pricing | Devin",
+      "text": "$200 Cloud credit for 30 days"
+    }
+  ]
+}

@@ -24,6 +24,12 @@
       "author": "UncensoredLabs",
       "text": "Search-result summary of the account's Dec 11 post (status URL not surfaced): limited-time free offer for a Qwen4 35B A3B Abliterated model; no daily request cap but rate-limited to 10 RPM and 2 concurrent requests, 256K context window; sign-up requires a verified email but no card.",
       "handle": "@uncensoredlabs0"
+    },
+    {
+      "type": "link",
+      "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
+      "title": "Qwen4 35B A3B Abliterated API & Pricing — UncensoredLabs",
+      "text": "Limited time: Free at $0 balance or via qwen4-35b-a3b-abliterated:free (10 RPM · 2 concurrent · 256K context · 32K max output)."
     }
   ]
 }

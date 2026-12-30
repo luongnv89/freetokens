@@ -1,0 +1,16 @@
+# Verified 2026-12-27 against https://fly.io/hackmas/, fetched with curl (source_url; "Hack-mas runs from Saturday, December 26 through Friday, January 1. Submissions close before midnight PST on January 1."; prize lines in page order, no total stated; "More prizes from our judging partners coming soon."; the page names no tracks, so themes are its build brief; entries must be shared in a post on X, Bluesky, LinkedIn or Reddit; no separate registration deadline)
+title: "Hack-mas 2026"
+organizer: "Fly.io"
+url: https://fly.io/hackmas/
+format: online
+location: null
+start_date: 2026-12-26
+end_date: 2027-01-01
+registration_deadline: null
+themes: ["Build a personal agent with Fly.io"]
+prizes: {"lines": ["The Grand Prize — $2,500", "Second Place — $1,500", "The Ugliest Sweater Award — $1,000", "Partner Prizes — $1,500 — From Box.", "Apple AirPods Pro 3 — From Pinecone.", "M5Stack StopWatch — From WorkOS.", "Deepgram Startup Program — Acceptance into the program, from Deepgram.", "Limited-edition stickers for the top 100 entries!"], "total": "unknown"}
+credits: "Your hackathon compute is on us with Fly's Free plan … Special challenge winners get credits and more."
+eligibility: "Developers everywhere are welcome, and you can submit multiple projects. … the Hackathon is not open to individuals residing in, or submissions originating from, the following jurisdictions: Cuba … Iran … North Korea … Syria … Russia … Belarus … Venezuela … Afghanistan … Iraq … Libya …"
+existing_work_rule: "Your project must be built during Hack-mas."
+source_url: https://fly.io/hackmas/
+verified_at: 2026-12-27

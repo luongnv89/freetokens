@@ -1,0 +1,40 @@
+{
+  "summary": "Epochal gives students and researchers at universities and colleges free credits for its web search, fetch and sandbox APIs. Students get $100, right away at qualifying universities and after a review of the application elsewhere. Researchers can apply for up to $1,000. You must sign up with a .edu or other qualifying school email. Credits cover every product on the self-serve plan and come on top of the $10 monthly credit everyone gets. They are promotional and expire 12 months after they are granted. Limits in Epochal's terms: you must be at least 18 and reside in the United States or a country Epochal lists as supported; credits are personal to your account, may not be transferred or sold, and have no cash value. Search results are licensed for research, analysis and other internal purposes: you may not offer others a product or service that uses them without an Order Form, and you may not use them to train AI models. Data use: the privacy policy says Epochal uses query data to improve its products, including by training and fine-tuning its models; the product terms limit this to de-identified, aggregated data, and sandbox content is not used for training. No application deadline is stated.",
+  "claim_steps": [
+    "Sign in to the Epochal API console with your .edu or other qualifying school email, then open the Billing tab.",
+    "Pick Student or Researcher and describe your project, your institution and how you'll use Epochal.",
+    "Students at qualifying universities get $100 right away; everyone else gets credits once Epochal has reviewed the application."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://epochal.com/education",
+      "title": "Education: API Credits for Students and Researchers | Epochal",
+      "text": "Students get $100 in API credits, instantly at qualifying universities. Researchers can apply for up to $1,000."
+    },
+    {
+      "type": "link",
+      "url": "https://epochal.com/legal/search-product-terms",
+      "title": "Search Product Terms | Epochal",
+      "text": "The Permitted Purpose does not include offering, or making available to anyone else, any product or service that uses a Search Service or Results, unless an Order Form expressly permits it."
+    },
+    {
+      "type": "link",
+      "url": "https://epochal.com/legal/terms-of-service",
+      "title": "Terms of Service | Epochal",
+      "text": "for a Personal Account, you are at least 18 years old, able to form a binding contract, and reside in the United States or a Supported Country;"
+    },
+    {
+      "type": "link",
+      "url": "https://epochal.com/legal/privacy-policy",
+      "title": "Privacy Policy | Epochal",
+      "text": "when submitting queries, keep in mind that we use query data to improve our products, including by training and fine-tuning our models."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/epochal-student-researcher-api-credits",
+      "title": "Epochal: Epochal API credits for students and researchers",
+      "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: students at qualifying universities get $100 in API credits instantly with a .edu or qualifying school email; researchers can apply for up to $1,000. Credits expire 12 months after grant and come on top of the $10 monthly credit everyone gets."
+    }
+  ]
+}

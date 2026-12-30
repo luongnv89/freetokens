@@ -1,0 +1,48 @@
+{
+  "summary": "Google Flow image generation and upscaling currently cost 0 Flow credits. Without a Google AI plan, the daily limits are up to 400 images on Nano Banana 2.1 and Nano Banana 2 Lite combined, up to 20 native 1K images on Nano Banana 3, and up to 200 2K upscales. Native 2K generation and 4K or 8K upscales are not available without a plan. Removing a background or extracting an object counts against the Nano Banana 3 limit. Each limit resets 24 hours after your first generation with that model or shared pool; failed or safety-blocked generations do not count. Google may add further limits on suspicious activity or very rapid generations, and the number of generations you can make within a minute decreases after a large number in a day. You must be 18 or older, with a verified age, and located in a supported region. Google uses prompts, uploads and outputs to improve its products and machine learning technologies, and human reviewers read a sample; you can turn off \"Help improve Flow\" in the main menu. Data already reviewed is kept for up to 18 months. All outputs include an invisible SynthID watermark. A visible watermark is applied automatically for users in India, South Korea and Vietnam who are not on the Ultra 20x plan. Video generation is separate and uses the 50 daily Flow credits.",
+  "claim_steps": [
+    "Go to Google Flow in a Chromium-based browser and sign in with a Google Account.",
+    "Select a project, then select the model name in the prompt box and select Image.",
+    "Choose your image and model preferences, and add a text prompt.",
+    "Select Generate."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://support.google.com/flow/answer/16729550?hl=en",
+      "title": "Create & edit images in Google Flow - Computer - Google Flow Help",
+      "text": "All image generations and upscales in Google Flow currently cost 0 credits. Instead, each Google AI plan has a daily image generation limit per model."
+    },
+    {
+      "type": "link",
+      "url": "https://support.google.com/flow/answer/16353333?hl=en",
+      "title": "Get started with Google Flow - Computer - Google Flow Help",
+      "text": "You must be 18 years of age or older."
+    },
+    {
+      "type": "link",
+      "url": "https://support.google.com/flow/answer/16526234?hl=en",
+      "title": "Manage your Google Flow credits - Computer - Google Flow Help",
+      "text": "You can still generate images and use the Google Flow Agent."
+    },
+    {
+      "type": "link",
+      "url": "https://labs.google/flow/privacy",
+      "title": "Google Flow Privacy Notice",
+      "text": "If you want to use Google Flow without your data being used to help with quality and improve our products, you can do so by toggling off “Help improve Flow” in the main menu."
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "title": "Gemini Developer API pricing - Gemini API | Google AI Studio",
+      "text": "Equivalent to $0.0336 per 1K image, $0.0504 per 2K image, and $0.113 per 4K image*."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/ThrexeL/status/2136762569163513926",
+      "author": "ThrexeL",
+      "text": "Google Flow: up to 420 free AI images every day. Nano Banana 2.1 & 2 Lite: up to 400 images/day (shared limit). Nano Banana 3 (native 1K): up to 20 images/day. 2K upscales: up to 200/day. All image generations and upscales currently cost 0 Flow credits. Catch: No Google AI plan and no card needed. 18+ only, and availability varies by region.",
+      "handle": "@ThrexeL"
+    }
+  ]
+}

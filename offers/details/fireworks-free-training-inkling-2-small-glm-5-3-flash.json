@@ -35,6 +35,12 @@
       "type": "link",
       "url": "https://www.orcarouter.ai/blog/inkling-2-small-free-training-window",
       "title": "Inkling 2 Small: Free Training Until Jan 7, Explained"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.fireworks.ai/fine-tuning/training-api/free-training",
+      "title": "Free Serverless Training",
+      "text": "No dollar or token cap applies to the free tier. The limits are one active free run per model and lower scheduling priority."
     }
   ]
 }

@@ -1,13 +1,13 @@
-# Verified 2026-12-01 against https://reepl.io/black-friday ("50% off any yearly plan, plus 100 Lifetime Pro seats" / "$150instead of $300 a year for Premium" / code BLACKFRIDAY2026 / "Open now, until 23:59 PT on Monday 7 December.")
-title: Reepl yearly plans — Black Friday
+# Verified 2026-12-27 against https://reepl.io/new-year ("50% off new Pro, Premium and Max plans with code NEWYEAR2027, for new and free accounts." / "Open now, until 23:59 PT on Friday 15 January." / "$150 instead of $300 a year for Premium" / "Yearly: the discounted price renews at the same rate every year, for as long as the subscription stays active. Monthly: 50% off the first 3 monthly payments, then the normal price."). Follows the Black Friday sale that ended 7 December.
+title: Reepl Pro, Premium and Max — New Year offer
 provider: Reepl
 category: ai_tool_api
-discount: 50% off any yearly plan
+discount: 50% off yearly plans, or 50% off the first 3 months on monthly plans
 regular_price: $300/year (Premium)
 deal_price: $150/year (Premium)
-promo_code: BLACKFRIDAY2026
-occasion: black_friday
-expiry_date: 2026-12-07
-source_url: https://reepl.io/black-friday
-verified_date: 2026-12-01
-description: AI assistant that drafts LinkedIn, X and Reddit posts in your voice and schedules them. Lifetime Pro is $500 once instead of $1,250, limited to 100 seats.
+promo_code: NEWYEAR2027
+occasion: christmas_new_year
+expiry_date: 2027-01-15
+source_url: https://reepl.io/new-year
+verified_date: 2026-12-27
+description: AI assistant that drafts LinkedIn, X and Reddit posts in your voice and schedules them. For new accounts and accounts not yet on a paid plan. Yearly plans renew at the discounted price while you stay subscribed; monthly plans return to the normal price after 3 payments. Taxes may apply.

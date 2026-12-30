@@ -1,0 +1,34 @@
+{
+  "summary": "Every new Krisp API account gets $30 of free credit, valid for 12 months. On the pay-as-you-go Starter plan the Voice Isolation API costs $0.18 per hour of audio and the Voice Translation API $4.00 per hour, so $30 covers about 166 hours of isolation or 7.5 hours of translation. There is no monthly fee; the pricing page mentions a credit card only for topping up. The credit covers the cloud API, not Krisp's SDKs, which go through its Enterprise plan. Unused credit is forfeited when it expires, has no cash value and cannot be refunded, transferred or exchanged. Krisp may change, limit or withdraw free credits at any time and may limit them to one per customer. Individuals can use the APIs but must be at least 18, and the account is personal. Data use: the developer terms say Krisp does not use your audio or outputs to train any model, with no opt-out needed, and does not keep them after a request unless you enable a storage feature or the law requires it. The terms forbid using the service to build a competing voice product, and publishing benchmark results without Krisp's consent. For business customers, Krisp may use your name and logo in customer lists and marketing until you withdraw permission in writing. Simultaneous sessions are capped by plan. People and companies in comprehensively sanctioned jurisdictions cannot use it. The API currently runs in the US region, so expect extra latency elsewhere.",
+  "claim_steps": [
+    "Sign up in the Krisp Developers Portal at https://developers.krisp.ai.",
+    "Go to API Keys and choose Create key.",
+    "Follow the Krisp API quickstart to stream audio with your key."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://krisp.ai/pricing/",
+      "title": "Krisp Pricing Plans",
+      "text": "Every new account gets $30 of free credit, valid for 12 months. Top up anytime: credits last 12 months. One billing account across all API products, billed by the minute of audio."
+    },
+    {
+      "type": "link",
+      "url": "https://krisp.ai/api-terms-of-service",
+      "title": "Krisp | Krisp Developer Terms of Service",
+      "text": "Krisp may modify, limit or withdraw any Free Offering, or any unused complimentary Usage Credits, at any time, and may limit Free Offerings to one per Customer."
+    },
+    {
+      "type": "link",
+      "url": "https://developers-docs.krisp.ai/docs/realtime-api-overview",
+      "title": "Overview",
+      "text": "Your team reached the maximum number of simultaneous sessions allowed on its plan."
+    },
+    {
+      "type": "link",
+      "url": "https://developers-docs.krisp.ai/docs/quickstart-realtime-api",
+      "title": "Quickstart: Krisp API",
+      "text": "The Krisp API currently runs in the US region. From other regions, expect extra latency."
+    }
+  ]
+}

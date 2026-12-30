@@ -1,11 +1,12 @@
-# Verified 2026-12-23 against https://visualgpt.io/pricing ("CHRISTMAS OFFER Pro" / "Billed annually $ 204/year" / "Save $36 on the regular annual price" / banner "Christmas · Up to 92% OFF ENDS IN 05d : 14h : 08m"). The banner script switches the Christmas phase off at 2026-12-28T17:00, which matches the countdown.
-title: VisualGPT Pro annual — Christmas
+# Verified 2026-12-29 against https://visualgpt.io/pricing ("NEW YEAR SALE New Year · Up to 92% OFF ENDS IN 06d : 14h : 50m" / "NEW YEAR OFFER Pro Save $36" / "Billed annually $ 204/year" / "Save $36 on the regular annual price"). The sale script runs the New Year phase from 2026-12-28T17:00:00 to 2027-01-04T17:00:00, which matches the countdown. It follows the Christmas sale with the same price, which ended on 28 Dec. Refund and renewal terms from https://visualgpt.io/subscription-policies ("Not eligible for refunds: ... promotional or discounted purchases" / "Annual plans do not auto-renew upon expiration").
+title: VisualGPT Pro annual — New Year Sale
 provider: VisualGPT
 category: ai_tool_api
 discount: Save $36 on the regular annual price of Pro
 deal_price: $204/year
 occasion: christmas_new_year
-expiry_date: 2026-12-28
+start_date: 2026-12-28
+expiry_date: 2027-01-04
 source_url: https://visualgpt.io/pricing
-verified_date: 2026-12-23
-description: AI image and video generator and editor. Pro includes 2,000 credits a month. The page's "Up to 92% OFF" compares with a $200 monthly list price, so the saving on the regular annual price is used here.
+verified_date: 2026-12-29
+description: AI image and video generator and editor. Pro includes 2,000 credits a month. The page's "Up to 92% OFF" compares with a $200 monthly list price, so the saving on the regular annual price is used here. Discounted purchases are not refundable, and annual plans do not renew automatically. The sale ends during 4 January, at 17:00.
