@@ -1,0 +1,41 @@
+{
+  "summary": "Hive, by Friendly AI Labs, runs coding agents such as Claude Code, Codex and OpenCode on their own cloud machines. Each person who signs in with Google or GitHub can get up to $20 of Hive credits, with no card and no API key: $5 to start, then $1 for each of the first 15 missions, which are short real tasks in Hive. Take the $5 first, because most missions finished earlier add nothing. The blog post covering December 1 to 17 still says $20 for everyone who signs in; the docs describe the newer mission terms, which arrived on December 27, 2026. Email and password, Apple and enterprise SSO accounts do not get the credits, and a second account on the same email inbox or GitHub account gets no second grant. The credits never expire, but pay for at most $5 of model use a day and up to 5 new worker sessions a week. They cover small models Hive runs: Gemini 3.8 Flash to start with, and others the picker lists, such as Claude Haiku and Claude Sonnet, which can use credits faster. Large models such as Claude Opus need your own account. The credits are granted when you first take them, not at sign-up, and a busy network or day may mean waiting until the next day. Hive itself is free during early access, then $20 a month for up to 10 concurrent remote agents, with advance notice before billing starts. The terms say the credits have no cash value, cannot be transferred or sold, and may be changed, paused or ended at any time. You must be at least 18. With Hive credits, your prompts, the code and files the agent sends, and the answers go to Google Cloud (Vertex AI) under Google Cloud's data terms, and Google's Generative AI Prohibited Use Policy applies.",
+  "claim_steps": [
+    "Open hive.codes and sign in with Continue with Google or Continue with GitHub.",
+    "In setup, send your first goal on the free agent, or choose Start free on the agent step, to take the $5.",
+    "If you left setup before that, open Settings → Usage & billing and choose Claim $5.",
+    "To earn more, open the Help menu, choose Guided missions and complete any 15 for $1 each."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://hive.codes/docs/account/usage-and-billing",
+      "title": "Usage and billing - Hive Docs",
+      "text": "Each person who signs in with Google or GitHub can get up to $20 of Hive credits, with no card and no API key. You start with $5, and each of your first 15 missions adds $1."
+    },
+    {
+      "type": "link",
+      "url": "https://hive.codes/docs/reference/limits",
+      "title": "Limits and quotas - Hive Docs",
+      "text": "$5 to start, then $1 for each of the first 15 missions: up to $20. They never expire"
+    },
+    {
+      "type": "link",
+      "url": "https://hive.codes/terms",
+      "title": "Hive Terms of Service",
+      "text": "Hive credits have no cash value, cannot be transferred or sold, and come with limits we show in the app, such as one grant per person and a number of free sessions each week. We may change, pause or end Hive credits at any time."
+    },
+    {
+      "type": "link",
+      "url": "https://hive.codes/privacy",
+      "title": "Hive Privacy Policy",
+      "text": "Your prompts, the code and files the agent sends, and the model’s answers go to Google to produce those answers, under Google Cloud’s data terms"
+    },
+    {
+      "type": "link",
+      "url": "https://friendlyai.dev/blog/everything-we-shipped-in-hive-from-december-1-to-17/",
+      "title": "Everything we shipped in Hive from December 1 to 17",
+      "text": "Everyone who signs in gets $20 of free Hive credits. You don't need a card or a GitHub account."
+    }
+  ]
+}

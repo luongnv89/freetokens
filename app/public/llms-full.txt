@@ -2,11 +2,111 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-29T18:20:49Z — 125 of 386 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-30T02:27:14Z — 120 of 395 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
 ## Offers (full)
+### Voxell Forge Free Plan — 500k Turbo Embedding Tokens a Month
+- Provider: Voxell
+- Category: api_provider
+- Amount: 500,000 Turbo (1024d) embedding tokens per month at 5 requests/min and 6,000 tokens/min, plus 20 cited answers per month, 1 Space and 50 MB storage; no card; business and professional use only
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://voxell.ai/pricing/
+- Page: https://freetokens.custats.info/offers/voxell-forge-free-turbo-embeddings.html
+- Summary: Voxell Forge's $0 Free plan includes the Turbo (1024-dimension) embedding model through an OpenAI-compatible API, capped at 500k tokens a month, 5 requests per minute and 6,000 tokens per minute. It also includes 20 cited answers a month, 1 Space, and 50 MB of storage (100 documents). No card is required, and the sign-up page says production use is permitted on the free tier. Preon, Pro and Ultra (the Ingot model) are paid. Official pages conflict: the pricing page and llms.txt state 500k tokens a month, while the guides page and the Answers API reference still state 5M tokens a month and 50 cited answers. Limits in the terms: Forge is for business and professional use only and is not offered to consumers; users must be at least 18; API access may not be resold without written agreement; people in countries subject to US sanctions are excluded; Voxell may change, limit or end free plans at any time, with or without notice. After 90 days without activity, a Free account's published Spaces go offline, and its documents and vectors are erased 30 days later. The privacy policy says embedding text and vectors are not written to disk on any plan and that content is not used to train Voxell's models. Document text used for generated answers is sent to Google's Gemini on Vertex AI.
+- Claim steps: Create an account at dash.voxell.ai/signup with GitHub, Google, or an email and password (no card required). | Get an API key. | Call https://api.voxell.ai/v1/embeddings with the model "turbo".
+### MongoDB for Startups — Up to $15,000 in Atlas Credits
+- Provider: MongoDB
+- Category: startup_program
+- Amount: Up to $15,000 in MongoDB Atlas credits, by stage and investment partner; by application, startups 7 years old or younger and Series B or earlier; credits last 6 months ($500 or less) or 12 months (above $500); Voyage AI is covered only through the Atlas API
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.mongodb.com/solutions/startups
+- Page: https://freetokens.custats.info/offers/mongodb-for-startups-atlas-credits.html
+- Summary: MongoDB for Startups gives accepted startups up to $15,000 in Atlas credits; the amount depends on stage and investment partner, and the program terms leave it to MongoDB. Tiers run from bootstrapped to rapidly scaling startups. You must be 7 years old or younger, Series B or earlier, building a single software product (agencies and dev shops aren't eligible), with an active website and LinkedIn profile. Existing Atlas users can apply. The pages conflict on repeat applicants: the FAQ rules out only startups already accepted for the maximum offer and allows case-by-case top-ups, while the terms say you must not have participated before. Entrants must be 18 or older, one entry per person per company. A promo code arrives by email and must be activated within 30 days. $500 credits last 6 months and larger credits 12 months from activation. They cover Atlas products only, future charges only, are non-transferable and have no cash value. They pay for Voyage AI only when it is used through the Atlas API; otherwise Voyage AI tokens are provided separately. Atlas Developer Support is free for the first 30 days of the subscription. By joining, you let MongoDB use your name, title, likeness, company name and logo, comments and product usage data for publicity without payment, except where prohibited by law. Under the MongoDB Cloud Terms, data you enter into AI Features (including the embedding and reranking services) is kept out of model training only if you opt out, and the opt-out needs a payment method on file. MongoDB may pause or end the program at its discretion, without notice.
+- Claim steps: Fill in the Apply Now form at https://www.mongodb.com/solutions/startups with your company email, website, LinkedIn, HQ country and funding stage. | Wait for the emailed decision; if you haven't heard back within five business days, contact startups@mongodb.com. | If accepted, log in at account.mongodb.com, go to Billing, select Apply Code and enter the promo code within 30 days of receiving it.
+### Logits Startup Program — $1,000 to $25,000 Free Inference Credit plus Matched Credit
+- Provider: Logits
+- Category: startup_program
+- Amount: Up to $50,000: Build $1,000 free + up to $4,000 matched; Launch $15,000 + up to $10,000; Scale $25,000 + up to $25,000. Match is $1 per $1 paid. Approval and card required; each amount expires after 6 months. Partner tier (up to $100,000) is invite-only
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://logits.com/startups
+- Page: https://freetokens.custats.info/offers/logits-startup-program-inference-credit.html
+- Summary: Logits gives approved AI startups inference credit in tiers. Build (up to $5,000: $1,000 free plus up to $4,000 matched) is for startups that are bootstrapped or raised under $500K, with a live product and users. Launch (up to $25,000: $15,000 free plus up to $10,000 matched) needs any one of: raised $500K to $5M, paying $10K+ a month for inference, or being in a partner accelerator. Scale (up to $50,000: $25,000 free plus up to $25,000 matched) is for startups that raised over $5M or pay $25K+ a month for inference. Partner (up to $100,000) is invite only. Matched credit is $1 for every $1 paid for inference on Logits, up to the tier's limit. Free credit arrives on approval and matched credit as you pay; each amount expires 6 months after it reaches the account. Credit works on every model on the Logits API. Launch and Scale also include up to 3 and up to 5 engineering hours for a custom model. Conditions: new Logits accounts only, one grant per company (moving up a tier and Partner are exceptions). A card is required to redeem, and usage is charged to it at standard prices when credit runs out or expires. By joining, you agree that Logits can show your company's name and logo as a customer. Credit can't be transferred, resold or exchanged for cash. Each tier takes a limited number of startups each quarter, with a waitlist when full. Logits asks for proof of money raised or paid inference if you qualify that way. A Build answer might take up to 2 weeks. The terms require users to be at least 18 and exclude countries subject to US sanctions. The privacy policy says prompts and outputs are not stored or used for training.
+- Claim steps: Apply with the form on logits.com/startups. | If it's a fit, Logits books an intro call: 15 minutes for Build, 30 minutes for Launch or Scale. | If you qualify by money raised or paid inference, send the proof Logits asks for. | Add a card to redeem the credit.
+### Inferway — Up to 1.5M Free Token-Equivalents a Day on Qwen4 35B-A3B Uncensored
+- Provider: Inferway
+- Category: api_provider
+- Amount: Up to 1,500,000 token-equivalents per day on Qwen4 35B-A3B Uncensored only (resets 00:00 UTC, shared by all API keys on the account); 500,000-token context and 65,536 output tokens per free request; up to 15 requests at a time
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://inferway.ai/model/qwen4-35b-a3b-uncensored
+- Page: https://freetokens.custats.info/offers/inferway-qwen4-35b-uncensored-free-daily-tokens.html
+- Summary: Registered free Inferway accounts get up to 1,500,000 token-equivalents a day on one model, Qwen4 35B-A3B Uncensored (qwen/qwen4-35b-a3b-uncensored), through an OpenAI-compatible API. The quota resets at 00:00 UTC and is shared by all API keys on the account. Sign-up needs no credit card. Free requests support up to 500,000 tokens of context and 65,536 output tokens each; the full 1,000,000-token context needs a top-up. Accounts that have never added funds can run up to 15 requests at a time; extra requests wait in a queue for up to 60 seconds, and free requests may queue at busy times. The model is an abliterated version tuned to reduce unnecessary refusals. The quota has changed during December 2026. Free images ended on December 24, 2026. Limits in the terms: users must be at least 18; free-tier credit is for your own usage and may not be resold or transferred; creating multiple accounts to get around limits is prohibited; outputs may not be used to train or develop AI models; users in U.S.-sanctioned jurisdictions are prohibited; Inferway may deny access at its sole discretion. The privacy policy says self-hosted text prompts and completions are processed in memory and are not used to train, fine-tune, or evaluate any model. Request metadata is kept for up to 90 days. The prompt cache is shared across accounts. The operator is GWMM LLC, a company registered in Wyoming, United States.
+- Claim steps: Create an account at inferway.ai (no credit card, no invite). | Copy the Default API key, which is created on your first visit to the Console and shown once. | Send requests to https://api.inferway.ai/v1 with the model ID qwen/qwen4-35b-a3b-uncensored. | To keep a key from spending cash or gift credit, choose "Free quota and token packs only" under Spend limit on the API Keys page.
+### Inferaft — Free DeepSeek V4.1 Flash, up to 10M Tokens a Day
+- Provider: Inferaft
+- Category: api_provider
+- Amount: Up to 10M DeepSeek V4.1 Flash tokens a day through Jan 8 UTC, up to 4M in any 5 hours; Google sign-in, no card; first 25,000 workspaces, subject to capacity; one account per person
+- Status: active — enrollment deadline: 2027-01-08
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://inferaft.com/pricing
+- Page: https://freetokens.custats.info/offers/inferaft-deepseek-v4-1-flash-free-daily-tokens.html
+- Summary: Inferaft is a shared inference service for open models with OpenAI- and Anthropic-compatible APIs, operated by VROF Inc. in South Korea. Signing in with Google gives up to 10M DeepSeek V4.1 Flash tokens a day through January 8, 2027 (UTC), with up to 4M tokens in any 5 hours. No card is needed. The offer is limited to the first 25,000 workspaces and subject to available capacity; standard limits resume January 9 UTC. Free daily tokens run up to 2 requests at a time per workspace, shared by all its API keys, and requests may wait up to 120 seconds when a model is busy. The free tokens cover the listed free model only; other text requests use plan allowance or credits. The terms allow one account per person, and Inferaft may refuse sign-ups or stop free tokens when many accounts come from the same network or email domain. There is no uptime guarantee. The privacy notice says prompt and response bodies are not written to its database, and asks users to keep regulated or confidential material out of prompts. It stores account data and request metadata, and uses session replays on its website.
+- Claim steps: Sign in to Inferaft with Google. | Create an API key. | Point your client at https://inferaft.com/v1 and select the model deepseek-v4.1-flash (Claude Code uses https://inferaft.com and the custom/ prefix).
+### Hive — Up to $20 Free Credits for Cloud Coding Agents
+- Provider: Friendly AI Labs
+- Category: coding
+- Amount: Up to $20 in Hive credits per person: $5 to start, then $1 for each of your first 15 missions; Google or GitHub sign-in; no card; credits never expire; at most $5 of model use a day and 5 new worker sessions a week
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://hive.codes/docs/account/usage-and-billing
+- Page: https://freetokens.custats.info/offers/friendly-ai-labs-hive-starter-credits.html
+- Summary: Hive, by Friendly AI Labs, runs coding agents such as Claude Code, Codex and OpenCode on their own cloud machines. Each person who signs in with Google or GitHub can get up to $20 of Hive credits, with no card and no API key: $5 to start, then $1 for each of the first 15 missions, which are short real tasks in Hive. Take the $5 first, because most missions finished earlier add nothing. The blog post covering December 1 to 17 still says $20 for everyone who signs in; the docs describe the newer mission terms, which arrived on December 27, 2026. Email and password, Apple and enterprise SSO accounts do not get the credits, and a second account on the same email inbox or GitHub account gets no second grant. The credits never expire, but pay for at most $5 of model use a day and up to 5 new worker sessions a week. They cover small models Hive runs: Gemini 3.8 Flash to start with, and others the picker lists, such as Claude Haiku and Claude Sonnet, which can use credits faster. Large models such as Claude Opus need your own account. The credits are granted when you first take them, not at sign-up, and a busy network or day may mean waiting until the next day. Hive itself is free during early access, then $20 a month for up to 10 concurrent remote agents, with advance notice before billing starts. The terms say the credits have no cash value, cannot be transferred or sold, and may be changed, paused or ended at any time. You must be at least 18. With Hive credits, your prompts, the code and files the agent sends, and the answers go to Google Cloud (Vertex AI) under Google Cloud's data terms, and Google's Generative AI Prohibited Use Policy applies.
+- Claim steps: Open hive.codes and sign in with Continue with Google or Continue with GitHub. | In setup, send your first goal on the free agent, or choose Start free on the agent step, to take the $5. | If you left setup before that, open Settings → Usage & billing and choose Claim $5. | To earn more, open the Help menu, choose Guided missions and complete any 15 for $1 each.
+### Fly.io for Startups — Up to $100,000 in Credits
+- Provider: Fly.io
+- Category: startup_program
+- Amount: Up to $1,000 (bootstrapped), up to $25,000 (VC- or accelerator-backed) or up to $100,000 (qualifying top-tier VC or accelerator) in Fly.io usage credits; by application, registered companies only, payment method required, credits expire after one year
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://fly.io/startups/
+- Page: https://freetokens.custats.info/offers/fly-io-startup-program.html
+- Summary: Fly.io gives approved startups usage credits in three tiers. Bootstrapped: up to $1,000 for self-funded companies registered as a business with an EIN or local equivalent. Venture-backed: up to $25,000 for startups that raised a pre-seed, seed or Series A round from a VC firm or are backed by a qualifying accelerator. Top tier: up to $100,000 for startups backed by a qualifying top-tier VC or enrolled in a qualifying accelerator. Angel or friends-and-family funding alone doesn't qualify for the venture-backed tier, and you must not have received Fly.io startup credits before. The application asks for a work email, company website, funding status and your Fly.io organization slug; bootstrapped applicants also give a business registration number and country, and Fly.io checks that the registered name matches the website or product. Review takes about one week. Credits are added only once the organization has a payment method on file, and they expire one year after they are added. They apply to usage across Machines, Sprites, Managed Postgres, volumes and bandwidth, not to support plans or Machine reservations. When credits run out, apps keep running and you pay standard pricing. The two funded tiers also get a shared Slack channel. Under the general terms, Fly.io may use a customer's name and logo in its marketing to show it is a user. The acceptable use policy bans cryptomining.
+- Claim steps: Sign up for Fly.io and create an organization if you don't have one. | Fill in the application at https://fly.io/startups/ and include your Fly.io organization slug. | Wait about one week for a follow-up by email. | If approved, put a payment method on file; Fly.io then adds the credits to your organization.
+### CodeRouter — TokenWatt Qwen Coding Models Free Until January 5, 2027
+- Provider: CodeRouter
+- Category: coding
+- Amount: Five TokenWatt-served Qwen3.8 27B / Qwen3.6 35B A3B models at $0 until January 5, 2027; 100 free requests per account per UTC day shared across the models, 1 at a time; with prepaid credit in Direct mode, requests past 100 are billed at list price
+- Status: active — enrollment deadline: 2027-01-05
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://www.coderouter.io/docs/integrations
+- Page: https://freetokens.custats.info/offers/coderouter-tokenwatt-qwen-models-free.html
+- Summary: CodeRouter serves five open models free through TokenWatt, an inference service run by the same team: tokenwatt-qwen3.8-27b, its pi, OpenCode and Hermes Agent adapters, and tokenwatt-qwen3.6-35b-a3b. Each has a 262,144-token context, up to 65,536 output tokens and tool support, text only. The free period ends January 6, 2027, 00:00 UTC (January 5 in the Americas). Limits per account are 100 free requests per UTC day, shared across the models, and 1 request at a time. Past either limit you get HTTP 429, except in Direct mode on prepaid credit, where extra requests are billed at list price: $0.06 / $2.00 per 1M input / output tokens for the Qwen3.8 models and $0.10 / $0.90 for Qwen3.6. One GPU serves the models, so you may get a 429 when it is busy. You must name the model; smart routing never picks it. In Claude Code, set all five model variables, or some calls still ask for a Claude model, billed as usual. You need a CodeRouter account and API key; the free sign-up is enough. Email domains CodeRouter has seen used for bulk sign-ups cannot create API keys. Data: TokenWatt says it does not store, log or train on prompts or completions. CodeRouter itself stores the first 500 characters of the latest user message for every request; personal and free-trial accounts cannot turn this off (only teams can, for their keys). It keeps this text until you ask for deletion, and uses stored content to evaluate and train its routing, including its own routing models. It also sends up to 500 stored prompt snippets a week to Claude (Anthropic) to score routing quality.
+- Claim steps: Create a CodeRouter account (the free sign-up is enough) and get an API key. | Use the base URL https://www.coderouter.io/api/v1 for OpenAI-compatible tools, or https://www.coderouter.io as ANTHROPIC_BASE_URL for Claude Code. | Name a TokenWatt model on each request, such as tokenwatt-qwen3.8-27b; in Claude Code set all five model variables to it.
+### BuildItOmi Arka API — 1M Free Tokens
+- Provider: BuildItOmi
+- Category: api_provider
+- Amount: 1,000,000 free Arka 1.2 Max API tokens per account, input and output combined, given once; no card needed; tokens do not expire while the account is open
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://arka.builditomi.com/limits
+- Page: https://freetokens.custats.info/offers/builditomi-arka-1-2-max-1m-free-tokens.html
+- Summary: Arka 1.2 Max is a reasoning and coding model with an OpenAI-compatible API, made by BuildItOmi, which is operated by SahooTek, a sole proprietorship in Odisha, India. Each account gets 1,000,000 free tokens once, input and output combined. They do not reset and do not expire while the account is open. No card is needed. Usage counts one token per four characters of text, plus extra tokens per image. Results from built-in tools also count as input tokens. After the free tokens, the API costs $0.10 per million input tokens and $0.40 per million output tokens from a prepaid balance; with too little balance, requests return a 429 insufficient_quota error. Limits: 262,144-token context window, up to 65,536 output tokens per request, up to 5 API keys per account and no per-minute request limit. Requests that do not start in time return a 429 capacity error, and a daily safety stop on the provider's servers can pause the API until 00:00 UTC. The primary language is English. Users must be at least 18, or supervised by a parent or guardian who accepts the terms. The provider keeps a one-way mark from the email address or phone number so that the full free usage goes to one account per person. It says it does not store prompts or answers from the API and does not train any AI model on them. Reselling access or getting around free usage limits is not allowed.
+- Claim steps: Log in with a BuildItOmi account and open the Arka API keys page. | Press once to create your first key and copy it; it is shown only once. | Send a chat completions request to https://api.builditomi.com/v1 with the model arka-1.2-max.
+### AceCloud — Up to $200 in Free GPU and Cloud Credits
+- Provider: AceCloud
+- Category: api_provider
+- Amount: Up to $200 in free credits for new international customers (up to ₹20,000 in India), valid for 7 days from account creation; added when you place your first order; identity verification (KYC) required; no credit card needed to claim
+- Status: active — enrollment deadline: none (ongoing)
+- Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
+- Source: https://acecloud.ai/cloud/gpu/nvidia-l40s/
+- Page: https://freetokens.custats.info/offers/acecloud-free-gpu-cloud-credits.html
+- Summary: AceCloud is an Indian cloud provider that rents GPU servers, compute, Kubernetes, storage and managed databases. New customers get up to ₹20,000 in free credits in India, or $200 for international accounts. AceCloud's FAQ says the credits work across every product, including GPU instances, and need no credit card to claim. Timing: the credits are valid for 7 days from account creation, not from the day they are added, so have your workload ready before you sign up. They are added automatically after you place your first project order, and are used before any money in your wallet. The official pages disagree on validity: the L40S page and the billing docs say 7 days, while the FAQ page says 30 days. Plan for 7 and check the expiry date in your dashboard. AceCloud's H100 page also says new users "usually receive" the credits "for a limited time", with no end date. Identity check: signup needs a phone number confirmed by a one-time code, then KYC. Users in India verify with Aadhaar through DigiLocker. Users elsewhere upload a driving license, ID card or passport. GPU regions: L40S servers in Noida and Mumbai can be rented by the hour, while the Atlanta region offers the L40S on monthly plans only, from $1,365 per month. After the credits: on a prepaid account, services are suspended when the balance and credits run out. After a free trial expires, resources and data are kept for 7 days and then permanently deleted. Payments are non-refundable under the billing policy. The terms bar use in sanctioned or embargoed countries. Outside India, the contract is with Real Time Cloud Services LLC in Pennsylvania; in India, with Real Time Data Services Private Limited.
+- Claim steps: Open the AceCloud customer portal, choose Sign Up, enter your name, phone number and email, and confirm the phone number with the one-time code. | Choose Complete KYC, select your country, verify your email and identity, and enter your billing address. | Place your first project order; the free credits are added automatically. | Use the credits within 7 days of creating the account, and check the remaining balance and expiry date in the dashboard.
 ### Zoom AI Launchpad — Up to $150,000 in AI Services Credits
 - Provider: Zoom
 - Category: startup_program
@@ -655,16 +755,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/scaledown-free-december.html
 - Summary: ScaleDown, which serves task-specific Constrained Decoding Models (Compress, Summarize, Extract, Classify, Tool Calling) through one REST API, offers unlimited free usage for all of December 2026 (Dec 1–31). Its pricing card shows $0.00 with all models included and no rate limits. CEO Neal Patel announced it on X on Dec 1 to celebrate the company's pre-seed round. Outside the promotion, ScaleDown lists 50M free tokens to start with no credit card, then $0.05 per 1M tokens.
 - Claim steps: Go to scaledown.ai and sign up or log in. | Create an API key from the dashboard. | Call any of the five models (Compress, Summarize, Extract, Classify, Tool Calling) via the REST API; usage is free through December 31, 2026.
-### SambaNova Cloud Free Tier
-- Provider: SambaNova
-- Category: api_provider
-- Amount: free tier, rate-limited (20 RPM / 20 RPD / 200,000 tokens per day per model), applied when no payment method is linked — plans page now prompts adding payment + buying credits
-- Status: active — enrollment deadline: 2026-12-29
-- Last checked: 2026-12-29 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://docs.sambanova.ai/docs/en/models/rate-limits
-- Page: https://freetokens.custats.info/offers/sambanova-cloud-free-tier.html
-- Summary: SambaNova Cloud's free tier has ended as of 2026-12-29. The official rate limits page now applies the Developer Tier to every account, and calling the API needs a linked payment method and purchased credits. Requests from an account without them return HTTP 402 with the error code PAYMENT_METHOD_REQUIRED. The page lists two models, gpt-oss-120b and gemma-4-31B-it, both Preview: for evaluation and developer experimentation only, not production, and they may be removed at short notice.
-- Claim steps: The free tier has ended, so there is nothing left to claim. Using the SambaNova Cloud API now requires a linked payment method and purchased credits.
 ### Sakana Code — $10 Launch Credits
 - Provider: Sakana AI
 - Category: coding
@@ -1084,145 +1174,6 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/orcarouter-free-credits.html
 - Summary: OrcaRouter offers a rotating set of $0 models for established accounts. The offers page currently shows 0 vouchers and 0 credit drops, so no live voucher, student, or hackathon credit grant is promised. To access always-free models, the workspace owner must link a GitHub account with some history (or use it to sign in), or the workspace must have a paid purchase of any amount. Free models require no credit and stay free while they remain in the lineup. Use current -free model IDs or the orcarouter/free router. Current default caps are 10 requests/minute and 50/day; lifetime paid purchases of $20+ lift these to 20/minute and 800/day. Model exceptions include OrcaVerify at 5/minute and 50/day, and HY4 Preview at 50/minute and 250/day (100/minute and 4,000/day at $20+). Limits are tuned live; the lower tier also has an unpublished per-request prompt cap. Capacity is best-effort, not a production guarantee.
 - Claim steps: Create an account at orcarouter.ai (the offers page says an API key takes 30 seconds; no card, no sales call). | Ensure the workspace owner has a GitHub account with some history linked in profile settings or used for sign-in; a paid purchase of any amount is the alternative established-account requirement. | Check GET https://www.orcarouter.ai/api/free-package/public for current caps and free IDs. The offers page currently lists 0 vouchers and 0 credit drops. A $20 purchase is not required for established-GitHub free access. | Call orcarouter/free or a current -free catalog ID on the OpenAI-compatible endpoint, subject to free-model rate and prompt-size limits.
-### Oracle Startup Growth Engine — Up to $60,000 in OCI Credits
-- Provider: Oracle
-- Category: startup_program
-- Amount: $5,000 to $60,000 in Oracle Cloud Infrastructure (OCI) Universal Credits for selected EMEA startups, valid 12 months (application reviewed, amount at Oracle's discretion; usage after the credits run out is billed at pay-as-you-go rates)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://www.oracle.com/europe/artificial-intelligence/startup-growth-engine/
-- Page: https://freetokens.custats.info/offers/oracle-startup-growth-engine-60000-credits.html
-- Summary: Oracle Startup Growth Engine gives selected startups USD 5,000 to USD 60,000 in Universal Credits, usable only on Oracle Cloud Infrastructure (OCI). Selected companies may also be offered technical support, one year of Oracle PartnerNetwork Level 1 membership funding, and Oracle Marketplace help; Oracle does not promise these to everyone. Who can apply: legally registered technology companies with a digital product and a workload to run on OCI. This application form covers EMEA and asks for one EMEA country. Oracle's page looks for a product validated with customers or active pilots. Oracle's launch announcement describes the program as designed for venture-backed companies, but the terms do not list venture funding as a requirement. The form says to have an up-to-date Dealroom profile, and asks for a tax ID, revenue, customer samples and cloud spend. Existing OCI customers may be included with a substantial growth case. Public entities are not eligible. Limits: Oracle selects companies and amounts at its sole discretion and may change or end the program at any time. Credits last 12 months from the date they are made available; unused credits expire. If the credits run out earlier, the account moves automatically to pay-as-you-go billing at OCI list prices. No resale or cryptocurrency mining. Oracle may name participants as customers in its marketing. Data: the program terms do not say whether inputs are used to train models; cloud use is governed by the Oracle Cloud Services Agreement and, for AI features, the Oracle AI Terms.
-- Claim steps: Read the program terms on the Oracle Startup Growth Engine page. | Check that your company has an up-to-date Dealroom profile, which Oracle uses to assess the application. | Prepare company details, tax ID, funding stage, revenue, customer samples, cloud spend and a short description of the OCI workload. | Select "Start your application" and submit one application per legal entity (about 10 minutes). | If selected, complete the onboarding and sign any Oracle order document required. | Use the credits in your OCI account within 12 months, and watch usage: it switches to pay-as-you-go when the credits run out.
-### Oracle Cloud Free Tier — $300 Trial Credit + Always Free
-- Provider: Oracle
-- Category: api_provider
-- Amount: $300 in cloud credits valid for up to 30 days on any eligible Oracle Cloud Infrastructure service, plus Always Free resources that never expire (phone number and credit card required at signup; not charged unless you upgrade)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://docs.oracle.com/iaas/Content/FreeTier/freetier.htm
-- Page: https://freetokens.custats.info/offers/oracle-cloud-free-tier-300-trial.html
-- Summary: Oracle Cloud Infrastructure's Free Tier includes a time-limited Free Trial with $300 of cloud credits valid for up to 30 days, spendable on any eligible OCI service, and a set of Always Free offers that never expire. After the trial ends the account remains active and provisioned Always Free resources stay available. Free Tier and Always Free resources are not available in US Government Cloud regions. Most users need a mobile phone number and a credit card to sign up; the card is not charged unless the account is upgraded.
-- Claim steps: Sign up for an Oracle Cloud Free Tier account, choosing the home region carefully | Provide a mobile phone number and credit card for verification (not charged unless you upgrade) | Spend the $300 trial credit on eligible OCI services within 30 days; Always Free resources continue afterward
-### Span-01 Lite Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free respan/span-01-lite:free behavior-scoring endpoint at $0 via OpenRouter Decisions API (rate-limited)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/respan/span-01-lite:free
-- Page: https://freetokens.custats.info/offers/openrouter-respan-span-01-lite-free.html
-- Summary: Respan's Span-01 Lite is a behavior-scoring model released 2026-09-26: for each plain-language behavior you define it returns the probability the behavior is present in a conversation span, suited to high-volume evaluation and monitoring. The respan/span-01-lite:free endpoint is $0 and rate-limited. It runs at https://openrouter.ai/api/alpha/decisions, not chat completions. The OpenRouter SDK requires serverURL https://openrouter.ai for this path. Follow the Respan-specific state schema rather than copying Jev examples unchanged.
-- Claim steps: Create an OpenRouter account and API key at openrouter.ai/settings/keys. | POST model respan/span-01-lite:free to https://openrouter.ai/api/alpha/decisions, not chat completions. For the OpenRouter SDK, set serverURL to https://openrouter.ai before alpha.decisions.create; follow the model-specific state schema. | Free endpoint is rate-limited; pricing shows $0 for prompt and completion tokens.
-### Nemotron 3 Ultra Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free nvidia/nemotron-3-ultra-550b-a55b:free endpoint at $0 (1M context, 550B-A55B hybrid MoE); trial/internal evaluation only, not production
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free
-- Page: https://freetokens.custats.info/offers/openrouter-nemotron-3-ultra-free.html
-- Summary: Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA — 55B active of 550B total on a hybrid Transformer-Mamba MoE, with a 1M-token context. Published free pricing remains $0 prompt / $0 completion via OpenRouter's :free endpoint, but availability is unresolved: repeated provider-health checks found its sole provider unhealthy, and the model page reported Down. Check current provider health before use; published pricing and historical traffic do not guarantee a successful request. No inference request was tested. Created 2026-06-04; no published end date. The free endpoint prohibits confidential information and personal data such as voices or faces; use is logged for security and NVIDIA product/service improvement under the NVIDIA API Trial Terms. The linked NVIDIA API Trial Terms permit free access and generated content only for internal testing and evaluation, not production use; production requires a separate subscription and its terms.
-- Claim steps: Sign up at openrouter.ai and create an API key (no card needed for :free models). | Use the free API service and generated content only for internal testing/evaluation, not production, under NVIDIA API Trial Terms sections 1.2 and 1.4. Production requires a separate subscription and its applicable terms. | Review the NVIDIA API Trial Terms; never submit confidential information or personal data, including voices or faces. | Check the model page's current provider health before calling chat completions with model id nvidia/nemotron-3-ultra-550b-a55b:free. Repeated checks found the sole provider unhealthy/Down; successful inference remains unresolved, not tested here.
-### Nemotron 3 Nano Omni Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free endpoint at $0 (256K context, omni multimodal input, text output)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
-- Page: https://freetokens.custats.info/offers/openrouter-nemotron-3-nano-omni-free.html
-- Summary: NVIDIA Nemotron 3 Nano Omni is a 30B-A3B open multimodal reasoning model — a perception and context sub-agent accepting text, image, video, and audio input with text output over a 256K context. Published free pricing is $0 prompt / $0 completion. The sole endpoint remains listed but repeated current checks report status -5 and low, intermittently nonzero recent uptime; successful inference is unresolved, not evidence of a campaign end date. The free endpoint prohibits confidential information and personal data such as voices or faces; use is logged for security and NVIDIA product/service improvement under the NVIDIA API Trial Terms. Listed since 2026-04-28; no published end date. The linked NVIDIA API Trial Terms restrict free access and generated content to internal testing and evaluation, not production use.
-- Claim steps: Sign up at openrouter.ai and create an API key (no card needed for :free models). | Check the exact model provider status before relying on inference; repeated checks show status -5 and low, intermittently nonzero recent uptime. A listed provider does not confirm successful current inference. | Review the NVIDIA API Trial Terms: use the free service and generated content only for internal testing/evaluation, not production. Never submit confidential information or personal data, including voices or faces. | If the provider is available, call the chat completions API with model id nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free.
-### Nemotron 3.5 Super VL Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free nvidia/nemotron-3.5-super-vl:free at $0 input/output (1M context, 120B-A12B multimodal MoE); rate-limited trial/internal evaluation only, not production
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free
-- Page: https://freetokens.custats.info/offers/openrouter-nemotron-3-5-super-vl-free.html
-- Summary: OpenRouter lists NVIDIA Nemotron 3.5 Super VL as a free endpoint (nvidia/nemotron-3.5-super-vl:free), served by NVIDIA, priced at $0 for prompt and completion tokens with a 1,000,000-token context. NVIDIA describes it as an open multimodal mixture-of-experts model with 12B active of 120B total parameters that accepts text, images, documents, GUI screenshots and video. The endpoint was created 2026-10-15; no end date is published. The free endpoint and generated content are for internal testing/evaluation only, not production, under the linked NVIDIA API Trial Terms sections 1.2 and 1.4; production requires a separate subscription and its terms. Do not submit confidential information or personal data, including voices or faces. Use is logged for security and NVIDIA product/service improvement, with improvement-session data not linked to persistent identifiers. Public provider metadata is not a completed inference test; check current provider health before use.
-- Claim steps: Create an OpenRouter account and API key; OpenRouter free-model rate limits apply. | Use the free API service and generated content only for internal testing/evaluation, not production, under NVIDIA API Trial Terms sections 1.2 and 1.4. Production requires a separate subscription and its terms. | Review the model-page notice and NVIDIA API Trial Terms. Never send confidential information or personal data, including voices or faces; use is logged for security and NVIDIA product/service improvement. | Check current provider health before calling chat completions with model nvidia/nemotron-3.5-super-vl:free. Public endpoint status/uptime is not a completed inference test.
-### Nemotron 3.5 Lightning Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free nvidia/nemotron-3.5-lightning:free endpoint at $0 (1M context, 30B-A3B MoE); trial/internal evaluation only, not production
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://openrouter.ai/nvidia/nemotron-3.5-lightning:free
-- Page: https://freetokens.custats.info/offers/openrouter-nemotron-3-5-lightning-free.html
-- Summary: Nemotron 3.5 Lightning is an open MoE from NVIDIA with 3B active of 30B total parameters for high-throughput agentic workloads — listed free via OpenRouter's :free endpoint at $0 prompt / $0 completion with a 1M context. Repeated provider-health checks found intermittent service from its sole provider; current successful inference remains unresolved. Check current provider health before use; recent successful traffic is not a guarantee for your request. No inference request was tested. Created 2026-08-11; no published end date. The free endpoint prohibits confidential information and personal data such as voices or faces; use is logged for security and NVIDIA product/service improvement under the NVIDIA API Trial Terms. The linked NVIDIA API Trial Terms permit free access and generated content only for internal testing and evaluation, not production use; production requires a separate subscription and its terms.
-- Claim steps: Sign up at openrouter.ai and create an API key (no card needed for :free models). | Use the free API service and generated content only for internal testing/evaluation, not production, under NVIDIA API Trial Terms sections 1.2 and 1.4. Production requires a separate subscription and its applicable terms. | Review the NVIDIA API Trial Terms; never submit confidential information or personal data, including voices or faces. | Check current provider health before calling chat completions with model id nvidia/nemotron-3.5-lightning:free. Repeated checks found intermittent service; recent successful traffic does not guarantee your request. No inference request was tested here.
-### LFM3-1.7B Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free liquid/lfm-3-1.7b:free inference at $0 input and output (262,144-token context); :free limits are 20 requests/minute and 50 requests/day (1,000/day after purchasing at least 10 credits)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/liquid/lfm-3-1.7b:free
-- Page: https://freetokens.custats.info/offers/openrouter-lfm-3-1-7b-free.html
-- Summary: LiquidAI's LFM3-1.7B is listed on OpenRouter as a free variant (liquid/lfm-3-1.7b:free), served by Liquid at $0 per prompt and completion token, with a 262,144-token context and up to 8,192 completion tokens. Free variants are limited to 20 requests per minute and 50 requests per day, rising to 1,000 per day once at least 10 credits have been purchased. OpenRouter notes prompts and outputs may be retained and used by the provider.
-- Claim steps: Create an OpenRouter account and an API key | Call the model id liquid/lfm-3-1.7b:free via the OpenRouter API
-### INTELLECT-4 Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free prime-intellect/intellect-4:free inference at $0 prompt and completion (1,048,576-token context, up to 131,072 completion tokens); OpenRouter :free limits of 20 requests/min and 50/day (1,000/day after purchasing at least 10 credits); prompts are retained and used for training
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/prime-intellect/intellect-4:free
-- Page: https://freetokens.custats.info/offers/openrouter-intellect-4-free.html
-- Summary: OpenRouter serves INTELLECT-4 (free), Prime Intellect's 284B-parameter (13B active) Mixture-of-Experts model for long-running agentic work, at $0 for prompt and completion tokens. It has a 1,048,576-token context window, up to 131,072 completion tokens, tool calling and structured outputs. OpenRouter's :free limits apply: 20 requests per minute, and 50 requests per day (1,000 per day once at least 10 credits have been purchased). OpenRouter marks this free endpoint as retaining prompts and training on them, so do not send private code or secrets; if your OpenRouter privacy settings opt out of training on free models, requests are not routed to it. It is served by one provider, Prime Intellect, and is not currently available through EU in-region routing. The page states no end date. The paid variant is a separate model ID.
-- Claim steps: Sign up for or sign in to OpenRouter and create an API key. | Call the model ID prime-intellect/intellect-4:free (keep the :free suffix; the ID without it is paid). | Stay within 20 requests per minute and 50 requests per day, or 1,000 per day after purchasing at least 10 credits.
-### GLM 5.3 Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free z-ai/glm-5.3:free inference at $0 prompt and completion (1,048,576-token context, up to 943,718 completion tokens; Z.ai reasoning model for software engineering and long-horizon agent tasks)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/api/v1/models/z-ai/glm-5.3:free/endpoints
-- Page: https://freetokens.custats.info/offers/openrouter-glm-5-3-free.html
-- Summary: OpenRouter lists Z.ai: GLM 5.3 (free) as z-ai/glm-5.3:free, served by one endpoint (Decart) at $0 per prompt and completion token, with a 1,048,576-token context and up to 943,718 completion tokens. OpenRouter describes GLM-5.3 as a large-scale reasoning model from Z.ai built for complex software engineering and long-horizon agent tasks.
-### Gemma 4 31B Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free google/gemma-4-31b-it:free inference at $0 input and output (262K context)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/google/gemma-4-31b-it:free
-- Page: https://freetokens.custats.info/offers/openrouter-gemma-4-31b-free.html
-- Summary: Free google/gemma-4-31b-it:free inference at $0 input and output (262K context).
-- Claim steps: Create or sign in to an OpenRouter account and create an API key. | Call the OpenRouter chat-completions API with model google/gemma-4-31b-it:free.
-### Gemma 4 26B A4B Free (OpenRouter)
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free google/gemma-4-26b-a4b-it:free inference at $0 input and output (262K context)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=under-review · verification=social_proof · signup=required
-- Source: https://openrouter.ai/google/gemma-4-26b-a4b-it:free
-- Page: https://freetokens.custats.info/offers/openrouter-gemma-4-26b-a4b-free.html
-- Summary: Free google/gemma-4-26b-a4b-it:free inference at $0 input and output (262K context).
-- Claim steps: Create or sign in to an OpenRouter account and create an API key. | Call the OpenRouter chat-completions API with model google/gemma-4-26b-a4b-it:free.
-### OpenRouter Free Models Router
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free openrouter/free auto-router to $0 models ($0 prompt/completion)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=verified · verification=social_proof · signup=required
-- Source: https://openrouter.ai/openrouter/free
-- Page: https://freetokens.custats.info/offers/openrouter-free-router.html
-- Summary: OpenRouter's openrouter/free router automatically selects a $0 free model matching request features (tools/vision/structured outputs); $0 prompt and completion.
-- Claim steps: Create an OpenRouter account and API key. | Set model to openrouter/free in chat-completion requests. | Free models carry default 50 req/day limits; no purchase required for free usage.
-### OpenRouter Free Models
-- Provider: OpenRouter
-- Category: api_provider
-- Amount: Free :free model variants — 50 requests/day at 20 req/min (1,000/day after approximately $9 in purchased credits all-time, per the current threshold qualification)
-- Status: active — enrollment deadline: none (ongoing)
-- Last checked: 2026-12-29 — review_status=verified · verification=social_proof · signup=required
-- Source: https://openrouter.ai/docs/api-reference/limits
-- Page: https://freetokens.custats.info/offers/openrouter-free-models.html
-- Summary: OpenRouter offers model variants ending in ':free' with zero token pricing, limited to 20 requests per minute and ordinarily 50 requests per day. The daily tier depends on all-time credits purchased, not the current held balance or the is_free_tier flag. The table lists a $10 purchase threshold for 1,000 requests/day, but the documented rounding/top-up-fee buffer grants that ceiling one credit below it (currently $9 in all-time purchases). Free access does not require buying credits to use the lower daily allowance. Model-specific restrictions still apply.
-- Claim steps: Create a free account at openrouter.ai and open the Keys page. | Create an API key. | Browse models filtered to the :free variants at openrouter.ai/models. | Call the OpenAI-compatible endpoint with your key, respecting model-specific restrictions and the 20 requests/minute and 50 requests/day lower allowance. | For the 1,000 requests/day tier, check all-time credits purchased rather than your held balance. The documented buffer starts it at one credit below the $10 table threshold, currently $9; purchases are optional for the lower tier.
 
 ## Community offers (not verified by freetokens)
 
@@ -1233,12 +1184,7 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-## Deals (discounts on paid plans, not free)
-
-Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 2 of 221 deals: free offers get the 200KB llms-full budget first.
-
-- [GoStudio.ai yearly and Ultra monthly plans — Christmas Sale](https://freetokens.custats.info/deals/gostudio-ai-plans.html): GoStudio.ai — kind=deal · discount: 30% off all yearly plans and Ultra Plus, Ultra Pro and Ultra Max monthly plans · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-29 · last_checked=2026-12-29 · source: https://www.gostudio.ai/product-updates/christmas-sale-2026
-- [Higgsfield Plus and Ultra — New Year](https://freetokens.custats.info/deals/higgsfield-plus-ultra.html): Higgsfield — kind=deal · discount: Up to 69% off premium plans · price: $119/mo billed yearly (Ultra, 9,000) (regular $387/mo (Ultra, 9,000 credits)) · occasion=christmas_new_year · category=ai_tool_api · ends 2026-12-29 · last_checked=2026-12-28 · source: https://higgsfield.ai/
+This export omits all 219 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
 
 
 This export omits all 19 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
