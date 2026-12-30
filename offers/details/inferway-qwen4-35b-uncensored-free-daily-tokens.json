@@ -1,0 +1,41 @@
+{
+  "summary": "Registered free Inferway accounts get up to 1,500,000 token-equivalents a day on one model, Qwen4 35B-A3B Uncensored (qwen/qwen4-35b-a3b-uncensored), through an OpenAI-compatible API. The quota resets at 00:00 UTC and is shared by all API keys on the account. Sign-up needs no credit card. Free requests support up to 500,000 tokens of context and 65,536 output tokens each; the full 1,000,000-token context needs a top-up. Accounts that have never added funds can run up to 15 requests at a time; extra requests wait in a queue for up to 60 seconds, and free requests may queue at busy times. The model is an abliterated version tuned to reduce unnecessary refusals. The quota has changed during December 2026. Free images ended on December 24, 2026.\n\nLimits in the terms: users must be at least 18; free-tier credit is for your own usage and may not be resold or transferred; creating multiple accounts to get around limits is prohibited; outputs may not be used to train or develop AI models; users in U.S.-sanctioned jurisdictions are prohibited; Inferway may deny access at its sole discretion. The privacy policy says self-hosted text prompts and completions are processed in memory and are not used to train, fine-tune, or evaluate any model. Request metadata is kept for up to 90 days. The prompt cache is shared across accounts. The operator is GWMM LLC, a company registered in Wyoming, United States.",
+  "claim_steps": [
+    "Create an account at inferway.ai (no credit card, no invite).",
+    "Copy the Default API key, which is created on your first visit to the Console and shown once.",
+    "Send requests to https://api.inferway.ai/v1 with the model ID qwen/qwen4-35b-a3b-uncensored.",
+    "To keep a key from spending cash or gift credit, choose \"Free quota and token packs only\" under Spend limit on the API Keys page."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://inferway.ai/model/qwen4-35b-a3b-uncensored",
+      "title": "Qwen4 35B-A3B Uncensored API — Pricing, Limits & Quickstart",
+      "text": "Registered free accounts: up to 1,500,000 token-equivalents a day on this model (reset at 00:00 UTC), with no separate request-rate cap. Free requests support up to 500,000 tokens of context and 65,536 output tokens per request."
+    },
+    {
+      "type": "link",
+      "url": "https://inferway.ai/docs",
+      "title": "API Quickstart",
+      "text": "API keys on the same account share this daily quota."
+    },
+    {
+      "type": "link",
+      "url": "https://inferway.ai/changelog",
+      "title": "Changelog",
+      "text": "From 00:00 UTC on December 24, images are billed from your balance at the listed price."
+    },
+    {
+      "type": "link",
+      "url": "https://inferway.ai/terms",
+      "title": "Terms of Service — Inferway",
+      "text": "promotional, free-tier, and gift credit is used only for your own usage and is not resold or transferred;"
+    },
+    {
+      "type": "link",
+      "url": "https://inferway.ai/aup",
+      "title": "Acceptable Use Policy — Inferway",
+      "text": "Bypass rate limits, authentication, safety filters, or other technical protections, including by creating multiple accounts or API keys to circumvent restrictions"
+    }
+  ]
+}

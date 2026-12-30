@@ -279,7 +279,7 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
     expect(document.documentElement.namespaceURI).toBe(SITEMAP_NAMESPACE);
 
     const urls = [...document.getElementsByTagNameNS(SITEMAP_NAMESPACE, "url")];
-    expect(urls).toHaveLength(index.offers.length + (index.deals ?? []).length + 9);
+    expect(urls).toHaveLength(index.offers.length + (index.deals ?? []).length + 11);
     expect(
       urls.map(
         (url) =>
@@ -291,6 +291,8 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
       "https://freetokens.custats.info/unverified.html",
       "https://freetokens.custats.info/deals.html",
       "https://freetokens.custats.info/hackathons.html",
+      "https://freetokens.custats.info/startup-credits.html",
+      "https://freetokens.custats.info/ended.html",
       "https://freetokens.custats.info/privacy.html",
       "https://freetokens.custats.info/about.html",
       "https://freetokens.custats.info/brand-showcase.html",
@@ -645,6 +647,22 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
         ],
       },
       {
+        file: "startup-credits.html",
+        names: ["Offers", "Startup credits"],
+        urls: [
+          "https://freetokens.custats.info/",
+          "https://freetokens.custats.info/startup-credits.html",
+        ],
+      },
+      {
+        file: "ended.html",
+        names: ["Offers", "Ended offers"],
+        urls: [
+          "https://freetokens.custats.info/",
+          "https://freetokens.custats.info/ended.html",
+        ],
+      },
+      {
         file: "about.html",
         names: ["Offers", "About"],
         urls: [
@@ -993,6 +1011,8 @@ describe("static route coverage (#123)", { timeout: ROUTE_TEST_TIMEOUT }, () => 
       ["archive.html", `${DEFAULT_BASE_URL}/archive.md`],
       ["privacy.html", `${DEFAULT_BASE_URL}/privacy.md`],
       ["about.html", `${DEFAULT_BASE_URL}/about.md`],
+      ["startup-credits.html", `${DEFAULT_BASE_URL}/startup-credits.md`],
+      ["ended.html", `${DEFAULT_BASE_URL}/ended.md`],
     ];
     for (const [file, twin] of pages) {
       expect(

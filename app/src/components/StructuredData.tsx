@@ -14,6 +14,11 @@ import {
   type Deal,
 } from "../lib/deals";
 import { HACKATHONS_DESCRIPTION } from "../lib/hackathons";
+import {
+  ENDED_DESCRIPTION,
+  ENDED_TITLE,
+  STARTUP_DESCRIPTION,
+} from "../lib/guides";
 
 type StructuredDataProps =
   | { page: "home"; index: OffersIndex; baseUrl?: string }
@@ -23,6 +28,8 @@ type StructuredDataProps =
   | { page: "deals"; baseUrl?: string }
   | { page: "deal"; deal: Deal | null; baseUrl?: string }
   | { page: "hackathons"; baseUrl?: string }
+  | { page: "startup-credits"; name: string; baseUrl?: string }
+  | { page: "ended"; baseUrl?: string }
   | { page: "about"; baseUrl?: string }
   | { page: "newsletter"; baseUrl?: string }
   | { page: "privacy"; baseUrl?: string }
@@ -213,6 +220,19 @@ export function StructuredData(props: StructuredDataProps) {
       url: `${base}/hackathons.html`,
       name: "Upcoming hackathons · Free AI Credits",
       description: HACKATHONS_DESCRIPTION,
+      isPartOf: { "@id": `${base}/#website` },
+      inLanguage: "en",
+    };
+  } else if (props.page === "startup-credits" || props.page === "ended") {
+    // Plain WebPage (#1016): the offers carry their own markup on their pages.
+    const ended = props.page === "ended";
+    const url = `${base}/${props.page}.html`;
+    pageNode = {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: `${props.page === "ended" ? ENDED_TITLE : props.name} · Free AI Credits`,
+      description: ended ? ENDED_DESCRIPTION : STARTUP_DESCRIPTION,
       isPartOf: { "@id": `${base}/#website` },
       inLanguage: "en",
     };

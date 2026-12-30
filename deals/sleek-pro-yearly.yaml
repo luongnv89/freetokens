@@ -1,12 +1,13 @@
-# Verified 2026-12-22 against https://sleek.design/ ("Christmas · Pro yearly" / "Was $360, now $149 a year of Pro" / "Ends Dec 26").
-title: Sleek Pro yearly — Christmas sale
+# Verified 2026-12-27 against https://sleek.design/ ("New Year · Pro yearly" / "Was $360, now $149 a year of Pro" / "Ends Jan 10") and https://sleek.design/pricing ("Renews at $149, not $360"; Starter "$119 billed yearly" / "Renews at $119, not $240"; "All payments are final."). Page data: startsAt 2026-12-27T08:00:00Z, endsAt 2027-01-11T08:00:00Z. Replaces the Christmas sale that ended Dec 26.
+title: Sleek Pro yearly — New Year sale
 provider: Sleek
 category: ai_tool_api
 discount: 59% off Pro for a year
 regular_price: $360/year
 deal_price: $149/year
 occasion: christmas_new_year
-expiry_date: 2026-12-26
+start_date: 2026-12-27
+expiry_date: 2027-01-10
 source_url: https://sleek.design/
-verified_date: 2026-12-22
-description: AI designer for iOS and Android app screens, with export to Figma or code. The sale also adds 20,000 bonus credits to Pro yearly.
+verified_date: 2026-12-27
+description: AI designer for iOS and Android app screens, with export to Figma or code. The pricing page says Pro renews at $149, not $360. The sale also adds 20,000 bonus credits, and cuts Starter yearly from $240 to $119. Payments are final, so there are no refunds except where the law requires them.

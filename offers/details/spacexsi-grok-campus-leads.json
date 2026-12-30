@@ -1,0 +1,35 @@
+{
+  "summary": "Grok Campus Leads is SpaceXSI's student ambassador program: you apply, get selected, then do community work at your university. It is not a free plan for every student.\n\nSelected leads get one year of the X Ultra subscription, an all-expenses-paid trip to the SpaceXSI office in San Francisco for the kick-off, reimbursement to travel to one hackathon from a verified list, swag, early access to new features, a private Slack workspace and monthly AMAs. Official pricing docs list Ultra at $200/month or $2,000/year; third-party models in Grok Build are not part of its included usage.\n\nYou must be a current university student, complete the application, accept the Code of Conduct and commit 5 hours per week to running workshops, events, hackathons and meetups and giving product feedback.\n\nApplications for Spring 2027 close January 5; the form says \"January 5th at midnight PST\", which is ambiguous, so apply by January 4 to be safe. The form asks for a 2-minute video, contact details and consent to program emails. Those who pass the first round are told January 6 and get a take-home assignment due \"Monday, January 10th\" (that date is a Sunday). Offers go out the week of January 11-17, the San Francisco kick-off is January 29-31 and the program starts February 1.\n\nThe page's overview and FAQ still say applications \"will open on December 14th\", but its Apply now button leads to the open form. The page does not say what happens to Ultra after the year or if a lead leaves early. The consumer terms let logged-in users choose whether their content is used to train models.",
+  "claim_steps": [
+    "Open the Grok Campus Leads page and select Apply now.",
+    "Complete the Spring 2027 application, including the 2-minute video, by January 5, and accept the Code of Conduct.",
+    "If you reach the next round, complete the take-home assignment.",
+    "If selected, commit 5 hours per week to workshops, events and product feedback at your university."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://grok.com/campus-leads",
+      "title": "Represent Grok on Campus | Grok",
+      "text": "One year of our X Ultra subscription"
+    },
+    {
+      "type": "link",
+      "url": "https://anysphere.typeform.com/campus-spring27",
+      "title": "Grok Campus Lead - Spring 2027 Application",
+      "text": "Applications are due on Tuesday, January 5th at midnight PST. If you make it to the next round, you'll hear back from us on Wednesday, January 6th and asked to complete a take-home assignment due Monday, January 10th."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.grok.com/x-subscription/pricing",
+      "title": "Pricing | SpaceXSI Docs",
+      "text": "| Ultra | $200/mo | $2000/yr ($167/mo) | 50x |"
+    },
+    {
+      "type": "link",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "title": "Terms of Service - Consumer | SpaceX Super Intelligence",
+      "text": "When logged into our Service, you can select whether or not you want us to use your User Content to improve our products and services and train our models."
+    }
+  ]
+}

@@ -326,6 +326,12 @@ function buildLlmsTxt() {
     `- [Hackathons](${baseUrl}/hackathons.html): Upcoming AI and developer-tools hackathons with prizes or API credits (events, not free offers), nearest registration deadline first.`,
   );
   lines.push(
+    `- [Startup credits](${baseUrl}/startup-credits.html): Live startup programs grouped into layers (cloud, model APIs, data, dev tools), with stated amounts, who can apply and the order to apply in.`,
+  );
+  lines.push(
+    `- [Ended offers](${baseUrl}/ended.html): Offers that ended in the last 60 days, newest first, with the end date and reason.`,
+  );
+  lines.push(
     `- [About](${baseUrl}/about.html): What the site is, how listings are reviewed and checked, and what the numbers mean.`,
   );
   lines.push(
@@ -430,6 +436,12 @@ function buildFullFooter() {
   );
   lines.push(
     `- [Hackathons](${baseUrl}/hackathons.html): Upcoming hackathons (events, not free offers).`,
+  );
+  lines.push(
+    `- [Startup credits](${baseUrl}/startup-credits.html): Startup programs by layer.`,
+  );
+  lines.push(
+    `- [Ended offers](${baseUrl}/ended.html): Recently ended offers and why.`,
   );
   lines.push(
     `- [About](${baseUrl}/about.html): About the site — methodology and trust labels.`,

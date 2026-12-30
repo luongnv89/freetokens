@@ -39,6 +39,14 @@ type BreadcrumbsProps =
       baseUrl?: string;
     }
   | {
+      page: "startup-credits";
+      baseUrl?: string;
+    }
+  | {
+      page: "ended";
+      baseUrl?: string;
+    }
+  | {
       page: "privacy";
       baseUrl?: string;
     }
@@ -109,6 +117,16 @@ function buildBreadcrumbItems(props: BreadcrumbsProps): BreadcrumbItem[] {
     return [
       { name: "Offers", href: "./index.html", item: `${baseUrl}/` },
       { name: "Hackathons", item: `${baseUrl}/hackathons.html` },
+    ];
+  }
+
+  if (props.page === "startup-credits" || props.page === "ended") {
+    return [
+      { name: "Offers", href: "./index.html", item: `${baseUrl}/` },
+      {
+        name: props.page === "ended" ? "Ended offers" : "Startup credits",
+        item: `${baseUrl}/${props.page}.html`,
+      },
     ];
   }
 

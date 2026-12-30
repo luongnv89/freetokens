@@ -140,6 +140,18 @@ await build({
             loader: "json",
           };
         });
+        // Guide pages data (#1016): same sibling-then-generated rule.
+        b.onLoad({ filter: /(?:^|\/)src\/data\/guides\.json$/ }, async () => {
+          const sibling = path.join(path.dirname(dataFile), "guides.json");
+          const fallback = path.join(here, "..", "src", "data", "guides.json");
+          const file = existsSync(sibling) ? sibling : fallback;
+          return {
+            contents: existsSync(file)
+              ? await readFile(file, "utf8")
+              : '{"generated_at":"","startup":{"total_usd":0,"counted":0,"programs":0,"layers":[]},"ended":{"rechecked":0,"pulled_30d":0,"offers":[]}}',
+            loader: "json",
+          };
+        });
         b.onLoad({ filter: /(?:^|\/)src\/data\/details\.json$/ }, async () => {
           const sibling = path.join(path.dirname(dataFile), "details.json");
           const fallback = path.join(here, "..", "src", "data", "details.json");
@@ -162,6 +174,10 @@ try {
     dealsPageDescription,
     hackathonsPageDescription,
     newsletterPageDescription,
+    startupPageTitle,
+    startupPageDescription,
+    endedPageTitle,
+    endedPageDescription,
   } = await import(
     pathToFileURL(outfile).href
   );
@@ -433,6 +449,26 @@ try {
     }),
   );
   written.push("hackathons.html");
+
+  // Guide pages (#1016): startup credit stack and ended-offers log.
+  for (const [page, title, description] of [
+    ["startup-credits", startupPageTitle, startupPageDescription],
+    ["ended", endedPageTitle, endedPageDescription],
+  ]) {
+    await writeFile(
+      path.join(distDir, `${page}.html`),
+      fillPage({
+        markup: await renderRoute({ page }, origin),
+        title: `${title} · Free AI Credits`,
+        description,
+        canonical: `${origin}/${page}.html`,
+        page,
+        baseUrl: origin,
+        markdownHref: `${origin}/${page}.md`,
+      }),
+    );
+    written.push(`${page}.html`);
+  }
 
   // Privacy policy (/privacy.html).
   await writeFile(

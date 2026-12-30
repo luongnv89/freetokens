@@ -306,6 +306,30 @@ Example:
 }
 ```
 
+## Guide pages (`config/startup-layers.yaml`, end reasons) — #1016
+
+`/startup-credits.html` and `/ended.html` are computed at build time by
+`app/scripts/load-guides.mjs` into `app/src/data/guides.json`; nothing is added
+to `index.json`.
+
+- **Layers:** `config/startup-layers.yaml` maps a provider name to `cloud`,
+  `models`, `data` or `tools`. A live `startup_program` offer from a provider
+  not listed there still shows, under "More programs". `ambassadors` and
+  `exclude` list offer slugs.
+- **Total:** the sum of the largest US dollar credit figure each live program
+  states in `amount`. Funding limits, plan prices, "value", matched or bought
+  credit and other currencies never count. The headline rounds it down (whole
+  millions, or $100K steps below $1M); the page body states the exact sum.
+- **Overrides** (same file, by offer slug): `counted_usd` sets the counted
+  dollars when the headline amount includes matched or paid credit; `gated` /
+  `open` correct whether a program needs an investor, accelerator or partner;
+  `open_tier_usd` is the part of a gated program a self-funded startup can get.
+  Re-check an entry when its offer's `amount` changes.
+- **End reason:** start a comment in the offer file with `# Ended:` (or
+  `# Expired:`) and the page quotes its first sentence. Without one it shows
+  "Reached the end date listed on the offer" when the date was listed before
+  the end, else "Ended (checked on the official page)".
+
 ## Always free list (`config/always-free.yaml`) — curated
 
 A curated list of dependable, ongoing offers (#612). It fed the home page's

@@ -17,6 +17,12 @@
       "url": "https://notebooks.amd.com/tokenlab/api/public/models",
       "title": "Token Lab public models API",
       "text": "Gemma-4-31B-IT badge Free: Input 0.035 pts / 1M tokens, Output 0.07 pts / 1M tokens. DeepSeek-V4.1-Flash badge Free: Input 0.28 pts / 1M tokens, Output 0.56 pts / 1M tokens."
+    },
+    {
+      "type": "link",
+      "url": "https://developer.amd.com/cloud-credit/",
+      "title": "Cloud Credits",
+      "text": "Eligible AMD AI Developer Program members receive 5 complimentary Token Lab points with 30 day validity upon account activation to experiment with available AI model APIs."
     }
   ]
 }

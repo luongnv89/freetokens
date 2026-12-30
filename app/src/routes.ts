@@ -10,6 +10,8 @@ export type Route =
   | { page: "deals" }
   | { page: "deal"; slug: string }
   | { page: "hackathons" }
+  | { page: "startup-credits" }
+  | { page: "ended" }
   | { page: "privacy" }
   | { page: "about" }
   | { page: "newsletter" }
@@ -38,6 +40,10 @@ export function resolveRoute(doc?: Document): Route {
       return { page: "deal", slug: root?.dataset.slug ?? "" };
     case "hackathons":
       return { page: "hackathons" };
+    case "startup-credits":
+      return { page: "startup-credits" };
+    case "ended":
+      return { page: "ended" };
     case "privacy":
       return { page: "privacy" };
     case "about":

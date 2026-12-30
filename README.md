@@ -349,6 +349,9 @@ deals/      # One YAML per deal (#809): a paid discount, never a free offer
 hackathons/ # One YAML per upcoming hackathon (#848): an event, never a free
            # offer (schema: schemas/hackathon.schema.json); shown only on
            # /hackathons.html, hidden after its registration deadline
+config/     # Curated lists: always-free.yaml (home shelf), occasions.yaml
+           # (deal windows), startup-layers.yaml (provider -> layer on
+           # /startup-credits.html)
 unverified/ # One YAML per unverified lead the offer-hunter could not confirm
            # (schema: schemas/unverified-lead.schema.json); shown only on
            # /unverified.html and its own unverified/<slug>.html page for 3

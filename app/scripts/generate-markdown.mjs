@@ -8,8 +8,9 @@
 // for CSP). The in-repo approximation this script ships:
 //
 //   * one `<page>.md` twin next to every prerendered route
-//     (index.md, archive.md, about.md, privacy.md, offers/<slug>.md, and
-//     newsletter.md while signup is configured, #1015)
+//     (index.md, archive.md, about.md, privacy.md, startup-credits.md,
+//     ended.md, offers/<slug>.md, and newsletter.md while signup is
+//     configured, #1015)
 //   * prerender.mjs stamps <link rel="alternate" type="text/markdown"> pointing
 //     at that twin, so agents discover it without negotiation
 //   * app/public/_headers carries the equivalent Link: header + a
@@ -18,7 +19,8 @@
 // Twin sources, so the markdown can never drift from what the page renders:
 //   * index.md / archive.md / offers/<slug>.md — generated from offers.json +
 //     details.json, the same data the routes render.
-//   * about.md / privacy.md / newsletter.md — converted from the route's own prerendered
+//   * about.md / privacy.md / startup-credits.md / ended.md / newsletter.md —
+//     converted from the route's own prerendered
 //     <main> markup in dist/, so the twin tracks the JSX copy instead of
 //     duplicating it.
 //
@@ -156,6 +158,8 @@ function twinFooter(pagePath) {
     `Sitemap: ${mdLink("sitemap.xml", `${baseUrl}/sitemap.xml`)}\n` +
     `- Pages: ${mdLink("Home", `${baseUrl}/index.md`)} · ` +
     `${mdLink("Archive", `${baseUrl}/archive.md`)} · ` +
+    `${mdLink("Startup credits", `${baseUrl}/startup-credits.md`)} · ` +
+    `${mdLink("Ended offers", `${baseUrl}/ended.md`)} · ` +
     `${mdLink("About", `${baseUrl}/about.md`)} · ` +
     `${mdLink("Privacy", `${baseUrl}/privacy.md`)}` +
     (newsletter
@@ -685,6 +689,16 @@ await emit(
     "privacy.html",
   ),
 );
+// Guide pages (#1016): converted from their own prerendered markup.
+for (const [page, title] of [
+  ["startup-credits", "Startup credits · Free AI Credits"],
+  ["ended", "Offers we pulled, and why · Free AI Credits"],
+]) {
+  await emit(
+    `${page}.md`,
+    await buildPageMarkdown(`${page}.html`, title, `${page}.html`),
+  );
+}
 await rm(path.join(distDir, "newsletter.md"), { force: true });
 if (newsletter) {
   await emit(
@@ -702,5 +716,5 @@ for (const offer of index.offers) {
 
 console.log(
   `generate-markdown: wrote ${written.length} markdown twins -> ${distDir} ` +
-    `(index, archive, about, privacy${newsletter ? ", newsletter" : ""} + ${index.offers.length} offer pages)`,
+    `(index, archive, about, privacy, startup-credits, ended${newsletter ? ", newsletter" : ""} + ${index.offers.length} offer pages)`,
 );

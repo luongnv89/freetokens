@@ -1,11 +1,13 @@
-# Verified 2026-12-22 against https://www.zebracat.ai/pricing ("Christmas Sale: Cat Mode −50%, Super Cat −55%, Unlimited Cat −65% on yearly plans, Dec 18 to Dec 26. Then $276 / $708 / $1,428 a year." / "Ends Saturday, Dec 26, 23:59 CET").
-title: Zebracat yearly plans — Christmas Sale
+# Verified 2026-12-27 against https://www.zebracat.ai/pricing ("Year-End Sale: Cat Mode −50%, Super Cat −55%, Unlimited Cat −65% on yearly plans, Dec 27 to Dec 31. Renews at the same price until you cancel." / "Ends Thursday, Dec 31, 23:59 CET"). Follows the Christmas Sale that ended 26 December.
+title: Zebracat yearly plans — Year-End Sale
 provider: Zebracat
 category: ai_tool_api
 discount: Up to 65% off yearly plans
+regular_price: $99/month (Super Cat)
+deal_price: $44/month, billed yearly (Super Cat)
 occasion: christmas_new_year
-start_date: 2026-12-18
-expiry_date: 2026-12-26
+start_date: 2026-12-27
+expiry_date: 2026-12-31
 source_url: https://www.zebracat.ai/pricing
-verified_date: 2026-12-22
-description: AI video generator that turns text, scripts and blog posts into short videos. Cat Mode 50% off, Super Cat 55% off, Unlimited Cat 65% off, yearly plans only.
+verified_date: 2026-12-27
+description: AI video generator that turns text, scripts and blog posts into short videos. Cat Mode 50% off, Super Cat 55% off, Unlimited Cat 65% off, yearly plans only, compared with paying monthly (Super Cat is usually $59 a month when paid yearly). Renews at the same price until you cancel.

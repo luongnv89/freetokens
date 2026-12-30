@@ -1,0 +1,12 @@
+# Verified 2026-12-27 against https://sandscale.dev/holiday ("25% off Pro and Team, billed monthly, for 3 months. For new subscriptions, until 5 January 2027, 23:59 UTC." XMAS25) and https://sandscale.dev/pricing (offer terms: "One per organization, limited number of redemptions").
+title: Sandscale Pro and Team — Christmas offer
+provider: Sandscale
+category: agent_compute
+discount: 25% off Pro or Team for the first 3 months
+regular_price: $25/month (Pro)
+promo_code: XMAS25
+occasion: christmas_new_year
+expiry_date: 2027-01-05
+source_url: https://sandscale.dev/holiday
+verified_date: 2026-12-27
+description: Isolated microVM sandboxes for AI agents. Monthly billing only, for organizations that have not paid before; one per organization, with a limited number of redemptions. Team is $50 per member a month before the discount. Switching to yearly billing, Max or Business ends the discount.

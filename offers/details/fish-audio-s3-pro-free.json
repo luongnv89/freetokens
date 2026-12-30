@@ -1,0 +1,40 @@
+{
+  "summary": "s3-pro-free is the same text-to-speech model as Fish Audio S3 Pro at $0, for testing, prototyping and development under fair-use limits. It works on a $0 balance. S3 Pro supports 68 languages and costs $15.00 per million UTF-8 bytes on the paid model. The free model comes without the TTFA, DPA and zero data retention guarantees available for s3-pro under an enterprise agreement. The low latency setting runs at balanced latency, and only the default speed and volume are accepted. Fish Audio recommends s3-pro for production workloads. A team that has never topped up or paid for a plan has 5 concurrent API requests per product, shared across all its API keys. The Terms limit the Services to personal, non-commercial use unless you are a user of Paid Services. The Terms also say usage data and content may be used to develop, train or enhance Fish Audio's AI models. It replaces s2.1-pro-free: update requests to model: s3-pro-free, because old requests are not automatically routed to the new model.",
+  "claim_steps": [
+    "Sign up on fish.audio and complete the steps to verify your account.",
+    "Log in, open Get Started and click \"Get your API key\".",
+    "Send text-to-speech requests with the header model: s3-pro-free."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits",
+      "title": "Pricing & Rate Limits - Fish Audio",
+      "text": "It is the same model at $0 under fair-use limits, for testing, prototyping, and development."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+      "title": "S3 Pro - Fish Audio",
+      "text": "under fair-use limits and without the TTFA, DPA, and ZDR guarantees available for s3-pro under an enterprise agreement."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/deprecations",
+      "title": "Model Deprecations - Fish Audio",
+      "text": "are still served by the legacy S2.1 free model and are not automatically routed to s3-pro-free"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.fish.audio/developer-guide/getting-started/quickstart",
+      "title": "Quick Start - Fish Audio",
+      "text": "To try the API on a $0 balance, send model: s3-pro-free instead: the same model, free under fair-use limits."
+    },
+    {
+      "type": "link",
+      "url": "https://fish.audio/terms/",
+      "title": "Fish Audio",
+      "text": "Usage Data and Content may be used to develop, train, or enhance artificial intelligence or machine learning models that are part of Fish.Audio’s products and services"
+    }
+  ]
+}

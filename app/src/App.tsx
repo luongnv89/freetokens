@@ -8,6 +8,9 @@ import LeadDetailPage from "./components/LeadDetailPage";
 import DealsPage from "./components/DealsPage";
 import DealDetailPage from "./components/DealDetailPage";
 import HackathonsPage from "./components/HackathonsPage";
+import StartupCreditsPage from "./components/StartupCreditsPage";
+import EndedPage from "./components/EndedPage";
+import { EMPTY_GUIDES, type GuidesData } from "./lib/guides";
 import { EMPTY_LEADS, type LeadsIndex } from "./lib/leads";
 import PrivacyPage from "./components/PrivacyPage";
 import AboutPage from "./components/AboutPage";
@@ -20,6 +23,7 @@ export default function App({
   index,
   details,
   leads,
+  guides,
   route,
   baseUrl,
 }: {
@@ -28,6 +32,8 @@ export default function App({
   details?: DetailsMap;
   /** Unverified leads (#660); loaded only on the unverified + lead routes. */
   leads?: LeadsIndex;
+  /** Guide pages data (#1016); loaded only on those two routes. */
+  guides?: GuidesData;
   route?: Route;
   baseUrl?: string;
 }) {
@@ -57,6 +63,14 @@ export default function App({
       break;
     case "hackathons":
       page = <HackathonsPage index={index} baseUrl={baseUrl} />;
+      break;
+    case "startup-credits":
+      page = (
+        <StartupCreditsPage guides={guides ?? EMPTY_GUIDES} baseUrl={baseUrl} />
+      );
+      break;
+    case "ended":
+      page = <EndedPage guides={guides ?? EMPTY_GUIDES} baseUrl={baseUrl} />;
       break;
     case "privacy":
       page = <PrivacyPage baseUrl={baseUrl} />;
