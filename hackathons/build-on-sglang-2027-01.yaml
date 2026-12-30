@@ -1,0 +1,16 @@
+# Verified 2026-12-27 against https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/, fetched with curl (source_url; "Sign-up Dec 12, 2026 – Jan 4, 2027"; "Build week Jan 11 – Jan 17, 2027 (7 days online)"; six award lines in page order, no total stated; themes are the two track names; all times UTC+8) and https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/rules (eligibility and existing-work rule)
+title: "Build on SGLang Online Hackathon"
+organizer: "SGLang and Datawhale"
+url: https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/
+format: online
+location: null
+start_date: 2027-01-11
+end_date: 2027-01-17
+registration_deadline: 2027-01-04
+themes: ["Build an Agent or Application", "Optimize the Inference Engine"]
+prizes: {"lines": ["Grand Prize 1st Place — ¥8,000 + AMD Radeon™ RX 9070 XT 16GB graphics card", "2nd Place — ¥5,000 + AMD Developer Cloud credits", "3rd Place — ¥3,000 + AMD Developer Cloud credits", "Best Inference Optimization — ¥5,000 + AMD Radeon™ RX 9070 XT 16GB graphics card + ModelScope Moli points", "Best Application — ¥5,000 + ModelScope Moli points", "Popular Award — ¥3,000 + ModelScope Moli points"], "total": "unknown"}
+credits: "Each team gets an exclusive AMD Radeon PRO W7900D (48GB) to serve open-source LLMs with SGLang … Allocated Jan 11 kickoff — released Jan 15 at 24:00"
+eligibility: "The event is open to developers in China. Overseas developers can also participate after registering on the ADP China site through the event link, following the same process. … Each team has 3–5 members, one of whom is the team lead."
+existing_work_rule: "You may build on existing code. State in your documentation which parts existed before the competition; judging only considers what is added during the competition period."
+source_url: https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/
+verified_at: 2026-12-27
