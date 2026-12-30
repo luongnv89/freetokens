@@ -4,15 +4,16 @@
 # Ended: rechecked 2026-12-23 (#988). Novita no longer serves the model: apodex/apodex-1.1-mini is
 # not among the 43 models returned by https://api.novita.ai/v3/openai/models, its model page
 # returns 404 and https://novita.ai/pricing has no row for it. The launch post said "This is a
-# current launch promotion, not a guarantee of permanent free access." No end date was published,
-# so expiry_date is the day of the check.
+# current launch promotion, not a guarantee of permanent free access." No end date was published;
+# expiry_date is the day the nightly check on main expired it (2026-12-27). Rechecked 2026-12-30:
+# the model is still not in the official list.
 title: Apodex 1.1 Mini Free (Novita)
 provider: Novita AI
 category: api_provider
 amount: Apodex 1.1 Mini free input + output tokens as a launch promotion (35B MoE, 256K context, function calling)
-expiry_date: 2026-12-23
+expiry_date: 2026-12-27
 source_url: https://novita.ai/pricing
-verified_date: 2026-12-23
+verified_date: 2026-12-27
 verification: social_proof
 review_status: to-be-verified
 signup: required

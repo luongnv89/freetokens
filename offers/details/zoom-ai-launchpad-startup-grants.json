@@ -1,0 +1,29 @@
+{
+  "summary": "Zoom AI Launchpad is a grant program, opened November 10, 2026, for startups building AI-first products. Credits work on Zoom AI Services APIs (speech-to-text, translation, summarization, decisions, voice agent), not on other Zoom Build Platform products. The terms set three tiers of up to $5,000, up to $50,000 and up to $150,000; Zoom picks the tier and accepts applicants at its sole discretion, with limited spots. One credit equals one US dollar. Unused credits expire after 12 months and can't be transferred or cashed out.\n\nBilling: participants must keep a valid payment method or other approved billing arrangement, and usage beyond the credits is billed monthly.\n\nEligibility: pre-seed through growth stage, prior funding allowed, one grant per participant. Applicants worldwide can apply except where US export controls or sanctions apply, including Belarus, Cuba, Iran, North Korea, Russia and the sanctioned Ukrainian regions.\n\nParticipants grant Zoom an irrevocable, perpetual license to use their name and logo in connection with promoting the program. Zoom's Terms of Service say it does not use audio, video, chat or similar customer content to train AI models unless authorized through account settings. Zoom may change or end the program at any time; no application deadline is stated.",
+  "claim_steps": [
+    "Sign up for a Zoom account if you do not have one; the form asks for the account email.",
+    "Fill in the application form on the AI Launchpad page with your company, product and planned use of Zoom AI Services.",
+    "If shortlisted, join a 20-minute call with the Zoom team. Zoom aims to decide within one month.",
+    "Accept the offer letter; credits are added to your Zoom developer account within 48 hours of signed acceptance."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.zoom.ai/ai-launchpad",
+      "title": "AI Launchpad Startup Grants | Zoom AI Services",
+      "text": "Tier 3 – Propel: Up to one hundred and fifty thousand dollars ($150,000) in Complimentary Credits."
+    },
+    {
+      "type": "link",
+      "url": "https://news.zoom.com/zoom-ai-launchpad/",
+      "title": "Zoom’s new AI Launchpad offers up to $150K in complimentary credits to build next-gen apps",
+      "text": "a new grant program offering eligible startups up to $150,000 in Zoom AI Services credits to build and scale next-gen AI-native applications — completely equity-free."
+    },
+    {
+      "type": "link",
+      "url": "https://www.zoom.com/en/trust/terms/",
+      "title": "Zoom Terms of Service",
+      "text": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models, unless authorized through your account settings."
+    }
+  ]
+}

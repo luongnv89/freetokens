@@ -1,0 +1,41 @@
+{
+  "summary": "Every Keenable organization gets 100,000 free requests a month for its web search and page fetch API, which Keenable values at $400. One search or one fetch is one request, and the allowance also works through its MCP server. It resets each month on the day your organization was created. No credit card is needed with a standard email address. If you sign up from a disposable or privacy mail domain such as Proton or Tuta, you start with 1,000 free requests a month and must save a card to get the full 100,000; saving it charges nothing. The default limit is 10 requests per second per organization. When the allowance runs out, calls return an error until it resets or you buy credits at $4 per 1,000 requests. You can also try search and fetch without an account, on a pool of 1,000 requests per hour per IP address. Data use: Keenable logs and stores your queries, fetched URLs, prompts and results by default, with no fixed retention period, and asks you not to send secrets or personal data. Its terms let it use content you submit to develop and improve its services, including AI models. Zero data retention is offered to enterprise customers only, and no self-serve opt-out is stated. The content license is perpetual and also covers promotion and marketing. The general terms limit the service to personal, non-commercial use unless expressly authorized; the API clause allows API output for internal business purposes but not resale or standalone distribution. The terms also bar competing AI web-index companies, and let Keenable limit API requests at its discretion. Users under 18 need a parent's consent.",
+  "claim_steps": [
+    "Sign up at https://keenable.ai with a standard email address.",
+    "Create an API key in the Keenable console.",
+    "Send the key with your search and fetch requests, and check the remaining balance and reset date in the console."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://keenable.ai/pricing",
+      "title": "Keenable Pricing - Plans for Search API",
+      "text": "Every organization gets 100K requests per month at no cost. Do I need a credit card to start? No. Sign up, create an API key in the console, and the 100K monthly requests are available immediately."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.keenable.ai/pricing",
+      "title": "Keenable pricing - Keenable",
+      "text": "With an API key, your organization gets 100,000 free requests a month, worth $400. If you sign up with an address from a disposable or privacy mail domain, such as Proton or Tuta, your organization starts with 1,000 free requests a month."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.keenable.ai/data-privacy",
+      "title": "Data and privacy - Keenable",
+      "text": "Keenable logs and stores the content of search and fetch requests: the search query, any search objective, the fetched URL, any fetch prompt, and the results."
+    },
+    {
+      "type": "link",
+      "url": "https://keenable.ai/terms",
+      "title": "Terms of Service - Keenable.ai",
+      "text": "to provide, develop and improve the Service and other offerings of Keenable and/or Keenable Affiliates and/or their partners, including, without limitation, AI Models"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/WuRichard_/status/2129520290002505935",
+      "author": "RichardWu",
+      "text": "December free credits, part 3 — no card, and none of them are LLM tokens: 1️⃣ Gladia — €50 on signup, ~312 hours of async transcription, no card, valid 1 year. Catch: your audio is used for training by default, opt out first. 2️⃣ Keenable — 100,000 web-search API requests/month,…",
+      "handle": "@WuRichard_"
+    }
+  ]
+}

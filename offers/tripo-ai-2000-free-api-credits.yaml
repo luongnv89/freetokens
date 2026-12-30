@@ -14,13 +14,16 @@
 # dropped.
 # Rechecked 2026-12-26: the plugin page still says "A Tripo account. New accounts receive free
 # credits."
+# Rechecked 2026-12-30: the plugin page is unchanged, and
+# https://developers.tripo3d.ai/en/docs/introduction says "New accounts usually include starter
+# credits so you can verify your first run before topping up." Still no amount.
 title: "Tripo AI Free API Credits for New Accounts"
 provider: Tripo AI
 category: image
 amount: "Free credits for new Tripo developer accounts (amount not stated; 300 were advertised until October 2026)"
 expiry_date: null
 source_url: https://developers.tripo3d.ai/en/docs/codex-plugin
-verified_date: 2026-12-26
+verified_date: 2026-12-30
 verification: social_proof
 review_status: to-be-verified
 signup: required

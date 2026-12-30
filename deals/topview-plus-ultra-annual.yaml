@@ -1,0 +1,13 @@
+# Verified 2026-12-30 against https://www.topview.ai/pricing ("CHRISTMAS ANNUAL OFFER Dec 24 – Jan 1, 2027 (PT)" / Plus "$180 for 12 months · No auto-renewal" / Ultra "$520 for 12 months · No auto-renewal"; FAQ "Plus 1× · $180 Ultra 1× · $520 Ultra 5× · $2,499.95 Pay once in USD by card. No auto-renewal. One offer per account. No other discounts. Plus isn't available while your Pro, Business or Ultra plan is active."). The site's offer data ends the sale at 2027-01-02T08:00:00Z, midnight Pacific after 1 January. With only the Christmas offer data blocked, the same page shows the usual annual prices: Plus "50% OFF $18 /mo $216 billed annually", Ultra "$599.9 billed annually". The "$432 billed annually" for Plus in the served HTML is the list price before a standing 50% coupon. The FAQ says a started period can't be refunded; https://www.topview.ai/terms allows a request within 3 days if no credits were used. The FAQ says "Taxes are calculated at checkout", while the terms say displayed prices include sales tax; the FAQ line is the one written for this offer.
+title: Topview Plus and Ultra — Christmas annual offer
+provider: Topview
+category: ai_tool_api
+discount: 12 months of Plus for $180 or Ultra for $520
+regular_price: $216 billed annually (Plus)
+deal_price: $180 for 12 months (Plus)
+occasion: christmas_new_year
+start_date: 2026-12-24
+expiry_date: 2027-01-01
+source_url: https://www.topview.ai/pricing
+verified_date: 2026-12-30
+description: AI video generator. One payment in USD by card, no auto-renewal, one offer per account. Covers Plus 1×, Ultra 1× and Ultra 5× ($2,499.95). Plus usually costs $216 a year and Ultra 1× $599.90, so the cuts are about 17% and 13%; the page's 58% and 71% are against monthly list prices. Plus can't be bought while a Pro, Business or Ultra plan is active. Buying Ultra stops auto-renewal of a current plan other than Ultra Annual. Taxes are calculated at checkout. A started period can't be refunded.

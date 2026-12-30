@@ -23,6 +23,12 @@
       "url": "https://free-llm.com/guides/free-llm-apis-november-2026-what-changed",
       "title": "Free LLM APIs November 2026: what changed",
       "text": "Free-LLM's November 4, 2026 roundup lists GonkaRouter: 1M free tokens for new users. (Seen in search result snippet; the page itself returned HTTP 403 on fetch. Snapshot has Gonka Broker 1M tokens/month; may be a different Gonka gateway.)"
+    },
+    {
+      "type": "link",
+      "url": "https://gonkarouter.io/docs",
+      "title": "Developer Documentation | GonkaRouter",
+      "text": "New accounts get 1M free tokens, so you can try every model before topping up."
     }
   ]
 }

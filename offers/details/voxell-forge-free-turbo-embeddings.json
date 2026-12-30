@@ -1,0 +1,40 @@
+{
+  "summary": "Voxell Forge's $0 Free plan includes the Turbo (1024-dimension) embedding model through an OpenAI-compatible API, capped at 500k tokens a month, 5 requests per minute and 6,000 tokens per minute. It also includes 20 cited answers a month, 1 Space, and 50 MB of storage (100 documents). No card is required, and the sign-up page says production use is permitted on the free tier. Preon, Pro and Ultra (the Ingot model) are paid. Official pages conflict: the pricing page and llms.txt state 500k tokens a month, while the guides page and the Answers API reference still state 5M tokens a month and 50 cited answers.\n\nLimits in the terms: Forge is for business and professional use only and is not offered to consumers; users must be at least 18; API access may not be resold without written agreement; people in countries subject to US sanctions are excluded; Voxell may change, limit or end free plans at any time, with or without notice. After 90 days without activity, a Free account's published Spaces go offline, and its documents and vectors are erased 30 days later. The privacy policy says embedding text and vectors are not written to disk on any plan and that content is not used to train Voxell's models. Document text used for generated answers is sent to Google's Gemini on Vertex AI.",
+  "claim_steps": [
+    "Create an account at dash.voxell.ai/signup with GitHub, Google, or an email and password (no card required).",
+    "Get an API key.",
+    "Call https://api.voxell.ai/v1/embeddings with the model \"turbo\"."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://voxell.ai/pricing/",
+      "title": "Voxell Forge Pricing | Cloud, MCP, Team & AWS VPC",
+      "text": "Turbo (1024d) free sandbox (5 RPM / 6k TPM, 500k tok/mo cap)"
+    },
+    {
+      "type": "link",
+      "url": "https://dash.voxell.ai/signup",
+      "title": "Voxell",
+      "text": "Production use is permitted on the free tier."
+    },
+    {
+      "type": "link",
+      "url": "https://voxell.ai/terms/",
+      "title": "Terms of Service | Voxell",
+      "text": "Forge is for business and professional use only. It is not offered to consumers for personal, family or household use."
+    },
+    {
+      "type": "link",
+      "url": "https://voxell.ai/privacy/",
+      "title": "Privacy Policy | Voxell",
+      "text": "We do not use your content to train our models."
+    },
+    {
+      "type": "link",
+      "url": "https://voxell.ai/forge/guides/",
+      "title": "Voxell Forge Cookbook: Runnable RAG, Contradiction X-Ray & MCP Guides",
+      "text": "The Free tier ($0/mo, no card required) includes Turbo 1024d embeddings in a rate-capped sandbox (20 RPM / 25,000 TPM, 5M tokens/mo), 50 cited answers per month"
+    }
+  ]
+}

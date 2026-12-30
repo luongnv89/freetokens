@@ -1,0 +1,35 @@
+{
+  "summary": "Fly.io gives approved startups usage credits in three tiers. Bootstrapped: up to $1,000 for self-funded companies registered as a business with an EIN or local equivalent. Venture-backed: up to $25,000 for startups that raised a pre-seed, seed or Series A round from a VC firm or are backed by a qualifying accelerator. Top tier: up to $100,000 for startups backed by a qualifying top-tier VC or enrolled in a qualifying accelerator. Angel or friends-and-family funding alone doesn't qualify for the venture-backed tier, and you must not have received Fly.io startup credits before. The application asks for a work email, company website, funding status and your Fly.io organization slug; bootstrapped applicants also give a business registration number and country, and Fly.io checks that the registered name matches the website or product. Review takes about one week. Credits are added only once the organization has a payment method on file, and they expire one year after they are added. They apply to usage across Machines, Sprites, Managed Postgres, volumes and bandwidth, not to support plans or Machine reservations. When credits run out, apps keep running and you pay standard pricing. The two funded tiers also get a shared Slack channel. Under the general terms, Fly.io may use a customer's name and logo in its marketing to show it is a user. The acceptable use policy bans cryptomining.",
+  "claim_steps": [
+    "Sign up for Fly.io and create an organization if you don't have one.",
+    "Fill in the application at https://fly.io/startups/ and include your Fly.io organization slug.",
+    "Wait about one week for a follow-up by email.",
+    "If approved, put a payment method on file; Fly.io then adds the credits to your organization."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://fly.io/startups/",
+      "title": "Fly.io for Startups",
+      "text": "Up to $100,000 For startups backed by a qualifying top-tier VC or enrolled in a qualifying accelerator."
+    },
+    {
+      "type": "link",
+      "url": "https://fly.io/legal/terms-of-service/",
+      "title": "Fly.io Terms of Service · Fly Docs",
+      "text": "Customer agrees that Fly.io may use Customer’s name and logo in Fly.io’s marketing materials or communications"
+    },
+    {
+      "type": "link",
+      "url": "https://fly.io/legal/acceptable-use-policy/",
+      "title": "Fly.io Acceptable Use Policy · Fly Docs",
+      "text": "Bypassing free allowance and/or trial plan limits Cryptomining"
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/fly-io-startup-program",
+      "title": "Fly.io Startup Program",
+      "text": "Fly.io's startup program gives eligible startups up to $100,000 in credits toward usage, depending on tier. Credits expire one year after they are added."
+    }
+  ]
+}

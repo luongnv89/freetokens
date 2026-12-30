@@ -11,13 +11,14 @@
 # https://lambda.com/research ("We're committed to supporting groundbreaking research by offering
 # qualifying researchers up to $5,000 in cloud credits to develop and showcase their work using
 # Lambda's Instances"; "Apply for a grant").
+# Rechecked 2026-12-30: same "up to $5,000 in cloud credits" sentence.
 title: Lambda Research Grant
 provider: Lambda
 category: api_provider
 amount: Up to $5,000 Lambda Cloud GPU (on-demand Instance) credits; research-and-mentorship framing on the grant hub
 expiry_date: null
 source_url: https://lambda.com/research
-verified_date: 2026-12-26
+verified_date: 2026-12-30
 verification: social_proof
 review_status: under-review
 signup: required

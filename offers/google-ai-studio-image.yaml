@@ -12,7 +12,7 @@ category: image
 amount: "Image generation in the AI Studio web app (rate-limited; not available via API free tier); unconfirmed: Google says select image models require a paid plan or paid API key and names no free image model (rechecked 2026-12-23)"
 expiry_date: null
 source_url: https://aistudio.google.com/
-verified_date: 2026-12-25
+verified_date: 2026-12-29
 # Verification & sign-up tags (#97): conservative defaults.
 verification: social_proof
 review_status: to-be-verified

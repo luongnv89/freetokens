@@ -1,0 +1,47 @@
+{
+  "summary": "AceCloud is an Indian cloud provider that rents GPU servers, compute, Kubernetes, storage and managed databases. New customers get up to ₹20,000 in free credits in India, or $200 for international accounts. AceCloud's FAQ says the credits work across every product, including GPU instances, and need no credit card to claim.\n\nTiming: the credits are valid for 7 days from account creation, not from the day they are added, so have your workload ready before you sign up. They are added automatically after you place your first project order, and are used before any money in your wallet. The official pages disagree on validity: the L40S page and the billing docs say 7 days, while the FAQ page says 30 days. Plan for 7 and check the expiry date in your dashboard. AceCloud's H100 page also says new users \"usually receive\" the credits \"for a limited time\", with no end date.\n\nIdentity check: signup needs a phone number confirmed by a one-time code, then KYC. Users in India verify with Aadhaar through DigiLocker. Users elsewhere upload a driving license, ID card or passport.\n\nGPU regions: L40S servers in Noida and Mumbai can be rented by the hour, while the Atlanta region offers the L40S on monthly plans only, from $1,365 per month.\n\nAfter the credits: on a prepaid account, services are suspended when the balance and credits run out. After a free trial expires, resources and data are kept for 7 days and then permanently deleted. Payments are non-refundable under the billing policy. The terms bar use in sanctioned or embargoed countries. Outside India, the contract is with Real Time Cloud Services LLC in Pennsylvania; in India, with Real Time Data Services Private Limited.",
+  "claim_steps": [
+    "Open the AceCloud customer portal, choose Sign Up, enter your name, phone number and email, and confirm the phone number with the one-time code.",
+    "Choose Complete KYC, select your country, verify your email and identity, and enter your billing address.",
+    "Place your first project order; the free credits are added automatically.",
+    "Use the credits within 7 days of creating the account, and check the remaining balance and expiry date in the dashboard."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://acecloud.ai/cloud/gpu/nvidia-l40s/",
+      "title": "Rent NVIDIA L40S GPU ₹142/hr On-demand",
+      "text": "New customers get ₹20,000 in free credits in India, or $200 for international accounts, to test the L40S on their own workload. Credits are added when you place your first order after signing up, are valid for 7 days from account creation, and are used before your wallet balance."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.acecloud.ai/knowledge-base/billing/pricing-policies-and-best-practices",
+      "title": "Pricing Policies and Best Practices | Billing | Knowledge Base",
+      "text": "These are automatically added after the user places their first project order following signup."
+    },
+    {
+      "type": "link",
+      "url": "https://acecloud.ai/faqs/",
+      "title": "AceCloud FAQs: Cloud GPU, Billing, Setup & Support",
+      "text": "Yes. New users get ₹20,000 in free credits (about $200), valid for 30 days, with no credit card required to claim them."
+    },
+    {
+      "type": "link",
+      "url": "https://acecloud.ai/cloud/gpu/nvidia-h100/",
+      "title": "Rent NVIDIA H100 HGX 80GB Cloud GPU For LLMs | AceCloud",
+      "text": "New AceCloud users usually receive free credits (for example, around ₹20,000 in India or $200 globally for a limited time) that can be applied to H100 and other GPU instances"
+    },
+    {
+      "type": "link",
+      "url": "https://acecloud.ai/legal/terms-of-services-agreement/",
+      "title": "Terms Of Services Agreement - AceCloud",
+      "text": "You will not directly or indirectly transfer, export or re-export the Subscribed Services or any additional services to any sanctioned, embargoed or prohibited countries, persons, or end users"
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/acecloud-free-signup-credits",
+      "title": "AceCloud free signup credits",
+      "text": "New customers get ₹20,000 (or $200 internationally) in free credits, valid for 7 days from account creation."
+    }
+  ]
+}
