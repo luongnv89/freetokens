@@ -31,6 +31,12 @@ import {
 import { defaultLeadsDir, loadLeads } from "./load-leads.mjs";
 import { defaultDealsDir, loadDeals } from "./load-deals.mjs";
 import { defaultHackathonsDir, loadHackathons } from "./load-hackathons.mjs";
+import {
+  buildGuides,
+  defaultLayersPath,
+  loadLayers,
+  parseEndedReason,
+} from "./load-guides.mjs";
 
 const REQUIRED_FIELDS = [
   "title",
@@ -416,9 +422,14 @@ export async function loadOffers(offersDir, today = todayISO()) {
   for (const { dir, name } of candidates) {
     const full = path.join(dir, name);
     const slug = name.replace(/\.(yaml|yml)$/, "");
-    const data = parseOfferText(await readFile(full, "utf8"), full);
+    const text = await readFile(full, "utf8");
+    const data = parseOfferText(text, full);
     const offer = validateOffer(data, full, today);
     offer.slug = slug;
+    // Why it ended, from the file's evidence comments (#1016). Build-internal:
+    // buildIndex picks its fields by name, so this never reaches index.json.
+    const reason = parseEndedReason(text);
+    if (reason) offer.ended_reason = reason;
     offers.push(offer);
   }
   const seen = new Set();
@@ -644,6 +655,7 @@ export async function runPipeline({
   leadsDir = defaultLeadsDir(offersDir),
   dealsDir = defaultDealsDir(offersDir),
   hackathonsDir = defaultHackathonsDir(offersDir),
+  layersPath = defaultLayersPath(offersDir),
 }) {
   const today = todayISO(now);
   const offers = await loadOffers(offersDir, today);
@@ -705,6 +717,22 @@ export async function runPipeline({
   await writeFile(
     path.join(outDir, "unverified.json"),
     `${JSON.stringify({ generated_at: index.generated_at, count: leads.length, leads }, null, 2)}\n`,
+  );
+
+  // Guide pages (#1016): startup credit stack + ended-offers log. Their own
+  // artifact, fetched only on those two routes.
+  const reasons = Object.fromEntries(
+    offers.map((o) => [o.slug, o.ended_reason]),
+  );
+  const guides = buildGuides(
+    index,
+    details,
+    await loadLayers(layersPath),
+    reasons,
+  );
+  await writeFile(
+    path.join(outDir, "guides.json"),
+    `${JSON.stringify(guides, null, 2)}\n`,
   );
 
   await validateWrittenArtifacts(outDir);

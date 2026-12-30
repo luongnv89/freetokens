@@ -5,6 +5,7 @@ import App from "./App.tsx";
 import type { OffersIndex } from "./lib/offers.ts";
 import type { DetailsMap } from "./lib/offerDetails.ts";
 import type { LeadsIndex } from "./lib/leads.ts";
+import type { GuidesData } from "./lib/guides.ts";
 import { resolveRoute } from "./routes.ts";
 import { scheduleAnalyticsInit } from "./lib/analytics.ts";
 import { hasDocumentModelContext, registerWebMcpTools } from "./lib/webmcp.ts";
@@ -75,6 +76,24 @@ async function boot() {
         skipHydration = true;
       }
     }
+    // Guide pages (#1016): their own JSON, same rule.
+    let guides: GuidesData | undefined;
+    if (route.page === "startup-credits" || route.page === "ended") {
+      try {
+        const guidesUrl = new URL("./data/guides.json", import.meta.url).href;
+        const gres = await fetch(guidesUrl, { credentials: "same-origin" });
+        if (!gres.ok) {
+          throw new Error(`guides request failed: ${gres.status}`);
+        }
+        guides = (await gres.json()) as GuidesData;
+      } catch (error) {
+        console.error(
+          "Unable to load guide data; prerendered content remains available.",
+          error,
+        );
+        skipHydration = true;
+      }
+    }
     if (!skipHydration) {
       // The prerenderer stamps the production base URL on #root; reading it
       // keeps StructuredData's JSON-LD byte-identical across prerender and
@@ -87,6 +106,7 @@ async function boot() {
             index={index}
             details={details}
             leads={leads}
+            guides={guides}
             baseUrl={root.dataset.baseUrl}
           />
         </StrictMode>,

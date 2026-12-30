@@ -11,6 +11,8 @@ const ROUTES = [
   "/unverified.html",
   "/deals.html",
   "/hackathons.html",
+  "/startup-credits.html",
+  "/ended.html",
   "/privacy.html",
   "/offers/cursor-hobby-plan.html",
 ];
@@ -57,6 +59,10 @@ for (const route of ROUTES) {
       await expect(page.locator("h1")).toHaveText("AI deals");
     } else if (route === "/hackathons.html") {
       await expect(page.locator("h1")).toHaveText("Upcoming hackathons");
+    } else if (route === "/startup-credits.html") {
+      await expect(page.locator("h1")).toContainText(/how to stack/i);
+    } else if (route === "/ended.html") {
+      await expect(page.locator("h1")).toHaveText("Offers we pulled, and why");
     } else if (route.startsWith("/unverified/")) {
       await expect(page.locator("h1")).toHaveText(LEAD!.title);
     } else if (route === "/privacy.html") {

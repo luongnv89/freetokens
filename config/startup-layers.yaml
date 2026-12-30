@@ -1,0 +1,142 @@
+# Layers of the startup credit stack page (/startup-credits.html, #1016).
+#
+# One provider name per line, exactly as in offers/<slug>.yaml `provider:`,
+# under the layer its startup program belongs to. Everything else on the page
+# (which programs are live, amounts, end dates, the total) is computed from
+# the offers at build time, so this list only needs a line when a NEW provider
+# appears. A live startup_program offer whose provider is not listed still
+# shows, under "More programs"; a listed provider with no live offer is ignored.
+#
+# Two lists take offer slugs instead of provider names:
+#   ambassadors  ambassador programs worth showing next to the startup ones
+#                (never counted in the total)
+#   exclude      startup_program offers that are not for startups
+#
+# The sections at the end correct what the build reads from an offer's own
+# wording, by offer slug. Re-check an entry when its offer's `amount` changes:
+#   gated          needs an investor, accelerator or partner
+#   open           can be applied for directly, whatever its wording mentions
+#   counted_usd    US dollars counted in the total, when the headline amount
+#                  includes credit that must be matched or paid for
+#   open_tier_usd  the part of a gated program self-funded startups can get
+cloud:
+  - Akamai
+  - Alibaba Cloud
+  - Amazon Web Services
+  - Anyscale
+  - Baseten
+  - BytePlus
+  - Cloudflare
+  - Denvr
+  - DigitalOcean
+  - GMI Cloud
+  - Google Cloud
+  - Huawei Cloud
+  - IONOS
+  - Lambda
+  - Microsoft
+  - Modal
+  - Nebius
+  - NVIDIA
+  - OVHcloud
+  - RunPod
+  - Super Protocol
+  - Yotta
+models:
+  - Anthropic
+  - AssemblyAI
+  - Cartesia
+  - Cerebras
+  - Deepgram
+  - DeepInfra
+  - ElevenLabs
+  - Embercloud
+  - fal
+  - Fireworks AI
+  - Fish Audio
+  - Free.ai
+  - Gradium
+  - Hakim AI
+  - Merge
+  - Mistral AI
+  - Moonshot AI
+  - Morph
+  - Murf AI
+  - OpenAI
+  - OpenRouter
+  - Parasail
+  - Photoroom
+  - PyAI
+  - Regolo.ai
+  - Requesty
+  - Resemble AI
+  - Rime
+  - Runware
+  - Runway
+  - Sarvam AI
+  - Smallest.ai
+  - Speechmatics
+  - Telnyx
+  - Together AI
+  - Wiro
+  - Z AI (Zhipu AI)
+data:
+  - Bright Data
+  - Databricks
+  - Exa
+  - Firecrawl
+  - Liner
+  - Linkup
+  - LlamaIndex
+  - Nimble
+  - Parallel
+  - Perplexity
+  - PingCAP
+  - Pinecone
+  - Supermemory
+  - Tavily
+  - You.com
+  - Zilliz
+tools:
+  - Agora
+  - Arize AI
+  - Braintrust
+  - Capy
+  - Cognition (Devin)
+  - Datadog
+  - Daytona
+  - E2B
+  - Future AGI
+  - GitHub
+  - Greptile
+  - Kiro
+  - Kong
+  - LangChain
+  - LiveKit
+  - Notion
+  - Novita
+  - PostHog
+  - Roboflow
+  - Sentry
+  - Ultralytics
+  - Vercel
+ambassadors:
+  - capy-ambassador-program
+  - firecrawl-ambassador-program
+  - gmi-cloud-ambassador-program
+  - kimi-ambassador-program
+  - mistral-ambassador-program
+exclude:
+  - microsoft-azure-grant-for-nonprofits
+gated:
+  - aws-activate-credits # the $200K Portfolio tier needs a provider's Org ID
+  - openrouter-for-startups # needs a partner referral key (openrouter.ai/startup-program)
+open:
+  - fal-startup-program
+  - runpod-startup-starter-tier
+counted_usd:
+  exa-startup-program: 5000 # $2.5K-$5K granted; the rest matches reloads 1:1
+  gmi-cloud-scale-startup-program: 500 # on acceptance; the rest is matched or partner credit
+  ionos-cloud-startup-program: 10000 # after that, credit covers 50% of each invoice
+open_tier_usd:
+  aws-activate-credits: 5000 # Activate Founders

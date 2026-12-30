@@ -1,4 +1,5 @@
 import { humanDate } from "../lib/offers";
+import { StatusItems } from "./StatusLine";
 
 /**
  * Home-only proof-line layout. Kept out of python-parity.css so offer-detail
@@ -22,7 +23,6 @@ const RAIL_CSS =
   // Only the timestamp runs mono — it is the one datum on the line; the rest
   // of the sentence stays in the interface face.
   ".site-stats time{font-family:var(--font-mono,monospace);font-size:.95em}" +
-  ".site-stats .stat-sep{color:var(--hairline)}" +
   ".site-stats a{color:inherit;text-decoration:underline;" +
   "text-decoration-color:var(--hairline);text-underline-offset:3px}" +
   ".site-stats a:hover,.site-stats a:focus-visible{color:var(--ink);" +
@@ -69,34 +69,29 @@ export function SiteStats({
   return (
     <div className="site-stats">
       <style>{RAIL_CSS}</style>
-      <span className="stat-deals">
-        <strong>{activeCount}</strong>{" "}
-        {activeCount === 1 ? "live offer" : "live offers"}
-      </span>
-      {archivedCount > 0 ? (
-        <>
-          <span className="stat-sep" aria-hidden="true">
-            &middot;
-          </span>
+      <StatusItems>
+        <span className="stat-deals">
+          <strong>{activeCount}</strong>{" "}
+          {activeCount === 1 ? "live offer" : "live offers"}
+        </span>
+        {archivedCount > 0 ? (
           <span className="stat-archived">
             <strong>{archivedCount}</strong> expired{" "}
             <a href="archive.html">moved to the archive</a>
           </span>
-        </>
-      ) : null}
-      {timestamp ? (
-        <>
-          <span className="stat-sep" aria-hidden="true">
-            &middot;
-          </span>
+        ) : null}
+        {timestamp ? (
           <span className="stat-updated">
             site rebuilt at{" "}
             <strong>
               <time dateTime={generatedAt}>{timestamp}</time>
             </strong>
           </span>
-        </>
-      ) : null}
+        ) : null}
+        <span className="stat-ended">
+          <a href="ended.html">offers we pulled, and why</a>
+        </span>
+      </StatusItems>
     </div>
   );
 }

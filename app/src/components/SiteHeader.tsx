@@ -35,6 +35,8 @@ export function SiteHeader({
     | "unverified"
     | "deals"
     | "hackathons"
+    | "startup-credits"
+    | "ended"
     | "privacy"
     | "about";
   pageViews?: boolean;
@@ -106,6 +108,13 @@ export function SiteHeader({
             aria-current={current === "hackathons" ? "page" : undefined}
           >
             Hackathons
+          </a>
+          <a
+            href={`${up}startup-credits.html`}
+            title="Startup programs with free credits, grouped by layer"
+            aria-current={current === "startup-credits" ? "page" : undefined}
+          >
+            Startup credits
           </a>
           <a
             href={`${up}about.html`}
