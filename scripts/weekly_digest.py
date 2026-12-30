@@ -66,11 +66,14 @@ _RESTRICTED = re.compile(
     r"|\bpaid\b[^;.()]{0,40}\bsubscribers?\b"
     r"|(?<!\bnot )(?<!\bnot an )(?<!\bnew and )(?<!\bnew or )\bexisting (?:paid |paying )?(?:customers?|subscribers?)\b"
     r"|(?<!\bno )\bpaid plan (?:is )?required\b"
-    r"|\brequires an? (?:active )?paid\b"
+    r"|\b(?:requires|needs) an? (?:active )?paid\b"
     r"|(?<!\bno )\b(?:pro|plus(?!\s+(?:the|an?)\b)|max|ultra|team|business)\b(?:[\s,/&+-]+\w+){0,4}?"
     r"[\s,/&+-]+(?:subscribers?\b|customers?\b|plans?\b(?!\s+for\s+[a-z]))",
     re.I,
 )
+# "pays for usage only, not the Starter or Pro plans" says what the credit does
+# not cover, not who may claim it.
+_NOT_COVERED = re.compile(r"\bnot (?:for )?the [^;,.()]{0,60}?\bplans?\b", re.I)
 
 
 def _day(value) -> dt.date | None:
@@ -123,7 +126,9 @@ def _in_window(day: dt.date | None, today: dt.date) -> bool:
 
 def is_open(offer: dict) -> bool:
     """Anyone can claim it: no program to join, no enterprise or paid plan needed."""
-    return offer.get("category") in OPEN_CATEGORIES and not _RESTRICTED.search(f"{offer['title']}\n{offer['amount']}")
+    return offer.get("category") in OPEN_CATEGORIES and not _RESTRICTED.search(
+        _NOT_COVERED.sub("", f"{offer['title']}\n{offer['amount']}")
+    )
 
 
 def top_new(offers: list, today: dt.date) -> list:

@@ -112,6 +112,8 @@ class SelectionTests(unittest.TestCase):
             "Monthly Claude API credits for Max, Ultra and Team plans",
             "$10 credit every month (PRO plan)",
             "Credits for Plus customers",
+            "$200 credit; needs a paid Acme plan (Go, Plus, Pro or Business)",
+            "$5 credit, not the Free plan; Pro plan customers only",
         ):
             self.assertFalse(wd.is_open(offer("x", amount=amount)), amount)
         for amount in (
@@ -123,6 +125,7 @@ class SelectionTests(unittest.TestCase):
             "Acme Team plan for scientists",
             "$5 credit, no Pro plan needed",
             "Free access to Acme Pro; plans start at $20",
+            "$50 credit; pays for usage only (vCPU), not the Starter or Pro plans",
         ):
             self.assertTrue(wd.is_open(offer("x", amount=amount)), amount)
         self.assertFalse(wd.is_open(offer("x", category="student")))
