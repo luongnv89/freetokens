@@ -31,6 +31,7 @@ type StructuredDataProps =
   | { page: "startup-credits"; name: string; baseUrl?: string }
   | { page: "ended"; baseUrl?: string }
   | { page: "about"; baseUrl?: string }
+  | { page: "newsletter"; baseUrl?: string }
   | { page: "privacy"; baseUrl?: string }
   | {
       page: "detail";
@@ -56,6 +57,9 @@ const SITE_DESCRIPTION =
 
 export const UNVERIFIED_DESCRIPTION =
   "Free AI credit offers spotted on X or the web but not yet confirmed on the provider's official pages. Unconfirmed: they may be inaccurate or have ended.";
+
+export const NEWSLETTER_DESCRIPTION =
+  "Every Friday: the 5 best new free AI credits, each checked on its official page. Sign up and read a sample issue.";
 
 function safeJsonLd(value: unknown): string {
   return (JSON.stringify(value) ?? "").replace(/[&<>\u2028\u2029]/g, (ch) => {
@@ -256,6 +260,16 @@ export function StructuredData(props: StructuredDataProps) {
       isPartOf: { "@id": `${base}/#website` },
       inLanguage: "en",
     };
+  } else if (props.page === "newsletter") {
+    pageNode = {
+      "@type": "WebPage",
+      "@id": `${base}/newsletter.html#webpage`,
+      url: `${base}/newsletter.html`,
+      name: "Newsletter · Free AI Credits",
+      description: NEWSLETTER_DESCRIPTION,
+      isPartOf: { "@id": `${base}/#website` },
+      inLanguage: "en",
+    };
   } else if (props.page === "privacy") {
     pageNode = {
       "@type": "WebPage",
@@ -263,7 +277,7 @@ export function StructuredData(props: StructuredDataProps) {
       url: `${base}/privacy.html`,
       name: "Privacy Policy · Free AI Credits",
       description:
-        "How the Free AI Credits site handles data: consent-gated anonymized analytics, no forms, no personal data storage.",
+        "How the Free AI Credits site handles data: consent-gated anonymized analytics, no accounts, no personal data stored on this site.",
       isPartOf: { "@id": `${base}/#website` },
       inLanguage: "en",
     };

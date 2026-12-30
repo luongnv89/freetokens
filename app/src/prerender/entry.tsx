@@ -25,6 +25,8 @@ export {
 // Same for hackathons (#848).
 export { HACKATHONS_DESCRIPTION as hackathonsPageDescription } from "../lib/hackathons";
 
+// And for the newsletter page (#1015).
+export { NEWSLETTER_DESCRIPTION as newsletterPageDescription } from "../components/StructuredData";
 // Guide pages (#1016): title and descriptions shared with their JSON-LD.
 export {
   ENDED_DESCRIPTION as endedPageDescription,

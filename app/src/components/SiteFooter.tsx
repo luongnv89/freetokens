@@ -1,7 +1,9 @@
 import { Fragment } from "react";
 import { BrandMark } from "./BrandMark";
+import { NewsletterSignup } from "./NewsletterSignup";
 import { Button } from "./ui/button";
 import { isTrackingConfigured, showConsentBanner } from "../lib/analytics";
+import { newsletter } from "../lib/newsletter";
 
 const CONTACT_LINKS = [
   ["X", "https://x.com/luongnv89"],
@@ -31,7 +33,8 @@ export function SiteFooter({
     | "startup-credits"
     | "ended"
     | "privacy"
-    | "about";
+    | "about"
+    | "newsletter";
 }) {
   const up = "../".repeat(depth);
   const homeHref = `${up || "./"}index.html`;
@@ -43,6 +46,10 @@ export function SiteFooter({
           <BrandMark depth={depth} size={24} />
         </a>
       </p>
+      {/* The newsletter page's own form is the only one it needs. */}
+      {current === "newsletter" ? null : (
+        <NewsletterSignup id="nl-email-foot" depth={depth} />
+      )}
       <nav className="foot-nav" aria-label="Site">
         <a
           href={homeHref}
@@ -108,6 +115,17 @@ export function SiteFooter({
         </a>
         <span aria-hidden="true">&middot;</span>
         <a href={`${up}feed.xml`}>RSS</a>
+        {newsletter() ? (
+          <>
+            <span aria-hidden="true">&middot;</span>
+            <a
+              href={`${up}newsletter.html`}
+              aria-current={current === "newsletter" ? "page" : undefined}
+            >
+              Newsletter
+            </a>
+          </>
+        ) : null}
       </nav>
       <nav className="foot-nav" aria-label="Contact">
         {CONTACT_LINKS.map(([label, url], i) => (

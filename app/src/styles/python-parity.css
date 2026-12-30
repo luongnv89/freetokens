@@ -3581,3 +3581,49 @@ figure.proof-screenshot {
     content: " · ";
   }
 }
+
+/* ---- Newsletter signup (#1015) ------------------------------------------ */
+.nl {
+  max-width: 38rem;
+  margin: 1rem 0;
+}
+.nl label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.nl-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.4rem 0;
+}
+.nl input,
+.nl button {
+  min-height: 44px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: 999px;
+  padding: 0 1rem;
+  font-family: inherit;
+}
+/* 16px keeps iOS Safari from zooming the page on focus. */
+.nl input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--surface);
+}
+.nl button {
+  font-weight: 600;
+  background: var(--ink);
+  color: var(--paper);
+  cursor: pointer;
+}
+.nl :focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.nl p {
+  font-size: 0.78rem;
+  color: var(--gray);
+}

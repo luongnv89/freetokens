@@ -14,6 +14,7 @@ export type Route =
   | { page: "ended" }
   | { page: "privacy" }
   | { page: "about" }
+  | { page: "newsletter" }
   | { page: "detail"; slug: string };
 
 /**
@@ -47,6 +48,8 @@ export function resolveRoute(doc?: Document): Route {
       return { page: "privacy" };
     case "about":
       return { page: "about" };
+    case "newsletter":
+      return { page: "newsletter" };
     case "detail":
       return { page: "detail", slug: root?.dataset.slug ?? "" };
     default:

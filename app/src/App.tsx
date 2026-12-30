@@ -14,6 +14,7 @@ import { EMPTY_GUIDES, type GuidesData } from "./lib/guides";
 import { EMPTY_LEADS, type LeadsIndex } from "./lib/leads";
 import PrivacyPage from "./components/PrivacyPage";
 import AboutPage from "./components/AboutPage";
+import NewsletterPage from "./components/NewsletterPage";
 import OfferDetailPage from "./components/OfferDetailPage";
 import { ConsentBanner } from "./components/ConsentBanner";
 import { CustatsBanner } from "./components/CustatsBanner";
@@ -76,6 +77,9 @@ export default function App({
       break;
     case "about":
       page = <AboutPage index={index} baseUrl={baseUrl} />;
+      break;
+    case "newsletter":
+      page = <NewsletterPage baseUrl={baseUrl} />;
       break;
     case "detail":
       page = <OfferDetailPage

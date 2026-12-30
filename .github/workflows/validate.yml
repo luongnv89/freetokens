@@ -80,6 +80,21 @@ jobs:
         working-directory: app
         run: ../scripts/ci/run-clock-shifted.sh --days 400 -- npm test
 
+      # Newsletter signup ships switched off (#1015), so build once with a
+      # dummy form URL to exercise the signup-on path. The normal build below
+      # then replaces dist/ for the remaining checks.
+      - name: Build with newsletter signup on (dummy form URL)
+        working-directory: app
+        env:
+          NEWSLETTER_CONFIG: tests/fixtures/newsletter-on.yaml
+        run: |
+          npm run build
+          node scripts/check-seo.mjs
+          grep -q 'action="https://app.kit.com/forms/123456/subscriptions"' dist/newsletter.html
+          grep -q "form-action 'self' https://app.kit.com;" dist/newsletter.html
+          grep -q '/newsletter.html' dist/llms.txt
+          test -s dist/newsletter.md
+
       - name: Build with Vite
         working-directory: app
         run: npm run build

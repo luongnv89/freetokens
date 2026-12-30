@@ -33,9 +33,13 @@ import {
   trustFieldPairs,
   trustFields,
 } from "./trust-vocabulary.mjs";
+import { loadNewsletter } from "./newsletter.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_BASE_URL = "https://freetokens.custats.info";
+
+// /newsletter.html exists only while a signup form is configured (#1015).
+const newsletter = loadNewsletter();
 
 let baseUrl = DEFAULT_BASE_URL;
 let dataFile = path.join(here, "..", "src", "data", "offers.json");
@@ -331,8 +335,13 @@ function buildLlmsTxt() {
     `- [About](${baseUrl}/about.html): What the site is, how listings are reviewed and checked, and what the numbers mean.`,
   );
   lines.push(
-    `- [Privacy Policy](${baseUrl}/privacy.html): How the site handles data — consent-gated anonymized analytics, no forms, no personal data storage.`,
+    `- [Privacy Policy](${baseUrl}/privacy.html): How the site handles data — consent-gated anonymized analytics, no accounts, no personal data stored on this site.`,
   );
+  if (newsletter) {
+    lines.push(
+      `- [Newsletter](${baseUrl}/newsletter.html): One email every Friday with the best new free AI credits, what is ending soon and what ended — signup form and a sample issue.`,
+    );
+  }
   lines.push(
     `- [Full export](${baseUrl}/llms-full.txt): the long-form companion to this file — every active offer with its summary, claim steps, source and detail links and the same trust fields, plus the build date and any truncation.`,
   );
@@ -438,6 +447,11 @@ function buildFullFooter() {
     `- [About](${baseUrl}/about.html): About the site — methodology and trust labels.`,
   );
   lines.push(`- [Privacy Policy](${baseUrl}/privacy.html): Privacy policy.`);
+  if (newsletter) {
+    lines.push(
+      `- [Newsletter](${baseUrl}/newsletter.html): Weekly email signup and a sample issue.`,
+    );
+  }
   lines.push(`- [RSS Feed](${baseUrl}/feed.xml): RSS feed of active offers.`);
   lines.push(`- [Sitemap](${baseUrl}/sitemap.xml): XML sitemap.`);
   lines.push("");

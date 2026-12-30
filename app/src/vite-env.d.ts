@@ -4,3 +4,5 @@
 declare const __FT_GA_ID__: string;
 /** Build-injected GoatCounter origin (empty when unset/malformed). */
 declare const __FT_GC_SITE__: string;
+/** Build-injected newsletter settings (null while no form URL is configured). */
+declare const __FT_NEWSLETTER__: import("./types/newsletter").Newsletter | null;
