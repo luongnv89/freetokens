@@ -23,6 +23,12 @@
       "url": "https://docs.api.nvidia.com/nim/docs/api-quickstart",
       "title": "API Catalog Quickstart Guide — NVIDIA NIM",
       "text": "In the right hand pane of the model page, click Get API Key."
+    },
+    {
+      "type": "link",
+      "url": "https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317",
+      "title": "NVIDIA NIM FAQ - NVIDIA NIM - NVIDIA Developer Forums",
+      "text": "The NVIDIA API catalog is a trial experience of NVIDIA NIM, so the number of calls allowed during a certain period of time is designed to serve evaluation and prototyping needs only."
     }
   ]
 }

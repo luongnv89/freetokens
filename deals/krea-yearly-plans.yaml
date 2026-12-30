@@ -1,13 +1,13 @@
-# Verified 2026-12-19 against https://www.krea.ai/christmas ("Christmas Sale Up to 70% off yearly plans Max is 70% off, Pro 50% off and Business 52% off, billed yearly. Basic isn't part of the sale." / "The Christmas Sale runs December 17 – 27 and the New Year's Sale runs December 28, 2026 – January 10, 2027, Pacific Time." / page data sale deadline 1798412400000 = 2026-12-27 23:00 UTC)
-title: Krea yearly plans — Christmas Sale
+# Verified 2026-12-28 against https://www.krea.ai/christmas ("New Year's Sale Up to 70% off yearly plans Max is 70% off, Pro 50% off and Business 52% off, billed yearly. Basic isn't part of the sale." / "The Christmas Sale runs December 17 – 27 and the New Year's Sale runs December 28, 2026 – January 10, 2027, Pacific Time." / page data sale:{phase:"new-year",deadline:1799654400000} = 2027-01-11 08:00 UTC, midnight Pacific after 10 January / page data flags the $42 Pro and $94 Max prices as originalPriceIsReference:true; https://www.krea.ai/pricing bills Pro at $35 and Max at $70 monthly, and its archived copies of 2026-11-16 and 2026-12-13 show $21 Pro, $42 Max and $40 Business billed yearly)
+title: Krea yearly plans — New Year's Sale
 provider: Krea
 category: ai_tool_api
-discount: Up to 70% off yearly plans (Max 70%, Pro 50%, Business 52%)
-regular_price: Pro $42/month, billed yearly
-deal_price: Pro $21/month, billed yearly
+discount: Up to 70% off yearly plans (Max 70%, Business 52%)
+regular_price: Max $70/month, billed monthly
+deal_price: Max $28/month, billed yearly
 occasion: christmas_new_year
-start_date: 2026-12-17
-expiry_date: 2026-12-27
+start_date: 2026-12-28
+expiry_date: 2027-01-10
 source_url: https://www.krea.ai/christmas
-verified_date: 2026-12-19
-description: AI image and video generation platform. The sale covers Pro, Max and Business billed yearly (Max $28 instead of $94 a month); Basic is not included. Krea names a separate New Year's Sale from 28 Dec but gives no terms for it yet.
+verified_date: 2026-12-28
+description: AI image and video generation platform. Krea counts the 70% from a $94 list price. Against its yearly prices before the sale, Max drops from $42 to $28 a month and Business from $40 to $24. Pro is advertised as 50% off but still costs $21 a month billed yearly, the same as before. For new yearly plans and switches from monthly to yearly; Basic is not included. Krea's terms renew plans at the then-current non-promotional rate.

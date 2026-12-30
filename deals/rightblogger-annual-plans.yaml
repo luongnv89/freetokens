@@ -1,12 +1,12 @@
-# Verified 2026-11-29 against https://rightblogger.com/pricing ("Black Friday: half off any annual plan, locked in for life. Join any annual plan before Dec 1 at 11:59 PM CT and keep 50% off every year you renew." / Solo "$ 49 $ 24.50 /mo")
-title: RightBlogger annual plans — Black Friday
+# Verified 2026-12-28 against https://rightblogger.com/pricing ("New Year sale: 50% off yearly plans. You keep that price every year you renew." / Solo "Was $ 49 per month. Now $ 24.50 /mo $ 294 billed annually , was $ 588" / "During a sale, the discount applies at checkout instead of a trial."). The page's sale data says "Ends Jan 5." and ends at 2027-01-05T23:59:00-06:00. Archived copies of the page from 23 October and 11 December show Solo at $588 a year. This replaces the ended Black Friday sale.
+title: RightBlogger annual plans — New Year sale
 provider: RightBlogger
 category: ai_tool_api
-discount: 50% off any annual plan, kept at every renewal
-regular_price: $49/month (Solo)
-deal_price: $24.50/month billed yearly (Solo)
-occasion: black_friday
-expiry_date: 2026-12-01
+discount: 50% off yearly plans, kept at every renewal
+regular_price: $588/year (Solo)
+deal_price: $294/year (Solo)
+occasion: christmas_new_year
+expiry_date: 2027-01-05
 source_url: https://rightblogger.com/pricing
-verified_date: 2026-11-29
-description: AI blog writing and automation platform. Join an annual plan before 1 Dec, 11:59 PM CT to keep 50% off every year you renew.
+verified_date: 2026-12-28
+description: AI blog writing and automation platform. Pro is $414 a year instead of $828 and Agency $1,194 instead of $2,388. Monthly billing is not discounted. The sale price applies at checkout and replaces the usual trial. 30-day money-back guarantee. Ends 5 Jan, 11:59 PM US Central.

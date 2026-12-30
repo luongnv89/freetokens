@@ -1,0 +1,41 @@
+{
+  "summary": "Clixad is a coding agent for the terminal, with a web chat. Claude Haiku 5.5, DeepSeek V4.1 Flash, Gemini 3.5 Flash-Lite and Gemini 3.8 Flash share one free limit of 300,000 credits of usage per account per day in the current version; older versions get less. Both Gemini models are free until 15 January 2027. The docs put the limit at about 512 turns a day on DeepSeek V4.1 Flash or 726 on Claude Haiku 5.5, for a turn of 20,000 input and 1,500 output tokens. Claude Haiku 5.5 sessions get a 24,000-token context window; the others get 1,048,576. A web search by the agent costs a further 1,050 credits. The limit resets at 00:00 UTC and does not carry over. Each free model also has a daily share across all users, so it can stop being free before midnight on a busy day. The Get started and FAQ docs pages still give an older figure of 60,000 credits.\n\nThe free use is paid for by ads. You must agree that each message you type, including code you paste into it, goes to the ad network Gravity, with keys, passwords and email addresses taken out first, plus your IP address and hashed identifiers. Gravity may use it to improve its ad engine and models and pass it on to advertisers, and what was already sent cannot be withdrawn. Your files, command output and the model's answers are not sent to it. If you decline, turn ads off, or run clixad -p, turns cost credits or use your own key.\n\nRequests reach model providers mostly through OpenRouter; DeepSeek V4.1 Flash requests may go directly to Clixad's Microsoft Azure account. Clixad says it does not permit endpoints that train on request data, but providers may still retain it. No card or API key is needed. You must be at least 18, with one account per person. You may not use it if you are under EU, UN or US sanctions, or in a country that the model providers behind OpenRouter exclude. Clixad is a public beta run by Florian Rappold in Germany and says it may change, cap or stop the free usage.",
+  "claim_steps": [
+    "Install Node.js 20 or newer, then run npm install -g clixad.",
+    "Run clixad login and paste the code on github.com/login/device to sign in with GitHub.",
+    "Run clixad in your project. A new account starts on DeepSeek V4.1 Flash; /model switches between the free models.",
+    "Agree to the ad question when asked to use the free daily limit; /ads changes your answer."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://clixad.io/",
+      "title": "Clixad / free AI coding agent. No API key, no subscription",
+      "text": "Claude Haiku 5.5, DeepSeek V4.1 Flash and Gemini 3.5 Flash-Lite are free every day, up to a daily limit of 300,000 credits of usage per account in the current version, and Gemini 3.8 Flash is free too."
+    },
+    {
+      "type": "link",
+      "url": "https://clixad.io/docs/models/",
+      "title": "Clixad models: free AI models for coding, prices and context windows / clixad",
+      "text": "For a turn of 20,000 input and 1,500 output tokens it is about 726 turns on Claude Haiku 5.5, 512 on DeepSeek V4.1 Flash, 205 on Gemini 3.5 Flash-Lite and 96 on Gemini 3.8 Flash."
+    },
+    {
+      "type": "link",
+      "url": "https://clixad.io/docs/credits/",
+      "title": "Clixad credits and the free limit: how usage is paid for / clixad",
+      "text": "The free limit is open while you agree to the ad above the input box being matched to the message you type, and it is used only where that ad is shown: the agent in a terminal with ads on and room for the box, and the web chat."
+    },
+    {
+      "type": "link",
+      "url": "https://clixad.io/terms.html",
+      "title": "terms / clixad",
+      "text": "Those terms give Gravity a licence to what it receives that has no end, cannot be withdrawn for what was already sent, applies worldwide, costs nothing and may be licensed on, including to improve Gravity’s advertising engine and models and to pass it to advertisers."
+    },
+    {
+      "type": "link",
+      "url": "https://clixad.io/privacy.html",
+      "title": "privacy / clixad",
+      "text": "We do not permit routing to endpoints that train on request data, on paid and free endpoints alike, and we do not permit endpoints that publish prompts to public datasets."
+    }
+  ]
+}

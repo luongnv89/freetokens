@@ -1,0 +1,34 @@
+{
+  "summary": "MongoDB for Startups gives accepted startups up to $15,000 in Atlas credits; the amount depends on stage and investment partner, and the program terms leave it to MongoDB. Tiers run from bootstrapped to rapidly scaling startups. You must be 7 years old or younger, Series B or earlier, building a single software product (agencies and dev shops aren't eligible), with an active website and LinkedIn profile. Existing Atlas users can apply. The pages conflict on repeat applicants: the FAQ rules out only startups already accepted for the maximum offer and allows case-by-case top-ups, while the terms say you must not have participated before. Entrants must be 18 or older, one entry per person per company. A promo code arrives by email and must be activated within 30 days. $500 credits last 6 months and larger credits 12 months from activation. They cover Atlas products only, future charges only, are non-transferable and have no cash value. They pay for Voyage AI only when it is used through the Atlas API; otherwise Voyage AI tokens are provided separately. Atlas Developer Support is free for the first 30 days of the subscription. By joining, you let MongoDB use your name, title, likeness, company name and logo, comments and product usage data for publicity without payment, except where prohibited by law. Under the MongoDB Cloud Terms, data you enter into AI Features (including the embedding and reranking services) is kept out of model training only if you opt out, and the opt-out needs a payment method on file. MongoDB may pause or end the program at its discretion, without notice.",
+  "claim_steps": [
+    "Fill in the Apply Now form at https://www.mongodb.com/solutions/startups with your company email, website, LinkedIn, HQ country and funding stage.",
+    "Wait for the emailed decision; if you haven't heard back within five business days, contact startups@mongodb.com.",
+    "If accepted, log in at account.mongodb.com, go to Billing, select Apply Code and enter the promo code within 30 days of receiving it."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.mongodb.com/solutions/startups",
+      "title": "MongoDB For Startups | MongoDB",
+      "text": "Accepted startups receive up to $15,000 in MongoDB Atlas credits. The amount depends on the startup’s stage and investment partner, such as a VC or accelerator."
+    },
+    {
+      "type": "link",
+      "url": "https://www.mongodb.com/solutions/startups/terms-conditions",
+      "title": "MongoDB for Startups: Terms and Conditions | MongoDB",
+      "text": "By participating, each entrant grants Sponsor permission to use his/her name and title, likeness, company name and logo, comments, and data related to the entrant’s use of MongoDB’s products and services for publicity purposes without payment of additional consideration, except where prohibited by law."
+    },
+    {
+      "type": "link",
+      "url": "https://www.mongodb.com/legal/terms-and-conditions/cloud",
+      "title": "MongoDB Cloud Terms Of Service | MongoDB",
+      "text": "You own any data that you input into AI Features, and we will not use that data to train any model if you opt out. You may opt out through your account settings if you have a payment method on file."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/mongodb-for-startups",
+      "title": "MongoDB for Startups",
+      "text": "Accepted startups receive up to $15,000 in MongoDB Atlas credits. The amount depends on the startup's stage and investment partner."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "summary": "Keenable's AI Startups program gives $5,000 in Keenable credits, \"Valid for 6 months across all Keenable products, with continuous daily spend\". Keenable says that is about 1.25 million search requests or 50,000 Keenable SELECT queries at today's prices. It also includes a shared Slack channel with the Keenable team, a call with an engineer, and help promoting your launch.\n\nWho can apply: startups backed by Accel and Conviction, AI teams building something ambitious with less than $50M funding, and friends and partners of Keenable. The pricing FAQ describes the second group as \"AI teams building something cool\" and gives no funding cap. The form asks for name, company email, company website, latest funding round (from \"Not raised yet\" to Series B) and a description of what you're building.\n\nData use: on the default data policy, Keenable logs and stores search and fetch requests, including queries, URLs, prompts and results. Zero data retention is part of the Enterprise offer. The terms grant Keenable a perpetual, irrevocable license to use your User Content, including any name or likeness you provide, to develop and improve its services, \"including, without limitation, AI Models\", and to promote them. It may also use de-identified or aggregated usage data to train its products. API output is licensed for internal business purposes, not for resale or standalone distribution.",
+  "claim_steps": [
+    "Open https://keenable.ai/startups and go to \"Apply for credits\".",
+    "Enter your name, company email, company website and latest funding round, and describe what you're building.",
+    "Select \"Submit application\"."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://keenable.ai/startups",
+      "title": "Keenable AI Startups program",
+      "text": "Get $5,000 in Keenable credits, hands-on onboarding, and launch support to help your AI product scale from day one."
+    },
+    {
+      "type": "link",
+      "url": "https://keenable.ai/pricing",
+      "title": "Keenable pricing",
+      "text": "The Keenable AI Startups program gives $5,000 in credits, valid for six months across every Keenable product: at today’s prices, about 1.25 million search requests."
+    },
+    {
+      "type": "link",
+      "url": "https://keenable.ai/terms",
+      "title": "Terms of Service - Keenable.ai",
+      "text": "Keenable will be free (during and after your use of the Service) to use Usage Data in de-identified or aggregated form to maintain, improve, train, finetune, and enhance Keenable's current and future products, services and technologies."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.keenable.ai/data-privacy",
+      "title": "Data and privacy - Keenable",
+      "text": "Keenable logs and stores the content of search and fetch requests: the search query, any search `objective`, the fetched URL, any fetch prompt, and the results."
+    }
+  ]
+}

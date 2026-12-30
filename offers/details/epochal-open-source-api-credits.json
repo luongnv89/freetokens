@@ -1,0 +1,41 @@
+{
+  "summary": "Epochal gives maintainers and organization members of active, public, OSI-licensed open-source projects on GitHub up to $1,000 each in credits for its web search, fetch and sandbox APIs. Every application is reviewed. Up to 3 maintainers per repository, or 10 per organization, can receive credits, which go to their personal organization. Epochal asks for read-only GitHub access (read:user and read:org) and says it discards the token right after verification. Credits cover every product on the self-serve plan and come on top of the $10 monthly credit everyone gets. They are promotional and expire 12 months after they are granted. Limits in Epochal's terms: you must be at least 18 and reside in the United States or a country Epochal lists as supported; credits are personal to your account, may not be transferred or sold, and have no cash value. Search results are licensed for research, analysis and other internal purposes: you may not offer others a product or service that uses them without an Order Form, and you may not use them to train AI models. Data use: the privacy policy says Epochal uses query data to improve its products, including by training and fine-tuning its models; the product terms limit this to de-identified, aggregated data, and sandbox content is not used for training. No application deadline is stated.",
+  "claim_steps": [
+    "Use the \"Apply, login with GitHub\" button on the open-source page to sign in and connect your GitHub account.",
+    "Choose one of your verified GitHub organizations, or enter your public, OSI-licensed repository, and say briefly how you'll use Epochal.",
+    "Once the application is reviewed, Epochal adds up to $1,000 in credits to your personal organization."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://epochal.com/open-source",
+      "title": "Open Source: API Credits for Maintainers | Epochal",
+      "text": "Once reviewed, we add up to $1,000 in promotional credits to your personal organization, valid for 12 months."
+    },
+    {
+      "type": "link",
+      "url": "https://epochal.com/legal/search-product-terms",
+      "title": "Search Product Terms | Epochal",
+      "text": "The Permitted Purpose does not include offering, or making available to anyone else, any product or service that uses a Search Service or Results, unless an Order Form expressly permits it."
+    },
+    {
+      "type": "link",
+      "url": "https://epochal.com/legal/terms-of-service",
+      "title": "Terms of Service | Epochal",
+      "text": "for a Personal Account, you are at least 18 years old, able to form a binding contract, and reside in the United States or a Supported Country;"
+    },
+    {
+      "type": "link",
+      "url": "https://epochal.com/legal/privacy-policy",
+      "title": "Privacy Policy | Epochal",
+      "text": "when submitting queries, keep in mind that we use query data to improve our products, including by training and fine-tuning our models."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/epochal/status/2135060132581245169",
+      "author": "Epochal",
+      "text": "We're giving out up to $1,000 of Epochal API credits for maintainers of open-source projects! If you maintain an active, public, OSI-licensed project on GitHub, sign in with GitHub to apply:",
+      "handle": "@epochal"
+    }
+  ]
+}

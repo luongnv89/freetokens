@@ -1,7 +1,7 @@
 {
-  "summary": "Jina AI gives every new API key 10M free tokens usable across the Search Foundation APIs — embeddings, reranker, reader, classifier, and related endpoints. Limits are endpoint-specific: the Reader page lists embeddings/rerank at 100 RPM and 100K TPM, while the current official OpenAPI spec lists 500 RPM and 1M TPM for those endpoints and different chat limits. The conflicting published limits require confirmation; do not apply one blanket rate or concurrency limit to all APIs. Once the grant is consumed, additional tokens are purchased on the key. No credit card needed for the signup grant.",
+  "summary": "Jina AI gives 10M free tokens with an API key you create yourself at jina.ai/api-key, usable across the Search Foundation APIs — embeddings, reranker, reader, classifier, and related endpoints. Keys created in the dashboard start without tokens, and keys created by bots, scripts or AI agents do not get them. There is also a daily limit on free keys: once it is reached, a new key comes without tokens, and Jina says to create one the next day. Limits are endpoint-specific: the Reader page lists embeddings/rerank at 100 RPM and 100K TPM, while the current official OpenAPI spec lists 500 RPM and 1M TPM for those endpoints and different chat limits. The conflicting published limits require confirmation; do not apply one blanket rate or concurrency limit to all APIs. Once the grant is consumed, additional tokens are purchased on the key. No credit card needed for the free grant.",
   "claim_steps": [
-    "Sign up at jina.ai and get your API key from jina.ai/api-dashboard/key-manager — new keys auto-receive 10M free tokens.",
+    "Create an API key yourself at jina.ai/api-key — it comes with 10M free tokens. Do not create it in the dashboard, where keys start without tokens. If the daily limit on free keys has been reached, the new key has no tokens; create one the next day.",
     "Authenticate with 'Authorization: Bearer jina_<key>' against api.jina.ai endpoints (embeddings, rerank, reader via r.jina.ai, etc.).",
     "When free tokens run out, buy more on the key's 'Buy tokens' tab — the free grant is one-time."
   ],
@@ -9,14 +9,20 @@
     {
       "type": "link",
       "url": "https://jina.ai/en-US/reader/",
-      "title": "Reader | Jina AI",
-      "text": "Don't panic! Every new API key comes with 10M free tokens! ... New users get an auto-generated API key with free tokens usable across any of our models."
+      "title": "Reader",
+      "text": "Create a key at jina.ai/api-key: it comes with 10M free tokens for all our models. … A system recognizes keys created by bots, scripts and AI agents, and those keys do not get the tokens. … Keys created in the dashboard start without tokens. And there is a daily limit on free keys"
     },
     {
       "type": "link",
       "url": "https://api.jina.ai/openapi.json",
-      "title": "Jina Search Foundation API (OpenAPI spec)",
-      "text": "OpenAPI version 2026.10.13.1624 lists free limits of 500 RPM / 1M TPM for /v1/embeddings and /v1/rerank, and 100 RPM / 500K TPM for /v1/chat/completions. The current Reader page separately states embeddings/rerank 100 RPM / 100K TPM; this official-source conflict remains unresolved."
+      "title": "Jina Search Foundation API",
+      "text": "`/v1/embeddings` 500 RPM · 1M TPM … `/v1/rerank` 500 RPM · 1M TPM"
+    },
+    {
+      "type": "link",
+      "url": "https://jina.ai/api-key/",
+      "title": "Free Jina AI API key",
+      "text": "The free tokens are for people who open the page and create the key themselves. Keys created by a bot, script or AI agent do not get them"
     }
   ]
 }

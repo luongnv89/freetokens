@@ -1,5 +1,5 @@
 {
-  "summary": "Cohere evaluation/trial keys are free for testing and proofs of concept, limited to 1,000 API calls per month with Chat models at 20 requests per minute. Official pricing explicitly says trial keys are not permitted for production or commercial purposes. When an account is created, a Trial API key is automatically created and available on the dashboard/API Keys page. Production access is paid and requires the Go to Production workflow.",
+  "summary": "Cohere trial keys are free for testing and proofs of concept, limited to 1,000 API calls per month with Chat models at 20 requests per minute. Official pricing explicitly says trial keys are not permitted for production or commercial purposes. When an account is created, a Trial API key is automatically created and available on the dashboard/API Keys page. Production access is paid and requires the Go to Production workflow.",
   "claim_steps": [
     "Sign up at https://dashboard.cohere.com.",
     "Retrieve the automatically created Trial API key from the dashboard or API Keys page.",
@@ -11,7 +11,7 @@
       "type": "link",
       "url": "https://docs.cohere.com/docs/rate-limits",
       "title": "Different Types of API Keys and Rate Limits | Cohere",
-      "text": "Cohere offers two kinds of API keys: evaluation keys (free but limited in usage), and production keys. Trial keys are limited to 1,000 API calls a month. Chat API trial rate limit: 20 req / min."
+      "text": "Trial keys are free but limited in usage. … Evaluation keys are free and have the same rate limits as production keys. They are granted by Cohere. … Trial keys (and prod keys on newer Chat model variants) are limited to 1,000 API calls a month. … Command R 20 req / min"
     },
     {
       "type": "link",
