@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:11:33Z",
+  "generated_at": "2026-12-30T07:15:52Z",
   "count": 503,
   "active_count": 395,
   "expired_count": 108,
@@ -10963,6 +10963,69 @@
   "hackathons": [
     {
       "kind": "hackathon",
+      "slug": "future-agi-hacks-2026-12",
+      "title": "Future AGI Hacks",
+      "organizer": "Geek Room and Future AGI",
+      "eligibility": "Developers, students, working professionals and founders, from any country. Teams of 1 to 4.",
+      "existing_work_rule": "unknown",
+      "url": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "source_url": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-15",
+      "end_date": "2027-01-16",
+      "registration_deadline": "2026-12-31",
+      "themes": [
+        "Real business problems",
+        "Engineering at enterprise scale",
+        "Hiring and people",
+        "Customer support and experience",
+        "Research and knowledge work",
+        "Open innovation"
+      ],
+      "prizes": {
+        "lines": [
+          "$5000 — Cash Prize Pool"
+        ],
+        "total": "$5,000"
+      },
+      "verified_at": "2026-12-27"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "fly-hack-mas-2026-12",
+      "title": "Hack-mas 2026",
+      "organizer": "Fly.io",
+      "eligibility": "Developers everywhere are welcome, and you can submit multiple projects. … the Hackathon is not open to individuals residing in, or submissions originating from, the following jurisdictions: Cuba … Iran … North Korea … Syria … Russia … Belarus … Venezuela … Afghanistan … Iraq … Libya …",
+      "existing_work_rule": "Your project must be built during Hack-mas.",
+      "url": "https://fly.io/hackmas/",
+      "source_url": "https://fly.io/hackmas/",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-12-26",
+      "end_date": "2027-01-01",
+      "registration_deadline": null,
+      "themes": [
+        "Build a personal agent with Fly.io"
+      ],
+      "prizes": {
+        "lines": [
+          "The Grand Prize — $2,500",
+          "Second Place — $1,500",
+          "The Ugliest Sweater Award — $1,000",
+          "Partner Prizes — $1,500 — From Box.",
+          "Apple AirPods Pro 3 — From Pinecone.",
+          "M5Stack StopWatch — From WorkOS.",
+          "Deepgram Startup Program — Acceptance into the program, from Deepgram.",
+          "Limited-edition stickers for the top 100 entries!"
+        ],
+        "total": "unknown"
+      },
+      "credits": "Your hackathon compute is on us with Fly's Free plan … Special challenge winners get credits and more.",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "kind": "hackathon",
       "slug": "virtax-holiday-2026-12",
       "title": "virtax holiday hackathon",
       "organizer": "boxd",
@@ -10991,6 +11054,69 @@
         "total": "$15k in prize money"
       },
       "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "build-on-sglang-2027-01",
+      "title": "Build on SGLang Online Hackathon",
+      "organizer": "SGLang and Datawhale",
+      "eligibility": "The event is open to developers in China. Overseas developers can also participate after registering on the ADP China site through the event link, following the same process. … Each team has 3–5 members, one of whom is the team lead.",
+      "existing_work_rule": "You may build on existing code. State in your documentation which parts existed before the competition; judging only considers what is added during the competition period.",
+      "url": "https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/",
+      "source_url": "https://datawhalechina.github.io/zero-to-sglang/eng/hackathon/",
+      "format": "online",
+      "location": null,
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-17",
+      "registration_deadline": "2027-01-04",
+      "themes": [
+        "Build an Agent or Application",
+        "Optimize the Inference Engine"
+      ],
+      "prizes": {
+        "lines": [
+          "Grand Prize 1st Place — ¥8,000 + AMD Radeon™ RX 9070 XT 16GB graphics card",
+          "2nd Place — ¥5,000 + AMD Developer Cloud credits",
+          "3rd Place — ¥3,000 + AMD Developer Cloud credits",
+          "Best Inference Optimization — ¥5,000 + AMD Radeon™ RX 9070 XT 16GB graphics card + ModelScope Moli points",
+          "Best Application — ¥5,000 + ModelScope Moli points",
+          "Popular Award — ¥3,000 + ModelScope Moli points"
+        ],
+        "total": "unknown"
+      },
+      "credits": "Each team gets an exclusive AMD Radeon PRO W7900D (48GB) to serve open-source LLMs with SGLang … Allocated Jan 11 kickoff — released Jan 15 at 24:00",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "dell-nvidia-miami-2027-01",
+      "title": "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 -- Miami",
+      "organizer": "Dell Technologies and NVIDIA",
+      "eligibility": "In person only, 18+. Free for accepted builders, food and drinks included … Teams of 2 to 5, everyone registers individually. Solo builders get matched in the morning … 150 places, rolling acceptance",
+      "existing_work_rule": "Build on the day … On site, on the provided GB10. Scaffolds and libraries are fine; anything substantially pre-built is disqualified.",
+      "url": "https://luma.com/x8j5yv7s",
+      "source_url": "https://luma.com/x8j5yv7s",
+      "format": "in-person",
+      "location": {
+        "city": "Miami",
+        "country": "United States",
+        "region": "north-america"
+      },
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "registration_deadline": null,
+      "themes": [
+        "Build an always-on agent for work"
+      ],
+      "prizes": {
+        "lines": [
+          "1st: Dell Pro Max with GB10",
+          "2nd: Dell 14\" portable monitor (P1425)",
+          "3rd: Dell keyboard and mouse"
+        ],
+        "total": "unknown"
+      },
+      "verified_at": "2026-12-27"
     },
     {
       "kind": "hackathon",
@@ -11107,8 +11233,8 @@
         "lines": [],
         "total": "Over $20,000 in prizes and cash"
       },
-      "credits": "Daytona, Anchor Browser and Photon give credits to every builder. Other partner credits go to winning teams, in the weeks those credits are part of the prizes.",
-      "verified_at": "2026-12-23"
+      "credits": "Revyl, Daytona, Anchor Browser and Photon give credits to every builder. Other partner credits go to winning teams, in the weeks those credits are part of the prizes.",
+      "verified_at": "2026-12-27"
     },
     {
       "kind": "hackathon",
@@ -11211,6 +11337,38 @@
     },
     {
       "kind": "hackathon",
+      "slug": "bittensor-global-2026-11",
+      "title": "2026 Bittensor Global Hackathon",
+      "organizer": "Federation",
+      "eligibility": "Open worldwide to builders aged 18+, subject to local laws and sanctions. Organizers, judges, and host staff are not eligible for prizes. … 1–5 members per team.",
+      "existing_work_rule": "Allowed only with clear disclosure in your README and submission form. Judges will evaluate only new code, features, or subnet/testnet work built during the hackathon. Previously awarded hackathon projects are not eligible without substantial new development.",
+      "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+      "source_url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+      "format": "online",
+      "location": null,
+      "start_date": "2026-11-27",
+      "end_date": "2027-01-19",
+      "registration_deadline": "2027-01-19",
+      "themes": [
+        "Build a Subnet",
+        "Developer Tools & Infrastructure",
+        "Build with Bittensor Subnets"
+      ],
+      "prizes": {
+        "lines": [
+          "Build a Subnet — 1st Place: $7,000 USD + Bitstarter Incubation Fast Track*",
+          "2nd Place: $2,000 USD + Bitstarter Incubation Fast Track*",
+          "3rd Place: $1,000 USD + Bitstarter Incubation Fast Track*",
+          "Community Prizes (10 winners): $100 USD each ($1,000 USD total)",
+          "Developer Tools & Infrastructure — 1st Place: $1,500 USD · 2nd Place: $1,000 USD · Community Prizes (5 winners): $100 USD each ($500 USD total)",
+          "Build with Bittensor Subnets — 1st Place: $1,500 USD · 2nd Place: $1,000 USD · Community Prizes (5 winners): $100 USD each ($500 USD total)"
+        ],
+        "total": "$17,000 total prize pool"
+      },
+      "verified_at": "2026-12-27"
+    },
+    {
+      "kind": "hackathon",
       "slug": "twilio-voice-ai-hackathon-2026-12",
       "title": "Twilio Voice AI Hackathon",
       "organizer": "Twilio",
@@ -11272,6 +11430,36 @@
         "total": "$23,000 in cash and Claude credits"
       },
       "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "checkmate-2027-01",
+      "title": "Checkmate: The Chainguard Checks Hackathon",
+      "organizer": "WeMakeDevs",
+      "eligibility": "Anyone, from anywhere in the world. You don't need a particular job title, and it's free to enter. … You can take part solo or in a team of up to 4.",
+      "existing_work_rule": "Existing projects are welcome, but you have to make significant changes and updates during the hackathon week. Mention them clearly when you submit, because we only judge the new work.",
+      "url": "https://www.wemakedevs.org/hackathons/checkmate",
+      "source_url": "https://www.wemakedevs.org/hackathons/checkmate",
+      "format": "online",
+      "location": null,
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-31",
+      "registration_deadline": null,
+      "themes": [
+        "Build Your Own Check",
+        "Keep Your Agent in Check",
+        "Secure Your Project with Checks"
+      ],
+      "prizes": {
+        "lines": [
+          "1st place — Grandmaster — $5,000 in cash",
+          "2nd place — Master — $3,000 in cash",
+          "3rd place — Challenger — $2,000 in cash",
+          "Top 20 teams — Swag"
+        ],
+        "total": "$10,000 in cash for the top three projects"
+      },
+      "verified_at": "2026-12-27"
     },
     {
       "kind": "hackathon",
@@ -11415,6 +11603,41 @@
     },
     {
       "kind": "hackathon",
+      "slug": "preply-openai-aws-2027-02",
+      "title": "Preply × OpenAI × AWS Hackathon: Tailored Learning",
+      "organizer": "Preply, OpenAI and AWS",
+      "eligibility": "Senior Software Engineers (priority given to Barcelona and Spain-based engineers) … AI / ML Engineers … University students and junior engineers with strong technical fundamentals and an AI focus … Teams of 3–5 participants (formed on-site or registered as a team) … Applications are manually reviewed",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/93yzrg3i",
+      "source_url": "https://luma.com/93yzrg3i",
+      "format": "in-person",
+      "location": {
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": "europe"
+      },
+      "start_date": "2027-02-12",
+      "end_date": "2027-02-13",
+      "registration_deadline": null,
+      "themes": [
+        "Tailored Learning",
+        "Maths Learning",
+        "Structured Journey vs Personalisation",
+        "Your Own Take"
+      ],
+      "prizes": {
+        "lines": [
+          "1st Place: €8,000 + Fast-track interview with Preply",
+          "2nd Place: €2,500",
+          "3rd Place: €1,500"
+        ],
+        "total": "€12,000 Total Prize Pool"
+      },
+      "credits": "OpenAI API credits for every team … complimentary access to: OpenAI's latest models, Codex and agent tooling … AWS cloud infrastructure",
+      "verified_at": "2026-12-27"
+    },
+    {
+      "kind": "hackathon",
       "slug": "edf-ai-vibecoding-2027-02",
       "title": "AI Vibecoding Hackathon 2027",
       "organizer": "Endangered Developers Foundation (EDF) and Cohortea",
@@ -11445,6 +11668,38 @@
       },
       "credits": "AI credits land in your accounts and your team gets access to its repository.",
       "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "postman-claude-agents-apis-london-2027-02",
+      "title": "Agents & APIs Hackathon London - Postman x Claude",
+      "organizer": "Anthropic and Postman",
+      "eligibility": "AI engineers, technical founders, and product and engineering teams at AI-native startups and enterprises. … Bring a team of 2–4. Solo? Find teammates in our Discord before kickoff. … All guests must be 18+ and present a valid government-issued physical photo ID at check-in",
+      "existing_work_rule": "unknown",
+      "url": "https://luma.com/anthropic-postman-LDN-hack",
+      "source_url": "https://luma.com/anthropic-postman-LDN-hack",
+      "format": "in-person",
+      "location": {
+        "city": "London",
+        "country": "United Kingdom",
+        "region": "europe"
+      },
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "registration_deadline": null,
+      "themes": [
+        "Real-world AI applications",
+        "Build agents that ship"
+      ],
+      "prizes": {
+        "lines": [
+          "First place: £6,600 cash + a one-year Postman Team plan",
+          "Second place: £3,300 cash + a one-year Postman Team plan",
+          "Third place: £1,800 cash + a one-year Postman Team plan"
+        ],
+        "total": "£11,700 in cash"
+      },
+      "verified_at": "2026-12-27"
     },
     {
       "kind": "hackathon",
@@ -11509,6 +11764,37 @@
       },
       "credits": "Entrants may receive $25 USD in Nebius Token Factory credits and $25 USD in Nebius AI Cloud credits by signing up for the free Nebius Builder Program. … Credits must be applied to the Entrant’s Nebius account before the submission deadline on March 11, 2027.",
       "verified_at": "2026-12-23"
+    },
+    {
+      "kind": "hackathon",
+      "slug": "barcelona-build-2027-04",
+      "title": "The Barcelona Build",
+      "organizer": "Mainloop",
+      "eligibility": "Final-year students, recent graduates, and engineers in their first few years … remote, anywhere in Europe … You must be 18 or over to enter. … Solo entries only, and the work must be yours.",
+      "existing_work_rule": "unknown",
+      "url": "https://mainloopai.com/en/events/barcelona-build/",
+      "source_url": "https://mainloopai.com/en/events/barcelona-build/",
+      "format": "hybrid",
+      "location": {
+        "city": "Barcelona",
+        "country": "Spain",
+        "region": "europe"
+      },
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-24",
+      "registration_deadline": "2027-04-09",
+      "themes": [
+        "Building with AI agents",
+        "Directing coding agents",
+        "Workflows with a human in the loop"
+      ],
+      "prizes": {
+        "lines": [
+          "€10,000 · €7,000 · €5,000 · €2,000 · €1,000, then €500 each for 6th–10th"
+        ],
+        "total": "unknown"
+      },
+      "verified_at": "2026-12-27"
     },
     {
       "kind": "hackathon",
