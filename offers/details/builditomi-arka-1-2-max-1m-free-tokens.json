@@ -1,0 +1,47 @@
+{
+  "summary": "Arka 1.2 Max is a reasoning and coding model with an OpenAI-compatible API, made by BuildItOmi, which is operated by SahooTek, a sole proprietorship in Odisha, India. Each account gets 1,000,000 free tokens once, input and output combined. They do not reset and do not expire while the account is open. No card is needed.\n\nUsage counts one token per four characters of text, plus extra tokens per image. Results from built-in tools also count as input tokens. After the free tokens, the API costs $0.10 per million input tokens and $0.40 per million output tokens from a prepaid balance; with too little balance, requests return a 429 insufficient_quota error.\n\nLimits: 262,144-token context window, up to 65,536 output tokens per request, up to 5 API keys per account and no per-minute request limit. Requests that do not start in time return a 429 capacity error, and a daily safety stop on the provider's servers can pause the API until 00:00 UTC. The primary language is English.\n\nUsers must be at least 18, or supervised by a parent or guardian who accepts the terms. The provider keeps a one-way mark from the email address or phone number so that the full free usage goes to one account per person. It says it does not store prompts or answers from the API and does not train any AI model on them. Reselling access or getting around free usage limits is not allowed.",
+  "claim_steps": [
+    "Log in with a BuildItOmi account and open the Arka API keys page.",
+    "Press once to create your first key and copy it; it is shown only once.",
+    "Send a chat completions request to https://api.builditomi.com/v1 with the model arka-1.2-max."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://arka.builditomi.com/limits",
+      "title": "API limits: context, output, images and keys · Arka",
+      "text": "1,000,000 tokens per account, input plus output, given once. They do not reset."
+    },
+    {
+      "type": "link",
+      "url": "https://arka.builditomi.com",
+      "title": "Arka 1.2 Max: AI model and OpenAI-compatible API",
+      "text": "1 million free tokens to start. No card needed. You get them once, for input and output together."
+    },
+    {
+      "type": "link",
+      "url": "https://arka.builditomi.com/billing",
+      "title": "API pricing: $0.10 in, $0.40 out per million tokens · Arka",
+      "text": "Your balance and your free tokens do not expire: they stay in your account until you use them."
+    },
+    {
+      "type": "link",
+      "url": "https://builditomi.com/legal/terms",
+      "title": "Terms of Service: Plans, Billing and Use · BuildItOmi",
+      "text": "The balance and the free tokens do not expire while your account is open."
+    },
+    {
+      "type": "link",
+      "url": "https://builditomi.com/legal/privacy",
+      "title": "Privacy Policy · BuildItOmi",
+      "text": "We do not train any AI model on them, and no outside AI company receives them."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/ThrexeL/status/2137028596673732871",
+      "author": "ThrexeL",
+      "text": "Get 1,000,000 FREE API tokens on Arka 1.2 Max (no card needed) BuildItOmi just opened their India-built reasoning & coding model API with a free starter grant - 1M free tokens (input + output combined), OpenAI-compatible at api.builditomi.com/v1",
+      "handle": "@ThrexeL"
+    }
+  ]
+}

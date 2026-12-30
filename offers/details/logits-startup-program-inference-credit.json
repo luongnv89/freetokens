@@ -1,0 +1,35 @@
+{
+  "summary": "Logits gives approved AI startups inference credit in tiers. Build (up to $5,000: $1,000 free plus up to $4,000 matched) is for startups that are bootstrapped or raised under $500K, with a live product and users. Launch (up to $25,000: $15,000 free plus up to $10,000 matched) needs any one of: raised $500K to $5M, paying $10K+ a month for inference, or being in a partner accelerator. Scale (up to $50,000: $25,000 free plus up to $25,000 matched) is for startups that raised over $5M or pay $25K+ a month for inference. Partner (up to $100,000) is invite only. Matched credit is $1 for every $1 paid for inference on Logits, up to the tier's limit.\n\nFree credit arrives on approval and matched credit as you pay; each amount expires 6 months after it reaches the account. Credit works on every model on the Logits API. Launch and Scale also include up to 3 and up to 5 engineering hours for a custom model.\n\nConditions: new Logits accounts only, one grant per company (moving up a tier and Partner are exceptions). A card is required to redeem, and usage is charged to it at standard prices when credit runs out or expires. By joining, you agree that Logits can show your company's name and logo as a customer. Credit can't be transferred, resold or exchanged for cash. Each tier takes a limited number of startups each quarter, with a waitlist when full. Logits asks for proof of money raised or paid inference if you qualify that way. A Build answer might take up to 2 weeks. The terms require users to be at least 18 and exclude countries subject to US sanctions. The privacy policy says prompts and outputs are not stored or used for training.",
+  "claim_steps": [
+    "Apply with the form on logits.com/startups.",
+    "If it's a fit, Logits books an intro call: 15 minutes for Build, 30 minutes for Launch or Scale.",
+    "If you qualify by money raised or paid inference, send the proof Logits asks for.",
+    "Add a card to redeem the credit."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://logits.com/startups",
+      "title": "Startup program",
+      "text": "For every $1 you pay for inference on Logits, you get $1 of matched credit, up to your tier's limit. That works out to 50% off your inference after the free credit, until you reach the limit."
+    },
+    {
+      "type": "link",
+      "url": "https://logits.com/terms",
+      "title": "Terms of service",
+      "text": "You may not use the Service if you are in a country subject to US sanctions, are on a US sanctions list, or act for someone who is."
+    },
+    {
+      "type": "link",
+      "url": "https://logits.com/privacy",
+      "title": "Privacy policy",
+      "text": "We do not train, fine-tune or evaluate models on Content, and we do not let anyone else do so."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/logits-startup-program",
+      "title": "Logits startup program",
+      "text": "Its startup program gives approved AI startups free inference credit plus matched credit based on paid inference, starting with $1,000 free on the Build tier."
+    }
+  ]
+}

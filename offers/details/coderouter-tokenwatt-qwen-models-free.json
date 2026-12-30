@@ -1,0 +1,46 @@
+{
+  "summary": "CodeRouter serves five open models free through TokenWatt, an inference service run by the same team: tokenwatt-qwen3.8-27b, its pi, OpenCode and Hermes Agent adapters, and tokenwatt-qwen3.6-35b-a3b. Each has a 262,144-token context, up to 65,536 output tokens and tool support, text only. The free period ends January 6, 2027, 00:00 UTC (January 5 in the Americas). Limits per account are 100 free requests per UTC day, shared across the models, and 1 request at a time. Past either limit you get HTTP 429, except in Direct mode on prepaid credit, where extra requests are billed at list price: $0.06 / $2.00 per 1M input / output tokens for the Qwen3.8 models and $0.10 / $0.90 for Qwen3.6. One GPU serves the models, so you may get a 429 when it is busy. You must name the model; smart routing never picks it. In Claude Code, set all five model variables, or some calls still ask for a Claude model, billed as usual. You need a CodeRouter account and API key; the free sign-up is enough. Email domains CodeRouter has seen used for bulk sign-ups cannot create API keys. Data: TokenWatt says it does not store, log or train on prompts or completions. CodeRouter itself stores the first 500 characters of the latest user message for every request unless \"Store request content\" is off (its privacy policy describes this as a team key setting), keeps it until you ask for deletion, and uses stored content to evaluate and train its routing, including its own routing models. It also sends up to 500 stored prompt snippets a week to Claude (Anthropic) to score routing quality.",
+  "claim_steps": [
+    "Create a CodeRouter account (the free sign-up is enough) and get an API key.",
+    "Use the base URL https://www.coderouter.io/api/v1 for OpenAI-compatible tools, or https://www.coderouter.io as ANTHROPIC_BASE_URL for Claude Code.",
+    "Name a TokenWatt model on each request, such as tokenwatt-qwen3.8-27b; in Claude Code set all five model variables to it."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.coderouter.io/docs/integrations",
+      "title": "Integration Docs: Claude Code, Codex, Cursor, Aider | CodeRouter",
+      "text": "Until January 6, 2027, 00:00 UTC (January 5 in the Americas) a request that names one of them costs $0 on every plan, the free trial included: nothing is taken from your trial credit or balance."
+    },
+    {
+      "type": "link",
+      "url": "https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code",
+      "title": "Free Qwen3.8-27B API for Claude Code (14 days)",
+      "text": "From December 7 the limits are 100 requests a day per account and 1 at a time. In Direct mode with prepaid credit, requests past the day's 100 free ones are served at the list price below instead of a 429."
+    },
+    {
+      "type": "link",
+      "url": "https://www.coderouter.io/changelog",
+      "title": "CodeRouter Changelog: Routing, Model and Billing Changes",
+      "text": "the daily free requests are shared across the TokenWatt models"
+    },
+    {
+      "type": "link",
+      "url": "https://www.coderouter.io/privacy",
+      "title": "Privacy Policy | CodeRouter",
+      "text": "The first 500 characters of the latest user message (Claude Code's injected tags removed). Every request, unless “Store request content” is off. Until you ask us to delete it."
+    },
+    {
+      "type": "link",
+      "url": "https://www.coderouter.io/terms",
+      "title": "Terms of Service | CodeRouter",
+      "text": "CodeRouter is operated by Teampulse Solutions LLC."
+    },
+    {
+      "type": "link",
+      "url": "https://that.promo/coderouter-qwen-coding-models-free",
+      "title": "CodeRouter free Qwen coding models",
+      "text": "TokenWatt's Qwen coding models are free through CodeRouter until January 5, 2027, with 100 free requests a day per account."
+    }
+  ]
+}

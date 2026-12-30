@@ -1,0 +1,34 @@
+{
+  "summary": "Inferaft is a shared inference service for open models with OpenAI- and Anthropic-compatible APIs, operated by VROF Inc. in South Korea. Signing in with Google gives up to 10M DeepSeek V4.1 Flash tokens a day through January 8, 2027 (UTC), with up to 4M tokens in any 5 hours. No card is needed. The offer is limited to the first 25,000 workspaces and subject to available capacity; standard limits resume January 9 UTC.\n\nFree daily tokens run up to 2 requests at a time per workspace, shared by all its API keys, and requests may wait up to 120 seconds when a model is busy. The free tokens cover the listed free model only; other text requests use plan allowance or credits. The terms allow one account per person, and Inferaft may refuse sign-ups or stop free tokens when many accounts come from the same network or email domain. There is no uptime guarantee.\n\nThe privacy notice says prompt and response bodies are not written to its database, and asks users to keep regulated or confidential material out of prompts. It stores account data and request metadata, and uses session replays on its website.",
+  "claim_steps": [
+    "Sign in to Inferaft with Google.",
+    "Create an API key.",
+    "Point your client at https://inferaft.com/v1 and select the model deepseek-v4.1-flash (Claude Code uses https://inferaft.com and the custom/ prefix)."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://inferaft.com/pricing",
+      "title": "Pricing · Inferaft",
+      "text": "Yes. Sign in with Google for up to 10M DeepSeek V4.1 Flash tokens a day through Jan 8 UTC, with up to 4M in any 5 hours. Limited to the first 25,000 workspaces, subject to capacity. Standard limits resume Jan 9 UTC."
+    },
+    {
+      "type": "link",
+      "url": "https://inferaft.com/models/deepseek-v4.1-flash",
+      "title": "DeepSeek V4.1 Flash",
+      "text": "Up to 4M tokens in any 5 hours. Through Jan 8 UTC. Google sign-in required. Limited to the first 25,000 workspaces. Subject to available capacity."
+    },
+    {
+      "type": "link",
+      "url": "https://inferaft.com/terms",
+      "title": "Service terms · Inferaft",
+      "text": "Free daily tokens are meant to let each person try the service, so they are for one account per person. When many accounts are created from the same network or email domain, or by automated means, we may refuse new sign-ups or stop free tokens on those accounts."
+    },
+    {
+      "type": "link",
+      "url": "https://inferaft.com/privacy",
+      "title": "Privacy notice",
+      "text": "Prompt and response bodies are not written to our database: they pass through Inferaft only while the request runs and are gone."
+    }
+  ]
+}
