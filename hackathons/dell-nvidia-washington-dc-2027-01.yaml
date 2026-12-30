@@ -1,0 +1,15 @@
+# Verified 2026-12-30 against https://builderbase.com/event/dell-x-nvidia-hackathon-local-ai-on-dell-pro-max-with-gb10-washington-dc, fetched with curl (source_url; one-day event, "Weekend of January 23–24, 2027 exact day confirmed soon", so start_date and end_date span that weekend; "Prizes one per winning team", hardware only, no cash or total stated; the page names no country; the theme is the page's build brief; "150 places, rolling acceptance", applications open, no deadline stated; the shorter builderbase link printed on the page returned 404)
+title: "Dell x NVIDIA Hackathon / Local AI on Dell Pro Max with GB10 -- Washington DC"
+organizer: "Dell Technologies and NVIDIA"
+url: https://builderbase.com/event/dell-x-nvidia-hackathon-local-ai-on-dell-pro-max-with-gb10-washington-dc
+format: in-person
+location: {"city": "Washington DC", "country": "unknown", "region": "north-america"}
+start_date: 2027-01-23
+end_date: 2027-01-24
+registration_deadline: null
+themes: ["Build an always-on agent for work"]
+prizes: {"lines": ["1st: Dell Pro Max with GB10", "2nd: Dell 14\" portable monitor P1425", "3rd: Dell keyboard and mouse"], "total": "unknown"}
+eligibility: "Free for accepted builders. Food and drinks included. In person only, 18+. … Teams are 1 to 4 people and we match solo builders in the morning. … 150 places, rolling acceptance."
+existing_work_rule: "Build on the day … On site, on the provided GB10. Scaffolds and libraries are fine; anything substantially pre-built is disqualified."
+source_url: https://builderbase.com/event/dell-x-nvidia-hackathon-local-ai-on-dell-pro-max-with-gb10-washington-dc
+verified_at: 2026-12-30

@@ -1,4 +1,4 @@
-# Verified 2026-12-23 against https://developerweek-2027-hackathon.devpost.com/, fetched through the r.jina.ai reader because Devpost serves curl a Cloudflare challenge (source_url; total now "$13,000+ in prizes", up from "$11,000+" on 2026-12-04, after two new $1,000 challenges, Mirador and Playerzero; prize lines in page order, the first 8 of 12 are quoted, the schema maximum — left out: the Descope, Nimble, SerpApi and GitKraken challenges, "$1,000 in cash 1 winner" each) and https://developerweek-2027-hackathon.devpost.com/rules (eligibility quoted from here: "Age - 18 years and older.", "Citizenship - Participants from any country are allowed to participate."; also "Online - Jan 25 - Feb 11, 2027", "Registration - Must register via Devpost prior to Hackathon." — no registration date stated on either page, so registration_deadline is null)
+# Verified 2026-12-30 against https://developerweek-2027-hackathon.devpost.com/, fetched through the r.jina.ai reader because Devpost serves curl a Cloudflare challenge (source_url; total now "$15,000+ in prizes", up from "$13,000+" on 2026-12-23, after two new $1,000 challenges, RoMADE and Akamai; prize lines in page order, the first 8 of 14 are quoted, the schema maximum — left out: the Playerzero, Akamai, Descope, Nimble, SerpApi and GitKraken challenges, "$1,000 in cash 1 winner" each) and https://developerweek-2027-hackathon.devpost.com/rules (eligibility quoted from here: "Age - 18 years and older.", "Citizenship - Participants from any country are allowed to participate."; no registration date stated on either page, so registration_deadline is null)
 title: "DeveloperWeek 2027 Hackathon"
 organizer: "DevNetwork"
 url: https://developerweek-2027-hackathon.devpost.com/
@@ -8,8 +8,8 @@ start_date: 2027-01-25
 end_date: 2027-02-11
 registration_deadline: null
 themes: ["Enterprise", "IoT", "Machine Learning/AI"]
-prizes: {"lines": ["DeveloperWeek 2027 Overall Winner — 1 winner - $12,500 USD value", "Crusoe: Challenge — $1,000 in cash — 1 winner", "Databricks: Challenge — $1,000 in cash — 1 winner", "Spotify: Challenge — $1,000 in cash — 1 winner", "Red Hat: Challenge — $1,000 in cash — 2 winners", "MESCIUS: Challenge — $1,000 in cash — 2 winners", "Mirador: Challenge — $1,000 in cash — 1 winner", "Playerzero: Challenge — $1,000 in cash — 1 winner"], "total": "$13,000+ in prizes"}
+prizes: {"lines": ["DeveloperWeek 2027 Overall Winner — 1 winner - $12,500 USD value", "Crusoe: Challenge — $1,000 in cash — 1 winner", "Databricks: Challenge — $1,000 in cash — 1 winner", "RoMADE: Challenge — $1,000 in cash — 1 winner", "Spotify: Challenge — $1,000 in cash — 1 winner", "Red Hat: Challenge — $1,000 in cash — 2 winners", "MESCIUS: Challenge — $1,000 in cash — 2 winners", "Mirador: Challenge — $1,000 in cash — 1 winner"], "total": "$15,000+ in prizes"}
 eligibility: "Age - 18 years and older. Citizenship - Participants from any country are allowed to participate."
 existing_work_rule: "unknown"
 source_url: https://developerweek-2027-hackathon.devpost.com/
-verified_at: 2026-12-23
+verified_at: 2026-12-30
