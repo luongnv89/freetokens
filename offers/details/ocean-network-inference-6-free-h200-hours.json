@@ -1,42 +1,24 @@
 {
-  "summary": "Unconfirmed as of December 23, 2026: the launch post keeps its title but no longer describes the 6-hour grant. Ocean Network now documents a separate subsidy: a one-time $7.30 credit (about 2 hours on an H200), then 50% off up to $10 a week, claimed under My account → Subsidy in the dashboard. Earlier terms: Ocean Network (oncompute.ai) launched its Inference product on September 10, 2026 and is giving away 6 hours of H200 inference in complimentary tokens to mark the launch. Inference runs OpenAI-compatible models from Hugging Face Hub on dedicated node-operator GPUs with per-hour pricing shown before launch (H200 listed at $2.16/hr). Requires a funded wallet on Base — either an external wallet or the built-in Smart Wallet with email/social login and fiat on-ramp.",
+  "summary": "Ocean Network's subsidy pays for your first runs with a one-time credit of $7.30 (7.3 USDC), about 2 hours on an H200 GPU. After that it takes 50% off, up to $10 off a week, resetting every Thursday at 00:00 UTC. Both apply to AI models, templates and compute jobs, but only on nodes labelled Subsidized. It is limited to one per person, wallet, email and social handle. If the free credit covers the whole cost of a run, no USDC deposit is needed. This replaces the September 2026 launch offer of 6 free H200 hours, which the launch post no longer describes beyond its title. No end date is published.",
   "claim_steps": [
-    "For the credit Ocean Network documents today, open My account → Subsidy at https://dashboard.oncompute.ai and select Get the subsidy ($7.30 once, one per person).",
-    "Open the official launch announcement and follow “Claim yours here” to https://dashboard.oncompute.ai/grant/details.",
-    "Log in using an external wallet or the Smart Wallet; the grant-details page requires an authenticated account.",
-    "Confirm that the six-hour H200 grant is available to your account and read its conditions before booking a session. Private eligibility and caps have not been tested; the public announcement states no global end date.",
-    "Then open https://dashboard.oncompute.ai/inference and select a curated/custom model, service or template. The published runtime flow uses a funded wallet on Base; do not assume the grant removes every funding requirement."
+    "Log in at https://dashboard.oncompute.ai, select Account, open Subsidy and select Get a subsidy.",
+    "Enter your name, email and at least one Discord, Telegram or X handle; your wallet address is filled in for you.",
+    "Enter the 6-digit code sent to your email. It expires after 10 minutes.",
+    "Check the wallet shown and select Claim subsidy. The subsidy is tied to that wallet.",
+    "Pick a node labelled Subsidized for your model, template or job. The payment step shows what the credit covers before you pay."
   ],
   "social_proof": [
     {
       "type": "link",
-      "url": "https://dashboard.oncompute.ai/grant/details",
-      "title": "Ocean Network grant-details page — authentication required",
-      "text": "Please log in to continue"
-    },
-    {
-      "type": "link",
-      "url": "https://oncompute.ai/blog/ocean-network-inference-is-on-your-first-6-hours-are-on-us",
-      "title": "Ocean Network Inference Is ON. Your First 6 Hours Are On Us.",
-      "text": "To mark the launch, we are giving away 6 hours of H200 inference in complimentary tokens. Claim yours and start generating."
-    },
-    {
-      "type": "link",
       "url": "https://docs.oncompute.ai/ocean-network-dashboard/get-your-subsidy",
-      "title": "Get Your Subsidy | Ocean Network docs",
-      "text": "Run your first AI models for free, then get 50% off every week. Ocean Network helps pay for your runs. Get 50% off every week, up to $10 off, plus $7.3 to start. ... Free credit: 100% of your first runs, paid for you — 7.3 USDC in total, one time."
+      "title": "Get Your Subsidy | Ocean Network Docs",
+      "text": "Free credit: 100% of your first runs, paid for you — 7.3 USDC in total, one time. ... Subsidy applies to: models, templates and compute jobs, only on nodes labelled Subsidized."
     },
     {
       "type": "link",
       "url": "https://oncompute.ai/blog/ocean-network-subsidy",
       "title": "NEW: Ocean Network Subsidy (November 11, 2026)",
-      "text": "The first $7.30 is on us, once. ... This is awarded once per person and does not renew."
-    },
-    {
-      "type": "link",
-      "url": "https://oncompute.ai/inference",
-      "title": "Ocean Network Inference",
-      "text": "H200 snapshot, per hour, per card — Ocean Network: $2.16. You pay a node operator directly for the hardware and the minutes you use. (No free hours or complimentary tokens mentioned.)"
+      "text": "The first $7.30 is on us, once. That is about 2 hours on an H200 GPU. After that we pay 50% of what you make, up to $10 every week."
     }
   ]
 }

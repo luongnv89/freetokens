@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2026-12-30T07:15:52Z — 125 of 395 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2026-12-30T07:28:39Z — 125 of 392 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -45,8 +45,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://zcode.z.ai/en/docs/configuration
 - Page: https://freetokens.custats.info/offers/zcode-bigmodel-new-user-trial.html
-- Summary: ZCode grants new users who connect a BigModel account a no-payment trial: 8 million tokens per day for the first 5 days (GLM-5.4 3M/day + GLM-5.3-Flash 5M/day). The daily quota refreshes during those 5 days and then expires — it is not an ongoing free tier. Intended for trying ZCode Agent before a GLM Coding Plan. The same docs say Z.ai (overseas) new users also get a free daily trial quota for flagship GLM models, but the 8M/5-day split is quoted only in the BigModel section. Distinct from Z.ai's ongoing Flash free APIs and the Z.ai Startups Program.
-- Claim steps: Install/open ZCode and connect a BigModel account (welcome screen Continue with BigModel, or Settings → Model Settings). | New users receive the 5-day trial automatically with no payment; check remaining daily quota on the BigModel provider page. | After day 5 the trial quota expires; subscribe to a GLM Coding Plan (Lite/Pro/Max) in-app if you need more.
+- Summary: ZCode gives new users a free Start Plan: 8 million tokens per day for 5 days (GLM-5.4 3M/day + GLM-5.3-Flash 5M/day). You claim it after signing in to ZCode; it is no longer added automatically when you connect a BigModel account. There is one Z.ai sign-in: users in mainland China sign in with the phone number of their BigModel account, which is then linked, and everyone else uses Z.ai Global. The trial expires after 5 days and is not an ongoing free tier. ZCode says the exact quota and models are shown on the Start Plan page after you sign in. Distinct from Z.ai's ongoing Flash free APIs and the Z.ai Startups Program.
+- Claim steps: Install and open ZCode, then select Login with Browser and sign in to Z.ai. In mainland China, use the phone number of your BigModel account. Use the region link on the sign-in screen if the wrong region is shown. | Open Settings → Model settings, select Start Plan on the left and claim it. Check the quota and models shown there. | Use the daily quota within the 5 days; it then expires. Continuing needs a paid GLM Coding Plan (Lite, Pro or Max).
 ### Z.ai Startups Program
 - Provider: Z AI (Zhipu AI)
 - Category: startup_program
@@ -77,15 +77,15 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/you-com-startup-grant-1000-credits.html
 - Summary: The You.com Startup Grant Program gives approved startups up to $1,000 in API credits for the Web Search, Contents and Research APIs (Research tiers up to Deep), with elevated rate limits, priority onboarding and a shared Slack channel. Eligible startups have fewer than 25 employees, are pre-seed through Series A, and are building an AI-native product or LLM/agent workflows that need real-time web data. A corporate email is required. Credits expire in six months, and no credit card is needed to apply; after the credits are used, standard usage-based pricing applies. Applications are reviewed on a rolling basis, with most decisions within 48 hours. Companies in YC, Techstars, NVIDIA Inception, AI Grant, or the Georgian or Radical Ventures portfolios get priority review. The form requires you to agree that You.com may feature your company logo on its website and in marketing materials.
 - Claim steps: Open https://you.com/startup-grant and click "Apply Now". | Fill in the form with your corporate email, company website, stage, use case, and expected monthly API usage, and accept the required logo-use and program-terms checkboxes. | Wait for the review; You.com says most decisions come within 48 hours. | If approved, get your elevated API key and use the credits within six months.
-### You.com API — $100 Free Signup Credits
+### You.com API — $100 Free Credits for New Accounts
 - Provider: You.com
 - Category: api_provider
-- Amount: $100 in free API credits on signup, no credit card required
+- Amount: $100 in free API credits: $10 at signup, plus $90 more once you verify your account; no credit card required; credits expire 90 days after they are granted
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://you.com/startup-grant
 - Page: https://freetokens.custats.info/offers/you-com-api-100-signup-credits.html
-- Summary: You.com gives $100 in free API credits on signup, no credit card required. The same page describes a separate Startup Grant of up to $1,000 in API credits for AI startups (grant credits expire in six months); the signup credit is available before applying.
+- Summary: You.com gives new accounts $100 in free API credits: $10 at signup, plus $90 more once you verify your account. No credit card is required, and the credits expire 90 days after they are granted. The startup page describes a separate Startup Grant of up to $1,000 in API credits for AI startups (grant credits expire in six months); the free credits are available before applying.
 ### Yotta Rudra — Up to $100K Cloud Credits for AI Startups
 - Provider: Yotta
 - Category: startup_program
@@ -104,8 +104,8 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2026-12-30 — review_status=to-be-verified · verification=social_proof · signup=required
 - Source: https://deals.ycombinator.com/students
 - Page: https://freetokens.custats.info/offers/y-combinator-ai-stack-student-credits.html
-- Summary: YC's AI Stack gives students who attend an eligible YC event (starting Fall 2025) free credits from 19 partner companies. The deals page lists $5,000 in AWS cloud credits (down from $10,000 as of 2026-10-28), $1,000 in OpenAI API credits and $500 in Anthropic API credits, plus offers from other YC companies such as Langfuse, Firecrawl, Vapi, Browser Use, Deepgram, Supabase and Gumloop. Until 2026-10-28 the page advertised "Over $25,000" in total; it no longer states an overall total. Access lasts one year from the qualifying event. The 2025 launch blog also mentioned Azure credits, but Azure is not listed on the current deals page.
-- Claim steps: Attend an eligible YC event (Fall 2025 onward), RSVPing with your Hacker News account | Watch for the confirmation email after the event | Sign in at deals.ycombinator.com/students with the same Hacker News account to check eligibility | Check each partner's current amount after sign-in: on 2026-10-29 the page listed AWS $5,000 (previously $10,000), OpenAI $1,000, Anthropic $500 and 17 YC-company offers, with no Azure deal and no stated total. | Browse and redeem each partner deal
+- Summary: YC's AI Stack gives students who attend an eligible YC event (starting Fall 2025) free credits from 18 partner companies. The deals page lists $5,000 in AWS cloud credits (down from $10,000 as of 2026-10-28), $1,000 in OpenAI API credits and $500 in Anthropic API credits, plus offers from 15 YC companies such as Langfuse, Firecrawl, Browser Use, Deepgram, Supabase, Greptile and Roboflow. Until 2026-10-28 the page advertised "Over $25,000" in total; it no longer states an overall total. Access lasts one year from the qualifying event. The 2025 launch blog also mentioned Azure credits, but Azure is not listed on the current deals page.
+- Claim steps: Attend an eligible YC event (Fall 2025 onward), RSVPing with your Hacker News account | Watch for the confirmation email after the event | Sign in at deals.ycombinator.com/students with the same Hacker News account to check eligibility | Check each partner's current amount after sign-in: on 2026-12-23 the page listed AWS $5,000, OpenAI $1,000, Anthropic $500 and offers from 15 YC companies, with no Azure deal and no stated total. | Browse and redeem each partner deal
 ### Y-API Daily Shared Free API Key — $20/Day Pool
 - Provider: Y-API
 - Category: api_provider
@@ -307,13 +307,13 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 ### Upstage Studio — Free Daily Organization Usage
 - Provider: Upstage
 - Category: api_provider
-- Amount: Free Studio plan with a daily-refilling organization-shared usage quota; no payment details required for Free; current numeric quota needs confirmation (official pricing shows 100-page reference volume, while docs contain a post-launch 10-page note)
+- Amount: Free Studio plan with a daily-refilling usage allowance shared across your organization; no payment details required for Free; Upstage does not publish the size of the allowance
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-30 — review_status=to-be-verified · verification=social_proof · signup=required
 - Source: https://www.upstage.ai/pricing/studio
 - Page: https://freetokens.custats.info/offers/upstage-studio-agents-10-free-runs.html
-- Summary: Upstage Studio has a $0 Free organization-level plan with a daily-refilling usage quota shared across its agents, not 10 free runs for each agent. The official changelog says the per-agent offer was replaced in September 2026. Free includes all Studio features; jobs stop when quota is exhausted and resume after the next daily refill, with no rollover or Free overage. Current pricing shows a 100-page reference volume, but docs retain a launch note saying a later adjustment to 10 pages/day, so confirm the actual organization quota rather than relying on either number. Page equivalents depend on workflow nodes and model usage; Studio UI and Agents API runs share quota, while direct Console APIs remain separately PAYG billed. The separate paid-plan 7-day trial requires a payment method and automatically starts paid billing if not cancelled.
-- Claim steps: Open https://www.upstage.ai/pricing/studio and sign up at studio.upstage.ai on Free; the Free plan states no payment details required. | Check organization settings/subscription for the actual daily quota. It is shared across agents; do not assume a fresh 10-run allowance per agent. Public pricing/docs disagree on the post-launch page allowance. | Build a document workflow and monitor node/model usage against the shared quota. When Free quota runs out, wait for the next daily refill; no Free overage or unused-quota rollover. | Distinguish Studio/Agents API quota from direct Console API PAYG charges. Do not activate the separate card-required 7-day paid-plan trial unless you intend to manage its automatic paid renewal.
+- Summary: Upstage Studio has a $0 Free organization-level plan with a daily-refilling usage quota shared across its agents, not 10 free runs for each agent. The official changelog says the per-agent offer was replaced in September 2026. Free includes all Studio features; jobs stop when quota is exhausted and resume after the next daily refill, with no rollover or Free overage. Upstage no longer publishes a daily page figure, so check your organization's Usage page for the actual allowance. How much a run uses depends on the features, pages, models and tokens involved; Studio UI and Agents API runs share quota, while direct Console APIs remain separately PAYG billed. The 7-day free trial for paid plans has ended, so a paid plan is charged when you subscribe.
+- Claim steps: Open https://www.upstage.ai/pricing/studio and sign up at studio.upstage.ai on Free; the Free plan states no payment details required. | Check the Usage page in your organization settings for your daily allowance. It is shared across agents; do not assume a fresh 10-run allowance per agent. Upstage does not publish the figure. | Build a document workflow and monitor node/model usage against the shared quota. When Free quota runs out, wait for the next daily refill; no Free overage or unused-quota rollover. | Distinguish Studio/Agents API quota from direct Console API PAYG charges. Paid Studio plans no longer have a free trial: the first payment is charged when you subscribe.
 ### Upstage Free Access for Education & Public Interest
 - Provider: Upstage
 - Category: student
@@ -374,16 +374,16 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Page: https://freetokens.custats.info/offers/ultralytics-for-startups-platform-credits.html
 - Summary: Ultralytics for Startups gives qualified startups up to $10,000 in Ultralytics Platform credits. The credits cover eligible Platform services for organizing datasets, training YOLO26 models and preparing production deployments; they are not general-purpose cloud credits. Eligible companies are privately held, for-profit startups that have raised institutional Seed, Series A, Series B, Series C or later funding, with computer vision central to the product or planned for a concrete use case within the next 90 days. A company website and business email are needed. Ultralytics reviews each application and defines the benefit with qualified startups, so approval and the full amount are not guaranteed. The program also offers a discount on the first year of an Enterprise License and guidance from Ultralytics computer vision experts. The page gives no application deadline.
 - Claim steps: Check that your startup has raised institutional Seed or later funding and has a computer vision product or a concrete use case planned within 90 days. | Open the Ultralytics for Startups page and fill in the application form with your business email, company website, funding stage, capital raised, annual revenue, lead investors and pitch deck link. | Describe what you are building and whether you need Platform credits, Enterprise Licensing, or both. | Wait for the Ultralytics team to review the application and define the benefit and activation path.
-### Tripo AI 300 Free API Credits
+### Tripo AI Free API Credits for New Accounts
 - Provider: Tripo AI
 - Category: image
-- Amount: 300 free API credits (~$3 at 100 credits/$1) previously advertised; current official pricing no longer mentions free credits and describes prepaid API usage, so confirm any grant in your API wallet
+- Amount: Free credits for new Tripo developer accounts (amount not stated; 300 were advertised until October 2026)
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-30 — review_status=to-be-verified · verification=social_proof · signup=required
-- Source: https://docs.tripo3d.ai/get-started/pricing.html
+- Source: https://developers.tripo3d.ai/en/docs/codex-plugin
 - Page: https://freetokens.custats.info/offers/tripo-ai-2000-free-api-credits.html
-- Summary: Tripo OpenAPI pricing previously advertised 300 free API credits (~$3 at 100 credits per $1) with the wording 'in 2 weeks'. As of 2026-10-25, the official pricing page (English and Chinese) no longer mentions free credits; it says Tripo API generation is a pay-before-you-go product and that you need to purchase API usage before using the API. No end notice was found, so no expiry date is inferred: confirm in your API wallet whether any free allowance is still granted before relying on it. This listing supersedes the historical 2,000-credit first-key launch reward. Credits cover supported image and 3D generation tasks. An earlier docs banner said API V2 would retire on November 1, 2026 at 00:00 Beijing Time (UTC+8); the current pricing page no longer shows that banner, so check the current changelog and migration docs. Grant timing, credit validity and a no-card claim flow remain untested in an account.
-- Claim steps: Create or sign in to a Tripo API account at https://platform.tripo3d.ai. | Check the API wallet for any free-credit allowance before relying on it: current public pricing no longer advertises the earlier 300 free credits and says API usage must be purchased before use. | Generate an API key and follow the current OpenAPI quickstart. Paid usage uses prepaid credits ($1.00 = 100 credits); a no-card claim flow has not been tested.
+- Summary: Tripo's developer docs say new accounts receive free credits; they do not state how many or how long they last. The pricing page advertised 300 free credits until October 2026, and that figure is gone. Generating a model spends Tripo credits. The old docs.tripo3d.ai pricing page now redirects to developers.tripo3d.ai, where current API prices are listed per operation. Whether a card is needed to claim the credits is not stated.
+- Claim steps: Create a Tripo account at https://developers.tripo3d.ai. | Check your credit balance before generating: the docs promise free credits but do not state the amount. | Check current prices at https://developers.tripo3d.ai/en/pricing; usage beyond the free credits is paid.
 ### Together AI — Ternary Bonsai 27B Free Model API
 - Provider: Together AI
 - Category: api_provider
@@ -957,12 +957,12 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 ### PLaMo API Free Plan — PLaMo 3.1 Prime at 20 Requests/Minute
 - Provider: PLaMo
 - Category: api_provider
-- Amount: Free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
+- Amount: Japan only (residents aged 18 or older, or companies in Japan): free PLaMo 3.1 Prime API access at 20 requests per minute (token and daily request caps start 2027-02-01)
 - Status: active — enrollment deadline: none (ongoing)
 - Last checked: 2026-12-30 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://plamo.preferredai.jp/api
 - Page: https://freetokens.custats.info/offers/plamo-api-free-plan.html
-- Summary: Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The plan comparison marks commercial provision as a generative-AI service as not available on the Free plan. The terms require users to be 18 or older and resident in Japan, or a company in Japan.
+- Summary: Japan only: the terms require users to be 18 or older and resident in Japan, or a company in Japan. Preferred Networks offers a Free plan for the PLaMo API, launched on 2026-10-27. It gives free access to PLaMo 3.1 Prime through an OpenAI-compatible Chat Completions API. The only current cap on that model is 20 requests per minute on the Free plan. From 2027-02-01 the provider adds tokens-per-minute, daily request and daily token caps, which vary by plan; it has not published the figures. Web search and Deep Research are included, up to 60 searches per 24 hours and 200 per 30 days. The translation model plamo-3.0-translate-trial is free on every plan until 2027-01-31, and the finance model plamo-3.0-fin-beta also has a token price of 0 yen on every plan. On the Free plan, inputs and outputs are stored and used for training (except for the translate trial), and personal information must not be entered. The plan comparison marks commercial provision as a generative-AI service as not available on the Free plan.
 - Claim steps: Open the PLaMo API page at https://plamo.preferredai.jp/api and choose the Free plan (無料で始める). | Register in the PLaMo API console at https://console.platform.preferredai.jp/. The terms require you to be 18 or older and resident in Japan, or a company in Japan. | Create an API key in the console. | Call the OpenAI-compatible Chat Completions API with the model plamo-3.1-prime.
 ### TiDB AI Startup Program — Up to $100,000 in TiDB Cloud Credits
 - Provider: PingCAP
@@ -1233,7 +1233,11 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 - [Context.dev 10,000 free API credits — code YAHIAISINFINLANDONHISBIRTHDAY10K](https://freetokens.custats.info/offers/context-dev-10k-credits-birthday-code.html): Context.dev — 10,000 free Context.dev API credits with code YAHIAISINFINLANDONHISBIRTHDAY10K (“10,000 web searches”, “10,000 web scrapes”, “5000 company searches”, “1000 people searches”, “so much more”) · community promo_code — not verified by freetokens · shared by @mynameisyahia (Yahia Bakour) on 2026-11-19: https://x.com/mynameisyahia/status/2123294435694043603 · code: YAHIAISINFINLANDONHISBIRTHDAY10K · review_status=unverified · verification=unverified · signup=required · last_checked=2026-11-19
 
 
-This export omits all 222 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+## Deals (discounts on paid plans, not free)
+
+Seasonal discounts on AI subscriptions, coding agents, AI tools and compute, each checked on the vendor's own page. A deal is paid: it is not a free offer and is not counted among the offers above. Every deal disappears after its end date. All deals: https://freetokens.custats.info/deals.html. This export shows 1 of 222 deals: free offers get the 200KB llms-full budget first.
+
+- [Designs.ai Plus — 50% off](https://freetokens.custats.info/deals/designs-ai-plus.html): Designs.ai — kind=deal · discount: 50% off the Plus plan · price: $19.50/month (Plus) (regular $39.00/month (Plus)) · occasion=other · category=ai_tool_api · ends 2026-12-30 · last_checked=2026-12-25 · source: https://designs.ai/en/pricing
 
 
 This export omits all 28 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
