@@ -1,0 +1,12 @@
+# Verified 2026-12-30 against https://seadanse.com/christmas ("the sale ends January 1, 11:59 pm PT." / "Basic, billed yearly 2,000 credits every 30 days. Renews at the same $215.04. $287.04 $215.04 a year, $17.92 a month"). https://seadanse.com/pricing says "Basic yearly is on sale too: $215.04, down from $287.04." and "No code, for new and existing customers."; its page script holds $287.04 as the price after the sale. https://seadanse.com/black-friday shows the same $215.04 price in the sale that ended on Dec 2. Refund terms from https://seadanse.com/refund.
+title: Seadanse Basic yearly — Christmas sale
+provider: Seadanse
+category: ai_tool_api
+discount: "Basic yearly: $215.04, down from $287.04"
+regular_price: $287.04 a year (Basic)
+deal_price: $215.04 a year (Basic)
+occasion: christmas_new_year
+expiry_date: 2027-01-01
+source_url: https://seadanse.com/christmas
+verified_date: 2026-12-30
+description: AI video and image generator with 2,000 credits every 30 days on Basic. Only the Basic yearly plan is cut; the 40% on the pricing page compares it with paying monthly. Renews at the same $215.04. New and existing customers can buy, no code needed. Refunds only within 3 days and if at most 150 credits were spent. The same price ran in its Black Friday sale.
