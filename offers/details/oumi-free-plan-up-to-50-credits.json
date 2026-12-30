@@ -27,6 +27,12 @@
       "url": "https://that.promo/oumi-free-plan",
       "title": "Oumi: Oumi Free Plan",
       "text": "Entry read in that.promo/llms-full.txt, marked last verified 2026-12-25: Free plan is $0 with up to $50 in credits for 3 months to build a first custom model (data synthesis, evaluation, SFT/LoRA training). Usage beyond the balance is billed. Billing docs say some actions may need a payment method even on Free."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.oumi.ai/admin/billing.md",
+      "title": "BILLING",
+      "text": "Some actions also need a valid payment method on file, even on a free plan."
     }
   ]
 }
