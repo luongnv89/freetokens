@@ -1,0 +1,47 @@
+{
+  "summary": "Hoplite runs cloud coding agents in sandboxes. Its open source program gives accepted projects 5 Team seats and $200 per month in credits, plus a 10% match on extra credits bought. It is for public, OSI-licensed repositories under active maintenance, and Hoplite reviews every application. One credit is US$1 of usage, covering model tokens and sandbox time. The terms say credits are non-transferable and have no cash value, that any expiration is disclosed when credits are issued, and that promotional credits may have separate limits. Users must be at least 18 and use the service for a trade, business, craft, profession or organization, not as a consumer. Signup is blocked from sanctioned jurisdictions and other regions Hoplite does not serve. Hoplite says it does not train models on customer content, but it does not promise zero data retention by model providers. On Free-plan workspaces, Meta may use prompts and completions sent to the Muse Spark 1.3 Contributor route to train its models; paid plans use the standard route. The billing docs say a new workspace on the Free plan may be asked for a billing address and card, saved without a charge, and that prepaid cards are not accepted.",
+  "claim_steps": [
+    "Open hoplite.com/oss.",
+    "Fill in your name, email, GitHub handle, repository URL and how you want to use Hoplite (number of maintainers is optional).",
+    "Submit the application; applying accepts Hoplite's Terms and Privacy Policy, and Hoplite reviews every application."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://hoplite.com/oss",
+      "title": "Hoplite for Open Source",
+      "text": "5 Team seats. $200/mo in credits."
+    },
+    {
+      "type": "link",
+      "url": "https://hoplite.com/pricing",
+      "title": "Pricing · Hoplite",
+      "text": "One credit is US$1 of usage, at per-model token rates and per-size sandbox rates."
+    },
+    {
+      "type": "link",
+      "url": "https://hoplite.com/terms",
+      "title": "Terms of Service — Hoplite",
+      "text": "Prepaid credits are a limited contractual right to consume eligible Service usage. They are not currency, have no cash value, are non-transferable, and are not redeemable for cash except where law requires. Any expiration or additional restriction will be disclosed when credits are issued or purchased. Promotional credits may have separate limits."
+    },
+    {
+      "type": "link",
+      "url": "https://hoplite.com/privacy",
+      "title": "Privacy Policy — Hoplite",
+      "text": "Hoplite does not use Customer Content to train or fine-tune machine-learning models."
+    },
+    {
+      "type": "link",
+      "url": "https://hoplite.sh/docs/workspace/billing",
+      "title": "Billing - Hoplite Docs",
+      "text": "One credit represents US$1 of billable usage."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/BenceRedmond/status/2137289153025036754",
+      "author": "Bence Redmond",
+      "text": "Day 43 / 46 We now have an OSS program! Maintainers of open-source projects get: - 5 team seats - $200/month in credits - +10% match on all credits Apply today @ https://t.co/fk1mdcY2S4",
+      "handle": "@BenceRedmond"
+    }
+  ]
+}

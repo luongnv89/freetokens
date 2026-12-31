@@ -1,0 +1,22 @@
+{
+  "summary": "Crux-Alpha Free (model ID crux-alpha-free) is a stealth model that is free on OpenCode for a limited time. Input, output and cached reads are all listed as Free. The team is using the free period to collect feedback and improve the model, and your data may be used for training. OpenCode marks it as trial use only: do not submit personal or confidential data. During the free period, collected data may be retained and used to improve the model. It is hosted outside the US and EU and is not available in the US. Free-tier chat models require OpenCode, so they cannot be used from other clients.",
+  "claim_steps": [
+    "Open OpenCode",
+    "Run /models to see the available models",
+    "Select Crux-Alpha Free"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://opencode.ai/v2/docs/console/models/",
+      "title": "Console models | OpenCode",
+      "text": "Crux-Alpha Free: Trial use only — do not submit personal or confidential data. During its free period, collected data may be retained and used to improve the model. Hosted outside the US and EU; not available in the US."
+    },
+    {
+      "type": "link",
+      "url": "https://opencode.ai/docs/models",
+      "title": "Models | OpenCode",
+      "text": "Free means an opencode or opencode-go model with no input price."
+    }
+  ]
+}

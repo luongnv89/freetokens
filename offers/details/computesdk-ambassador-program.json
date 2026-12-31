@@ -1,0 +1,36 @@
+{
+  "summary": "ComputeSDK's ambassador program is for developers who build with sandboxes and post on X (\"Anywhere, 18+\"). You sign up, send a DM to @computesdk on X, and if accepted get $100 in credits, usable on any sandbox you run through ComputeSDK, on any provider behind its router. Credits are for your own projects and can't be transferred. The work: put \"Ambassador @computesdk\" in your X bio, publish a first post within 7 days, mention @computesdk, and say in every post that you got the credits as an ambassador. Posts on other platforms do not count. Every month ComputeSDK looks at your posts and their views and tops up your credits. Levels: Ambassador $100 to start; Builder, after 3 months in a row of posts, $250 a month; Lead, a top 3 leaderboard spot and by invitation, $500 a month plus co-marketing. No posts for a month moves you to alumni. The program pays in compute credits and reposts, not cash. The acceptable use policy forbids multiple accounts, misusing free credits, and use in violation of export control or sanctions laws. The terms also let the operator, Snelling, LLC, benchmark services you connect to the platform and publish the results with your name. The terms incorporate the Common Paper Cloud Service Standard Terms 2.1, which allow usage data and customer content to be used to train AI models in the operator's products, once aggregated and with reasonable efforts to de-identify it, and allow a customer's name and logo to be used in marketing.",
+  "claim_steps": [
+    "Create an account at computesdk.com/signup.",
+    "Send a DM to @computesdk on X with what you build, a link to a post you're proud of, your ComputeSDK account email, and what you'd build and post with the credits.",
+    "If accepted, ComputeSDK adds $100 to your account.",
+    "Put \"Ambassador @computesdk\" in your X bio and publish your first post within 7 days, mentioning @computesdk and saying you got the credits as an ambassador.",
+    "Keep posting: every month your posts and their views decide the next top-up."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.computesdk.com/ambassadors",
+      "title": "Ambassador Program | ComputeSDK",
+      "text": "The ComputeSDK ambassador program is for developers who post on X. Get $100 in credits to build on any sandbox, and more as your posts get seen."
+    },
+    {
+      "type": "link",
+      "url": "https://www.computesdk.com/terms",
+      "title": "Terms of Service | ComputeSDK",
+      "text": "This Agreement is between Snelling, LLC and the company or person accessing or using the Cloud Service."
+    },
+    {
+      "type": "link",
+      "url": "https://www.computesdk.com/acceptable-use",
+      "title": "Acceptable Use Policy | ComputeSDK",
+      "text": "Create multiple accounts, or misuse free credits, to avoid limits or fees"
+    },
+    {
+      "type": "link",
+      "url": "https://commonpaper.com/standards/cloud-service-agreement/2.1",
+      "title": "Common Paper Cloud Service Agreement Standard Terms 2.1",
+      "text": "Usage Data and Customer Content may be used to develop, train, or enhance artificial intelligence or machine learning models that are part of Provider’s products and services, including third-party components of the Product"
+    }
+  ]
+}
