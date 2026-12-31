@@ -5,9 +5,9 @@ provider: "Adaption"
 title: "$1,000 in free credits to start the year"
 claim: "Adaption is giving $1,000 in free credits to start the year: $1,000 free credits (no card required), build & expand datasets, post-train your own models, run inference on open models (DeepSeek, Qwen & more)"
 amount_claimed: "$1,000 in free credits"
-sources: [{"url": "https://x.com/nex_ify/status/2137978228912644561", "type": "x", "author": "Nexx", "handle": "@nex_ify", "date": "2026-12-29"}]
+sources: [{"url": "https://x.com/nex_ify/status/2137978228912644561", "type": "x", "author": "Nexx", "handle": "@nex_ify", "date": "2026-12-29"}, {"url": "https://x.com/adaption_ai/status/2137911536278741305", "type": "x", "author": "adaption", "handle": "@adaption_ai", "date": "2026-12-29"}]
 first_seen: 2026-12-30
-last_seen: 2026-12-30
+last_seen: 2026-12-31
 reason: official_silent
-reason_detail: "Adaption's homepage, docs and docs FAQ describe a Free plan and credit prices but do not state this grant, who gets it or when it ends. The pricing URL returns a 404, and the login page does not mention the offer."
-official_urls_tried: ["https://adaptionlabs.ai/", "https://adaptionlabs.ai/pricing", "https://adaptionlabs.ai/app/auth", "https://docs.adaptionlabs.ai/resources/faq", "https://docs.adaptionlabs.ai/inference-stacks/models"]
+reason_detail: "Adaption's homepage, docs and FAQ do not state this grant, who gets it or when it ends. The pricing URL returns a 404 and the plans page needs a login."
+official_urls_tried: ["https://adaptionlabs.ai/", "https://adaptionlabs.ai/pricing", "https://adaptionlabs.ai/app/auth", "https://docs.adaptionlabs.ai/resources/faq", "https://docs.adaptionlabs.ai/inference-stacks/models", "https://adaptionlabs.ai/app/plans", "https://adaptionlabs.ai/llms.txt"]

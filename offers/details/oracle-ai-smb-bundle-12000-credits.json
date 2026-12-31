@@ -1,0 +1,34 @@
+{
+  "summary": "Oracle AI SMB Bundle gives approved small and midsize businesses US$12,000 in Oracle Cloud Infrastructure (OCI) credits each year, for up to three years total. It also includes a one-time US$50 ChatGPT credit per user for up to five users, the NetSuite QuickStart free tier, and the Oracle App Composer free tier (up to 100 app deployments a month). The bundle is currently open only to US-registered small and medium-sized businesses; availability is limited and each application is reviewed. Applicants must pass business verification and be privately held, for profit, and independent of a larger company, with one enrollment per startup. Business information, credit card information and OCI tenancy details are required where applicable. Government entities, nonprofits, crypto businesses, service-only consultancies, blocked companies, and existing Oracle customers that have received or consumed more than US$250,000 in Oracle Universal Credits are excluded. Each year's credits are subject to eligibility review: renewal requires an active, independent business that is building or running its product on OCI, has used prior credits for approved business purposes, and keeps its information current and its account in good standing. OCI usage beyond the awarded credits is billable. The US$50 ChatGPT credit is earned by installing the NetSuite QuickStart plugin in ChatGPT Business and using it within seven days of installation, up to US$250 per workspace. Each component keeps its own terms, and inclusion does not mean unlimited use.",
+  "claim_steps": [
+    "Open the Oracle AI SMB Bundle page and choose \"Apply for Oracle AI SMB Bundle\".",
+    "Register your interest with your email address and country.",
+    "Check your inbox for a link to start your application, then complete it; Oracle reviews each application for approval."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.oracle.com/artificial-intelligence/smb-bundle/",
+      "title": "Oracle AI SMB Bundle",
+      "text": "US$12,000 in OCI credits each year, for up to three years total."
+    },
+    {
+      "type": "link",
+      "url": "https://go.oracle.com/LP=155410",
+      "title": "Get started with Oracle AI SMB Bundle",
+      "text": "Register your interest today and check your inbox for a link to start your application. The bundle is currently open only to US-registered small- and medium-sized businesses, and availability is limited."
+    },
+    {
+      "type": "link",
+      "url": "https://www.oracle.com/artificial-intelligence/oracle-openai/",
+      "title": "Oracle and OpenAI",
+      "text": "This isn't open to government entities, nonprofits, crypto businesses, service-only consultancies, blocked companies, and existing Oracle customers that have received or consumed more than US$250,000 in Oracle Universal Credits."
+    },
+    {
+      "type": "link",
+      "url": "https://blogs.oracle.com/ai-and-datascience/oracle-openai",
+      "title": "Oracle and OpenAI: Put frontier AI to work for your business",
+      "text": "In addition, eligible team members can also earn a one-time $50 usage credit by installing the NetSuite QuickStart plugin in ChatGPT Business and using it within seven days of installation. Up to five people can qualify, for a maximum of $250 per workspace."
+    }
+  ]
+}

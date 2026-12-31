@@ -1,0 +1,22 @@
+{
+  "summary": "Inference.net's grant program awards up to $10,000 in free compute to developers and researchers building open-source AI projects. Applications are reviewed and awarded on a rolling basis with no fixed deadline. Eligible work includes novel LLM applications, inference performance optimization, and developer tools such as testing frameworks. The form on the page asks for your name, email, a project description, a GitHub repo and the project type; a video demo is optional. Grant compute works with the OpenAI and Anthropic SDKs across the live model catalog. The page names mactop, Autodoc and Charry.ai as recent recipients. The general terms say eligibility for promotional offers is decided in the company's sole discretion and can be revoked, minors may use the service only with a parent or guardian's supervision and agreement, and users must follow US export control and sanctions laws. Inference.net may identify you as a user in its promotional materials until you ask it to stop. The terms say it will not use your content or output to train AI models unless you opt in in writing.",
+  "claim_steps": [
+    "Open the grants page and go to the application form.",
+    "Enter your name, email, project description and GitHub repo, choose the project type (Novel Applications, Performance Optimization or Developer Tools), and add a video demo if you have one.",
+    "Submit the form and wait for review; grants are awarded on a rolling basis."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://inference.net/grants/",
+      "title": "AI Compute Grants & Instant API Access | Inference.net",
+      "text": "We review and award grants on a rolling basis, with no fixed application deadlines."
+    },
+    {
+      "type": "link",
+      "url": "https://inference.net/terms-of-service/",
+      "title": "Terms of Service | Inference.net",
+      "text": "Promotional Offer eligibility is determined by us in our sole discretion, and we reserve the right to revoke a Promotional Offer in the event that we determine you are not eligible."
+    }
+  ]
+}
