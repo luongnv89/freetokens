@@ -1,8 +1,9 @@
 {
-  "summary": "100milionseek serves the DeepSeek V4.1 Flash 1214 model through its own API and states it is not affiliated with DeepSeek or OpenAI. A free account gets 100,000,000 tokens once, at sign-up; they do not refill. Free-plan limits are 5 requests per minute and 5 concurrent requests. Its privacy page says request and response records are kept for building datasets for training AI models, and datasets may be shared with third parties.",
+  "summary": "100milionseek serves the DeepSeek V4.1 Flash 1214 model through its own API and states it is not affiliated with DeepSeek or OpenAI. A free account gets 100,000,000 tokens once, at sign-up; they do not refill. Free-plan limits are 5 requests per minute and 5 concurrent requests. Prompts are not private: its privacy page lists \"Requests sent to the API and their answers: messages, system prompts, tool definitions and results and model responses, with the IP address, user agent and request headers (never your key)\" as data it keeps, for \"Abuse and security investigations, improving the service, and building datasets for training AI models. Datasets may be shared with third parties, including companies outside your country, after keys, credentials and direct identifiers are removed.\" It keeps them \"Up to 90 days in our encrypted backups; shared datasets are kept by their recipients\".",
   "claim_steps": [
     "Open https://100milionseek.top/docs and select Get started (/signup)",
-    "Sign up and start the free trial on the Billing tab"
+    "Sign up and start the free trial on the Billing tab",
+    "Do not send private or confidential data: prompts and answers can go into AI training datasets shared with third parties."
   ],
   "social_proof": [
     {
@@ -21,7 +22,7 @@
       "type": "link",
       "url": "https://100milionseek.top/privacy",
       "title": "Privacy · 100milionseek",
-      "text": "Request and response records are kept for building datasets for training AI models. Datasets may be shared with third parties, including companies outside your country."
+      "text": "Requests sent to the API and their answers: messages, system prompts, tool definitions and results and model responses ... Abuse and security investigations, improving the service, and building datasets for training AI models. Datasets may be shared with third parties, including companies outside your country, after keys, credentials and direct identifiers are removed."
     },
     {
       "type": "link",

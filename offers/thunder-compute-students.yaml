@@ -1,12 +1,17 @@
 # Verified 2026-09-11 against https://www.thundercompute.com/students
 # ("Sign up with your student email to get $20 of free Thunder Compute credit."; "Students enrolled at a US university ... qualify for automatic credit.")
+# Unconfirmed 2026-12-23 (#988): https://www.thundercompute.com/students returns 404 ("The page
+# you are looking for doesn't exist or has been moved."). Thunder Compute's own list "Free GPU
+# Credits for Students & Researchers" (https://www.thundercompute.com/blog/free-cloud-gpu-credits)
+# names only its Referral Program, not a student credit. Kept live; official silence is not an end
+# notice.
 title: Thunder Compute Student Program — $20 Credit
 provider: Thunder Compute
 category: student
-amount: $20 free Thunder Compute credit for students at US universities
+amount: "$20 free Thunder Compute credit for students at US universities; unconfirmed: the official student page now returns 404 (rechecked 2026-12-23)"
 expiry_date: null
 source_url: https://www.thundercompute.com/students
 verified_date: 2026-11-24
 verification: social_proof
-review_status: unverified
+review_status: to-be-verified
 signup: required

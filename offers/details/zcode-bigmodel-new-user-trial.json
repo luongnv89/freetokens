@@ -1,9 +1,9 @@
 {
-  "summary": "ZCode grants new users who connect a BigModel account a no-payment trial: 8 million tokens per day for the first 5 days (GLM-5.4 3M/day + GLM-5.3-Flash 5M/day). The daily quota refreshes during those 5 days and then expires — it is not an ongoing free tier. Intended for trying ZCode Agent before a GLM Coding Plan. The same docs say Z.ai (overseas) new users also get a free daily trial quota for flagship GLM models, but the 8M/5-day split is quoted only in the BigModel section. Distinct from Z.ai's ongoing Flash free APIs and the Z.ai Startups Program.",
+  "summary": "ZCode gives new users a free Start Plan: 8 million tokens per day for 5 days (GLM-5.4 3M/day + GLM-5.3-Flash 5M/day). You claim it after signing in to ZCode; it is no longer added automatically when you connect a BigModel account. There is one Z.ai sign-in: users in mainland China sign in with the phone number of their BigModel account, which is then linked, and everyone else uses Z.ai Global. The trial expires after 5 days and is not an ongoing free tier. ZCode says the exact quota and models are shown on the Start Plan page after you sign in. Distinct from Z.ai's ongoing Flash free APIs and the Z.ai Startups Program.",
   "claim_steps": [
-    "Install/open ZCode and connect a BigModel account (welcome screen Continue with BigModel, or Settings → Model Settings).",
-    "New users receive the 5-day trial automatically with no payment; check remaining daily quota on the BigModel provider page.",
-    "After day 5 the trial quota expires; subscribe to a GLM Coding Plan (Lite/Pro/Max) in-app if you need more."
+    "Install and open ZCode, then select Login with Browser and sign in to Z.ai. In mainland China, use the phone number of your BigModel account. Use the region link on the sign-in screen if the wrong region is shown.",
+    "Open Settings → Model settings, select Start Plan on the left and claim it. Check the quota and models shown there.",
+    "Use the daily quota within the 5 days; it then expires. Continuing needs a paid GLM Coding Plan (Lite, Pro or Max)."
   ],
   "social_proof": [
     {

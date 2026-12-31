@@ -6,6 +6,9 @@
 # 2026-10-28: https://free.ai/signup/ and https://free.ai/startup/ now say "Confirm it from the email we
 # send you to unlock 30,000 tokens a day" / "30,000 free tokens/day once your email is confirmed"; an
 # emailed sign-in link (no password) is offered alongside the password form. Claim step updated.
+# Video limit corrected 2026-12-23 (#988): https://free.ai/ now says "Video generation is for paid
+# accounts, because one clip costs more GPU time than everything else combined: any token pack or
+# plan unlocks it".
 title: Free.ai — 30,000 Tokens/Day + API
 provider: Free.ai
 category: api_provider

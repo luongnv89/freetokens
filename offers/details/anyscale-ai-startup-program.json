@@ -1,7 +1,7 @@
 {
-  "summary": "Anyscale's AI Startup Program grants eligible startups up to $20K in Anyscale usage credits that run on the startup's own cloud and stack with existing cloud provider credits, plus dedicated field-engineer support for architecture and hands-on technical help. The application is reviewed on cloud spend/credits and stage; a separate $100 signup credit is advertised via the 'Get Started with $100 Credit' nav link.",
+  "summary": "Unconfirmed as of December 23, 2026: the startup page redirects to the Anyscale home page, which does not mention the program. The pricing page states only the separate $100 credit. Earlier terms: Anyscale's AI Startup Program grants eligible startups up to $20K in Anyscale usage credits that run on the startup's own cloud and stack with existing cloud provider credits, plus dedicated field-engineer support for architecture and hands-on technical help. The application is reviewed on cloud spend/credits and stage; a separate $100 signup credit is advertised via the 'Get Started with $100 Credit' nav link.",
   "claim_steps": [
-    "Open the Anyscale Startup Program page and submit the application (review considers cloud spend/credits and stage).",
+    "The Startup Program page now redirects to the home page. Ask Anyscale whether applications are still open before relying on it.",
     "For the separate $100 signup credit, click 'Get Started with $100 Credit' in the nav, which links to Anyscale's auth/signup flow."
   ],
   "social_proof": [
@@ -10,6 +10,12 @@
       "url": "https://www.anyscale.com/startup",
       "title": "Anyscale AI Startup Program",
       "text": "Access up to $20K in Anyscale credits. Run on your own cloud and stack these with your existing cloud provider credits. Dedicated Field Engineers to support application architecture design and hands-on technical support."
+    },
+    {
+      "type": "link",
+      "url": "https://www.anyscale.com/pricing",
+      "title": "Anyscale pricing",
+      "text": "Get started with $100 in Anyscale Credits"
     }
   ]
 }

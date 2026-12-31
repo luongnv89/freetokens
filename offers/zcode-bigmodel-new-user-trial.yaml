@@ -8,6 +8,10 @@
 # Z.ai (overseas) section: "Just like BigModel, new users get a free
 # daily trial quota for flagship GLM models" — exact 8M/5-day numbers
 # are quoted only for BigModel.
+# Claim flow updated 2026-12-30 (#988): the trial is no longer automatic on connecting BigModel. "New
+# users can claim a Start Plan after signing in to ZCode."; "The sign-in screen has no separate
+# BigModel sign-in."; "the Start Plan lasts 5 days and provides 8 million tokens per day for GLM
+# models"; Z.ai: "As with BigModel, new users can use the Start Plan from the Start Plan page".
 title: ZCode / BigModel New-User Trial
 provider: ZCode (Z.ai)
 category: coding

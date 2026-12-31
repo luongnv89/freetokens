@@ -1,8 +1,8 @@
 {
-  "summary": "Quadrillion's Qualia is an autonomous researcher that plans and runs experiments, interprets results, and proposes new directions; it is available locally and in the cloud. The quadrillion.ai homepage banner offers $50 of GPU credits to anyone who tries Qualia via app.quadrillion.ai.",
+  "summary": "Unconfirmed as of December 23, 2026: the homepage no longer shows the $50 GPU credit offer. The pricing page lists a Free plan at $0 with limited monthly agent usage and 4 compute credits per month. Earlier terms: Quadrillion's Qualia is an autonomous researcher that plans and runs experiments, interprets results, and proposes new directions; it is available locally and in the cloud. The quadrillion.ai homepage banner offers $50 of GPU credits to anyone who tries Qualia via app.quadrillion.ai.",
   "claim_steps": [
     "Open https://quadrillion.ai and select 'Try Qualia' / 'Get Started with Qualia'",
-    "Create an account in the Qualia app at app.quadrillion.ai to receive the $50 of GPU credits"
+    "Create an account in the Qualia app at app.quadrillion.ai, then check whether the $50 is granted; the site no longer promises it."
   ],
   "social_proof": [
     {
@@ -10,6 +10,12 @@
       "url": "https://quadrillion.ai",
       "title": "Quadrillion - Autoresearch Everything",
       "text": "Try Qualia today and get $50 of GPU credits! ... Qualia is an autonomous researcher that plans and runs experiments, interprets results, and proposes new directions."
+    },
+    {
+      "type": "link",
+      "url": "https://quadrillion.ai/pricing",
+      "title": "Quadrillion pricing",
+      "text": "Free Try Qualia. $0 forever Limited monthly agent usage Limited model availability 4 compute credits per month"
     }
   ]
 }

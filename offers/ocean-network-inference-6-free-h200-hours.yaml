@@ -4,13 +4,24 @@
 # Rechecked 2026-11-15: the launch post is still live with no end notice, but
 # oncompute.ai/inference no longer mentions free hours; a new one-time $7.30
 # subsidy (blog, November 11, 2026) is announced without saying it ends this promo.
-title: Ocean Network Inference — First 6 H200 Hours Free
+# Unconfirmed 2026-12-23 (#988): the launch post keeps its title "Your First 6 Hours Are On Us"
+# but no longer contains the "giving away 6 hours" sentence. The free credit Ocean Network
+# documents now is a different program, https://oncompute.ai/blog/ocean-network-subsidy (November
+# 11, 2026): "The first $7.30 is on us, once. That is about 2 hours on an H200 GPU." Kept live;
+# official silence is not an end notice.
+# Repointed and corrected 2026-12-30 (#988): the free grant is now the Ocean Network Subsidy.
+# https://docs.oncompute.ai/ocean-network-dashboard/get-your-subsidy: "Free credit | 100% of your
+# first runs, paid for you | 7.3 USDC in total, one time"; "Subsidy applies to: models, templates and
+# compute jobs, only on nodes labelled Subsidized."; "Once per person." The blog post
+# https://oncompute.ai/blog/ocean-network-subsidy says "The first $7.30 is on us, once. That is about 2
+# hours on an H200 GPU." The file name keeps the old offer's slug so its page URL still works.
+title: "Ocean Network — $7.30 One-Time Free Credit"
 provider: Ocean Network
 category: api_provider
-amount: 6 complimentary hours of H200 inference (launch promo; OpenAI-compatible endpoints, curated models, templates) — unconfirmed, the official inference page no longer mentions it (rechecked 2026-11-15)
+amount: "$7.30 (7.3 USDC) one-time free credit, about 2 hours on an H200, once per person, on nodes labelled Subsidized; then 50% off, up to $10 off a week"
 expiry_date: null
-source_url: https://oncompute.ai/blog/ocean-network-inference-is-on-your-first-6-hours-are-on-us
-verified_date: 2026-12-19
+source_url: https://docs.oncompute.ai/ocean-network-dashboard/get-your-subsidy
+verified_date: 2026-12-30
 verification: social_proof
-review_status: "to-be-verified"
+review_status: under-review
 signup: required

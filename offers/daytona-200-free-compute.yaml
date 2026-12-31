@@ -2,13 +2,19 @@
 # ("$200 in free compute included.")
 # ("Sign up for a free trial - no credit card required")
 # Free credits are not available for GPU sandboxes.
-title: Daytona — $200 Free Compute
+# Repointed 2026-12-30 (#988): https://www.daytona.io/pricing now redirects to
+# https://www.daytona.com/pricing, which replaces the no-card $200 with "Personal organizations get
+# $100 in free compute for adding a card and $100 for verifying email". Starter plan: "$100 free
+# credits for adding a card + $100 for verifying your email (personal organizations)".
+# https://www.daytona.com/docs/billing: free credits are "Used after the monthly Team credit and
+# before paid credits, for every rate except GPUs".
+title: "Daytona — Up to $200 Free Compute"
 provider: Daytona
 category: coding
-amount: $200 in free compute at signup; free credits cannot be used for GPU sandboxes
+amount: "Up to $200 in one-time free compute for personal organizations: $100 for adding a card plus $100 for verifying your email; free credits cannot be used for GPUs"
 expiry_date: null
-source_url: https://www.daytona.io/pricing
-verified_date: 2026-12-28
+source_url: https://www.daytona.com/pricing
+verified_date: 2026-12-30
 verification: social_proof
 review_status: under-review
 signup: required

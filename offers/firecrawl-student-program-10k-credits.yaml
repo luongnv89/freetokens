@@ -2,10 +2,12 @@
 # ("Verified students get 10,000 free credits." / "Sign up for Firecrawl with
 # your educational email address. Go to Settings → Billing and enter the
 # coupon code. 10,000 credits are added to your account instantly.")
+# ID check added 2026-12-30 (#988): the page now says "Complete a quick ID check. Each student can
+# redeem the program once." and "10,000 credits are added to your account as soon as the check passes."
 title: Firecrawl Student Program — 10,000 Free Credits
 provider: Firecrawl
 category: student
-amount: "10,000 one-time free credits for verified students using an academic account email; redeem STUDENTEDU in Settings → Billing; high-school/bootcamp cases require review"
+amount: "10,000 one-time free credits for verified students using an academic account email; redeem STUDENTEDU in Settings → Billing → Coupons, then pass a quick ID check; high-school/bootcamp cases require review"
 expiry_date: null
 source_url: https://www.firecrawl.dev/student-program
 verified_date: 2026-12-31

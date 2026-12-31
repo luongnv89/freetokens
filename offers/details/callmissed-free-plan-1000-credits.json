@@ -1,7 +1,8 @@
 {
-  "summary": "CallMissed is a multi-model API platform (LLM, speech-to-text, text-to-speech, embeddings) billed in prepaid credits. New accounts start with 1,000 free API credits (1 credit = ₹1 ≈ US$0.0104). The Free plan is free forever and includes 11 free-tier models (6 LLMs, 1 speech-to-text, 2 text-to-speech, 2 embedding models; no image model) with a limit of 60 requests per minute.",
+  "summary": "CallMissed is a multi-model API platform (LLM, speech-to-text, text-to-speech, embeddings) billed in prepaid credits. New accounts start with 1,000 free API credits (1 credit = ₹1 ≈ US$0.0104). The Free plan is free forever and includes 11 free-tier models (6 LLMs, 1 speech-to-text, 2 text-to-speech, 2 embedding models; no image model) with a limit of 60 requests per minute. A card or UPI Autopay is needed on the account before you use the API or go live; building and testing agents in the console works without one.",
   "claim_steps": [
     "Sign up at console.callmissed.com with email or Google",
+    "Add a card or UPI Autopay to the account: it is needed before you use the API or go live, but not for building and testing agents in the console",
     "Create an API key under Settings → API Keys"
   ],
   "social_proof": [
@@ -9,7 +10,7 @@
       "type": "link",
       "url": "https://www.callmissed.com/pricing",
       "title": "CallMissed pricing — plans, credits and model rates",
-      "text": "Every account gets 1,000 free API credits on signup. The Free plan is free forever with 1,000 API credits — that is your trial. The Free plan includes 11 free-tier models: 6 LLMs, 1 speech-to-text, 2 text-to-speech and 2 embedding models. 1 credit = ₹1 ≈ US$0.0104 (US$1 = ₹96)."
+      "text": "Every account gets 1,000 free API credits on signup. The Free plan is free forever with 1,000 API credits — that is your trial. The Free plan includes 11 free-tier models: 6 LLMs, 1 speech-to-text, 2 text-to-speech and 2 embedding models. 1 credit = ₹1 ≈ US$0.0104 (US$1 = ₹96). A card or UPI Autopay is needed on the account before you use the API or go live; building and testing agents in the console works without one."
     },
     {
       "type": "link",

@@ -1,36 +1,22 @@
 {
-  "summary": "Daytona's Startup Grid landing page advertises up to $100,000 in credits, but current pricing and the linked program terms state up to $50,000. The linked terms, last updated 5 June 2025, specify $10,000 upon acceptance and discretionary additional tranches up to $50,000 aggregate. The applicable cap and term version for new admissions remain unresolved; confirm with startupgrid@daytona.io rather than assuming either ceiling is guaranteed. Those linked terms describe privately held companies incorporated within five years, less than $15 million raised and fewer than 50 full-time equivalents at application. They require credit redemption within 12 months of issuance, internal business use only, and prohibit resale, sublicensing or third-party access using credits. Admission is discretionary, and no response time is guaranteed. The 12-month credit validity is not a campaign end date.",
+  "summary": "Daytona's Startup Grid gives eligible startups $10,000 in compute credits to start, and they can unlock up to $100,000 as they grow. The pricing page now states the same $100,000 maximum. The program page does not say what unlocks the extra credits, how long credits last, or the exact eligibility rules. The application form asks how much you have raised and accepts bootstrapped companies as an answer. The June 2025 program terms that this listing used to quote are no longer linked from the page. University and nonprofit labs have a separate grant of up to $50,000.",
   "claim_steps": [
-    "Open https://www.daytona.io/startups and read the linked Startup Grid terms, last updated 5 June 2025, before submitting an application.",
-    "Check the linked terms' eligibility: privately held company, incorporated no more than five years before application, less than $15 million raised, and fewer than 50 full-time equivalents.",
-    "Ask startupgrid@daytona.io which cap and term version apply to your application: the landing page advertises up to $100K, while pricing and linked terms state up to $50K aggregate. Additional tranches are discretionary, not guaranteed.",
-    "Complete the startup application form if eligible. Acceptance is discretionary; the linked terms describe rolling review and an endeavor to respond within ten business days, with no guaranteed response time.",
-    "If accepted, confirm the $10K initial credit and any additional tranches in writing and in your account. Under the linked terms, redeem credits within 12 months of issuance for internal business use only; do not resell, sublicense or provide third-party access using credits."
+    "Open https://www.daytona.com/startups and select Apply Now.",
+    "Complete the three-step form, starting with your startup name, website, contact details and main location.",
+    "If accepted, you start with $10K in credits. Ask Daytona what unlocks more and when the credits expire; the page does not say."
   ],
   "social_proof": [
     {
       "type": "link",
-      "url": "https://www.daytona.io/startups",
-      "title": "Daytona Startup Grid — marketing cap conflicts with pricing and linked terms",
-      "text": "Get up to $100k in Daytona credits for your startup."
+      "url": "https://www.daytona.com/startups",
+      "title": "Startup Grid | Daytona",
+      "text": "Start with $10K in compute credits and unlock more as you grow. ... Eligible startups start with $10K in credits, and can unlock up to $100K as they grow."
     },
     {
       "type": "link",
-      "url": "https://daytonaio.notion.site/Daytona-Startup-Grid-Terms-and-Conditions-20929a8a0d0180a3bfbbea74398babf0",
-      "title": "Linked Startup Grid terms — last updated 5 June 2025; cap applicability unresolved",
-      "text": "Upon acceptance, each Participant receives USD 10,000 in Credits. Additional tranches up to an aggregate USD 50,000 may be granted at Daytona’s sole discretion based on milestones that Daytona communicates in writing."
-    },
-    {
-      "type": "link",
-      "url": "https://daytonaio.notion.site/Daytona-Startup-Grid-Terms-and-Conditions-20929a8a0d0180a3bfbbea74398babf0",
-      "title": "Linked 2025 terms — credit validity and permitted use",
-      "text": "Credits are applied to the Participant’s Daytona account upon acceptance and must be redeemed within twelve (12) months of issuance. Credits may be used solely for the Participant’s internal business purposes in accordance with Daytona’s Terms of Service, Acceptable Use Policy, and any applicable regional regulations."
-    },
-    {
-      "type": "link",
-      "url": "https://www.daytona.io/pricing",
-      "title": "Daytona - Secure Infrastructure for Running AI-Generated Code",
-      "text": "Daytona supports startups with up to $50k in credits for free."
+      "url": "https://www.daytona.com/pricing",
+      "title": "Pricing | Daytona",
+      "text": "Daytona supports startups with up to $100k in credits for free."
     }
   ]
 }

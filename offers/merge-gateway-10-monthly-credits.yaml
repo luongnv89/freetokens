@@ -4,14 +4,19 @@
 # $10 in complimentary Credits monthly, issued on the 1st of each month."
 # Unverifiable 2026-11-10: https://www.merge.dev/pricing/gateway no longer mentions this free credit
 # ("Access all free LLMs - Start without a credit card"). Kept live; official silence is not an end notice.
+# Unconfirmed 2026-12-23 (#988): https://www.merge.dev/pricing/gateway and
+# https://docs.merge.dev/merge-gateway/cost/pricing.md mention no $10 monthly credit. The docs
+# list Free ("Nothing. Signup credit covers requests to the free model list, up to a daily request
+# cap") and Pro ("Vendor cost plus a 5% Merge fee, drawn from prepaid credit"). Kept live;
+# official silence is not an end notice.
 title: Merge Gateway — $10 in Free LLM Credits Every Month
 provider: Merge
 category: api_provider
-amount: "$10 in free LLM credits every month (Pro plan); unconfirmed: the official page no longer mentions it (rechecked 2026-11-10)"
+amount: "$10 in free LLM credits every month (Pro plan); unconfirmed: official pages no longer mention it and list a Free plan with an unstated signup credit for free models instead (rechecked 2026-12-23)"
 expiry_date: null
 source_url: https://www.merge.dev/pricing/gateway
 verified_date: 2026-11-04
 # Verification & sign-up tags (#97): checked against the official Merge pricing page.
 verification: social_proof
-review_status: verified
+review_status: to-be-verified
 signup: required

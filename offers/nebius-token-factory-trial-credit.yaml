@@ -7,10 +7,14 @@
 # or an official source confirms whether the $1 trial credit is still granted.
 # Unverifiable 2026-11-10: https://docs.tokenfactory.nebius.com/other-capabilities/billing-new no longer mentions this free credit
 # ("Setting up a billing account requires a bank card."). Kept live; official silence is not an end notice.
+# Unconfirmed 2026-12-23 (#988):
+# https://docs.tokenfactory.nebius.com/other-capabilities/billing-new still says only "Setting up
+# a billing account requires a bank card." and names no trial credit; llms-full.txt does not
+# either. Kept live; official silence is not an end notice.
 title: Nebius Token Factory $1 trial credit
 provider: Nebius Token Factory
 category: api_provider
-amount: "$1 credit for 30 days (bank card required to onboard); unconfirmed: the official page no longer mentions it (rechecked 2026-11-10)"
+amount: "$1 credit for 30 days (bank card required to onboard); unconfirmed: the official page no longer mentions it (rechecked 2026-12-23)"
 expiry_date: null
 source_url: https://docs.tokenfactory.nebius.com/other-capabilities/billing-new
 verified_date: 2026-09-30

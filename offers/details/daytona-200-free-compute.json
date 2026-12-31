@@ -1,28 +1,23 @@
 {
-  "summary": "Daytona includes $200 in free compute with its free trial, with no credit card required. Free-credit balances cannot be used for GPU sandboxes. Current pricing lists storage at $0.000108 per GiB/hour after the first 5 free GiB; this is a storage-pricing allowance, not extra cash credit.",
+  "summary": "Daytona gives personal organizations up to $200 in one-time free compute: $100 for adding a card and $100 for verifying your email. The earlier offer of $200 with no credit card is gone from the pricing page. Free credits cover every rate except GPUs, and usage is billed per second. They sit on the Starter plan ($0 a month plus compute), which allows 100 sandboxes at once and sessions of up to 24 hours.",
   "claim_steps": [
-    "Open Daytona pricing and choose the free trial.",
-    "Create a Daytona account; the official page says no credit card is required.",
-    "Use the $200 free compute balance on eligible non-GPU sandboxes."
+    "Open https://www.daytona.com/pricing and choose Start for Free.",
+    "Create a Daytona account with a personal organization; the page limits these credits to personal organizations.",
+    "Verify your email for $100 in free credits, and add a card for the other $100.",
+    "Use the credits on non-GPU sandboxes. With a card on file, watch your balance: usage beyond the free credits is paid."
   ],
   "social_proof": [
     {
       "type": "link",
-      "url": "https://www.daytona.io/pricing",
-      "title": "Daytona Pricing",
-      "text": "Use what you need, when you need it. $200 in free compute included. Sign up for a free trial — no credit card required. Storage GiB $0.000108/h. Price per GiB after first 5 free."
+      "url": "https://www.daytona.com/pricing",
+      "title": "Pricing | Daytona",
+      "text": "Personal organizations get $100 in free compute for adding a card and $100 for verifying email"
     },
     {
       "type": "link",
-      "url": "https://www.daytona.io/docs/billing",
-      "title": "Billing | Daytona",
-      "text": "Free credit balance: the amount of free credits; not available for GPU sandboxes. Daytona consumes free credits before paid credits."
-    },
-    {
-      "type": "link",
-      "url": "https://www.daytona.io/docs/en/billing/",
-      "title": "Billing | Daytona",
-      "text": "Free credit balance : the amount of free credits; not available for GPU sandboxes"
+      "url": "https://www.daytona.com/docs/billing",
+      "title": "Billing | Daytona docs",
+      "text": "Free credits: Used after the monthly Team credit and before paid credits, for every rate except GPUs"
     }
   ]
 }

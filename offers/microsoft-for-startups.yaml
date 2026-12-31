@@ -1,5 +1,9 @@
 # Verified 2026-10-06 against https://learn.microsoft.com/en-us/startups/benefits
 # "Eligible Investor Network-backed startups may unlock up to $200K in Startup credits and expanded support."
+# Account rule updated 2026-12-30 (#988): the application guide,
+# https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application (last updated
+# 2026-12-02), now asks for a "Valid Microsoft account (can either be a personal or organization
+# account)". The rule against work, school and company-domain accounts is gone.
 title: Microsoft for Startups — Up to $150K / $350K Azure
 provider: Microsoft
 category: startup_program

@@ -1,15 +1,16 @@
-# Current landing page advertises up to $100K: https://www.daytona.io/startups
-# Current pricing says up to $50K: https://www.daytona.io/pricing
-# Linked Startup Grid terms, last updated 5 June 2025, state $10K upon acceptance
-# and discretionary additional tranches up to $50K aggregate; applicability unresolved.
-# Terms: https://daytonaio.notion.site/Daytona-Startup-Grid-Terms-and-Conditions-20929a8a0d0180a3bfbbea74398babf0
-title: Daytona Startup Program — credit cap unresolved
+# Repointed 2026-12-30 (#988): https://www.daytona.io/startups now redirects to
+# https://www.daytona.com/startups: "Start with $10K in compute credits and unlock more as you grow."
+# and "Eligible startups start with $10K in credits, and can unlock up to $100K as they grow."
+# https://www.daytona.com/pricing now agrees: "Daytona supports startups with up to $100k in credits
+# for free." (its $50k line is for academic research). The old $50K conflict is gone, and the page no
+# longer links the June 2025 Startup Grid terms, so their eligibility rules are dropped.
+title: "Daytona Startup Program — $10K to Start, up to $100K"
 provider: Daytona
 category: startup_program
-amount: "$10K upon acceptance; landing page advertises up to $100K, while pricing and linked 2025 terms state up to $50K aggregate; additional credits discretionary and applicable cap unresolved"
+amount: "$10K in compute credits to start for eligible startups, with up to $100K unlocked as they grow; by application"
 expiry_date: null
-source_url: https://www.daytona.io/startups
-verified_date: 2026-12-28
+source_url: https://www.daytona.com/startups
+verified_date: 2026-12-30
 verification: social_proof
-review_status: to-be-verified
+review_status: under-review
 signup: required

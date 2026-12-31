@@ -6,15 +6,20 @@
 # including CPU, RAM, and billable storage usage where applicable.")
 # Free-tier quotas on the same page: 20 GB ephemeral storage per running
 # sandbox; 60 GB free persistent storage per account.
+# Unconfirmed 2026-12-23 (#988): https://docs.novita.ai/guides/sandbox-pricing no longer mentions
+# the $100 credit or the setup survey ("Each account includes one shared 60 GiB free allowance for
+# template and snapshot storage."); https://novita.ai/sandbox says "New accounts start on a free
+# tier; top up your balance to unlock the paid tier with more concurrent sandboxes and longer
+# sessions." Kept live; official silence is not an end notice.
 title: Novita Sandbox — $100 Credits
 provider: Novita AI
 category: api_provider
-amount: $100 promotional credits for eligible Agent Sandbox usage (CPU/RAM/storage) after account setup survey; 20 GB ephemeral + 60 GB persistent storage free-tier quotas also apply
+amount: "$100 promotional credits for Agent Sandbox usage after an account setup survey; unconfirmed: official pages no longer mention it, and list a free tier plus 60 GiB of free template and snapshot storage (rechecked 2026-12-23)"
 expiry_date: null
 # Overdue balances prevent new sandboxes, terminate running sandboxes and cause
 # data loss; monitor balance/vouchers and set low-balance alerts.
 source_url: https://docs.novita.ai/guides/sandbox-pricing
 verified_date: 2026-11-27
 verification: social_proof
-review_status: under-review
+review_status: to-be-verified
 signup: required

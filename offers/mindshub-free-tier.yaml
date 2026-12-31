@@ -1,10 +1,15 @@
 # Hunted 2026-10-13 by offer-hunter; verified against https://mindshub.ai/pricing
 # ("Free within fair use, in MindsHub Agents and through the API. Daily limits apply.")
-# Copy correction 2026-10-14: Air is for non-coding knowledge work; specific billing/Decisions docs publish Jev's launch-promotion limits separately from Air's unpublished weighted allowance.
+# Superseded 2026-12-23 (#988): https://www.mindshub.ai/pricing now says "MindsHub Air is free in MindsHub Agents within free-tier limits. The listed rates apply to API use and to usage beyond those limits." The earlier API and "non-coding" lines no longer apply.
 # Lead: https://pricingsaas.com/feed?dimension=ai-themes&category=credits
+# Recategorised 2026-12-23 (#988, Luong's decision) from api_provider to coding:
+# https://mindshub.ai/pricing: "Is the API free? No. Free covers your work in MindsHub Agents." /
+# "Free is for your work in MindsHub Agents. Calls made with an API key, from your own code or
+# from another agent, are paid from your balance at API rates. That includes calls to MindsHub
+# Air."
 title: MindsHub Free Tier — MindsHub Air
 provider: MindsHub
-category: api_provider
+category: coding
 amount: MindsHub Air free for everyday knowledge work in MindsHub Agents, within usage limits under the fair-use policy; no time limit or credit card required
 expiry_date: null
 source_url: https://mindshub.ai/pricing

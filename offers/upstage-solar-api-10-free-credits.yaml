@@ -4,13 +4,17 @@
 # Current API pricing: Solar Pro 2, Solar Pro 3 and Solar Mini end service on
 # 2026-10-30 (KST). This is a model sunset, not the signup grant's expiry.
 # The older guide quote remains evidence for the $10 signup grant.
+# Ended 2026-11-12 (#988): Upstage stopped giving new accounts the $10 welcome credit.
+# Source: https://console.upstage.ai/docs/resources/changelog, entry "November 12,
+# 2026", says "Sign-up welcome credit ended" and "New accounts no longer receive the $10 welcome
+# credit". expiry_date is that published date (it was 2026-12-24, the day a sweep noticed).
 title: Upstage Console — $10 Free Solar API Credits
 provider: Upstage
 category: api_provider
-amount: $10 in free credits automatically on Upstage Console signup to test Upstage APIs; use supported models such as Solar Pro 4 (Solar Pro 2 service ends 2026-10-30 KST, not grant expiry); credit-validity duration not published
-expiry_date: 2026-12-24
+amount: "$10 in free credits on Upstage Console signup to test Upstage APIs; ended for new accounts on 2026-11-12"
+expiry_date: 2026-11-12
 source_url: https://www.upstage.ai/blog/en/guide-1-upstage-console-api
-verified_date: 2026-12-24
+verified_date: 2026-12-26
 verification: social_proof
 review_status: under-review
 signup: required

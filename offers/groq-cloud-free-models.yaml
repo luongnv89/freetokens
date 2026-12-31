@@ -1,9 +1,12 @@
 # Checked 2026-10-04 against https://console.groq.com/docs/rate-limits
 # (Free Plan Limits list gpt-oss-120b and Qwen 3.8 27B; Qwen 3.6 is absent.)
+# Limits updated 2026-12-30 (#988): the Free Plan Limits table on the same page now reads
+# "openai/gpt-oss-120b 10 100 8K 200K" and "qwen/qwen3.8-27b 10 100 8K 200K" (RPM, RPD, TPM, TPD);
+# it was 30 RPM and 1K RPD.
 title: Groq Cloud Free (gpt-oss-120b, Qwen 3.8)
 provider: Groq
 category: api_provider
-amount: Free tier with gpt-oss-120b and Qwen 3.8 27B, rate-limited, no credit card
+amount: "Free tier with gpt-oss-120b and Qwen 3.8 27B at 10 requests a minute and 100 a day per model, no credit card"
 expiry_date: null
 source_url: https://console.groq.com/docs/rate-limits
 verified_date: 2026-12-31

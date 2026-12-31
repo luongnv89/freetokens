@@ -1,10 +1,11 @@
 {
-  "summary": "Firecrawl's Founding 100 ambassador program gives approved builders 500K free credits a year across Firecrawl and Firecrawl Alexandria (250K per 6-month term, released monthly while active), growing up to 1M a year based on performance. Active ambassadors qualify for monthly contests and rewards in cash, gear or bonus credits, and approved events get budget reimbursement. A separate affiliate program pays 25% of referred subscriptions for 12 months, then 15% ongoing, and ambassadors can stack it. Approval is required and applications are reviewed weekly. Ambassadors ship one public contribution every 30 days; credits are granted per 6-month term.",
+  "summary": "Firecrawl's Founding 100 ambassador program gives approved builders 500K free credits a year across Firecrawl and Firecrawl Alexandria (250K per 6-month term, released monthly while active), growing up to 1M a year based on performance. Active ambassadors qualify for monthly contests and rewards in cash, gear or bonus credits, and approved events get budget reimbursement. A separate affiliate program pays 25% of referred subscriptions for 12 months, then 15% ongoing, and ambassadors can stack it. Approval is required, and applications are reviewed in cohorts as spots open. To keep the monthly credits, ambassadors meet one monthly bar: 2 regular posts or demos, or 3 short posts or memes, or 1 event.",
   "claim_steps": [
     "Apply on firecrawl.dev/ambassadors with your Firecrawl email, X or GitHub profile, and what you want to build",
-    "Wait for selection: applications are reviewed weekly, with a reply within 5 days",
-    "Once accepted, ship one public contribution every 30 days (a repo, skill, guide, demo, or meetup) and drop it in the Ambassador channel for monthly review",
-    "Mention that Firecrawl provides your credits when sharing ambassador work, and disclose any paid bounty or affiliate link"
+    "Wait for selection: applications are reviewed in cohorts as spots open",
+    "Once accepted, join the private Slack and claim monthly credits from your 6-month grant with the codes shared there",
+    "Meet the monthly bar to keep credits active: 2 regular posts or demos, or 3 short posts or memes, or 1 event per month; share your work in the ambassador Slack",
+    "Disclose your Firecrawl Ambassador relationship where required"
   ],
   "social_proof": [
     {
@@ -18,7 +19,7 @@
       "type": "link",
       "url": "https://www.firecrawl.dev/ambassadors",
       "title": "Ambassadors | Firecrawl",
-      "text": "500K to 1M free credits per year ... Start with 500K credits/year (250K per 6-month term, released monthly while active) across Firecrawl and Firecrawl Alexandria. Grow up to 1M/year based on performance ... Active ambassadors qualify for recurring contests, standout quality spotlights, and Ambassador of the Month rewards in cash, gear, or bonus credits. ... We back approved events with budget reimbursement"
+      "text": "Start with 500K credits/year (250K per 6-month term, released monthly while active) across Firecrawl and Firecrawl Alexandria. Grow up to 1M/year based on performance ... Active ambassadors qualify for recurring contests, standout quality spotlights, and Ambassador of the Month rewards in cash, gear, or bonus credits. ... We back approved events with budget reimbursement ... Hit the monthly bar: 2 regular posts or demos, OR 3 short posts or memes, OR 1 event per month."
     },
     {
       "type": "link",
