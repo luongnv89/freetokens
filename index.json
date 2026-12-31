@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:04:39Z",
+  "generated_at": "2026-12-31T07:10:40Z",
   "count": 513,
   "active_count": 405,
   "expired_count": 108,
@@ -8290,21 +8290,6 @@
     },
     {
       "kind": "deal",
-      "slug": "leafyapp-pro",
-      "title": "LeafyApp Pro — Holiday sale",
-      "provider": "LeafyApp",
-      "category": "ai_tool_api",
-      "discount": "83% off the first year, or €1.50 for the first month (usually €6.99)",
-      "regular_price": "€59.99/year",
-      "deal_price": "€9.99 for the first year",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-31",
-      "source_url": "https://getleafyapp.com/pricing",
-      "verified_date": "2026-12-29",
-      "description": "Mac app that uses AI to explain a word in the sentence where you met it, including text inside images. Needs macOS 14 or later on Apple silicon, and is for personal, non-commercial use. Renews at €59.99 a year or €6.99 a month. Prices depend on your country; these are the euro prices. Looked-up text may be processed in China. The sale stops at 00:00 UTC on 1 January."
-    },
-    {
-      "kind": "deal",
       "slug": "luma-ai-plans",
       "title": "Luma AI plans — Christmas offer",
       "provider": "Luma AI",
@@ -8963,21 +8948,6 @@
     },
     {
       "kind": "deal",
-      "slug": "vois-studio-pro",
-      "title": "Vois Studio Pro — Holiday offer",
-      "provider": "Vois",
-      "category": "ai_tool_api",
-      "discount": "Vois Studio Pro for $15 a month, kept while subscribed",
-      "regular_price": "$49/month",
-      "deal_price": "$15/month",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-31",
-      "source_url": "https://vois.so/pricing",
-      "verified_date": "2026-12-24",
-      "description": "Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. The holiday price stays while the subscription continues."
-    },
-    {
-      "kind": "deal",
       "slug": "voxwrite-lifetime-saas",
       "title": "VoxWrite lifetime and subscription — Black Friday",
       "provider": "VoxWrite",
@@ -9215,6 +9185,20 @@
       "source_url": "https://www.topview.ai/pricing",
       "verified_date": "2026-12-30",
       "description": "AI video generator. One payment in USD by card, no auto-renewal, one offer per account. Covers Plus 1×, Ultra 1× and Ultra 5× ($2,499.95). Plus usually costs $216 a year and Ultra 1× $599.90, so the cuts are about 17% and 13%; the page's 58% and 71% are against monthly list prices. Plus can't be bought while a Pro, Business or Ultra plan is active. Buying Ultra stops auto-renewal of a current plan other than Ultra Annual. Taxes are calculated at checkout. A started period can't be refunded."
+    },
+    {
+      "kind": "deal",
+      "slug": "vois-studio-pro",
+      "title": "Vois Studio Pro — New Year offer",
+      "provider": "Vois",
+      "category": "ai_tool_api",
+      "discount": "Vois Studio Pro for $15 a month, kept while subscribed",
+      "deal_price": "$15/month",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://vois.so/pricing",
+      "verified_date": "2026-12-31",
+      "description": "Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. Needs an Apple Silicon Mac (macOS 12 or later) or Windows 10 or 11 (x64). The Omni voice engine works best with a graphics card and 16 GB of memory. You keep the $15 monthly price while subscribed. Yearly billing is $180, a standing price, not part of the offer. Payments are non-refundable except where the law requires it. Ends 1 January at 11:59 pm Pacific Time."
     },
     {
       "kind": "deal",
@@ -10756,6 +10740,21 @@
     },
     {
       "kind": "deal",
+      "slug": "upheal-ai-notes-ehr-pro",
+      "title": "Upheal AI Notes and EHR Pro — Scribe Switch Offer",
+      "provider": "Upheal",
+      "category": "ai_tool_api",
+      "discount": "50% off the first 12 months when you switch from another AI scribe",
+      "regular_price": "$39/month (AI Notes)",
+      "occasion": "other",
+      "start_date": "2026-12-17",
+      "expiry_date": "2027-01-10",
+      "source_url": "https://upheal.io/support/en/articles/19118926-scribe-switch-offer-terms",
+      "verified_date": "2026-12-30",
+      "description": "AI notes for therapists; EHR Pro is usually $99 a month. For solo clinicians and practices of up to 10 (2-10 go through sales) who pay for a standalone AI scribe and are not paying Upheal customers; a past paid plan must have ended before 1 December. Email a scribe invoice dated before 1 December to get a code by 10 January, and use it within 30 days or by the end of a trial. Base plan price only, one per clinician, not with other discounts. Renews at the standard price."
+    },
+    {
+      "kind": "deal",
       "slug": "vomo-ai-pro-yearly",
       "title": "VOMO Pro Yearly — Christmas Special",
       "provider": "VOMO AI",
@@ -10887,6 +10886,21 @@
       "source_url": "https://www.cutforge.ai/pricing",
       "verified_date": "2026-12-24",
       "description": "AI image, video and audio studio. First month of Starter $9.50, Plus $17.40 (then $29) and Ultra $51.35 (then $79), once per account without an active plan. Annual billing is up to 36% off instead. The sale ends 14 January at 3:59 PM EST."
+    },
+    {
+      "kind": "deal",
+      "slug": "leafyapp-pro",
+      "title": "LeafyApp Pro — Holiday sale",
+      "provider": "LeafyApp",
+      "category": "ai_tool_api",
+      "discount": "83% off the first year, or €1.50 for the first month (usually €6.99)",
+      "regular_price": "€59.99/year",
+      "deal_price": "€9.99 for the first year",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-14",
+      "source_url": "https://getleafyapp.com/pricing",
+      "verified_date": "2026-12-30",
+      "description": "Mac app that uses AI to explain a word in the sentence where you met it, including text inside images. Needs macOS 14 or later on Apple silicon, and is for personal, non-commercial use. Renews at €59.99 a year or €6.99 a month. Prices depend on your country; these are the euro prices. Looked-up text may be processed in China. The sale stops at 00:00 UTC on 15 January."
     },
     {
       "kind": "deal",
@@ -11030,17 +11044,16 @@
     {
       "kind": "deal",
       "slug": "crisp-video-pro",
-      "title": "Crisp Video Pro — 27% off until 31 January",
+      "title": "Crisp Video Pro — New Year sale, $9.99 until 31 January",
       "provider": "Crisp Video",
       "category": "ai_tool_api",
-      "discount": "27% off Pro, paid once",
-      "regular_price": "$19 one-time",
-      "deal_price": "$13.87 one-time",
-      "occasion": "other",
+      "discount": "Pro for $9.99, paid once ($29.99 after the sale)",
+      "deal_price": "$9.99 one-time",
+      "occasion": "christmas_new_year",
       "expiry_date": "2027-01-31",
       "source_url": "https://crispvideo.app/",
-      "verified_date": "2026-12-25",
-      "description": "Offline AI video enhancer (restore, denoise, 4K upscale), made by Kerr & Company. Needs a Mac with an M1 chip or later and macOS 14 or later, or Windows 10 or 11 (64-bit). On Windows, AI upscaling needs Vulkan graphics."
+      "verified_date": "2026-12-30",
+      "description": "Offline AI video enhancer (restore, denoise, 4K upscale), made by Kerr & Company. The page says Pro costs $29.99 after the sale; on 25 December it still gave $19 as the usual price. One key works on up to 3 computers. Needs a Mac with an M1 chip or later and macOS 14 or later, or Windows 10 or 11 (64-bit). On Windows, AI upscaling needs Vulkan graphics. Refund within 30 days. Any local tax is shown at checkout."
     },
     {
       "kind": "deal",
@@ -11090,17 +11103,17 @@
     {
       "kind": "deal",
       "slug": "outlier-pro",
-      "title": "Outlier Pro — 27% off until 31 January",
+      "title": "Outlier Pro — New Year sale, $16.99 until 31 January",
       "provider": "Outlier",
       "category": "ai_tool_api",
-      "discount": "27% off Pro",
+      "discount": "Pro for $16.99 instead of $39, paid once",
       "regular_price": "$39 one-time",
-      "deal_price": "$28.47 one-time",
-      "occasion": "other",
+      "deal_price": "$16.99 one-time",
+      "occasion": "christmas_new_year",
       "expiry_date": "2027-01-31",
       "source_url": "https://outlier.host/",
-      "verified_date": "2026-12-25",
-      "description": "Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs."
+      "verified_date": "2026-12-30",
+      "description": "Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). The bigger Pro models need 24 GB of memory or more. A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs. Refund within 30 days. Any local tax is shown at checkout."
     },
     {
       "kind": "deal",
@@ -11132,6 +11145,22 @@
       "source_url": "https://scifig.ai/pricing",
       "verified_date": "2026-12-31",
       "description": "AI scientific figure generator. First year is $80 Starter, $201.60 Plus or $288 Pro, then the regular $100, $252 or $360. The 52% compares Pro with twelve monthly payments. The 20% cut covers upgrades, credit packs and monthly plans, which also renew at full price. Not combinable with the education discount. Tax may apply. Refunds only within 7 days, if at most 10% of one month's credits (or of the pack) and no published figures were used; 90% is returned. Ends 31 January, Pacific Time."
+    },
+    {
+      "kind": "deal",
+      "slug": "unifab-all-in-one",
+      "title": "UniFab All-In-One — New Year sale",
+      "provider": "UniFab",
+      "category": "ai_tool_api",
+      "discount": "36% off All-In-One for Windows, 28% off the Mac version",
+      "regular_price": "$499.99 lifetime licence (Windows)",
+      "deal_price": "$319.99 lifetime licence (Windows)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-30",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://www.unifab.ai/promotion.htm",
+      "verified_date": "2026-12-30",
+      "description": "Lifetime licence for a 30-in-1 AI video enhancer suite for Windows, up to 5 computers. FabCloud tools use up credits; 4,000 come with Windows, more cost extra. The Mac version is a separate licence with fewer tools and no credits listed, $229.99 instead of $319.99. Untick two paid extras at checkout ($9.99 and $99). A $30 Amazon gift card follows 30 days later. Christmas had the same 36% off. Refunds within 14 days only in certain cases, not for a change of mind. Ends 16:00 UTC on 31 January."
     },
     {
       "kind": "deal",

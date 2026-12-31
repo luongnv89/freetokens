@@ -1,12 +1,12 @@
-# Verified 2026-12-25 against https://outlier.host/ ("27% off, only $28.47 until January 31. Then $39." / "On Windows, Pro adds web search, projects and memory across chats. The bigger models need a Mac."). This replaces the 50% sale that ended on 24 December.
-title: Outlier Pro — 27% off until 31 January
+# Verified 2026-12-30 against https://outlier.host/ ("Only $16.99 until January 31. Then $39." / "On Windows, Pro runs Nano and Lite only and adds web search, projects and memory across chats. The bigger models need a Mac."). The sale script on the page names the end "January 31 at midnight Eastern" (2027-02-01T04:59:59Z). This replaces the 27% cut ($28.47) listed on 25 December. Refund terms from https://outlier.host/terms.
+title: Outlier Pro — New Year sale, $16.99 until 31 January
 provider: Outlier
 category: ai_tool_api
-discount: 27% off Pro
+discount: Pro for $16.99 instead of $39, paid once
 regular_price: $39 one-time
-deal_price: $28.47 one-time
-occasion: other
+deal_price: $16.99 one-time
+occasion: christmas_new_year
 expiry_date: 2027-01-31
 source_url: https://outlier.host/
-verified_date: 2026-12-25
-description: Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs.
+verified_date: 2026-12-30
+description: Local AI chat app and offline coding assistant for Macs (M1 or newer, macOS 15 or later). The bigger Pro models need 24 GB of memory or more. A Windows version runs only the Nano and Lite models, without the coding assistant. One licence covers up to 3 Macs or PCs. Refund within 30 days. Any local tax is shown at checkout.
