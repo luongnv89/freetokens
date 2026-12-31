@@ -1,5 +1,5 @@
 {
-  "summary": "InstaBox (cloud computers for AI agents, run by InsForge AI, Inc.) gives accepted ambassadors at least $100 a month in compute credits and a private Discord channel with the team. Everyone starts at the Builder tier: $100 a month for 1 contribution per 30 days; monthly totals include $20 in Pro credits. Contributor and Mentor also get $100, Lead gets $200 after 6 active months, and Fellow gets $500 after 12 active months plus an invitation. If a project needs more, the team can approve up to $1,000 a month in total compute credits after reviewing it; that total includes the regular allowance. Contributions can be a runnable project with setup instructions shared privately with the team, a tutorial, a demo video or a workshop recap. Social media posts are optional, and there is no follower minimum or sales target. The first contribution is due within 30 days of joining; after a missed target you have seven days from a reminder to catch up. Ambassadors also earn 25% of each referral's eligible paid usage for 12 months, with a 30-day hold on commissions. You can stay in other ambassador programs. The application form, hosted by Dub, requires a website or social media channel. Disclose compute credits and referral earnings when posting. InstaBox's privacy policy says it does not use customer data to train machine learning models.",
+  "summary": "InstaBox (cloud computers for AI agents, run by InsForge AI, Inc.) gives accepted ambassadors at least $100 a month in compute credits and a private Discord channel with the team. Everyone starts at the Builder tier: $100 a month for 1 contribution per 30 days; monthly totals include $20 in Pro credits. Contributor and Mentor also get $100, Lead gets $200 after 6 active months, and Fellow gets $500 after 12 active months plus an invitation. If a project needs more, the team can approve up to $1,000 a month in total compute credits after reviewing it; that total includes the regular allowance. Contributions can be a runnable project with setup instructions shared privately with the team, a tutorial, a demo video or a workshop recap. Social media posts are optional, and there is no follower minimum or sales target. The first contribution is due within 30 days of joining; after a missed target you have seven days from a reminder to catch up. Ambassadors also earn 25% of each referral's eligible paid usage for 12 months, with a 30-day hold on commissions. You can stay in other ambassador programs. The application form, hosted by Dub, requires a website or social media channel. Disclose compute credits and referral earnings when posting. InstaBox's privacy policy says it does not use customer data to train machine learning models. A new InstaBox account on the Free plan must add a card before it can create a machine; the card is not charged, and one card works for one account. Paid workspaces do not need this step.",
   "claim_steps": [
     "Apply on the Dub form linked from the official page, describing what you would build on InstaBox and who would use it.",
     "After approval, check Dub Messages for your Discord invite, which works once for 24 hours.",
@@ -24,6 +24,12 @@
       "url": "https://instabox.sh/privacy",
       "title": "Privacy Policy · InstaBox",
       "text": "We do not use Customer Data to train machine learning models."
+    },
+    {
+      "type": "link",
+      "url": "https://instabox.sh/pricing",
+      "title": "Pricing · InstaBox",
+      "text": "Free needs a card to keep spam accounts out. It is not charged."
     },
     {
       "type": "x",
