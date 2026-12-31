@@ -1,12 +1,13 @@
-# Verified 2026-12-19 against https://loraai.me/christmas ("Pro and Premium annual are 30% off the first year: $83.99 and $139.99." / "December 19, 2026 at 00:00 through December 28 at 23:59 Beijing time (UTC+8).")
-title: LoraAI Pro and Premium annual — Christmas sale
+# Verified 2026-12-31 against https://loraai.me/new-year ("Pro, Premium, and Studio annual plans are 30% off the first year: $83.99, $139.99, and $230.99." / "Pro then renews at $19.99/month or $119.99/year" / "December 31, 2026 at 00:00 through January 5, 2027 at 23:59 Beijing time (UTC+8)."). This follows the Christmas sale that ended on 28 December; Studio is now included. Refund terms from https://loraai.me/terms.
+title: LoraAI annual plans — New Year 2027 sale
 provider: LoraAI
 category: ai_tool_api
-discount: 30% off the first year of Pro and Premium annual
-deal_price: $83.99 first year (Pro annual)
+discount: 30% off the first year of Pro, Premium and Studio annual
+regular_price: $119.99/year (Pro)
+deal_price: $83.99 first year (Pro)
 occasion: christmas_new_year
-start_date: 2026-12-19
-expiry_date: 2026-12-28
-source_url: https://loraai.me/christmas
-verified_date: 2026-12-19
-description: AI image and video generator. Premium annual is $139.99 for the first year. Monthly plans are 20% off the first month and one-time packs are 20% off during the sale.
+start_date: 2026-12-31
+expiry_date: 2027-01-05
+source_url: https://loraai.me/new-year
+verified_date: 2026-12-31
+description: AI image and video generator with LoRA training. Premium is $139.99 and Studio $230.99 for the first year, then $199.99 and $329.99. Monthly plans are 20% off the first month and one-time packs 20% off. New subscriptions only; it cannot be combined with the new-user annual offer or other discounts. Refunds only within 7 days and with fewer than 50 credits used. Ends 23:59 Beijing time.

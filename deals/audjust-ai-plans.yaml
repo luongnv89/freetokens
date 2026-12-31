@@ -1,12 +1,13 @@
-# Verified 2026-12-18 against https://audjust.ai/pricing ("Christmas 2026 Make room for your next year of music. Annual plans: 30% off the first year, paid upfront. Monthly plans: 20% off the first month. Renewals return to the regular price." / "Ends Dec 28, 2026 at 23:59 Beijing time (UTC+8)")
-title: Audjust AI plans — Christmas 2026
+# Verified 2026-12-31 against https://audjust.ai/new-year ("Annual plans: 30% off the first year, paid upfront. Monthly plans: 20% off the first month. Renewals return to the regular price." / "$84 for the first year, then $120/year. Applicable taxes extra." / "December 31, 2026 at 00:00 through January 4, 2027 at 23:59 Beijing time (UTC+8)."). Same cuts as the Christmas sale that ended on 28 December. Refund terms from https://audjust.ai/refund-policy.
+title: Audjust AI plans — New Year 2027
 provider: Audjust AI
 category: ai_tool_api
 discount: 30% off the first year (annual) or 20% off the first month (monthly)
-regular_price: Lite $120/year
-deal_price: Lite $84 first year
+regular_price: $120/year (Lite)
+deal_price: $84 first year (Lite)
 occasion: christmas_new_year
-expiry_date: 2026-12-28
-source_url: https://audjust.ai/pricing
-verified_date: 2026-12-18
-description: AI audio tool for music generation, editing, looping and song extension. Pro is $210 for the first year instead of $300; applied automatically.
+start_date: 2026-12-31
+expiry_date: 2027-01-04
+source_url: https://audjust.ai/new-year
+verified_date: 2026-12-31
+description: AI audio tool for music generation, editing, looping and song extension. Pro is $210 for the first year instead of $300, or $28 for the first month instead of $35. For new checkouts through Creem or DodoPayments; it does not change a running subscription, and credit packs are excluded. Plans renew at the regular price and taxes are extra. Refunds are limited once credits are delivered. Ends 23:59 Beijing time.

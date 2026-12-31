@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:04:39Z",
+  "generated_at": "2026-12-31T10:14:56Z",
   "count": 513,
   "active_count": 405,
   "expired_count": 108,
@@ -8423,6 +8423,21 @@
     },
     {
       "kind": "deal",
+      "slug": "on1-photo-raw-max",
+      "title": "ON1 Photo RAW MAX 2027 — Holiday Special",
+      "provider": "ON1",
+      "category": "ai_tool_api",
+      "discount": "Save up to 35%",
+      "regular_price": "$169.99 one-time",
+      "deal_price": "$129.99 one-time",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2026-12-31",
+      "source_url": "https://www.on1.com/products/photo-raw/",
+      "verified_date": "2026-12-31",
+      "description": "Raw photo editor for Mac and Windows with AI tools; MAX adds Restore AI and the AI Culling Assistant. Photo RAW 2027 is also on holiday pricing. New purchases only at these prices; owners of an ON1 product sign in for their upgrade price. One-time purchase for version 2027, with a 30-day money-back guarantee."
+    },
+    {
+      "kind": "deal",
       "slug": "openart-annual-plans",
       "title": "OpenArt annual plans — Holiday Sale",
       "provider": "OpenArt",
@@ -9126,6 +9141,19 @@
     },
     {
       "kind": "deal",
+      "slug": "invideo-ai-plans",
+      "title": "InVideo AI plans — Christmas sale",
+      "provider": "InVideo",
+      "category": "ai_tool_api",
+      "discount": "Up to 75% off (annual plans)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://invideo.io/pricing",
+      "verified_date": "2026-12-31",
+      "description": "AI video creation platform. The sale is the 75% off the first year of Max annual plans, in every credit size. After that year Max renews at the full yearly price. The 50% shown on Starter and Plus annual is their usual annual discount, not part of the sale. Refunds only within 24 hours of purchase and before any credits or premium features are used."
+    },
+    {
+      "kind": "deal",
       "slug": "orylia-annual-plans",
       "title": "Orylia annual plans — Christmas offer",
       "provider": "Orylia",
@@ -9688,22 +9716,6 @@
     },
     {
       "kind": "deal",
-      "slug": "loraai-pro-holiday-packs",
-      "title": "Lora AI Image Generator (loraai.pro) — Holiday Offer",
-      "provider": "LoraAI.pro",
-      "category": "ai_tool_api",
-      "discount": "20% off one-time credit packs or your first month",
-      "regular_price": "$24.90/month (Starter)",
-      "deal_price": "$19.92 first month (Starter)",
-      "occasion": "christmas_new_year",
-      "start_date": "2026-12-20",
-      "expiry_date": "2027-01-03",
-      "source_url": "https://www.loraai.pro/holiday-sale",
-      "verified_date": "2026-12-23",
-      "description": "AI image generator with online LoRA training. Pro is $39.92 for the first month instead of $49.90; 260 credits are $11.99 and 500 credits $23.92, once per account per pack. The first-month price is for a first-ever paid subscription. Annual plans are not discounted."
-    },
-    {
-      "kind": "deal",
       "slug": "piclumen-annual-plans",
       "title": "PicLumen plans — Christmas Sale",
       "provider": "PicLumen",
@@ -9903,6 +9915,22 @@
       "source_url": "https://www.yomu.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI academic writing assistant for papers and essays."
+    },
+    {
+      "kind": "deal",
+      "slug": "audjust-ai-plans",
+      "title": "Audjust AI plans — New Year 2027",
+      "provider": "Audjust AI",
+      "category": "ai_tool_api",
+      "discount": "30% off the first year (annual) or 20% off the first month (monthly)",
+      "regular_price": "$120/year (Lite)",
+      "deal_price": "$84 first year (Lite)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-31",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://audjust.ai/new-year",
+      "verified_date": "2026-12-31",
+      "description": "AI audio tool for music generation, editing, looping and song extension. Pro is $210 for the first year instead of $300, or $28 for the first month instead of $35. For new checkouts through Creem or DodoPayments; it does not change a running subscription, and credit packs are excluded. Plans renew at the regular price and taxes are extra. Refunds are limited once credits are delivered. Ends 23:59 Beijing time."
     },
     {
       "kind": "deal",
@@ -10214,6 +10242,22 @@
     },
     {
       "kind": "deal",
+      "slug": "loraai-pro-premium-annual",
+      "title": "LoraAI annual plans — New Year 2027 sale",
+      "provider": "LoraAI",
+      "category": "ai_tool_api",
+      "discount": "30% off the first year of Pro, Premium and Studio annual",
+      "regular_price": "$119.99/year (Pro)",
+      "deal_price": "$83.99 first year (Pro)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-31",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://loraai.me/new-year",
+      "verified_date": "2026-12-31",
+      "description": "AI image and video generator with LoRA training. Premium is $139.99 and Studio $230.99 for the first year, then $199.99 and $329.99. Monthly plans are 20% off the first month and one-time packs 20% off. New subscriptions only; it cannot be combined with the new-user annual offer or other discounts. Refunds only within 7 days and with fewer than 50 credits used. Ends 23:59 Beijing time."
+    },
+    {
+      "kind": "deal",
       "slug": "rightblogger-annual-plans",
       "title": "RightBlogger annual plans — New Year sale",
       "provider": "RightBlogger",
@@ -10462,6 +10506,22 @@
       "source_url": "https://hyper3d.ai/pricing",
       "verified_date": "2026-12-18",
       "description": "Rodin AI text- and image-to-3D generator. The page does not list which plans and billing periods get the 50%."
+    },
+    {
+      "kind": "deal",
+      "slug": "loraai-pro-holiday-packs",
+      "title": "Lora AI Image Generator (loraai.pro) — New Year 2027 Sale",
+      "provider": "LoraAI.pro",
+      "category": "ai_tool_api",
+      "discount": "20% off one-time credit packs or your first month",
+      "regular_price": "$24.90/month (Starter)",
+      "deal_price": "$19.92 first month (Starter)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-20",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://www.loraai.pro/holiday-sale",
+      "verified_date": "2026-12-31",
+      "description": "AI image generator with online LoRA training. Pro is $39.92 for the first month instead of $49.90, Studio $79.92 instead of $99.90. Credit packs are $23.92 (500), $47.92 (1,100) and $79.92 (2,000), once per account per pack. The first-month price is for a first-ever paid subscription and renews at the regular price. Annual plans get no extra cut. Sales are generally final once credits are delivered. Ends 23:59 (UTC+8)."
     },
     {
       "kind": "deal",
@@ -11041,6 +11101,21 @@
       "source_url": "https://crispvideo.app/",
       "verified_date": "2026-12-25",
       "description": "Offline AI video enhancer (restore, denoise, 4K upscale), made by Kerr & Company. Needs a Mac with an M1 chip or later and macOS 14 or later, or Windows 10 or 11 (64-bit). On Windows, AI upscaling needs Vulkan graphics."
+    },
+    {
+      "kind": "deal",
+      "slug": "gradium-monthly-plans",
+      "title": "Gradium voice API plans — New Year promotion",
+      "provider": "Gradium",
+      "category": "ai_tool_api",
+      "discount": "50% off your first month when you upgrade",
+      "regular_price": "$9/month (XS)",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-30",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://gradium.ai/pricing",
+      "verified_date": "2026-12-31",
+      "description": "Text-to-speech and speech-to-text API, in a joint promotion with LiveKit. Usual monthly prices are $9 (XS), $39 (S), $299 (M) and $800 (L). Use the Claim offer link and check the discount shows before paying; the page does not say which plans or existing customers qualify. Plans renew at the regular price; the terms ask for 10 days' notice to stop a monthly plan and give no refund for part-used periods."
     },
     {
       "kind": "deal",

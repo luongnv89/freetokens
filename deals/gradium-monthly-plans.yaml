@@ -1,0 +1,12 @@
+# Verified 2026-12-31 against https://gradium.ai/pricing ("Joint LiveKit × Gradium New Year promotion · Upgrade your plan by January 31 to get 50% off your first month."). The page script shows the banner from 2026-12-30T00:00:00Z until 2027-02-01T00:00:00Z. Monthly list prices on the page: XS $9, S $39, M $299, L $800. The half prices are not printed, so none is given. Notice and refund rules from https://gradium.ai/terms-of-service (4.1 and 4.4).
+title: Gradium voice API plans — New Year promotion
+provider: Gradium
+category: ai_tool_api
+discount: 50% off your first month when you upgrade
+regular_price: $9/month (XS)
+occasion: christmas_new_year
+start_date: 2026-12-30
+expiry_date: 2027-01-31
+source_url: https://gradium.ai/pricing
+verified_date: 2026-12-31
+description: Text-to-speech and speech-to-text API, in a joint promotion with LiveKit. Usual monthly prices are $9 (XS), $39 (S), $299 (M) and $800 (L). Use the Claim offer link and check the discount shows before paying; the page does not say which plans or existing customers qualify. Plans renew at the regular price; the terms ask for 10 days' notice to stop a monthly plan and give no refund for part-used periods.
