@@ -1,0 +1,29 @@
+{
+  "summary": "Pruna's Build Program gives staged credits to teams researching and building AI products on its hosted models. Stage 0 is $20 in free credits and needs billing information. Stage 1 is $300, after Pruna accepts the project and the $20 is used. Stage 2 adds $900 after $900 of usage within 60 days of unlocking Stage 1. Stage 3 adds $2,700 after $2,700 of usage within 90 days of unlocking Stage 2. The page puts the total at up to $3,900. Credits expire after 60–90 days per stage and unused credits are lost. A payment method is required; the FAQ says you are only charged if you exceed the credits. The page says both 'No waiting' and that applications are reviewed monthly, during the third week of each month. You do not need to be incorporated. The program is designed for new projects; existing customers are asked to reach out. It is for real applications, not bulk generation, and Pruna may review usage. Terms: Pruna does not use Customer Data to train AI models; it may use a customer's name and logo as a reference by default, with an opt-out by contacting them; outputs may not be used to train or improve any AI model without written consent; people in countries under comprehensive U.S., EU or UN sanctions may not use the service.",
+  "claim_steps": [
+    "Sign up for Pruna and add a payment method to get the $20 free credits",
+    "Apply through the 'Apply in 2 minutes' link on the program page",
+    "Use the initial $20; once your project is accepted you receive the $300 Stage 1 credits",
+    "Reach the usage thresholds within the time windows to unlock later stages"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.pruna.ai/blog/pruna-build-program",
+      "title": "Introducing the Pruna Build Program - Pruna AI",
+      "text": "Stage 0 — Try Pruna $20 Join w/ billing information Stage 1 — Get Started $300 Use the initial $20 free credits Self-serve Stage 2 — Build +$900 • Spend $900 usage within 60 days after unlocking stage 1 Private Chat Stage 3 — Scale +$2700 • $2700 usage within 90 days after unlocking stage 2 Priority support + featuring opportunities"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.api.pruna.ai/terms",
+      "title": "Terms of Service | Developer Portal",
+      "text": "Pruna may use Customer's name and logo as a commercial reference by default. Customers may opt-out at any time by contacting us."
+    },
+    {
+      "type": "link",
+      "url": "https://www.pruna.ai/contact",
+      "title": "Contact Pruna AI",
+      "text": "Contact our team to learn how our performance models can fit your use case or to find out more about the Pruna Builder Program."
+    }
+  ]
+}

@@ -1,11 +1,12 @@
-# Verified 2026-11-28 against https://kveeky.com/pricing/ ("35% off your first payment on any plan" / "Applied for you at checkout. Ends December 15, 2026.")
-title: Kveeky plans — Black Friday
+# Verified 2026-12-31 against https://kveeky.com/pricing/ ("New Year offer ends January 31 Basic $2 first month $9.00 Then $9.00/month. Cancel anytime." / "Until January 31, new customers pay $2 for their first month of Basic on monthly billing (the New Year offer)." / "The discount is applied for you at checkout, once per customer; it does not apply to yearly billing or to other plans."). The page data ends the offer at 2027-01-31T23:59:00-08:00. Refund terms from https://kveeky.com/terms/. This replaces the ended Black Friday sale.
+title: Kveeky Basic monthly — New Year offer
 provider: Kveeky
 category: ai_tool_api
-discount: 35% off your first payment on any plan
-promo_code: BF2026
-occasion: black_friday
-expiry_date: 2026-12-15
+discount: $2 for the first month of Basic, then $9 a month
+regular_price: $9/month (Basic)
+deal_price: $2 first month (Basic)
+occasion: christmas_new_year
+expiry_date: 2027-01-31
 source_url: https://kveeky.com/pricing/
-verified_date: 2026-11-28
-description: AI voiceover and text-to-speech with voice cloning. First payment only.
+verified_date: 2026-12-31
+description: AI voiceover and text-to-speech with 700+ voices and voice cloning. Basic has 75,000 credits a month, about 100 minutes of audio. New customers only, once each, on monthly billing; yearly billing and other plans are not reduced. Applied at checkout, no code needed. From the second month the card is charged $9 a month until you cancel. Kveeky does not give refunds. Tax is extra.

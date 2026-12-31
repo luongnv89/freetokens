@@ -1,0 +1,23 @@
+{
+  "summary": "TinyFish for Startups is a reviewed program for teams building on TinyFish's web APIs. Tier 1 is for independent teams that are not in an accelerator or backed by investors and are still pre-production: $100 in the wallet every month for 6 months (no rollover), 4x TinySearch and TinyFetch rate limits for 6 months, and 50 concurrent TinyAgent and TinyBrowser runs. Tier 2 is for startups backed by an accelerator, VC or angels, with proof: $500 in the wallet to start, 4x limits for a year, and 50% off TinyAgent and TinyBrowser for 24 months. Wallet credits pay for TinyAgent, TinyBrowser and TinyMonitor; TinySearch and TinyFetch are already free for everyone at lower limits. The 'up to $7,000' and 'up to $12,000' values are estimates that assume full use of the 4x limits. Approval is not guaranteed; applications are reviewed in weekly batches. One application per company, and a verified business email domain is required. Credits are non-transferable, have no cash value and expire at the end of the window. TinyFish may update or end the program at any time. The application form asks you to agree that TinyFish may display your company name and logo; the general terms let you opt out of that by written notice. The terms also let TinyFish use Customer Data to train and improve its AI models. Users must be at least 18 and not in a country or region subject to comprehensive U.S. sanctions.",
+  "claim_steps": [
+    "Sign up for a TinyFish account",
+    "Open the startups page and click Apply now",
+    "Pick Tier 1 or Tier 2; Tier 2 needs proof such as a batch page, program profile or funding news",
+    "Apply with a verified business email domain and wait for the weekly review; the answer comes by email"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.tinyfish.ai/startups",
+      "title": "TinyFish for Startups. Up to $12,000 in value to build on the live web.",
+      "text": "Value estimates assume full use of the 4x TinySearch and TinyFetch rate limits for each tier's window: up to $7,000 for Tier 1 (including $600 in wallet credits) and up to $12,000 for Tier 2. Actual value depends on your usage. One application per company, one tier at a time. A verified business email domain is required. Credits are non-transferable, can't be resold, have no cash value, and expire at the end of the window."
+    },
+    {
+      "type": "link",
+      "url": "https://www.tinyfish.ai/terms",
+      "title": "TinyFish Terms of Service",
+      "text": "(d) train, fine-tune, evaluate, and improve Tiny Fish's artificial intelligence and machine learning models, subject to commercially reasonable safeguards designed to prevent the disclosure of your confidential information to other customers"
+    }
+  ]
+}

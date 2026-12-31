@@ -1,0 +1,13 @@
+# Verified 2026-12-31 against https://getmcp.com/pricing/ ("Holiday sale, until 3 January HAPPYHOLIDAY26 is applied at checkout Pick a yearly plan below and the discount is already in your cart. It stays on every renewal: Pro 25%, Agency 40%, Unlimited 50%." / "Pro $49 per year"). The checkout shows Pro at "$49.00 $36.75 per year until canceled". The site's countdown ends at the end of 3 January, UTC. Refund terms from https://getmcp.com/refund-policy/.
+title: GetMCP yearly plans — Holiday sale
+provider: GetMCP
+category: ai_tool_api
+discount: 25% off Pro, 40% off Agency, 50% off Unlimited, renewals included
+regular_price: $49/year (Pro)
+deal_price: $36.75/year (Pro)
+promo_code: HAPPYHOLIDAY26
+occasion: christmas_new_year
+expiry_date: 2027-01-03
+source_url: https://getmcp.com/pricing/
+verified_date: 2026-12-31
+description: Self-hosted builder that turns an API into an MCP server for Claude, ChatGPT, Cursor and other AI clients, on WordPress or as a standalone app. You run it on your own server. Usual yearly prices are $49 for Pro (1 site), $149 for Agency (25 sites) and $499 for Unlimited. The plan buttons add the code to the cart. Plans renew each year at the sale price until canceled. Refunds within 30 days of the first payment, not on renewals.
