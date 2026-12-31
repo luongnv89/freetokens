@@ -1,0 +1,13 @@
+# Verified 2026-12-31 against https://ofox.ai/models/bytedance/seedance-2.6-flash ("Launch offer -15% Dec 24, 2026 – Jan 31, 2027 ( UTC+8 )" / "720p $4.50 $3.825" / "Outside the offer period, prices are 105% of the list price.") and https://ofox.ai/deals ("− 15 % Ends 31 Jan, 23:59 GMT+8" / "Seedance 2.6 Flash · Standard"). Refund terms from https://ofox.ai/terms-of-service, section 5.
+title: Seedance 2.6 Flash API on Ofox — launch offer
+provider: Ofox
+category: ai_tool_api
+discount: 15% off Seedance 2.6 Flash list prices
+regular_price: $4.50 per 1M tokens (720p text to video)
+deal_price: $3.825 per 1M tokens
+occasion: other
+start_date: 2026-12-24
+expiry_date: 2027-01-31
+source_url: https://ofox.ai/models/bytedance/seedance-2.6-flash
+verified_date: 2026-12-31
+description: Pay-as-you-go API for ByteDance's fast video model, on the Standard route. Text to video costs $4.25 at 480p and $3.40 at 1080p per million tokens; video to video is 15% off too. The cut is measured from the list price; after the offer Ofox charges 105% of list. Billed by tokens, which grow with length and resolution. Top-ups are refundable only within 24 hours if unused, less payment fees. Ends 31 Jan, 23:59 UTC+8.

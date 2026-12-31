@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:38:42Z",
+  "generated_at": "2026-12-31T18:15:39Z",
   "count": 513,
   "active_count": 405,
   "expired_count": 108,
@@ -9053,18 +9053,18 @@
     {
       "kind": "deal",
       "slug": "builditomi-plans",
-      "title": "BuildItOmi plans — 2027 for two",
+      "title": "BuildItOmi plans — 2027 and 2028",
       "provider": "BuildItOmi",
       "category": "ai_subscription",
       "discount": "90% off every plan, paid once for a month or a year (team seats: one month)",
       "regular_price": "$200/year (Plus)",
-      "deal_price": "$20 for one year (Plus)",
+      "deal_price": "$20 for one year, plus a 2nd (Plus)",
       "occasion": "christmas_new_year",
       "start_date": "2026-12-26",
       "expiry_date": "2027-01-01",
       "source_url": "https://builditomi.com/one-plan",
-      "verified_date": "2026-12-28",
-      "description": "One plan for a coding agent, a work assistant, a browser agent and AI teammates. One month of Plus is $2 instead of $20. Individual plans bring a second plan of the same length, for you or a friend, to start by 31 Dec 2027; group and team purchases do not. Team seats start at 2. Already paying monthly? Buy it as a present, stop your current plan's renewal, and open it when your month ends. Sale plans do not renew. Payments are final, with no refunds. India adds 18% GST. Ends 1 Jan, 12:00 UTC."
+      "verified_date": "2026-12-31",
+      "description": "Coding agent, work assistant, browser agent and AI teammates in one plan. A plan for one person brings a second of the same length, for you or a friend, and a link for five others to start Plus; start all by 31 Dec 2027. Group years count twice; group months and team seats (from 2) count once. Paying monthly? Buy it as a present, stop your plan's renewal, open it when your month ends. No renewal, no refunds. India adds 18% GST. Ends 1 Jan, 12:00 UTC."
     },
     {
       "kind": "deal",
@@ -10572,6 +10572,21 @@
     },
     {
       "kind": "deal",
+      "slug": "vizera-annual-plans",
+      "title": "Vizera annual plans — Christmas offer",
+      "provider": "Vizera",
+      "category": "ai_tool_api",
+      "discount": "50% off the first year of annual plans, ordered by invoice",
+      "regular_price": "CHF 1,440/year (Basic)",
+      "deal_price": "CHF 720 first year (Basic)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://www.vizera.ai/en/pricing",
+      "verified_date": "2026-12-31",
+      "description": "AI architecture and interior images from sketches, plans and 3D models. Pro is CHF 1,584 instead of 3,168, Team (3 users) CHF 3,960 instead of 7,920. New customers only. Order with the form on the pricing page, which asks for a company; the app checkout does not give this price. Prices exclude VAT. The term is 12 months. Business plans then renew yearly unless cancelled; consumer plans continue with one month's notice. Credits reset monthly."
+    },
+    {
+      "kind": "deal",
       "slug": "wondershare-filmora-premium-yearly",
       "title": "Filmora Premium Yearly Plan — New Year Sale",
       "provider": "Wondershare",
@@ -10687,6 +10702,19 @@
       "source_url": "https://www.musicful.ai/pricing/",
       "verified_date": "2026-12-22",
       "description": "AI music generator for songs, covers, music videos and lyric videos. Plan prices load at checkout."
+    },
+    {
+      "kind": "deal",
+      "slug": "agentreel-first-payment",
+      "title": "AgentReel first payment — Christmas offer",
+      "provider": "AgentReel",
+      "category": "ai_tool_api",
+      "discount": "25% off your first payment",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-10",
+      "source_url": "https://agentreel.ai/pricing",
+      "verified_date": "2026-12-31",
+      "description": "AI video editor that cuts B-roll, clips and ads. The discount applies by itself at checkout and covers the first payment only; the site checks whether your account qualifies, so confirm the total before you pay. Usual plan prices are $15.99, $49.99 and $99.99 a month; the higher crossed-out prices beside them are not part of this offer. Later payments are at the usual price. Payments are final, with no refunds. Ends 10 Jan, midnight Pacific."
     },
     {
       "kind": "deal",
@@ -11149,6 +11177,23 @@
     },
     {
       "kind": "deal",
+      "slug": "lucenade-annual-plans",
+      "title": "Lucenade annual plans — New Year 2027 Sale",
+      "provider": "Lucenade",
+      "category": "ai_tool_api",
+      "discount": "20% off the first year of annual plans",
+      "regular_price": "$190/year (Starter)",
+      "deal_price": "$152 first year (Starter)",
+      "promo_code": "NEWYEAR2027",
+      "occasion": "christmas_new_year",
+      "start_date": "2026-12-05",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://lucenade.com/new-year",
+      "verified_date": "2026-12-31",
+      "description": "AI room redesign, virtual staging, floor plans and property video. Pro is $312 instead of $390, Studio $632 instead of $790. For new annual subscriptions, including upgrades from a monthly plan; monthly plans, credit packs and renewals are excluded. Paid upfront, then renews at the usual yearly price. Taxes are extra. Purchases are final once credits are used, with few refund exceptions. Ends 31 Jan at 07:59 Pacific; new checkouts close at 07:29."
+    },
+    {
+      "kind": "deal",
       "slug": "modelrunner-google-models",
       "title": "Google models on ModelRunner — 50% off",
       "provider": "ModelRunner",
@@ -11161,6 +11206,22 @@
       "source_url": "https://modelrunner.ai/pricing",
       "verified_date": "2026-12-29",
       "description": "Pay-per-use API for image, video, audio and text models. The cut is already in the listed prices and covers only the Google models marked with it, such as Gemini 4, Nano Banana 3 and Veo 3.1. Usage is paid from credits bought in advance, which expire 365 days after they are added and are non-refundable apart from the vendor's refund policy. Prices exclude taxes and can change without notice."
+    },
+    {
+      "kind": "deal",
+      "slug": "ofox-seedance-2-6-flash",
+      "title": "Seedance 2.6 Flash API on Ofox — launch offer",
+      "provider": "Ofox",
+      "category": "ai_tool_api",
+      "discount": "15% off Seedance 2.6 Flash list prices",
+      "regular_price": "$4.50 per 1M tokens (720p text to video)",
+      "deal_price": "$3.825 per 1M tokens",
+      "occasion": "other",
+      "start_date": "2026-12-24",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://ofox.ai/models/bytedance/seedance-2.6-flash",
+      "verified_date": "2026-12-31",
+      "description": "Pay-as-you-go API for ByteDance's fast video model, on the Standard route. Text to video costs $4.25 at 480p and $3.40 at 1080p per million tokens; video to video is 15% off too. The cut is measured from the list price; after the offer Ofox charges 105% of list. Billed by tokens, which grow with length and resolution. Top-ups are refundable only within 24 hours if unused, less payment fees. Ends 31 Jan, 23:59 UTC+8."
     },
     {
       "kind": "deal",
