@@ -1,12 +1,11 @@
-# Verified 2026-12-30 against https://vois.so/pricing ("Happy New Year: Vois Studio Pro for $15 a month. You keep this price while your subscription continues. Ends Friday, 1 January 2027 at 11:59 PM Pacific Time" / "The usual price is $49 a month." / yearly "$180 a year with the New Year offer. The usual price is $264 a year."). The page script gives endsAt 2027-01-02T08:00:00Z. The offer was extended from 31 December. Refund terms from https://vois.so/legal/terms, system requirements from https://vois.so/download.
+# Verified 2026-12-31 against https://vois.so/pricing ("Happy New Year: Vois Studio Pro for $15 a month. You keep this price while your subscription continues. Ends Friday, 1 January 2027 at 11:59 PM Pacific Time"). The page no longer shows the $49 and $264 usual prices quoted on 2026-12-30, so no regular_price is given. The page script gives endsAt 2027-01-02T08:00:00Z, marks the yearly $180 as a standing price, and lists after:{month:19,year:180}. The offer was extended from 31 December. Refund terms from https://vois.so/legal/terms, system requirements from https://vois.so/download.
 title: Vois Studio Pro — New Year offer
 provider: Vois
 category: ai_tool_api
 discount: Vois Studio Pro for $15 a month, kept while subscribed
-regular_price: $49/month
 deal_price: $15/month
 occasion: christmas_new_year
 expiry_date: 2027-01-01
 source_url: https://vois.so/pricing
-verified_date: 2026-12-30
-description: Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. Needs an Apple Silicon Mac (macOS 12 or later) or Windows 10 or 11 (x64). The Omni voice engine works best with a graphics card and 16 GB of memory. Yearly billing is $180 instead of the usual $264. The offer price stays while the subscription continues. Subscription payments are non-refundable except where the law requires it. Ends 1 January at 11:59 pm Pacific Time.
+verified_date: 2026-12-31
+description: Local voice production studio with text-to-speech, voice cloning, voice design and 30 languages. Needs an Apple Silicon Mac (macOS 12 or later) or Windows 10 or 11 (x64). The Omni voice engine works best with a graphics card and 16 GB of memory. You keep the $15 monthly price while subscribed. Yearly billing is $180, a standing price, not part of the offer. Payments are non-refundable except where the law requires it. Ends 1 January at 11:59 pm Pacific Time.
