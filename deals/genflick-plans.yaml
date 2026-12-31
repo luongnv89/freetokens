@@ -1,0 +1,13 @@
+# Verified 2026-12-30 against https://genflick.com/pricing ("Your film just got the green light. Up to 30% off" / Starter "€187 €131 first year Green Light: 30% off Ends in 2d 06h 48m Then €187 a year." / monthly "€18.50 €13.00 first month" / Pro "Green Light: 10% off"). The sale data at https://genflick.com/api/credit-promotions/live runs this window from 2026-12-27T17:00Z to 2027-01-01T17:00Z (9 am Pacific) and lists more 5-day windows with the same cuts from 6 and 26 January, and a one-day "Premiere Day" from 2027-01-15T17:00Z with 50% off annual Starter. Refund terms from https://genflick.com/financial-terms/refund-policy.html.
+title: Genflick plans — Green Light sale
+provider: Genflick
+category: ai_tool_api
+discount: 30% off the first term of Starter and Creator, 10% off Pro
+regular_price: €187/year (Starter)
+deal_price: €131 first year (Starter)
+occasion: other
+start_date: 2026-12-27
+expiry_date: 2027-01-01
+source_url: https://genflick.com/pricing
+verified_date: 2026-12-30
+description: AI film and video studio. Creator is €336 for the first year, then €480; Pro is €1,710, then €1,910. On monthly billing the cut covers the first month only (Starter €13, then €18.50). Prices in euros; they can differ by country. Ends 1 January, 9 am Pacific; the site's data lists it again from 6 January, and a bigger one-day sale on 15 January. For a first plan only; current subscribers get credit-pack cuts. Refund requests within 7 days of a first subscription are reviewed case by case.

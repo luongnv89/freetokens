@@ -1,0 +1,28 @@
+{
+  "summary": "Zro is MoonMath.ai's API for open-source model inference. Zro for Startups gives approved applicants up to $5,000 in inference credits, plus a 1:1 match: for every $1 spent on eligible top-ups, Zro adds $1 in credits. The match needs a paid top-up; the pricing page says usage packs expire after 90 days. The program is for startups and researchers working on cryptography, security and privacy. The form accepts unaffiliated applicants, who enter 'Independent researcher'. It asks for name, email, affiliation and what you are building, and says applications are saved in Google Forms and a private Google Sheet. Terms: each account is for one person or one organization, multiple accounts to get extra credits are not allowed, and access may not be resold. Zro says it does not use customer requests for training or keep prompts, except requests under the Free plan's daily allowance, whose content and logs may be retained.",
+  "claim_steps": [
+    "Open the Zro for Startups page and go to 'Apply for credits'",
+    "Describe your startup or research and how you plan to use Zro; include a rough estimate of daily requests if you can",
+    "Submit the application; Zro reviews it and follows up by email"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://zro.moonmath.ai/startups",
+      "title": "Zro for Startups | Inference credits",
+      "text": "If approved, you’ll get Zro inference credits to try models, run evaluations, and put your product in users’ hands."
+    },
+    {
+      "type": "link",
+      "url": "https://zro.moonmath.ai/terms",
+      "title": "Terms of Service | Zro",
+      "text": "You may not create or operate multiple accounts to obtain additional plan allowances, free trials, credits, or promotions."
+    },
+    {
+      "type": "link",
+      "url": "https://zro.moonmath.ai/pricing",
+      "title": "Private AI Inference Pricing | Zro",
+      "text": "Usage packs expire after 90 days and have no recurring charge."
+    }
+  ]
+}

@@ -11,7 +11,7 @@ category: api_provider
 amount: "10M free tokens, labelled “Non-commercial use only (CC-BY-NC)”, with an API key you create yourself at jina.ai/api-key (none for dashboard keys or bot/agent-made keys; daily limit on free keys); Reader page lists 500 RPM Reader and 100 RPM / 100K TPM embeddings/rerank, but official OpenAPI lists 500 RPM / 1M TPM embeddings/rerank"
 expiry_date: null
 source_url: https://jina.ai/en-US/reader/
-verified_date: 2026-12-30
+verified_date: 2026-12-31
 verification: social_proof
 review_status: to-be-verified
 signup: required

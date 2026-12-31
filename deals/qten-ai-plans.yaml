@@ -1,0 +1,13 @@
+# Verified 2026-12-30 against https://qten.ai/pricing ("Up to 51% off regular pricing." / Starter "$19 /month $39 New Year Sale" / "Enter your code at checkout Use CREATENY19, CREATENY39 or CREATENY69 for monthly plans, or CREATENY190, CREATENY390 and CREATENY690 for annual." / "The discounted price applies for your first 12 months; after that, your plan renews at the regular price."). The countdown read "Ends in 32d 21:47:29" at 10:12 UTC; the page script ends the sale at 2027-02-01T08:00:00Z, midnight Pacific at the end of 31 January. Refund and promotion terms from https://qten.ai/terms ("All payments are final and non-refundable, unless otherwise required by applicable law.").
+title: Qten AI plans — New Year Sale
+provider: Qten AI
+category: ai_tool_api
+discount: Up to 51% off for your first 12 months
+regular_price: $39/month (Starter)
+deal_price: $19/month for 12 months (Starter)
+promo_code: CREATENY19
+occasion: christmas_new_year
+expiry_date: 2027-01-31
+source_url: https://qten.ai/pricing
+verified_date: 2026-12-30
+description: AI video maker with scheduling to social accounts. Each plan has its own code. Monthly - Starter CREATENY19, Standard CREATENY39 ($39, then $69), Premium CREATENY69 ($69, then $129). Annual - CREATENY190, CREATENY390 or CREATENY690 for $190, $390 or $690, then $390, $690 or $1,290 a year. Payments are not refundable unless the law requires it. The terms let Qten change or withdraw promotional pricing at any time.

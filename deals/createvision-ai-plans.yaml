@@ -1,0 +1,12 @@
+# Verified 2026-12-30 against https://createvision.ai/pricing ("NEW YEAR SALE 50% OFF Yearly plans 50% off for the first year · Monthly plans 20% off for the first month · New subscriptions only" / "$114 for the first year, then $180/yr" / "The offer runs in weekly rounds with the same discounts each week, and the final round ends on January 31." / "New yearly subscriptions cost up to 50% less than paying monthly for the first year"). The page script ends the final round at 2027-02-01T11:59:59Z, the end of 31 January in the Etc/GMT+12 zone it uses. Refund terms from the same page's FAQ and https://createvision.ai/terms.
+title: CreateVision AI plans — New Year Sale
+provider: CreateVision AI
+category: ai_tool_api
+discount: First year of Basic $114, then $180; monthly plans 20% off the first month
+regular_price: $180/year (Basic)
+deal_price: $114 first year (Basic)
+occasion: christmas_new_year
+expiry_date: 2027-01-31
+source_url: https://createvision.ai/pricing
+verified_date: 2026-12-30
+description: AI image and video generator. The page's "50% off" compares with paying monthly. First year, then renewal - Premium $174, then $240; Ultimate $348, then $468; Max $714, then $948. New subscriptions only, and not with other promo codes. The offer runs in weekly rounds at the same prices until 31 January. Refund only within 7 days, with no credits used, less processing fees (14 days, in full, for unused purchases in the EU and UK).

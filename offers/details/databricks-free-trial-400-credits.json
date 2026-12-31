@@ -1,0 +1,41 @@
+{
+  "summary": "The Databricks trial gives up to $400 in credits for the Databricks data and AI platform, meant for business evaluation. No credit card is needed to start from databricks.com, and no cloud account: you land in a serverless workspace. Credits are valid for 28 days on AWS and Google Cloud, per docs updated December 14, 2026. Azure works differently: a 14-day trial tier created in the Azure portal, which needs an Azure subscription that is not itself a free trial.\n\nA work email is recommended. With a personal email you get fewer credits and limits such as no GPUs, one SQL warehouse, serverless compute capped at 50 DBUs/hr, one AI Search endpoint and limited external network access.\n\nCredits are not transferable, cannot be combined with other promotions, and are not available to customers who already accepted them. Databricks says eligibility, the amount of credits (if any) and their expiry are solely determined by it after account creation. The trial ends when the credits run out. Credits do not cover your own cloud provider's charges if you connect AWS, Azure or Google Cloud.\n\nDocs say some features may be limited or unavailable in trial workspaces, so check which hosted AI models your workspace offers before relying on them.\n\nIf you signed up at databricks.com and add no payment method, access pauses when the trial ends and workspace assets are deleted 60 days later. If you signed up through a cloud marketplace or added a payment method, the account converts to pay-as-you-go. The Master Cloud Services Agreement lets Databricks use a customer's name and logo to identify it as a customer, provides trial services as-is, and applies trade sanctions rules. The separate Free Edition is for non-commercial use, and there Databricks reserves the right to train on your data.",
+  "claim_steps": [
+    "Go to the Databricks sign-up page.",
+    "On the Work card, click Start a trial.",
+    "Sign up using your email.",
+    "Name your account, choose whether others with your email domain can join, select your location, and click Continue to open your first workspace."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.databricks.com/try-databricks",
+      "title": "Get Started With Databricks - Try Databricks for Free",
+      "text": "Start your Databricks trial with up to $400 in free usage and unify your data, analytics and AI on any cloud."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.databricks.com/aws/en/getting-started/free-trial",
+      "title": "Sign up for Databricks for free | Databricks on AWS",
+      "text": "With the free trial, you receive credits for Databricks usage, valid for 28 days from the start of your trial. If you sign up with a personal email address, you receive fewer credits and your trial has other limits."
+    },
+    {
+      "type": "link",
+      "url": "https://www.databricks.com/product/pricing",
+      "title": "Databricks Pricing: Flexible Plans for Data and AI Solutions",
+      "text": "These credits are not transferable, cannot be combined with other promotions or negotiated terms, and are not available to customers who previously accepted them. A customer’s eligibility for credits under this offer, the amount of credits (if any), and when any credits expire are solely determined by Databricks following account creation."
+    },
+    {
+      "type": "link",
+      "url": "https://www.databricks.com/legal/mcsa",
+      "title": "Master Cloud Services Agreement | Databricks",
+      "text": "Databricks may use Customer's name and logo for public identification as a customer and a general statement that Customer has selected Databricks as its data platform."
+    },
+    {
+      "type": "link",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/getting-started/free-trial",
+      "title": "Sign up for Azure Databricks for free - Azure Databricks | Microsoft Learn",
+      "text": "With the free trial, you are eligible to receive credit for free Databricks usage, valid for 14 days after you start your trial."
+    }
+  ]
+}
