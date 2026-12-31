@@ -1,10 +1,13 @@
-# Verified 2026-12-15 against https://www.aiarty.com/store.htm ("Aiarty Christmas Sale 2026 | Up to 51% Off Bundles & Single Apps" / "Your Last Chance for Christmas Savings!"). No sentence states the end; the page's own countdown is set to "Dec 31, 2026 20:00:00", so 31 Dec is used.
-title: Aiarty lifetime licenses — Christmas Sale
+# Verified 2026-12-31 against https://www.aiarty.com/store.htm ("Aiarty 2027 New Year Offer | Up to 51% Off Bundles & Single Apps + Extra Coupon Savings" / "Save an extra $10-$30 on top of our bundle deals." / "3-in-1 Bundle: $259 $229 Coupon Code: NY27-BUNDLE"). No sentence states the end; the page's own countdown is set to "Jan 31, 2027 20:00:00", so 31 Jan is used. The struck bundle price is the cost of "buying separately". Refund terms from https://www.aiarty.com/refund-policy.htm. The Christmas sale had the same page prices, without the coupon.
+title: Aiarty lifetime licenses — New Year Offer
 provider: Aiarty
 category: ai_tool_api
-discount: Up to 51% off bundles and single apps
+discount: Up to 51% off bundles and single apps, plus $10 to $30 off bundles by code
+regular_price: $499 (3-in-1 apps bought separately)
+deal_price: $229 (3-in-1 bundle with code)
+promo_code: NY27-BUNDLE
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-31
 source_url: https://www.aiarty.com/store.htm
-verified_date: 2026-12-15
-description: AI image and video enhancers and image matting, sold as lifetime licences.
+verified_date: 2026-12-31
+description: AI image enhancer, video enhancer and image matting, sold as lifetime licences. Enter NY27-BUNDLE at checkout for the lower bundle prices, $229 for the 3-in-1, $189 for the Media Enhancer Bundle and $119 for the Image Tool Bundle. The code is for bundles only. Single apps are $75 to $149. A bundle licence covers 3 Windows PCs, 3 Macs, or one of each. Tax may be added at checkout. Refunds within 30 days only in set cases, not for a change of mind. The countdown ends on 31 January.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:37:11Z",
+  "generated_at": "2026-12-31T03:30:16Z",
   "count": 513,
   "active_count": 405,
   "expired_count": 108,
@@ -7784,19 +7784,6 @@
     },
     {
       "kind": "deal",
-      "slug": "aiarty-lifetime-licenses",
-      "title": "Aiarty lifetime licenses — Christmas Sale",
-      "provider": "Aiarty",
-      "category": "ai_tool_api",
-      "discount": "Up to 51% off bundles and single apps",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2026-12-31",
-      "source_url": "https://www.aiarty.com/store.htm",
-      "verified_date": "2026-12-15",
-      "description": "AI image and video enhancers and image matting, sold as lifetime licences."
-    },
-    {
-      "kind": "deal",
       "slug": "aikonic-ai-plans",
       "title": "AIKONIC AI plans — Christmas sale",
       "provider": "AIKONIC",
@@ -9685,6 +9672,22 @@
     },
     {
       "kind": "deal",
+      "slug": "getmcp-yearly-plans",
+      "title": "GetMCP yearly plans — Holiday sale",
+      "provider": "GetMCP",
+      "category": "ai_tool_api",
+      "discount": "25% off Pro, 40% off Agency, 50% off Unlimited, renewals included",
+      "regular_price": "$49/year (Pro)",
+      "deal_price": "$36.75/year (Pro)",
+      "promo_code": "HAPPYHOLIDAY26",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://getmcp.com/pricing/",
+      "verified_date": "2026-12-31",
+      "description": "Self-hosted builder that turns an API into an MCP server for Claude, ChatGPT, Cursor and other AI clients, on WordPress or as a standalone app. You run it on your own server. Usual yearly prices are $49 for Pro (1 site), $149 for Agency (25 sites) and $499 for Unlimited. The plan buttons add the code to the cart. Plans renew each year at the sale price until canceled. Refunds within 30 days of the first payment, not on renewals."
+    },
+    {
+      "kind": "deal",
       "slug": "loraai-pro-holiday-packs",
       "title": "Lora AI Image Generator (loraai.pro) — Holiday Offer",
       "provider": "LoraAI.pro",
@@ -10332,6 +10335,22 @@
     },
     {
       "kind": "deal",
+      "slug": "watchflows-mac-license",
+      "title": "Watchflows Mac license — Holiday price",
+      "provider": "Watchflows",
+      "category": "ai_tool_api",
+      "discount": "Holiday price $39 instead of $49",
+      "regular_price": "$49 once",
+      "deal_price": "$39 once",
+      "promo_code": "MERRYMAC",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://watchflows.app/",
+      "verified_date": "2026-12-31",
+      "description": "Visual workflow automation for macOS with AI built in; bring your own AI (Claude, ChatGPT or Gemini subscription, your keys, Ollama, Apple Intelligence). One-time purchase for one person, with every version 1 update; a later major version may cost extra. Needs macOS 14 or later. The licence fee is not refunded, except where the law gives you that right, so use the 14-day trial first."
+    },
+    {
+      "kind": "deal",
       "slug": "lalal-ai-pro-annual",
       "title": "LALAL.AI annual Lite and Pro, and top-ups — Christmas Sale",
       "provider": "LALAL.AI",
@@ -10705,21 +10724,6 @@
     },
     {
       "kind": "deal",
-      "slug": "scifig-plans-credit-packs",
-      "title": "SciFig plans and credit packs — Holiday and New Year",
-      "provider": "SciFig",
-      "category": "ai_tool_api",
-      "discount": "Up to 52% off your first year; 20% off monthly plans and credit packs",
-      "regular_price": "$100/year (Starter)",
-      "deal_price": "$80 first year (Starter)",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-10",
-      "source_url": "https://scifig.ai/pricing",
-      "verified_date": "2026-12-22",
-      "description": "AI scientific figure generator for researchers. Plus is $201.6 and Pro $288 for the first year. Renewals bill at the regular price; not combinable with the education discount."
-    },
-    {
-      "kind": "deal",
       "slug": "sleek-pro-yearly",
       "title": "Sleek Pro yearly — New Year sale",
       "provider": "Sleek",
@@ -10994,6 +10998,22 @@
     },
     {
       "kind": "deal",
+      "slug": "aiarty-lifetime-licenses",
+      "title": "Aiarty lifetime licenses — New Year Offer",
+      "provider": "Aiarty",
+      "category": "ai_tool_api",
+      "discount": "Up to 51% off bundles and single apps, plus $10 to $30 off bundles by code",
+      "regular_price": "$499 (3-in-1 apps bought separately)",
+      "deal_price": "$229 (3-in-1 bundle with code)",
+      "promo_code": "NY27-BUNDLE",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://www.aiarty.com/store.htm",
+      "verified_date": "2026-12-31",
+      "description": "AI image enhancer, video enhancer and image matting, sold as lifetime licences. Enter NY27-BUNDLE at checkout for the lower bundle prices, $229 for the 3-in-1, $189 for the Media Enhancer Bundle and $119 for the Image Tool Bundle. The code is for bundles only. Single apps are $75 to $149. A bundle licence covers 3 Windows PCs, 3 Macs, or one of each. Tax may be added at checkout. Refunds within 30 days only in set cases, not for a change of mind. The countdown ends on 31 January."
+    },
+    {
+      "kind": "deal",
       "slug": "createvision-ai-plans",
       "title": "CreateVision AI plans — New Year Sale",
       "provider": "CreateVision AI",
@@ -11036,6 +11056,21 @@
       "source_url": "https://kindclerk.com/",
       "verified_date": "2026-12-15",
       "description": "AI customer service and sales agent for small stores on WhatsApp, Instagram and Messenger."
+    },
+    {
+      "kind": "deal",
+      "slug": "kveeky-plans",
+      "title": "Kveeky Basic monthly — New Year offer",
+      "provider": "Kveeky",
+      "category": "ai_tool_api",
+      "discount": "$2 for the first month of Basic, then $9 a month",
+      "regular_price": "$9/month (Basic)",
+      "deal_price": "$2 first month (Basic)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://kveeky.com/pricing/",
+      "verified_date": "2026-12-31",
+      "description": "AI voiceover and text-to-speech with 700+ voices and voice cloning. Basic has 75,000 credits a month, about 100 minutes of audio. New customers only, once each, on monthly billing; yearly billing and other plans are not reduced. Applied at checkout, no code needed. From the second month the card is charged $9 a month until you cancel. Kveeky does not give refunds. Tax is extra."
     },
     {
       "kind": "deal",
@@ -11082,6 +11117,21 @@
       "source_url": "https://qten.ai/pricing",
       "verified_date": "2026-12-30",
       "description": "AI video maker with scheduling to social accounts. Each plan has its own code. Monthly - Starter CREATENY19, Standard CREATENY39 ($39, then $69), Premium CREATENY69 ($69, then $129). Annual - CREATENY190, CREATENY390 or CREATENY690 for $190, $390 or $690, then $390, $690 or $1,290 a year. Payments are not refundable unless the law requires it. The terms let Qten change or withdraw promotional pricing at any time."
+    },
+    {
+      "kind": "deal",
+      "slug": "scifig-plans-credit-packs",
+      "title": "SciFig plans and credit packs — New Year Sale",
+      "provider": "SciFig",
+      "category": "ai_tool_api",
+      "discount": "Up to 52% off your first year; 20% off monthly plans and credit packs",
+      "regular_price": "$100/year (Starter)",
+      "deal_price": "$80 first year (Starter)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://scifig.ai/pricing",
+      "verified_date": "2026-12-31",
+      "description": "AI scientific figure generator. First year is $80 Starter, $201.60 Plus or $288 Pro, then the regular $100, $252 or $360. The 52% compares Pro with twelve monthly payments. The 20% cut covers upgrades, credit packs and monthly plans, which also renew at full price. Not combinable with the education discount. Tax may apply. Refunds only within 7 days, if at most 10% of one month's credits (or of the pack) and no published figures were used; 90% is returned. Ends 31 January, Pacific Time."
     },
     {
       "kind": "deal",
