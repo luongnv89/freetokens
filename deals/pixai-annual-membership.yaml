@@ -1,11 +1,13 @@
-# Verified 2026-12-19 against https://blog.pixai.art/en/pixai-christmas-2026-offers/ ("For a limited time during the Christmas event, annual membership is 50% OFF !" / "Event period Dec 18, 2026, 12:00 – Dec 31, 2026, 23:59 (JST, UTC+9)" / "Auto-renewals are not eligible for this promotion")
-title: PixAI annual membership — Christmas event
+# Verified 2027-01-01 against https://blog.pixai.art/en/pixai-new-year-2027-offers/ ("For a limited time during the New Year event, annual membership is 50% OFF! Whether you're joining for the first time or upgrading to a higher plan, you can do it at half price" / "Offer period: 2027/01/01 00:00 - 2027/01/12 00:00 (JST, UTC+9)" / "Auto-renewals are not eligible for this promotion"). The offer stops at the start of 12 January in Japan, so 11 January is the last day. Prices from https://pixai.art/membership/plans (Starter "Billed as USD$60" annually, "Billed as USD$9.99" monthly; Plus $180 and $29.99; Premium $300 and $49.99). Refund and age terms from https://pixai.art/terms (2.2 and 3.5). It follows the Christmas event with the same cut, which ended on 31 December.
+title: PixAI annual membership — New Year event
 provider: PixAI
 category: ai_tool_api
 discount: 50% off annual membership (new purchases, upgrades and manual renewals)
+regular_price: $9.99/month (Starter, billed monthly)
+deal_price: $60/year (Starter)
 occasion: christmas_new_year
-start_date: 2026-12-18
-expiry_date: 2026-12-31
-source_url: https://blog.pixai.art/en/pixai-christmas-2026-offers/
-verified_date: 2026-12-19
-description: AI anime art generator. Auto-renewals are excluded; the post on PixAI's own blog shows no prices.
+start_date: 2027-01-01
+expiry_date: 2027-01-11
+source_url: https://blog.pixai.art/en/pixai-new-year-2027-offers/
+verified_date: 2027-01-01
+description: AI anime art generator. Auto-renewals are excluded and charged at the standard price. An upgrade ends your current cycle at once and starts a new 365 days; a manual renewal adds time. In the app, buy from the membership page inside PixAI, not the App Store listing. Plus is $180 and Premium $300 for the year, half of 12 monthly payments. Purchases are final. Ends 11 January at midnight Japan time (15:00 UTC). For ages 18 and over.

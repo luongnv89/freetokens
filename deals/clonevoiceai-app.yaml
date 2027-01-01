@@ -1,4 +1,4 @@
-# Verified 2026-12-20 against https://clonevoice.ai/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Get CloneVoiceAI For Just $49 Single Payment! December Sale: Use Coupon SANTA For 30% OFF at Checkout"). No sentence states the end; the page's own sale banner script ends at "2026-12-31T23:59:59-05:00", so 31 Dec is used.
+# Verified 2027-01-01 against https://clonevoice.ai/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Get CloneVoiceAI For Just $49 Single Payment! December Sale: Use Coupon SANTA For 30% OFF at Checkout"). No visible sentence states the end; the page's own sale banner script says "Sale ends Dec 31, 2026 at midnight EST, then runs one 24-hour extension. After that the bar is hidden.", so 1 January is used.
 title: CloneVoiceAI — December Sale
 provider: CloneVoiceAI
 category: ai_tool_api
@@ -6,7 +6,7 @@ discount: 30% off with code SANTA
 regular_price: $49 single payment (Basic)
 promo_code: SANTA
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-01
 source_url: https://clonevoice.ai/
-verified_date: 2026-12-20
-description: AI voice cloning, dubbing, podcast and audiobook app sold for a single payment. The All-Access plan is $169 single payment before the code.
+verified_date: 2027-01-01
+description: AI voice cloning, dubbing, podcast and audiobook app sold for a single payment. The All-Access plan is $169 single payment before the code. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time.

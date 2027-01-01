@@ -1,4 +1,4 @@
-# Verified 2026-12-20 against https://artistly.ai/go/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Get Artistly Unlimited for a One-Time Payment of $147!" / "Use code SANTA at checkout: 30% OFF the $147 regular price."). No sentence states the end; the page's own sale banner script ends at "2026-12-31T23:59:59-05:00", so 31 Dec is used.
+# Verified 2027-01-01 against https://artistly.ai/go/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Get Artistly Unlimited for a One-Time Payment of $147!" / "Use code SANTA at checkout: 30% OFF the $147 regular price."). No visible sentence states the end; the page's own sale banner script says "Sale ends Dec 31, 2026 at midnight EST, then runs one 24-hour extension. After that the bar is hidden.", so 1 January is used.
 title: Artistly Unlimited — December Sale
 provider: Artistly
 category: ai_tool_api
@@ -6,7 +6,7 @@ discount: 30% off with code SANTA
 regular_price: $147 one-time
 promo_code: SANTA
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-01
 source_url: https://artistly.ai/go/
-verified_date: 2026-12-20
-description: AI image, logo and design generator with text rendering, sold for a one-time payment with a commercial licence.
+verified_date: 2027-01-01
+description: AI image, logo and design generator with text rendering, sold for a one-time payment with a commercial licence. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time.
