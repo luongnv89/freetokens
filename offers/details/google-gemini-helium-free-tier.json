@@ -41,6 +41,12 @@
       "author": "ThrexeL",
       "text": "Gemini Helium: free on the Gemini API free tier, 1M context. Free-tier prompts can be used to improve Google's products. Ongoing. https://ai.google.dev/gemini-api/docs/pricing",
       "handle": "@ThrexeL"
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "title": "Gemini Developer API pricing",
+      "text": "Input price Free of charge $1.50 Output price (including thinking tokens) Free of charge $7.50 Context caching price Free of charge"
     }
   ]
 }

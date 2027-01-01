@@ -22,6 +22,12 @@
       "url": "https://aistudio.google.com/docs/changelog",
       "title": "Release notes - Gemini API | Google AI Studio",
       "text": "Available on the free tier and at paid-tier pricing of $1.50 per 1M input tokens and $7.50 per 1M output tokens"
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "title": "Gemini Developer API pricing",
+      "text": "Input price Free of charge $1.50 Output price (including thinking tokens) Free of charge $7.50 Context caching price Free of charge"
     }
   ]
 }

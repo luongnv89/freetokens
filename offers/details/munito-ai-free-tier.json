@@ -41,6 +41,12 @@
       "url": "https://docs.munito.ai/faq",
       "title": "FAQ: open-model inference API for Europe · Munito AI",
       "text": "A new account with a verified phone number can use the free tier, subject to available capacity"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.munito.ai/deprecations",
+      "title": "Model deprecations · Munito AI",
+      "text": "deepseek-ai/deepseek-v4.1-flash-1017 | 2027-01-05 | The ID becomes an alias. A request for it gets an answer from DeepSeek-V4.1-Flash-1214. | DeepSeek-V4.1-Flash-1214"
     }
   ]
 }
