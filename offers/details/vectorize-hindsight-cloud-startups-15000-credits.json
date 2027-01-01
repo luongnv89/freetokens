@@ -1,0 +1,22 @@
+{
+  "summary": "Hindsight Cloud is a managed memory service for AI agents, run by Vectorize. The startup program gives up to $15,000 in credits in three steps: $1,000 to start, $4,000 more at launch and $10,000 more at scale. Credits last 3 months from approval. Eligibility: an incorporated company (a solo founder with an LLC counts), under $10M in funding, funded or profitable, building a product on Hindsight that your own customers use, and not currently a paying Hindsight Cloud customer. Agencies, consultancies, AI development studios, internal-only agents, academic projects and hackathons do not qualify. Decisions come within 48 hours. The form asks whether, if accepted, you would record a video interview that Hindsight could publish and whether your startup would publish a social post about using Hindsight; both questions need a yes or no answer. Accepted startups also get a dedicated Slack channel, monthly office hours and an architecture review. The subscription agreement lets Vectorize name you as a customer with your company name and logo, which you can revoke with written notice. It says customer data is not used to train, fine-tune or improve any models. It excludes customers in places under comprehensive sanctions, including Iran, Cuba, Syria, North Korea and the non-government-controlled regions of Ukraine.",
+  "claim_steps": [
+    "Fill out the short application on the startup page: what you are building, your stage, and how your agents use memory.",
+    "Wait for the decision, within 48 hours.",
+    "If approved, start with $1,000 in credits, then unlock more as you grow."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://hindsight.ai/startups",
+      "title": "Startup Program - Hindsight",
+      "text": "3 months from approval. Use them at whatever pace your product development requires."
+    },
+    {
+      "type": "link",
+      "url": "https://hindsight.ai/master-subscription-agreement",
+      "title": "Master Subscription Agreement",
+      "text": "Vectorize may publicly identify Customer as a customer, including Customer company name and logo. Customer may revoke the rights granted in this Section at any time with prior written notice."
+    }
+  ]
+}

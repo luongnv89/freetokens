@@ -1,0 +1,34 @@
+{
+  "summary": "Blaxel runs sandboxes, batch jobs and MCP servers for AI agents. Its pay-as-you-go plan has no base fee and includes up to $200 in free credits, with access to all Blaxel products.\n\nA Blaxel blog post explains the total: you get free credits at sign-up, then a bonus when you add a payment method or buy your first credit pack, bringing starting credits to $200. Other Blaxel pages say the credits need no credit card, so its pages conflict on whether the full $200 needs a payment method.\n\nAccounts start on Tier 0, the free tier, with a limit of 10 sandboxes. Promotional credits do not count toward higher tiers; those need top-ups, starting at $20 a month for 50 sandboxes.\n\nThe terms say unused service credits expire one year after the date of purchase or issuance unless otherwise specified when they are issued. Credits are non-transferable, and promotional credits are offered at Blaxel's sole discretion and may have additional terms. If your credit balance has not been positive for 90 days or more, Blaxel may close the account and delete its data. Blaxel may show your name and trademarks in customer lists until you ask in writing for it to stop. People in or nationals of countries under a US government embargo may not use the service.\n\nBaseten has acquired Blaxel, and the site now says \"Blaxel is now Baseten Sandboxes\". Blaxel says its platform, API keys and credits keep working.",
+  "claim_steps": [
+    "Open the Blaxel pricing page and select Start for free.",
+    "Create a Blaxel account.",
+    "To get the bonus credits, add a payment method or buy a first credit pack."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://blaxel.ai/pricing",
+      "title": "Pricing | Blaxel",
+      "text": "Up to $200 in free credits Access to all Blaxel products"
+    },
+    {
+      "type": "link",
+      "url": "https://blaxel.ai/blog/stop-paying-for-idle-how-we-built-per-second-metering-for-blaxel-sandboxes",
+      "title": "Stop paying for idle: how we built per-second metering for Blaxel Sandboxes | Blaxel",
+      "text": "To get you started, we provide free credits at sign-up. And as a welcome gift we give you a bonus when you add a payment method or buy your first credit pack, bringing your total starting credits to $200."
+    },
+    {
+      "type": "link",
+      "url": "https://blaxel.ai/platform/storage",
+      "title": "Storage | Blaxel",
+      "text": "Storage is fully usage-based, and you start with up to $200 in free credits, no credit card required."
+    },
+    {
+      "type": "link",
+      "url": "https://blaxel.ai/blog/blaxel-is-joining-baseten-to-build-the-future-of-agentic-infrastructure",
+      "title": "Blaxel is joining Baseten | Infrastructure for agents | Blaxel",
+      "text": "Your API keys and credits remain valid."
+    }
+  ]
+}

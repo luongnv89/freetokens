@@ -1,0 +1,36 @@
+{
+  "summary": "Docker's sbx flex plan has no monthly fee and starts with a $50 compute credit for cloud sandboxes, isolated microVMs where coding agents run. The docs describe it as a one-time promotional credit for eligible new customers that applies to sandbox compute only, not to inference, and expires after six months. After that, cloud compute costs $0.07 per vCPU-hour. The sign-up steps ask for a payment card if none is on file. When the credit runs out or expires, sandboxes keep running and Docker bills the compute at the end of the billing cycle, so stop sandboxes you no longer need. Models from Docker are priced per token and prepaid, or you can use your own model provider. Local sandboxes on your own machine are free. Credits have no cash value and are not transferable. Docker's agreement bars use by residents or nationals of countries under a US embargo, says Docker will not use customer data to train AI models without express consent, and lets Docker name customers in promotional materials, including by logo, until they ask it to stop. A separate $250 credit exists only for new subscribers to the paid sbx+ plan ($20 a month), through January 31, 2027, 11:59 PM PT.",
+  "claim_steps": [
+    "Sign in to the Docker Sandboxes web console with your individual Docker account.",
+    "Select your account name, then Usage & billing.",
+    "On the Plan card, select Choose a plan and pick sbx flex.",
+    "Add a payment card if none is on file, then confirm the plan.",
+    "Launch a cloud sandbox and check the credit and its expiry date under Usage & billing."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.docker.com/pricing/",
+      "title": "Pricing | Docker",
+      "text": "Local sandboxes are free. In the cloud, start free with sbx flex and a $50 credit, or get sbx+ for $20 a month if you run agents every day."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.docker.com/subscription-billing/plans/docker-sandboxes",
+      "title": "Docker Sandboxes plans | Docker Docs",
+      "text": "Both plans include a one-time promotional compute credit for eligible new customers. The promotional credit applies to sandbox compute only and won't apply to your inference balance."
+    },
+    {
+      "type": "link",
+      "url": "https://www.docker.com/c/sbx-promo/",
+      "title": "Docker Sandboxes Promotion | Docker",
+      "text": "sbx flex is free to start with a $50 compute credit, then $0.07 per vCPU-hour, with inference priced per token."
+    },
+    {
+      "type": "link",
+      "url": "https://www.docker.com/legal/docker-subscription-service-agreement/",
+      "title": "Docker Subscription Service Agreement | Docker",
+      "text": "Credits have no cash value, are not transferable, and are not refundable except as required by applicable law."
+    }
+  ]
+}

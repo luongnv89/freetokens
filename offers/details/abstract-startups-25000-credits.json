@@ -1,0 +1,47 @@
+{
+  "summary": "Abstract runs hosted robot models (π0.5, Rho, FLUX 3 Action and others) and open language models behind an API. Startups can apply for $25,000 in credits. The form asks for funding stage, and Bootstrapped is one of the choices. It also asks for team size, which models you would run, monthly GPU and inference spend, and what you would do with the credits. Approval is not automatic: Abstract reads the application and replies by email. Approved credits go to the Abstract account with the same email, and you must add a card there to open them. With a card saved, usage beyond your credit is billed to it. The docs say signup, promotional, referral and courtesy credits cannot fund fine-tuning, which needs purchased credit. Data: requests through the Abstract API, camera frames included, are stored with their answers and used to test and quantize the models it serves. There is no retention control yet, and Abstract says not to send sensitive data this way. The terms are a plain-language page that a counsel-reviewed agreement will replace before general availability, and the service has no uptime commitment yet.",
+  "claim_steps": [
+    "Fill in the application at abstract.inc/startups; if you already have an Abstract account, use its email.",
+    "Wait for a reply by email.",
+    "If approved, add a card to the Abstract account with that email to open the credits."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://abstract.inc/startups",
+      "title": "Abstract for Startups",
+      "text": "If it’s approved, the credits go to the Abstract account with that address. Add a card there to open them."
+    },
+    {
+      "type": "link",
+      "url": "https://abstract.inc/pricing",
+      "title": "Pricing: robot models, LLMs and training | Abstract",
+      "text": "$25,000 for startups. Apply here."
+    },
+    {
+      "type": "link",
+      "url": "https://abstract.inc/privacy",
+      "title": "Privacy - Abstract",
+      "text": "Through the Abstract API ( api.abstract.inc with an Abstract key), Abstract stores each request and its answer, camera frames included, and uses them to test and quantize the models it serves."
+    },
+    {
+      "type": "link",
+      "url": "https://abstract.inc/terms",
+      "title": "Terms - Abstract",
+      "text": "A counsel-reviewed agreement will replace this page before general availability; until then this page and the privacy summary describe how the service works."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.abstract.inc/fine-tuning/overview",
+      "title": "Fine-tuning - Abstract",
+      "text": "Signup, promotional, referral and courtesy credits, a saved card and an Abstract Pass cannot fund training."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/k2sbhai/status/2138554439112049055",
+      "author": "K2S",
+      "text": "1. Abstract - $25,000 in credits to run robot models like π0.5, Rho from Microsoft and FLUX 3 Action, plus open LLMs - bootstrapped teams can apply, no VC needed - apply at abstract.inc/startups",
+      "handle": "@k2sbhai"
+    }
+  ]
+}

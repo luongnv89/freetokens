@@ -1,0 +1,42 @@
+{
+  "summary": "Google Cloud gives new users of Conversational Agents, its builder for chat and voice agents (Flows is also known as Dialogflow CX), two trial credits: $600 for Flows and $1,000 for Playbooks, the generative agents. They activate automatically the first time you use the product as a new user and expire after 12 months. The pricing page lists this trial separately from Google Cloud's general $300, 90-day Free Trial.\n\nAt list prices, Flows cost $0.007 per chat request or $0.001 per second of voice, and Playbooks $0.012 per chat request or $0.002 per second of voice. So $600 covers about 85,700 Flows chat requests and $1,000 about 83,300 Playbooks chat requests. Once the trial has ended, requests are charged at those prices. Turns in the interactive console simulator are free and use no trial credit, but external webhooks and tools called from it are still charged.\n\nYou need a Google Cloud project with billing enabled and the Dialogflow API turned on. Signing up for the general Free Trial asks for a credit card or other payment method. Google's troubleshooting page warns that projects on a Free Trial billing account have limits that can make generative playbooks return errors, and says to upgrade to a paid billing account to lift them.\n\nGoogle's terms say it will not use customer data to train or fine-tune AI models without the customer's permission or instruction, let it use a customer's name and brand features in promotional materials, and bar use that breaches export control and sanctions laws.",
+  "claim_steps": [
+    "Create or select a Google Cloud project.",
+    "Verify that billing is enabled for the project.",
+    "Enable the Dialogflow API.",
+    "Open the Conversational Agents console, select the project and create an agent; the trial credits activate automatically on first use.",
+    "Check usage and your current bill on the Billing page of the Cloud console."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://cloud.google.com/products/conversational-agents/pricing",
+      "title": "Conversational Agents pricing | Google Cloud",
+      "text": "Free trial credits activate automatically when using Conversational Agents for the first time as a new user, and expire after 12 months. We currently offer the following credits: Conversational Agents (Flows): $600 Conversational Agents (Playbooks): $1000"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.cloud.google.com/dialogflow/cx/docs",
+      "title": "Dialogflow CX documentation | Google Cloud Documentation",
+      "text": "You receive a $600 credit for a $0 trial of Dialogflow CX."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.cloud.google.com/dialogflow/cx/docs/quick/setup",
+      "title": "Setup and cleanup | Dialogflow CX | Google Cloud Documentation",
+      "text": "Verify that billing is enabled for your Google Cloud project."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.cloud.google.com/dialogflow/docs/support/troubleshooting",
+      "title": "Troubleshooting | Dialogflow | Google Cloud Documentation",
+      "text": "Projects linked to a Free Trial Cloud Billing account have resource, quota, and external service limitations that can restrict underlying LLM requests or external API calls"
+    },
+    {
+      "type": "link",
+      "url": "https://cloud.google.com/terms/service-terms",
+      "title": "Service Specific Terms | Google Cloud",
+      "text": "Google will not use Customer Data to train or fine-tune any AI/ML models without Customer's prior permission or instruction."
+    }
+  ]
+}
