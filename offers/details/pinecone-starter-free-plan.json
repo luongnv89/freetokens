@@ -1,5 +1,5 @@
 {
-  "summary": "Pinecone's Starter plan is free, for trying out and for small applications: up to 2 GB storage, up to 1M read units and 2M write units per month, up to 5 indexes on AWS us-east-1, and 5M included embedding tokens per month per model. A promo gives twice the included embedding tokens through Dec 31, 2026. The page does not mention a credit card requirement.",
+  "summary": "Pinecone's Starter plan is free, for trying out and for small applications: up to 2 GB storage, up to 1M read units and 2M write units per month, up to 5 indexes on AWS us-east-1, and 5M included embedding tokens per month per model. The page does not mention a credit card requirement.",
   "claim_steps": [
     "Open pinecone.io/pricing and choose 'Start for free' on Starter",
     "Create a Pinecone account"

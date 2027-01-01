@@ -2,7 +2,7 @@
 
 > Complete set of active free AI credit offers with summaries, claim context and source links — concatenated for LLM ingestion (Claude Code / Cursor). Generated at build time from src/data/offers.json and src/data/details.json.
 
-Source: https://freetokens.custats.info/ — generated 2027-01-01T03:25:19Z — 121 of 407 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
+Source: https://freetokens.custats.info/ — generated 2027-01-01T03:38:01Z — 121 of 407 active offers (truncated to stay under the 200KB llms-full budget; full directory at https://freetokens.custats.info/).
 
 Trust fields: review_status, verification, signup, last_checked — the same schema values the short index defines at https://freetokens.custats.info/llms.txt. An offer's expiry date is its enrollment deadline — the last date to claim — not how long the credits stay valid. When a provider states how long claimed credits last, that term is in the amount text.
 
@@ -992,7 +992,7 @@ Trust fields: review_status, verification, signup, last_checked — the same sch
 - Last checked: 2027-01-01 — review_status=under-review · verification=social_proof · signup=required
 - Source: https://www.pinecone.io/pricing/
 - Page: https://freetokens.custats.info/offers/pinecone-starter-free-plan.html
-- Summary: Pinecone's Starter plan is free, for trying out and for small applications: up to 2 GB storage, up to 1M read units and 2M write units per month, up to 5 indexes on AWS us-east-1, and 5M included embedding tokens per month per model. A promo gives twice the included embedding tokens through Dec 31, 2026. The page does not mention a credit card requirement.
+- Summary: Pinecone's Starter plan is free, for trying out and for small applications: up to 2 GB storage, up to 1M read units and 2M write units per month, up to 5 indexes on AWS us-east-1, and 5M included embedding tokens per month per model. The page does not mention a credit card requirement.
 - Claim steps: Open pinecone.io/pricing and choose 'Start for free' on Starter | Create a Pinecone account
 ### Pinecone Standard Trial — $300 Credits
 - Provider: Pinecone
@@ -1195,6 +1195,9 @@ Promo codes and giveaways a person shared in a public post. freetokens does not 
 
 
 This export omits all 161 deals (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/deals.html.
+
+
+This export omits all 27 hackathons (free offers get the 200KB llms-full budget first); see https://freetokens.custats.info/hackathons.html.
 
 ## Pages
 

@@ -1,8 +1,8 @@
 {
-  "summary": "Context.dev's free tier gives new Free organizations 1,000 one-time API credits (a standard scrape starts at 1 credit; extraction/brand calls cost more; Free organizations that already had a monthly refill keep it) plus a separate one-time 10K Logo Link quota — no credit card required. The Free plan allows 2 concurrent core API requests per organization; new Free organizations also have a 10 req/min org-wide cap. Organizations created before concurrency limits keep per-key per-minute limits (Free: 10 personal email, 30 work email); custom overrides may apply. Check the dashboard.",
+  "summary": "Context.dev's free tier gives organizations on the standard Free plan 1,000 API credits each month (a standard scrape starts at 1 credit; extraction/brand calls cost more) plus a separate one-time 10K Logo Link quota — no credit card required. The Free plan allows 2 concurrent core API requests per organization; new Free organizations also have a 10 req/min org-wide cap. Organizations created before concurrency limits keep per-key per-minute limits (Free: 10 personal email, 30 work email); custom overrides may apply. Check the dashboard.",
   "claim_steps": [
     "Sign up at context.dev/signup — no credit card required.",
-    "New Free organizations receive the 1,000 API credits once (those that already had a monthly refill keep it); the separate 10K Logo Link quota is also one-time.",
+    "Organizations on the standard Free plan receive 1,000 API credits each month; the separate 10K Logo Link quota is one-time.",
     "The Free plan allows 2 concurrent core API requests per organization; new Free organizations also have a 10 req/min org-wide cap. Organizations created before concurrency limits keep per-key per-minute limits (Free: 10 personal email, 30 work email); custom overrides may apply. Check the dashboard."
   ],
   "social_proof": [
