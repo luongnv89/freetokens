@@ -13,6 +13,12 @@
       "author": "Logan Kilpatrick",
       "text": "Introducing Gemini Decision 2, our new SOTA decision model, with native image, audio, video, PDF, and text support. Gemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a free tier to get started! All with e2e latency of 120-170 ms + a 256K context…",
       "handle": "@OfficialLoganK"
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "title": "Gemini Developer API pricing",
+      "text": "Input price (text, image, video, audio, PDF) Free of charge $0.10 Output price Not applicable (0 output tokens)"
     }
   ]
 }

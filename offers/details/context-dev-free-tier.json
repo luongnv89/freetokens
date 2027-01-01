@@ -22,13 +22,19 @@
       "type": "link",
       "url": "https://www.context.dev/pricing",
       "title": "Web Scraping API Pricing: Plans from $0 | Context.dev",
-      "text": "The free tier includes 1,000 one-time API credits, enough for 1,000 standard scrapes, plus 10K one-time Logo Link requests, with no credit card required."
+      "text": "Free includes 1,000 API credits each month and 10K one-time Logo Link requests, with no credit card required."
     },
     {
       "type": "link",
       "url": "https://docs.context.dev/account/credits.md",
       "title": "Credits and pricing",
       "text": "New Free organizations receive 1,000 credits once, whether they signed up with a work or personal email. Free organizations that already had a monthly refill keep it"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.context.dev/account/credits",
+      "title": "Credits and pricing - Context.dev",
+      "text": "Organizations on the standard Free plan receive 1,000 credits each month on their grant-anchor day, whether they signed up with a work or personal email."
     }
   ]
 }

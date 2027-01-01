@@ -35,6 +35,12 @@
       "url": "https://reducto.ai/privacy",
       "title": "Privacy Policy | Reducto",
       "text": "Our team reviews Content and selects it for training and evaluation based on document characteristics such as format, complexity, and layout, so Reducto personnel can see Content and any personal information in it."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.reducto.ai/llms-full.txt",
+      "title": "Reducto docs (llms-full.txt)",
+      "text": "Yes. New customers will still have 15,000 credits to use."
     }
   ]
 }

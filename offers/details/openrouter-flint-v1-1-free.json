@@ -30,6 +30,12 @@
       "url": "https://openrouter.ai/docs/api_reference/limits",
       "title": "API Credit & Rate Limits - Handle 402 and 429 Errors",
       "text": "Credits purchased (all time) Requests per minute Requests per day Less than 10 20 50 At least 10 20 1000"
+    },
+    {
+      "type": "link",
+      "url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "title": "Flint 1.1 (free) - API Pricing & Providers | OpenRouter",
+      "text": "Yes. The pricing shown on this page for Flint 1.1 (free) is zero, so you are not charged for prompt or completion tokens."
     }
   ]
 }

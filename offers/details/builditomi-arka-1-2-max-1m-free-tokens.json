@@ -10,7 +10,7 @@
       "type": "link",
       "url": "https://arka.builditomi.com/limits",
       "title": "API limits: context, output, images and keys · Arka",
-      "text": "1,000,000 tokens per account, input plus output, given once. They do not reset."
+      "text": "| Free usage | 10,000,000 tokens per account, input plus output, given once. They do not reset."
     },
     {
       "type": "link",
@@ -42,6 +42,12 @@
       "author": "ThrexeL",
       "text": "Get 1,000,000 FREE API tokens on Arka 1.2 Max (no card needed) BuildItOmi just opened their India-built reasoning & coding model API with a free starter grant - 1M free tokens (input + output combined), OpenAI-compatible at api.builditomi.com/v1",
       "handle": "@ThrexeL"
+    },
+    {
+      "type": "link",
+      "url": "https://arka.builditomi.com/docs",
+      "title": "OpenAI-compatible API docs: quickstart, tools, images · Arka",
+      "text": "Arka 1.3 Max, made by BuildItOmi, through a chat-completions API: model arka-1.3-max at https://api.builditomi.com/v1. OpenAI-compatible: keep your SDK and change the base URL, the key and the model. 10 million free tokens to start. No card needed."
     }
   ]
 }

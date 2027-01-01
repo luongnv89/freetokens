@@ -36,6 +36,12 @@
       "url": "https://aistudio.google.com/docs/pricing?auto_signin=false",
       "title": "Gemini Developer API pricing - Gemini API | Google AI Studio",
       "text": "Free Tier ... Limited access to certain models ... Free input & output tokens ... Content used to improve our products ... Input price: Free of charge ... Output price (including thinking tokens): Free of charge"
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "title": "Gemini Developer API pricing",
+      "text": "Limited access to certain models * Free input & output tokens"
     }
   ]
 }
