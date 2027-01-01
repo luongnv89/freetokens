@@ -1,10 +1,12 @@
-# Verified 2026-12-15 against https://voicemaker.in/pricing ("Year-End Sale 20% off yearly Creator and Pro plans"; promo data "endsAt":"2027-01-01T07:59:59.000Z", i.e. 31 Dec 23:59 PT)
-title: Voicemaker yearly Creator and Pro — Year-End Sale
+# Verified 2027-01-01 against https://voicemaker.in/pricing ("New Year Sale 20% off yearly Creator and Pro plans"; yearly view: Creator "$100 $80", Pro "$240 $192", "20% off your first year"). The page's promotion data has "endsAt":"2027-01-08T07:59:59.000Z", i.e. 7 January 23:59 PT, and "cardOnly":true. Refund and renewal terms from https://voicemaker.in/refund-policy ("The purchase was not part of a promotional or discounted offer.") and https://voicemaker.in/terms. It follows the Year-End Sale with the same cut, which the same data ended on 31 December.
+title: Voicemaker yearly Creator and Pro — New Year Sale
 provider: Voicemaker
 category: ai_tool_api
-discount: 20% off yearly Creator and Pro plans
+discount: 20% off the first year of yearly Creator and Pro plans
+regular_price: $240/year (Pro)
+deal_price: $192 first year (Pro)
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-07
 source_url: https://voicemaker.in/pricing
-verified_date: 2026-12-15
-description: AI text-to-speech. The year-end coupon covers the yearly Creator and Pro plans paid by card.
+verified_date: 2027-01-01
+description: AI text-to-speech. Creator is $80 for the first year instead of $100. First year only, and only when you pay by card; card plans renew automatically unless you turn auto-pay off. Taxes may be added. The refund policy excludes purchases made with a discount. Ends 7 January, 23:59 PT.

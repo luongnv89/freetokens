@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:33:40Z",
+  "generated_at": "2027-01-01T03:01:20Z",
   "count": 523,
   "active_count": 407,
   "expired_count": 116,
@@ -7919,6 +7919,21 @@
   "deals": [
     {
       "kind": "deal",
+      "slug": "artistly-unlimited",
+      "title": "Artistly Unlimited — December Sale",
+      "provider": "Artistly",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$147 one-time",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://artistly.ai/go/",
+      "verified_date": "2027-01-01",
+      "description": "AI image, logo and design generator with text rendering, sold for a one-time payment with a commercial licence. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time."
+    },
+    {
+      "kind": "deal",
       "slug": "blitzcut-pro-max",
       "title": "BlitzCut Pro and Max — Christmas Sale",
       "provider": "BlitzCut",
@@ -7961,6 +7976,36 @@
       "source_url": "https://builditomi.com/one-plan",
       "verified_date": "2026-12-31",
       "description": "Coding agent, work assistant, browser agent and AI teammates in one plan. A plan for one person brings a second of the same length, for you or a friend, and a link for five others to start Plus; start all by 31 Dec 2027. Group years count twice; group months and team seats (from 2) count once. Paying monthly? Buy it as a present, stop your plan's renewal, open it when your month ends. No renewal, no refunds. India adds 18% GST. Ends 1 Jan, 12:00 UTC."
+    },
+    {
+      "kind": "deal",
+      "slug": "clicksites-ai-licences",
+      "title": "ClickSites.ai — December Sale",
+      "provider": "ClickSites.ai",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$49 one-time (Personal)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://clicksites.ai/",
+      "verified_date": "2027-01-01",
+      "description": "AI website builder sold for a one-time payment. The All-Access plan is $179 before the code; the AI text key you bring is billed separately. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time."
+    },
+    {
+      "kind": "deal",
+      "slug": "clonevoiceai-app",
+      "title": "CloneVoiceAI — December Sale",
+      "provider": "CloneVoiceAI",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$49 single payment (Basic)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://clonevoice.ai/",
+      "verified_date": "2027-01-01",
+      "description": "AI voice cloning, dubbing, podcast and audiobook app sold for a single payment. The All-Access plan is $169 single payment before the code. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time."
     },
     {
       "kind": "deal",
@@ -8126,6 +8171,21 @@
     },
     {
       "kind": "deal",
+      "slug": "talkingphotos-ai-plans",
+      "title": "TalkingPhotos.ai — December Sale",
+      "provider": "TalkingPhotos.ai",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$97 one-time (All-Access)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://talkingphotos.ai/",
+      "verified_date": "2027-01-01",
+      "description": "AI tool that turns photos into talking, singing and lip-synced videos, sold for a one-time payment. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time."
+    },
+    {
+      "kind": "deal",
       "slug": "topview-plus-ultra-annual",
       "title": "Topview Plus and Ultra — Christmas annual offer",
       "provider": "Topview",
@@ -8139,6 +8199,36 @@
       "source_url": "https://www.topview.ai/pricing",
       "verified_date": "2026-12-30",
       "description": "AI video generator. One payment in USD by card, no auto-renewal, one offer per account. Covers Plus 1×, Ultra 1× and Ultra 5× ($2,499.95). Plus usually costs $216 a year and Ultra 1× $599.90, so the cuts are about 17% and 13%; the page's 58% and 71% are against monthly list prices. Plus can't be bought while a Pro, Business or Ultra plan is active. Buying Ultra stops auto-renewal of a current plan other than Ultra Annual. Taxes are calculated at checkout. A started period can't be refunded."
+    },
+    {
+      "kind": "deal",
+      "slug": "videoexpress-licences",
+      "title": "VideoExpress — December Sale",
+      "provider": "VideoExpress",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$179 one-time (All-Access)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://videoexpress.ai/",
+      "verified_date": "2027-01-01",
+      "description": "AI text-to-video and image-to-video maker with a timeline editor, sold for a one-time payment. The Basic plan is $49 before the discount. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time."
+    },
+    {
+      "kind": "deal",
+      "slug": "videosly-all-access",
+      "title": "Videosly — December Sale",
+      "provider": "Videosly",
+      "category": "ai_tool_api",
+      "discount": "30% off with code SANTA",
+      "regular_price": "$97 one-time (All-Access)",
+      "promo_code": "SANTA",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-01",
+      "source_url": "https://videosly.ai/",
+      "verified_date": "2027-01-01",
+      "description": "AI video maker, editor and scheduler for social media, sold for a one-time payment. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time."
     },
     {
       "kind": "deal",
@@ -9122,6 +9212,21 @@
     },
     {
       "kind": "deal",
+      "slug": "happywan-annual-plans",
+      "title": "HappyWan annual plans — New Year Sale",
+      "provider": "HappyWan",
+      "category": "ai_tool_api",
+      "discount": "50% off every annual plan",
+      "regular_price": "$59.90/month (Standard, billed monthly)",
+      "deal_price": "$29.90/month billed annually (Standard)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-05",
+      "source_url": "https://happy-wan.tv/pricing",
+      "verified_date": "2027-01-01",
+      "description": "AI video generation with credit-based plans, run by an independent third party. The 50% is measured against paying monthly. Mini is $14.90, Plus $59.90 and Pro $99.90 a month, all billed annually; Pro annual also gets 30% bonus credits. Payments are generally final; a refund request must come within 3 days and an approved one loses an 8% fee. Ends 5 January, 23:59 PT. For ages 18 and over."
+    },
+    {
+      "kind": "deal",
       "slug": "heynews-monthly-plans",
       "title": "HeyNews plans — New Year",
       "provider": "HeyNews",
@@ -9483,6 +9588,21 @@
     },
     {
       "kind": "deal",
+      "slug": "voicemaker-yearly-plans",
+      "title": "Voicemaker yearly Creator and Pro — New Year Sale",
+      "provider": "Voicemaker",
+      "category": "ai_tool_api",
+      "discount": "20% off the first year of yearly Creator and Pro plans",
+      "regular_price": "$240/year (Pro)",
+      "deal_price": "$192 first year (Pro)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://voicemaker.in/pricing",
+      "verified_date": "2027-01-01",
+      "description": "AI text-to-speech. Creator is $80 for the first year instead of $100. First year only, and only when you pay by card; card plans renew automatically unless you turn auto-pay off. Taxes may be added. The refund policy excludes purchases made with a discount. Ends 7 January, 23:59 PT."
+    },
+    {
+      "kind": "deal",
       "slug": "wondershare-filmora-premium-yearly",
       "title": "Filmora Premium Yearly Plan — New Year Sale",
       "provider": "Wondershare",
@@ -9494,6 +9614,22 @@
       "source_url": "https://filmora.wondershare.com/sales-promotion.html",
       "verified_date": "2026-12-28",
       "description": "AI video editor for Windows and macOS. The yearly bundles include monthly Filmora AI credits and creative assets; the 64% is counted from the page's total bundle value. The page shows several bundle prices, so none is listed here. Plans renew automatically, and the sale cannot be combined with other discounts."
+    },
+    {
+      "kind": "deal",
+      "slug": "zebracat-yearly-plans",
+      "title": "Zebracat yearly plans — New Year Sale",
+      "provider": "Zebracat",
+      "category": "ai_tool_api",
+      "discount": "Up to 65% off yearly plans",
+      "regular_price": "$99/month (Super Cat)",
+      "deal_price": "$44/month, billed yearly (Super Cat)",
+      "occasion": "christmas_new_year",
+      "start_date": "2027-01-01",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://www.zebracat.ai/pricing",
+      "verified_date": "2027-01-01",
+      "description": "AI video generator that turns text, scripts and blog posts into short videos. Cat Mode is 50% off ($19.50 a month), Super Cat 55% and Unlimited Cat 65% ($69 a month), on yearly plans only and compared with paying monthly; outside sales the yearly plans cost less than paying monthly too (Super Cat is usually $59 a month). Renews at the same price until you cancel. No refunds for paid periods. Ends 7 January, 23:59 CET."
     },
     {
       "kind": "deal",
@@ -9784,6 +9920,22 @@
     },
     {
       "kind": "deal",
+      "slug": "pixai-annual-membership",
+      "title": "PixAI annual membership — New Year event",
+      "provider": "PixAI",
+      "category": "ai_tool_api",
+      "discount": "50% off annual membership (new purchases, upgrades and manual renewals)",
+      "regular_price": "$9.99/month (Starter, billed monthly)",
+      "deal_price": "$60/year (Starter)",
+      "occasion": "christmas_new_year",
+      "start_date": "2027-01-01",
+      "expiry_date": "2027-01-11",
+      "source_url": "https://blog.pixai.art/en/pixai-new-year-2027-offers/",
+      "verified_date": "2027-01-01",
+      "description": "AI anime art generator. Auto-renewals are excluded and charged at the standard price. An upgrade ends your current cycle at once and starts a new 365 days; a manual renewal adds time. In the app, buy from the membership page inside PixAI, not the App Store listing. Plus is $180 and Premium $300 for the year, half of 12 monthly payments. Purchases are final. Ends 11 January at midnight Japan time (15:00 UTC). For ages 18 and over."
+    },
+    {
+      "kind": "deal",
       "slug": "synthesia-yearly-plans",
       "title": "Synthesia Pro — New Year Offer",
       "provider": "Synthesia",
@@ -9886,6 +10038,21 @@
       "source_url": "https://loomacord.com/pricing",
       "verified_date": "2026-12-24",
       "description": "One workspace for AI chat, images, video, voice, code and Office files, using many models. No code needed. Joining by 14 January, 11:59 pm Eastern, locks the price for up to 2 years. From 15 January new members pay $35 for Standard and $60 for Pro; the page gives no later price for Ultra and compares it with $199 in July 2026."
+    },
+    {
+      "kind": "deal",
+      "slug": "lidnight-pro",
+      "title": "Lidnight Pro — New Year sale",
+      "provider": "Lidnight",
+      "category": "coding_agent",
+      "discount": "Pro for $5.00 (1 Mac) or $7.50 (3 Macs), one-time",
+      "regular_price": "$9.99 one-time (1 Mac)",
+      "deal_price": "$5.00 one-time (1 Mac)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://lidnight.app/en/buy/",
+      "verified_date": "2027-01-01",
+      "description": "Mac menu bar app that keeps the Mac awake with the lid closed while Claude Code or Codex agents run and sends approvals to your phone. Three Macs are usually $14.99. Taxes are added at checkout. The first 1,000 buyers get lifetime updates; later buyers get 12 months of updates and keep that version. Full refund within 14 days. Apple Silicon, macOS 13 or later. Ends 16 January at 17:00 Korea time."
     },
     {
       "kind": "deal",
@@ -10180,6 +10347,21 @@
       "source_url": "https://ja.unifab.ai/promotion.htm",
       "verified_date": "2026-12-29",
       "description": "AI video enhancer suite, sold on UniFab's Japanese pages and paid in yen. The 36% is for new Windows purchases; the Mac version is ¥31,740 instead of ¥44,160. Coupons come from a three-draw lottery on the page. The largest, ¥2,760, needs no earlier UniFab order; past buyers get up to ¥2,070. Coupons lapse when the sale ends."
+    },
+    {
+      "kind": "deal",
+      "slug": "exemplary-ai-plans",
+      "title": "Exemplary AI paid plans — New Year Sale",
+      "provider": "Exemplary AI",
+      "category": "ai_tool_api",
+      "discount": "30% off your first payment, applied automatically at checkout",
+      "regular_price": "$276/year (Pro)",
+      "deal_price": "$193.20 first year (Pro)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-02-15",
+      "source_url": "https://exemplary.ai/pricing",
+      "verified_date": "2027-01-01",
+      "description": "AI video and content tool for clips, transcripts, explainer videos and motion graphics. The cut covers the first month or the first year only, then the plan renews at the regular price. Monthly Pro is $20.30, then $29. Creator is $327.60 for the first year, then $468; Business $999.60, then $1,428. You can withdraw within 14 days of the first payment, less the part already used. For ages 18 and over."
     },
     {
       "kind": "deal",

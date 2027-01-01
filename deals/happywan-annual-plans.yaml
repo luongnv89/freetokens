@@ -1,10 +1,12 @@
-# Verified 2026-12-15 against https://happy-wan.tv/pricing ("Holiday Special: 50% off every annual plan + 30% bonus credits on Pro" / "Ends December 31, 2026, 23:59 PT")
-title: HappyWan annual plans — Holiday Special
+# Verified 2027-01-01 against https://happy-wan.tv/pricing ("HappyWan New Year Sale: 50% off every annual plan + 30% bonus credits on Pro" / "Ends January 5, 2027, 23:59 PT" / Standard "New Year Sale · 50% off yearly $59.9 $29.9 / month Billed annually"). The page data gives $59.90 as the monthly plan price and $358.80 as the annual price for Standard. Refund terms from https://happy-wan.tv/refund-policy (sections 1, 4 and 5). It follows the Holiday Special with the same cut, which ended on 31 December.
+title: HappyWan annual plans — New Year Sale
 provider: HappyWan
 category: ai_tool_api
 discount: 50% off every annual plan
+regular_price: $59.90/month (Standard, billed monthly)
+deal_price: $29.90/month billed annually (Standard)
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-05
 source_url: https://happy-wan.tv/pricing
-verified_date: 2026-12-15
-description: AI video generation with credit-based plans. The holiday price applies to annual billing; Pro annual also gets 30% bonus credits. Ends December 31, 2026, 23:59 PT.
+verified_date: 2027-01-01
+description: AI video generation with credit-based plans, run by an independent third party. The 50% is measured against paying monthly. Mini is $14.90, Plus $59.90 and Pro $99.90 a month, all billed annually; Pro annual also gets 30% bonus credits. Payments are generally final; a refund request must come within 3 days and an approved one loses an 8% fee. Ends 5 January, 23:59 PT. For ages 18 and over.

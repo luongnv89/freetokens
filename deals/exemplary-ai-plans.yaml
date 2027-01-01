@@ -1,10 +1,12 @@
-# Verified 2026-12-17 against https://exemplary.ai/pricing ("Christmas Sale 30 % off your first payment auto-applied" / "Ends 31 Dec")
-title: Exemplary AI paid plans — Christmas sale
+# Verified 2027-01-01 against https://exemplary.ai/pricing ("New Year Sale 30 % off your first payment auto-applied applied automatically at checkout Ends 15 Feb"). Monthly view: Pro "$20.30, then $29/mo", Creator "$34.30, then $49/mo", Business "$104.30, then $149/mo". Yearly view: Pro "$193.20, then $276/yr", Creator "$327.60, then $468/yr", Business "$999.60, then $1,428/yr". Refund and renewal terms from https://exemplary.ai/terms (16.2 and 16.5). It follows the Christmas sale with the same cut, which ended on 31 December.
+title: Exemplary AI paid plans — New Year Sale
 provider: Exemplary AI
 category: ai_tool_api
 discount: 30% off your first payment, applied automatically at checkout
+regular_price: $276/year (Pro)
+deal_price: $193.20 first year (Pro)
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-02-15
 source_url: https://exemplary.ai/pricing
-verified_date: 2026-12-17
-description: AI video and content tool for explainer videos, motion graphics and AI image generation.
+verified_date: 2027-01-01
+description: AI video and content tool for clips, transcripts, explainer videos and motion graphics. The cut covers the first month or the first year only, then the plan renews at the regular price. Monthly Pro is $20.30, then $29. Creator is $327.60 for the first year, then $468; Business $999.60, then $1,428. You can withdraw within 14 days of the first payment, less the part already used. For ages 18 and over.
