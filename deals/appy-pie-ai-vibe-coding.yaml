@@ -1,12 +1,11 @@
-# Verified 2026-12-20 against https://www.appypie.com/ai-vibe-coding ("Christmas Sale 40% off on all plans with code CHRISTMAS40"), countdown only, no end date stated
+# Verified 2027-01-01 against https://www.appypie.com/ai-vibe-coding ("Christmas Sale 40% off on all plans with code CHRISTMAS40" / "Ends in 3d 13h 44m" at 18:15 UTC). The page script ends the sale at new Date(2027,0,5,0,0,0), midnight at the start of 5 January in the visitor's own timezone, so 4 January is the last day. On 20 December no end date was found and the window end was used. Refunds from https://www.appypie.com/terms-of-use section 1.5.
 title: Appy Pie AI Vibe Coding App Builder — Christmas Sale
 provider: Appy Pie
 category: coding_agent
 discount: 40% off on all plans
 promo_code: CHRISTMAS40
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2027-01-04
 source_url: https://www.appypie.com/ai-vibe-coding
-verified_date: 2026-12-20
-description: AI vibe-coding builder that turns a text prompt into an iOS and Android app. The code applies to all Appy Pie plans.
+verified_date: 2027-01-01
+description: AI vibe-coding builder that turns a text prompt into an iOS and Android app. The code applies to all Appy Pie plans. The page does not say whether renewals keep the discount, so check at checkout. Refunds only within 14 days and only if no credits were used.

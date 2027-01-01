@@ -1,5 +1,5 @@
-# Verified 2026-12-21 against https://www.blipai.app/holiday-sale ("A limited-time 50% off Pro with code HOLIDAY50, until December 31." / "From December 21 to December 31, 2026, code HOLIDAY50 takes 50% off Blip AI Pro, monthly or yearly: the yearly bill of $144 becomes $72, and the monthly bill of $15 becomes $7.50" / "At midnight UTC at the end of December 31, 2026")
-title: Blip AI Pro — Holiday Sale
+# Verified 2027-01-01 against https://www.blipai.app/winter-sale ("From January 1 to January 15, 2027, code HOLIDAY50 takes 50% off Blip AI Pro, monthly or yearly: the yearly bill of $144 becomes $72, and the monthly bill of $15 becomes $7.50" / "At midnight UTC at the end of January 15, 2027" / "The 50% comes off your first bill: the first year on yearly billing, the first month on monthly. After that Pro renews at $144 a year or $15 a month unless you cancel"). Same code and prices as the holiday sale that ended on 31 December (https://www.blipai.app/holiday-sale: "The holiday sale has ended. Our winter sale is on."). One offer per customer from https://www.blipai.app/subscription-terms ("Promotional offers are limited to one per customer and per account unless we expressly state otherwise, and may not be combined with other offers"); refunds from https://www.blipai.app/terms section 4.3.1 (requests within 60 days of purchase; for direct purchases "typically 97% of your purchase").
+title: Blip AI Pro — Winter Sale
 provider: Blip AI
 category: ai_tool_api
 discount: 50% off the first bill of Pro, monthly or yearly
@@ -7,8 +7,8 @@ regular_price: $144/year (Pro)
 deal_price: $72 first year (Pro)
 promo_code: HOLIDAY50
 occasion: christmas_new_year
-start_date: 2026-12-21
-expiry_date: 2026-12-31
-source_url: https://www.blipai.app/holiday-sale
-verified_date: 2026-12-21
-description: AI voice dictation in any app plus a meeting notetaker with no bot. Pro monthly drops from $15 to $7.50 for the first month; Pro then renews at $144 a year or $15 a month. US prices; checkout shows your local price.
+start_date: 2027-01-01
+expiry_date: 2027-01-15
+source_url: https://www.blipai.app/winter-sale
+verified_date: 2027-01-01
+description: AI voice dictation in any app plus a meeting notetaker with no bot. Same code and price as the holiday sale that ended on 31 December. Pro monthly drops from $15 to $7.50 for the first month; Pro then renews at $144 a year or $15 a month. The terms allow one promotional offer per customer. Refunds within 60 days, minus payment fees (about 3%). US prices; checkout shows your local price.
