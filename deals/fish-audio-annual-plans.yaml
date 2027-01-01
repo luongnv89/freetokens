@@ -1,12 +1,12 @@
-# Verified 2026-12-22 against https://fish.audio/plan/ ("Holiday Sale: 50% off all Creator plans" / Plus "€4.96 €13.49 / month First year 50% off · €59.50 billed yearly" / Pro "First year 50% off · €399.50 billed yearly"). The banner shows a countdown; the campaign data in the page ends it at 2027-01-01T04:59:00Z, so the last day is 31 Dec (US Eastern).
-title: Fish Audio annual plans — Holiday Sale
+# Verified 2027-01-01 against https://fish.audio/plan/ ("New Year's Sale: 40% off all Creator plans" / Plus "$ 6.60 $ 15 / month First year 40% off · $79.20 billed yearly" / Pro "$ 45 $ 100 / month First year 40% off · $540 billed yearly" / Max "First year 40% off · $5,392.80 billed yearly" / "3 months off when billed yearly + limited time 40% off"). The page shows a countdown; the campaign data in the page ends it at 2027-01-15T05:00:00Z, midnight US Eastern, so 14 Jan is the last day. Follows the 50% Holiday Sale that ended on 31 December.
+title: "Fish Audio annual plans — New Year's Sale"
 provider: Fish Audio
 category: ai_tool_api
-discount: 50% off your first year on annual Creator plans
-regular_price: €13.49/month (Plus)
-deal_price: €59.50 first year (Plus)
+discount: 40% off your first year on annual Creator plans
+regular_price: $15/month (Plus, paid monthly)
+deal_price: $79.20 first year (Plus)
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-14
 source_url: https://fish.audio/plan/
-verified_date: 2026-12-22
-description: AI text to speech and voice cloning. Covers the Plus, Pro and Max plans billed yearly. Prices are in EUR because the page was read from France.
+verified_date: 2027-01-01
+description: AI text to speech and voice cloning. Covers Plus, Pro and Max billed yearly. The first year of Pro is $540 and of Max $5,392.80. The struck monthly price is what you pay month to month; part of the gap is the usual yearly discount. After the first year, plans renew at the then-current regular rate. The Holiday Sale before this one was 50% off. US prices; in the EU, Plus is €71.40 for the first year. Ends 14 January, midnight US Eastern.
