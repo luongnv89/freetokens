@@ -1,0 +1,34 @@
+{
+  "summary": "Dedalus Machines are persistent Linux VMs for running AI agents, billed by usage. Qualified startups can receive up to $10,000 in compute credits, up to 3 months of Enterprise plan access with hands-on support, and custom usage rates and concurrency limits. Any service commitments are agreed in writing. Approved startups can also pick one of each item from the Dedalus Archives merchandise collection.\n\nCredits are valid for 3 months and are added to any existing credit balance. A payment method is required; Dedalus says adding one lets your machines continue running once the credits are used up. The terms say credits have no cash value, are not refundable or transferable unless the terms say otherwise, and expire when the account is closed. Promotional access may be changed, suspended or ended at any time.\n\nYou apply through a form that asks for your LinkedIn profile, role, company email (not a personal address or a team alias), company website, accelerator or fund, funding raised or current MRR, and planned use. Startups outside the listed accelerators and funds can choose Other/Bootstrapped and explain.\n\nThe terms say Dedalus does not use customer data or outputs to train AI models unless you authorize it in writing, except as aggregated and de-identified data. Dedalus may name you as a customer and show your logo until you ask in writing for it to stop. Customers in places under comprehensive US sanctions are excluded.",
+  "claim_steps": [
+    "Open the Dedalus startups page and select Apply Now.",
+    "Fill in the application form with your company details, funding or MRR, and what you will use Dedalus Machines for. Use your company email address.",
+    "Wait for a reply by email. If you hear nothing within a week, email the support address on the page."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.dedaluslabs.ai/startups",
+      "title": "Dedalus for Startups | Dedalus Labs",
+      "text": "Qualified startups can receive up to $10,000 in compute credits and access to our Enterprise plan with dedicated, white-glove support."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.dedaluslabs.ai/dcs/dm/pricing",
+      "title": "Pricing",
+      "text": "Qualifying startups can receive up to $10,000 in compute credits, valid for 3 months, plus up to 3 months of the Enterprise tier: dedicated support, an SLA, and custom limits."
+    },
+    {
+      "type": "link",
+      "url": "https://www.dedaluslabs.ai/pricing",
+      "title": "Pricing, Dedalus Machines | Dedalus Labs",
+      "text": "Yes. Qualifying startups can receive up to $10,000 in compute credits. That covers about 48,000 hours of a 2 vCPU, 8 GiB machine."
+    },
+    {
+      "type": "link",
+      "url": "https://www.dedaluslabs.ai/terms",
+      "title": "Terms of Service | Dedalus Labs",
+      "text": "Credits have no cash value and, except as expressly set forth in this Agreement, are not refundable or transferable."
+    }
+  ]
+}
