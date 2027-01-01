@@ -1,12 +1,12 @@
-# Verified 2026-12-28 against https://uxpilot.ai/ ("Winter Sale Up to 65% off Your first year of Pro" / "Up to 65% OFF annual plans."). The page shows a countdown; the sale data in its script (wave 3) ends at 2027-01-01T08:00:00Z, midnight Pacific at the end of 31 Dec, with 50% on 750 credits, 55% on 1,100, 60% on 1,500 and 65% on 2,250 and 3,000. https://uxpilot.ai/plans shows Pro with 750 credits at "€29 €14 /mo, billed yearly". The same scripts list the usual 750-credit price as 29 monthly and 22 (EUR) or 19 (USD) a month billed yearly, and set a flat 35% for the regional price list.
-title: UX Pilot Pro annual — Winter Sale
+# Verified 2027-01-01 against https://uxpilot.ai/plans ("New Year Sale ends in 03 days 21 hours 45 minutes" at 10:14 UTC / Pro, 750 credits "-40% €29 €17 /mo, billed yearly") and https://uxpilot.ai/ ("New Year Sale Up to 60% off Your first year of Pro"). The countdown reaches zero at 08:00 UTC on 5 January, midnight Pacific, so 4 Jan is the last day. The credit menu lists 750 at -40%, 1,100 at -45%, 1,500 at -50%, 2,250 at -55% and 3,000 at -60%. Follows the Winter Sale (up to 65%) that ended on 31 December.
+title: UX Pilot Pro annual — New Year Sale
 provider: UX Pilot
 category: ai_tool_api
-discount: Up to 65% off your first year of Pro
+discount: Up to 60% off your first year of Pro
 regular_price: €29/month (Pro, paid monthly)
-deal_price: €14/month (Pro, billed yearly)
+deal_price: €17/month (Pro, billed yearly)
 occasion: christmas_new_year
-expiry_date: 2026-12-31
-source_url: https://uxpilot.ai/
-verified_date: 2026-12-28
-description: AI UI/UX design generator with Figma and code export. Prices are for 750 credits a month. The cut grows with the credit tier, from 50% to 65%, on annual Pro plans only. It is counted from the monthly price; the usual annual price for this tier is €22 a month, and it applies from year 2. Prices vary by region, and some countries get a flat 35%.
+expiry_date: 2027-01-04
+source_url: https://uxpilot.ai/plans
+verified_date: 2027-01-01
+description: AI UI/UX design generator with Figma and code export. Prices are for 750 credits a month, 40% off. The cut grows to 60% at 3,000 credits, on annual Pro plans only, and covers the first year. It is counted from the monthly price; on 28 December the usual annual price for this tier was €22 a month. The Winter Sale before it was up to 65% off. UX Pilot does not give refunds. Prices vary by region, and some countries (such as India and Brazil) get a flat 35% instead.

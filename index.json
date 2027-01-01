@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:38:01Z",
+  "generated_at": "2027-01-01T10:44:34Z",
   "count": 523,
   "active_count": 407,
   "expired_count": 116,
@@ -8671,6 +8671,21 @@
     },
     {
       "kind": "deal",
+      "slug": "cyberlink-promeo",
+      "title": "Promeo — New Year Sale",
+      "provider": "CyberLink",
+      "category": "ai_tool_api",
+      "discount": "30% off the Promeo annual plan",
+      "regular_price": "$6.67/mo (annual plan)",
+      "deal_price": "$4.67/mo (annual plan)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://www.cyberlink.com/store/index.html",
+      "verified_date": "2027-01-01",
+      "description": "AI design and marketing studio for Windows that turns product photos into ads and campaigns. The price is for the annual plan, paid at once; on 26 December that was $55.99 instead of $79.99. Same cut as the Year End Sale. CyberLink offers a 30-day money-back guarantee. The same page shows 30% off PhotoDirector 365 and 25% off PowerDirector 365."
+    },
+    {
+      "kind": "deal",
       "slug": "dxo-pureraw-6",
       "title": "DxO PureRAW 6 — Holiday Season",
       "provider": "DxO",
@@ -8828,6 +8843,21 @@
     },
     {
       "kind": "deal",
+      "slug": "tunee-annual-plans",
+      "title": "Tunee annual plans — New Year Offer (extended)",
+      "provider": "Tunee",
+      "category": "ai_tool_api",
+      "discount": "Up to 42% off annual plans (Ultra 42%, Pro 40%, Plus 24%)",
+      "regular_price": "$89/month (Pro, monthly list price)",
+      "deal_price": "$53/month (Pro, $636 billed yearly)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-03",
+      "source_url": "https://www.tunee.ai/pricing",
+      "verified_date": "2027-01-01",
+      "description": "AI music and music video generator. Tunee counts the 42% from its monthly list prices. Against its yearly prices in early December, Ultra drops from $1,548 to $1,380, Pro from $816 to $636 and Plus from $360 to $348; Basic stays at $180. Its Christmas offer had the same yearly prices. Monthly billing is also cut, to $159 for Ultra, $75 for Pro and $34 for Plus. Plans renew automatically at the then-current price. Refunds can be requested within 7 days (14 in the EU, UK and Türkiye)."
+    },
+    {
+      "kind": "deal",
       "slug": "vercel-pro-token-pass",
       "title": "Vercel Pro + Token Pass — Holiday Bundle",
       "provider": "Vercel",
@@ -8872,21 +8902,6 @@
       "source_url": "https://www.getvoibe.com/pricing",
       "verified_date": "2026-12-28",
       "description": "AI dictation and meeting notes for Mac and Windows, priced per seat. Covers monthly, annual and one-time lifetime plans. Voibe Work is $89.40 a year instead of $149. The code is applied at checkout."
-    },
-    {
-      "kind": "deal",
-      "slug": "xtiles-my-planner-ai",
-      "title": "My Planner AI lifetime — New Year",
-      "provider": "xTiles",
-      "category": "ai_tool_api",
-      "discount": "50% off the one-time license (save $100)",
-      "regular_price": "$199 one-time",
-      "deal_price": "$99 one-time",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-03",
-      "source_url": "https://xtiles.ai/checkout/",
-      "verified_date": "2026-12-24",
-      "description": "One-time-purchase AI planner that runs inside your Claude and pulls mail, calendar, clients and tasks together. A Claude subscription is not included. The checkout asks for a card, charges nothing for 7 days, then charges $99 once unless you cancel. Ends 3 January, 23:59 PST."
     },
     {
       "kind": "deal",
@@ -9056,6 +9071,21 @@
       "source_url": "https://sumistudio.ai/en/holiday",
       "verified_date": "2026-12-19",
       "description": "AI video creation studio. Starter is $182.40 for the first year (renews at $228/year); web prices only."
+    },
+    {
+      "kind": "deal",
+      "slug": "ux-pilot-annual-plans",
+      "title": "UX Pilot Pro annual — New Year Sale",
+      "provider": "UX Pilot",
+      "category": "ai_tool_api",
+      "discount": "Up to 60% off your first year of Pro",
+      "regular_price": "€29/month (Pro, paid monthly)",
+      "deal_price": "€17/month (Pro, billed yearly)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://uxpilot.ai/plans",
+      "verified_date": "2027-01-01",
+      "description": "AI UI/UX design generator with Figma and code export. Prices are for 750 credits a month, 40% off. The cut grows to 60% at 3,000 credits, on annual Pro plans only, and covers the first year. It is counted from the monthly price; on 28 December the usual annual price for this tier was €22 a month. The Winter Sale before it was up to 65% off. UX Pilot does not give refunds. Prices vary by region, and some countries (such as India and Brazil) get a flat 35% instead."
     },
     {
       "kind": "deal",
@@ -9523,6 +9553,22 @@
       "source_url": "https://www.loraai.pro/new-year-sale",
       "verified_date": "2026-12-31",
       "description": "AI image generator with online LoRA training. Pro is $39.92 for the first month instead of $49.90, Studio $79.92 instead of $99.90. Credit packs are $23.92 (500), $47.92 (1,100) and $79.92 (2,000), once per account per pack. The first-month price is for a first-ever paid subscription and renews at the regular price. Annual plans get no extra cut. Packs do not unlock video LoRA training; taxes may apply. Sales are generally final. Ends 23:59 (UTC+8)."
+    },
+    {
+      "kind": "deal",
+      "slug": "openart-annual-plans",
+      "title": "OpenArt annual plans — New Year Sale",
+      "provider": "OpenArt",
+      "category": "ai_tool_api",
+      "discount": "Up to 37% off the first year of annual plans",
+      "regular_price": "$56/mo (Pro)",
+      "deal_price": "$36/mo (Pro, billed annually)",
+      "occasion": "christmas_new_year",
+      "start_date": "2027-01-01",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://openart.ai/pricing",
+      "verified_date": "2027-01-01",
+      "description": "AI image and video platform. Starter is 10% off, Plus 25%, Pro 35% and Wonder 37%, counted from the monthly price. The same prices ran in the Holiday and Year-End Sales. The cut covers the first year of a new annual plan or an upgrade; then the plan renews at the standard price. Business plans are not part of this sale. OpenArt says it generally does not refund active subscription periods. The page countdown restarts every 48 hours; the sale ends 7 January (PT)."
     },
     {
       "kind": "deal",
@@ -10026,6 +10072,21 @@
     },
     {
       "kind": "deal",
+      "slug": "fish-audio-annual-plans",
+      "title": "Fish Audio annual plans — New Year's Sale",
+      "provider": "Fish Audio",
+      "category": "ai_tool_api",
+      "discount": "40% off your first year on annual Creator plans",
+      "regular_price": "$15/month (Plus, paid monthly)",
+      "deal_price": "$79.20 first year (Plus)",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-14",
+      "source_url": "https://fish.audio/plan/",
+      "verified_date": "2027-01-01",
+      "description": "AI text to speech and voice cloning. Covers Plus, Pro and Max billed yearly. The first year of Pro is $540 and of Max $5,392.80. The struck monthly price is what you pay month to month; part of the gap is the usual yearly discount. After the first year, plans renew at the then-current regular rate. The Holiday Sale before this one was 50% off. US prices; in the EU, Plus is €71.40 for the first year. Pro has a 7-day money-back guarantee; other fees are generally not refunded."
+    },
+    {
+      "kind": "deal",
       "slug": "loomacord-plans",
       "title": "Loomacord plans — Holiday sale",
       "provider": "Loomacord",
@@ -10084,6 +10145,23 @@
       "source_url": "https://samplab.pro/pricing/",
       "verified_date": "2026-12-30",
       "description": "Browser audio and MIDI tools with paid AI song generation and cloud stem separation. Basic is $9.99 a month (was $19.99) or $99.99 billed once a year; the 1,000-credit pack is $14.99 instead of $19.99. The same prices have been shown since at least 21 December. The 30-minute countdown on the page restarts; the sale date is 15 January. Within 48 hours, unused credits are refunded less the card processing fee."
+    },
+    {
+      "kind": "deal",
+      "slug": "trendforge-plans",
+      "title": "TrendForge plans — New Year's 2027 Deal",
+      "provider": "TrendForge",
+      "category": "ai_tool_api",
+      "discount": "50% off the first 12 months of Basic, Preferred or Premium",
+      "regular_price": "US$45.00/month (Basic)",
+      "deal_price": "US$22.50/month for 12 months (Basic)",
+      "promo_code": "TRENDNEWYEAR2027",
+      "occasion": "christmas_new_year",
+      "start_date": "2027-01-01",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://trendforge.abacusai.app/new-years-2027-deal",
+      "verified_date": "2027-01-01",
+      "description": "AI trending-content and lead-capture tool. For new members who sign up through this deal, and members whose 7-day trial expired before 30 November 2026. Current or past subscribers, team members and anyone starting a trial during the promotion are excluded. Monthly or annual billing. Preferred is US$42.50 instead of US$85.00 a month, Premium US$75.00 instead of US$150.00. Renews at the regular price after 12 months. Fees are generally non-refundable. Not combinable with other discounts."
     },
     {
       "kind": "deal",
@@ -10347,6 +10425,21 @@
       "source_url": "https://ja.unifab.ai/promotion.htm",
       "verified_date": "2026-12-29",
       "description": "AI video enhancer suite, sold on UniFab's Japanese pages and paid in yen. The 36% is for new Windows purchases; the Mac version is ¥31,740 instead of ¥44,160. Coupons come from a three-draw lottery on the page. The largest, ¥2,760, needs no earlier UniFab order; past buyers get up to ¥2,070. Coupons lapse when the sale ends."
+    },
+    {
+      "kind": "deal",
+      "slug": "xtiles-my-planner-ai",
+      "title": "My Planner AI lifetime — New Year",
+      "provider": "xTiles",
+      "category": "ai_tool_api",
+      "discount": "50% off the one-time license (save $100)",
+      "regular_price": "$199 one-time",
+      "deal_price": "$99 one-time",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-31",
+      "source_url": "https://xtiles.ai/checkout/",
+      "verified_date": "2027-01-01",
+      "description": "One-time-purchase AI planner that runs inside your Claude and pulls mail, calendar, clients and tasks together. A Claude subscription is not included. The checkout asks for a card, charges nothing for 7 days, then charges $99 once unless you cancel; tax may be added. Refunds are available within 7 days of purchase only if you buy without starting the trial. The end date was moved from 3 January to 31 January, 23:59 PST."
     },
     {
       "kind": "deal",

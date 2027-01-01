@@ -1,13 +1,13 @@
-# Verified 2026-12-18 against https://openart.ai/promotions/holiday-sale/ ("HOLIDAY SALE · Up to 37% off annual plans" / "Plus -25% Was $34 $26 /mo Pro -35% Was $56 $36 /mo Wonder -37% Was $240 $151 /mo" / "Offer period: Holiday Sale, Dec 17, 2026, 10:00 AM PT – Dec 25, 2026, 11:59 PM PT, followed by the Year-End Sale, Dec 26, 2026, 12:00 AM PT – Dec 31, 2026, 11:59 PM PT, with the same offer." / "No promo code needed: the discount is applied at checkout.")
-title: OpenArt annual plans — Holiday Sale
+# Verified 2027-01-01 against https://openart.ai/pricing ("New Year Sale Up to 37% off annual plans" / "Pro Most Popular $56 $36 /mo 35% OFF billed annually Save $235 on your first year") and https://openart.ai/promotions/holiday-sale/ ("The New Year Sale follows from Jan 1 to Jan 7, 2027."). The countdown on the pricing page restarts every 48 hours; the sale data in its script ends at 2027-01-08T07:59:59Z, which is 7 Jan, 11:59 PM PT. Follows the Holiday and Year-End Sales, which had the same prices.
+title: OpenArt annual plans — New Year Sale
 provider: OpenArt
 category: ai_tool_api
 discount: Up to 37% off the first year of annual plans
 regular_price: $56/mo (Pro)
 deal_price: $36/mo (Pro, billed annually)
 occasion: christmas_new_year
-start_date: 2026-12-17
-expiry_date: 2026-12-31
-source_url: https://openart.ai/promotions/holiday-sale/
-verified_date: 2026-12-18
-description: AI image and video creation platform. Plus 25% off, Pro 35% off, Wonder 37% off; applied at checkout with no promo code. Personal accounts only; Business, Team and Enterprise plans are excluded. The Holiday Sale runs to 25 Dec and the Year-End Sale continues the same offer to 31 Dec (PT).
+start_date: 2027-01-01
+expiry_date: 2027-01-07
+source_url: https://openart.ai/pricing
+verified_date: 2027-01-01
+description: AI image and video platform. Starter is 10% off, Plus 25%, Pro 35% and Wonder 37%, counted from the monthly price. The same prices ran in the Holiday and Year-End Sales. The cut covers the first year of a new annual plan or an upgrade; then the plan renews at the standard price. Business plans are not part of this sale. OpenArt says it generally does not refund active subscription periods. The page countdown restarts every 48 hours; the sale ends 7 January (PT).
