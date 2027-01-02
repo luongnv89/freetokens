@@ -1,0 +1,28 @@
+{
+  "summary": "Starter is Perch AI's free individual plan: an AI agent for web, desktop and the command line with up to 20,000 PT of hosted model usage each month. 1,000 PT equals $1 of model usage, so the allowance is worth up to $20. It refreshes monthly and needs no credit card; sign-in is with Google or GitHub.\n\nModels rotate and are subject to availability. The docs list DeepSeek V4.1 Flash and GLM 5.3 Flash as the current free lineup, and the pricing page also names Laguna S 2.1. The Qwen 3.8 Max promotion on Starter ended on November 20, 2026. Claude, Gemini and GPT models are not on Starter. Cloud agents, Routines, remote control, CLI agents and image generation are paid features. The pages disagree about Flock, Perch's multi-agent feature: the Starter docs say it is not included, while the pricing page lists it with Starter models.\n\nUsage works only inside Perch's own apps. Direct API access is not included, and repeated direct calls may get an account suspended. You can add your own model provider key, which does not use the allowance.\n\nData use: the Starter Data Program is on by default after a notice. Perch may turn Starter activity into deidentified training data and license or sell it to third parties for AI training; raw prompts, chats and files are excluded. You can turn it off at any time in Settings → Privacy, but data already delivered may not be removable. The terms let Perch change included usage amounts and models at any time.",
+  "claim_steps": [
+    "Sign in with Google or GitHub on web, desktop or CLI; a new account starts on Starter",
+    "Check the allowance in Settings → Usage, or run /usage in the CLI",
+    "To opt out of the data program, open Settings → Privacy and turn off Starter Data Program"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.perchai.app/docs/plans/starter",
+      "title": "Starter plan | Perch AI Docs",
+      "text": "It includes Perch AI Web, Desktop, and CLI under one account, a rotating list of frontier models subject to availability, and up to 20,000 PT of Perch-funded hosted usage each month. No credit card is required."
+    },
+    {
+      "type": "link",
+      "url": "https://www.perchai.app/pricing",
+      "title": "Pricing: Pro from $10/mo, Ultra $30/mo, Starter free | Perch AI",
+      "text": "Usage is shown in dollars of model usage (1,000 PT = $1)."
+    },
+    {
+      "type": "link",
+      "url": "https://www.perchai.app/terms",
+      "title": "Terms of Service | Perch AI",
+      "text": "We may add, change, limit, suspend, or discontinue plans, features, models, and included usage amounts at any time"
+    }
+  ]
+}

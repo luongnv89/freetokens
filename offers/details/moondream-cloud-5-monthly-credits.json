@@ -1,0 +1,39 @@
+{
+  "summary": "Moondream Cloud is a hosted API for the Moondream vision language models: ask questions about images, detect and point at objects, and write captions. Every workspace, including the $0 plan (1 seat, personal workspace, Discord support), gets $5 in usage credits each month. At the listed real-time price for Moondream 3.1 ($0.30 per 1M input tokens and $1.00 per 1M output tokens), $5 covers about 16 million input tokens, or 5 million output tokens; the Batch API is half the price. Lens fine-tuning is also pay per token, at $0.60 per 1M training tokens. Rate limit: 2 requests per second per model by default, and 10 once the account balance is at least $10. Billing is pay as you go, and charges accrue as you send requests. Data: the docs say Moondream never trains its models on your data, and the terms say customer content and outputs are not used to train generally available models unless you opt in under a separate written agreement. The terms require users to be 18 or older, bar use of the service to build competing models outside its own fine-tuning features, and exclude embargoed countries.",
+  "claim_steps": [
+    "Sign in to Moondream Cloud with Google or GitHub.",
+    "Create an API key and send requests; $5 in credits is added every month."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://moondream.ai/pricing",
+      "title": "Pricing | Moondream",
+      "text": "Every workspace includes $5/month usage credits."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.moondream.ai/pricing/",
+      "title": "Cloud pricing | Moondream Docs",
+      "text": "$5.00 in free credits added every month to jumpstart new experiments. Privacy-first operations; we never train Moondream models on your data."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.moondream.ai/rate-limits/",
+      "title": "Rate Limits | Moondream Docs",
+      "text": "moondream3.1-9B-A2B 2 req/sec Default for all API keys 10 req/sec ≥ $10 account balance"
+    },
+    {
+      "type": "link",
+      "url": "https://moondream.ai/terms",
+      "title": "Terms of Service | Moondream",
+      "text": "You must be at least 18 years old to use the Service."
+    },
+    {
+      "type": "link",
+      "url": "https://moondream.ai/cloud",
+      "title": "Cloud | Moondream",
+      "text": "$5 Cloud in free credits added monthly"
+    }
+  ]
+}

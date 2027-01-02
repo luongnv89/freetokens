@@ -1,0 +1,35 @@
+{
+  "summary": "Kernel runs cloud browsers for AI agents. Its startup program has two tiers, both by application, for companies new to Kernel and under 2 years in operation. If you already signed up you can still apply, as long as you have never paid for a plan. One grant per company.\n\nScale: $5,000 in credits covering the $200/month Start-Up plan fee and usage for 1 year, for startups backed by YC, a16z speedrun, Accel, Lerer Hippeau or Array Ventures. If your fund is not listed, your VC must contact Kernel to join. When credits run out you pay $200/month plus usage.\n\nPrototype: for startups with $1M+ raised, the Start-Up plan is free for 3 months, plus $50/month in usage credits (\"$750 in value\"). Usage above $50 in a month is billed at standard rates, and the plan costs $200/month after the 3 months. If a partner VC invests during those months, you can ask to move to Scale for the remainder.\n\nBoth tiers need a card on file. Both periods count from the acceptance email.\n\nTerms (November 25, 2026): services are for internal business purposes. Kernel may use anonymous customer data to develop algorithms and machine learning tools. It may show your name and logo in customer lists and marketing, and you agree to take part in one written case study or testimonial. The acceptable use policy excludes people in embargoed jurisdictions and bans multiple accounts for extra free credit; Kernel may restrict or revoke free credit for violations.",
+  "claim_steps": [
+    "Open kernel.sh/startups and choose the Prototype or Scale tier in the application form.",
+    "Enter your full name, company email, founding date (mm/yy) and a funding link (press or PitchBook), then submit.",
+    "YC companies can redeem through Bookface, or apply on the page and paste their Bookface deal page or YC directory profile.",
+    "Keep a card on file; the program period starts the day you are accepted."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.kernel.sh/startups",
+      "title": "KERNEL for startups",
+      "text": "covers the $200/mo start-up plan fee and your usage for 1 year."
+    },
+    {
+      "type": "link",
+      "url": "https://www.kernel.sh/pricing",
+      "title": "Pricing | Kernel",
+      "text": "*Usage costs: $0.0000166667 per GB-second (no charges for idle time)."
+    },
+    {
+      "type": "link",
+      "url": "https://www.kernel.sh/docs/tos",
+      "title": "Terms of Service - Kernel",
+      "text": "Customer hereby grants Company a limited, non-transferable (except to the extent this Agreement is transferred by Company in accordance with Section 10.7), non-exclusive license to include Customer's name and standard logo within lists of customers utilizing Company's services, both on Company's public-facing website and in marketing and promotional materials."
+    },
+    {
+      "type": "link",
+      "url": "https://www.kernel.sh/docs/acceptable-use",
+      "title": "Acceptable Use Policy",
+      "text": "You may not use Kernel if you are located in, or acting on behalf of a party in, an embargoed jurisdiction or on a restricted-party list."
+    }
+  ]
+}

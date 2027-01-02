@@ -1,0 +1,34 @@
+{
+  "summary": "Keenable gives students, faculty, staff and researchers at universities, colleges and research institutes 100,000 credits ($400) every month for non-commercial research and teaching. One credit pays for one search or one page fetch at $4 per 1,000 requests, so the grant covers up to 100,000 of them a month; a SELECT query costs 25 credits. Credits work across Search, Fetch, SELECT and Monitors. You apply with a university email through a six-question form, and Keenable reviews it and replies by email. Startups and commercial projects are not eligible, and Keenable asks you to credit it in papers, reports or repos.\n\nHow it differs from the general free tier: every Keenable organization already gets 100,000 requests a month at no cost, without an application and with no academic or non-commercial condition. The docs say credits Keenable grants are spent after that free allowance, but the program page does not state that the academic credits are added on top of it, so ask Keenable when you apply. The docs also say credits Keenable gives you can expire, by default 12 months after you get them.\n\nData use: Keenable logs the content of search and fetch requests. Its terms grant it a perpetual license to use content you submit to develop and improve its offerings, including AI models, and to promote them. Zero data retention is part of the Enterprise offer. People working for a company that builds a competing AI web index need written permission to use the service. Users under 18 need the consent of a parent or guardian, and under-13s may not use it.",
+  "claim_steps": [
+    "Open keenable.ai/edu and fill in the six-question form with your university email",
+    "Say what you are working on; a paper or repo link helps",
+    "Wait for the reply by email; once approved, 100,000 credits land in your Keenable account every month"
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://keenable.ai/edu",
+      "title": "Keenable Academic Program: Free Web Search API for Research",
+      "text": "The Keenable Academic Program gives students, faculty and university researchers 100,000 Keenable credits ($400) every month, free, for non-commercial research and teaching. Credits work across Keenable Search, Fetch, SELECT and Monitors."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.keenable.ai/credits",
+      "title": "Balance and usage - Keenable",
+      "text": "after the free allowance, Keenable spends the credits that expire soonest first, then the credits that never expire."
+    },
+    {
+      "type": "link",
+      "url": "https://keenable.ai/pricing",
+      "title": "Keenable Pricing - Plans for Search API",
+      "text": "Every organization gets 100K requests per month at no cost."
+    },
+    {
+      "type": "link",
+      "url": "https://keenable.ai/terms",
+      "title": "Terms of Service - Keenable.ai",
+      "text": "(b) to provide, develop and improve the Service and other offerings of Keenable and/or Keenable Affiliates and/or their partners, including, without limitation, AI Models"
+    }
+  ]
+}

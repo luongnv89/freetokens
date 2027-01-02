@@ -1,0 +1,38 @@
+{
+  "summary": "New LandingAI accounts start on the pay-as-you-go Explore plan with 1,000 free credits for Agentic Document Extraction, its APIs for parsing documents and extracting, classifying and splitting their contents. Credits cost $1 per 100, so the free credits are worth $10. They expire 90 days after the account is created. No credit card is needed to start. The Explore plan has one user seat and community support. During the free trial, a lower hourly limit applies to standard-tier jobs than on a paid Explore account. The docs give the same pricing for the US and EU regions. Data use: LandingAI says data from customers without its Zero Data Retention option may be used to provide and improve its services and products, and that data is never used for training or improving its models when the option is on. The option is only available on the Team and Enterprise plans, not Explore. The terms bar using inputs or outputs to train an AI model, and bar use in sanctioned jurisdictions, including Cuba, Iran, North Korea, Sudan, Syria and the non-government-controlled regions of Ukraine. LandingAI may suspend or end an account at any time without notice.",
+  "claim_steps": [
+    "Create a LandingAI account; it starts on the Explore plan with the free credits."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://docs.landing.ai/ade/ade-pricing",
+      "title": "Plans & Billing",
+      "text": "When you sign up, you’re automatically on the Explore plan, which includes 1000 free credits."
+    },
+    {
+      "type": "link",
+      "url": "https://landing.ai/pricing-agentic-apis",
+      "title": "Agentic APIs Pricing - LandingAI",
+      "text": "$1 buys 100 credits. Start with 1000 free credits"
+    },
+    {
+      "type": "link",
+      "url": "https://docs.landing.ai/dpt3/rate-limits",
+      "title": "Rate Limits",
+      "text": "The Explore values apply once you purchase credits. During the free trial, a lower standard limit applies."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.landing.ai/ade/zdr",
+      "title": "Zero Data Retention (ZDR) Option Overview",
+      "text": "LandingAI does not use your data for training or improving our models when ZDR is active."
+    },
+    {
+      "type": "link",
+      "url": "https://landing.ai/security-at-landingai",
+      "title": "Security and Data Privacy at LandingAI - LandingAI",
+      "text": "Your data may be used to provide and improve the services and products that LandingAI provides."
+    }
+  ]
+}
