@@ -1,0 +1,40 @@
+{
+  "summary": "Ultralytics Platform is a hosted service to annotate data, train YOLO computer vision models on cloud GPUs and deploy them. Every new account on the Free plan gets a one-time $5 credit. Verifying a work or company email raises it to $25 in total; consumer domains such as gmail.com and outlook.com do not qualify. The signup credit does not expire and no credit card is required. Credits pay for metered compute: cloud training at the GPU's hourly rate, batch annotation ($1.00 per 1,000 images), and custom-size endpoints. The pricing page lists 24 GPU types on the Free plan at $0.24 to $5.29 an hour; B200 and B300 need a paid plan. Training starts only with enough credit for the estimated cost, which reserves at least 15 minutes of GPU time, and a running job is stopped if the balance goes below zero. Accounts that have never paid share a pool of cloud GPUs, so a start can be refused until one is free. Free plan limits: 100 models, 3 concurrent cloud training jobs, 3 deployments, 100 GB storage and 10 GB per dataset upload. License: the Free plan is under AGPL-3.0; closed-source commercial use needs the Enterprise License. Data: on the Free plan, new projects and datasets are public by default, and public content may be used by Ultralytics or others to train machine learning models. Choose Private when you create them, or change the default in the account settings. The terms bar uploading protected health information without a business associate agreement, which only Enterprise customers can get, and other people's likeness, biometric data or identifiable images without their explicit consent. Countries: the Responsible Use Policy says Ultralytics is not available commercially in Belarus, Cuba, Iran, North Korea, Russia, Syria, Venezuela and the Crimea, Donetsk, Luhansk, Kherson and Zaporizhzhia regions of Ukraine, and users must confirm they are not located in those places or on a sanctions list. The data region is chosen at signup.",
+  "claim_steps": [
+    "Create an account at platform.ultralytics.com, with a work email to get $25 instead of $5.",
+    "Choose your data region, then select Get started to finish signup and claim the credits.",
+    "If you signed up with a personal email, change it to a company email in Settings > Profile and confirm it to add the other $20."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://docs.ultralytics.com/platform/account/billing",
+      "title": "Pricing, Plans and Billing",
+      "text": "The one-time $20 bonus increases your signup credit from $5 to $25. Signup credit does not expire. Consumer email domains such as gmail.com and outlook.com do not qualify for the bonus."
+    },
+    {
+      "type": "link",
+      "url": "https://www.ultralytics.com/pricing",
+      "title": "Pricing | Ultralytics",
+      "text": "Free includes a one-time signup credit of $5 (or $25 if you verify a work or company email), and Pro includes $30 per seat per month."
+    },
+    {
+      "type": "link",
+      "url": "https://www.ultralytics.com/legal/responsible-responsible-use-policy",
+      "title": "Responsible Use Policy for Ultralytics AI Software",
+      "text": "Ultralytics is not available commercially to users and businesses in: Belarus; Cuba; Iran; North Korea (DPRK); Russia; Syria; Ukraine: Crimea, Donetsk, Luhansk, Kherson, and Zaporizhzhia Regions; Venezuela."
+    },
+    {
+      "type": "link",
+      "url": "https://www.ultralytics.com/legal/terms-of-service",
+      "title": "Ultralytics Terms of Service & Usage Policy",
+      "text": "You acknowledge and agree that once a dataset or other User Submission is made public on the Services, it becomes available to third parties and may be used by Ultralytics or by others for any lawful purpose, including training, fine-tuning, evaluating, or improving machine learning models."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.ultralytics.com/platform/account/settings",
+      "title": "Account Settings | Ultralytics",
+      "text": "Until they are changed, new projects and datasets start Private in Enterprise workspaces and Public otherwise."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "summary": "Indent is an AI coworker for software engineering and data work: PRs, bug fixes, refactors, migrations, code review and alert triage, running on OpenAI, Anthropic and open source models. Startups can apply for $10,000 in Indent credits, plus technical support from its engineering team and a founder community. Approval is needed; credits are loaded the day you are approved, and Indent replies by email. The form asks for company name, website, work email, team size, stage (Bootstrapped is one of the choices), what you are building and where Indent would help first. The startup page gives no expiry period for the credits. Credits are drawn down as Indent works. If you connect your own ChatGPT or Claude plan, that work still draws on credits at a subscription rate. Billing: if a payment method is on file, the terms let Indent charge it monthly without further approval; automatic reloads need a card on file. Data and publicity: Indent's terms adopt the Common Paper Cloud Service Agreement 2.1. Under it, usage data and customer content may be used to develop or train AI models in Indent's products, but must be aggregated first, with commercially reasonable efforts to de-identify them. It also lets Indent use your name and logo in marketing, and excludes residents, nationals and entities of embargoed countries and sanctioned parties. Health records, financial account numbers, government IDs and other sensitive data may not be submitted unless authorized. The privacy policy says Google Workspace data is not used to train generalized AI models.",
+  "claim_steps": [
+    "Open indent.com/startups and select Apply Now.",
+    "Fill in the application form with your company, website, work email, team size and stage.",
+    "Wait for a reply by email; if approved, the credits are loaded into your account that day."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://indent.com/startups",
+      "title": "Indent for startups",
+      "text": "$10k in Indent Credits Loaded into your account the day you're approved. Use them for PRs, bug fixes, refactors, migrations — whatever you need to ship."
+    },
+    {
+      "type": "link",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf3p3ljNOKAk1hqsH7zCV3anZ3SKE9KwmaeSveh7r5uBoWoEw/viewform",
+      "title": "Indent for Startups",
+      "text": "Apply for the Indent startup program: $10k in credits, technical support from our engineering team, and a community of founders. We'll get back to you by email."
+    },
+    {
+      "type": "link",
+      "url": "https://indent.com/terms-of-service",
+      "title": "Terms of Service · Indent",
+      "text": "Automatic payment. Customer authorizes Provider to bill and charge Customer's payment method on file monthly for immediate payment or deduction without further approval."
+    },
+    {
+      "type": "link",
+      "url": "https://commonpaper.com/standards/cloud-service-agreement/2.1/",
+      "title": "Cloud Service Agreement - Common Paper",
+      "text": "Usage Data and Customer Content may be used to develop, train, or enhance artificial intelligence or machine learning models that are part of Provider’s products and services, including third-party components of the Product, and Customer authorizes Provider to process its Usage Data and Customer Content for such purposes."
+    },
+    {
+      "type": "link",
+      "url": "https://indent.com/pricing",
+      "title": "Pricing · Indent",
+      "text": "Work on a plan still draws on your credits at a subscription rate, and once a plan reaches its limits, Indent switches back to standard API pricing."
+    }
+  ]
+}

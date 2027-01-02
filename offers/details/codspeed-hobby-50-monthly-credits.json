@@ -1,0 +1,42 @@
+{
+  "summary": "CodSpeed is a performance testing tool for code. Its free Hobby plan includes $50 in usage credits every month with no credit card. The credits are shared by two things: the Performance Agent, an AI agent that sets up benchmarks, explains regressions and proposes code fixes in pull requests, and Macro Runner minutes, which are bare-metal benchmark machines.\n\nThe Performance Agent costs $2.50 per ACU (agent compute unit, covering the agent's work and the sandboxes it runs code in), so $50 covers up to 20 ACUs if nothing goes to runners. Macro Runners cost $0.032 or $0.064 per minute. Unused credits do not roll over. When they run out, usage that needs credits pauses until the next month or an upgrade to the paid Team plan.\n\nHobby works on private repositories and allows up to 5 active contributors, counted over the last 30 days, with 3 months of performance history, 1 organization and 1 Macro Runner job at a time. Going over 5 contributors starts a grace period; after it, CodSpeed checks fail on pull requests until you are back within the limit or on a plan that covers it.\n\nCodSpeed's terms say it does not use customer content or usage data to train AI models. Its trust page lists Anthropic and OpenAI as providers that process code submitted to the agent. The terms bar submitting health records, financial account numbers, government IDs and similar sensitive data unless authorized. They let CodSpeed use a customer's name and logo in its marketing. They exclude residents, nationals and entities of embargoed countries and sanctioned parties.",
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://codspeed.io/docs/features/plans-and-billing",
+      "title": "Plans & Billing",
+      "text": "Hobby is free and includes $50 of usage credits every month, for up to 5 active contributors."
+    },
+    {
+      "type": "link",
+      "url": "https://codspeed.io/pricing",
+      "title": "Pricing: Plans That Fit Your Workflow | CodSpeed",
+      "text": "Macro Runner minutes and the Performance Agent draw from your credits. When they run out, that usage pauses until next month's credits arrive."
+    },
+    {
+      "type": "link",
+      "url": "https://codspeed.io/docs/ai/performance-agent",
+      "title": "Performance Agent",
+      "text": "The CodSpeed Performance Agent is an AI agent that sets up benchmarks and CI configurations, explains regressions, and proposes code fixes."
+    },
+    {
+      "type": "link",
+      "url": "https://codspeed.io/terms",
+      "title": "Terms of Service | CodSpeed",
+      "text": "CodSpeed does not use Customer Content or Usage Data to develop, train, or otherwise improve artificial intelligence or machine learning models."
+    },
+    {
+      "type": "link",
+      "url": "https://codspeed.io/trust.md",
+      "title": "CodSpeed trust center",
+      "text": "LLM provider for the Optimization Agent; processes code submitted for performance analysis."
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/AhmadAd89047555/status/2138485395822125421",
+      "author": "huemmmmm",
+      "text": "CodSpeed gives you $50/month in free credits for performance testing. No card. Its $0 Hobby plan catches slowdowns in your pull requests and includes an AI Performance Agent. [...] $50 in credits every month, shared by Macro Runner minutes and the agent [...] Limits: Up to 5 active contributors and 3 months of history [...] When credits run out, runner and agent usage pauses until next month",
+      "handle": "@AhmadAd89047555"
+    }
+  ]
+}
