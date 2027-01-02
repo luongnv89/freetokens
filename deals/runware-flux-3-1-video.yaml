@@ -1,4 +1,4 @@
-# Verified 2027-01-02 against https://runware.ai/flux-3-1-video ("25% off through January 6" / Quality "720p, prompt or first frame $0.09/sec Regular price: $0.12/sec" / "These are list rates. Right now it's 25% off through January 6."). The promo data on https://runware.ai/pricing reads "25% off all generations until January 6, 2027", endsAt 2027-01-06T16:00:00Z. Terms from https://runware.ai/terms ("All purchases are non-refundable."); no minimum spend and a balance that never expires from https://runware.ai/docs/models-api/pricing.
+# Verified 2027-01-02 against https://runware.ai/flux-3-1-video ("25% off through January 6" / Quality "720p, prompt or first frame $0.09/sec Regular price: $0.12/sec" / "These are list rates. Right now it's 25% off through January 6."). The promo data on https://runware.ai/pricing reads "25% off all generations until January 6, 2027", endsAt 2027-01-06T16:00:00Z. Terms from https://runware.ai/terms ("All purchases are non-refundable."); the top-up minimum from https://runware.ai/docs/models-api/accounts ("You add funds to each balance on its own, from $20").
 title: FLUX 3.1 Video on Runware — launch pricing
 provider: Runware
 category: ai_tool_api
@@ -9,4 +9,4 @@ occasion: other
 expiry_date: 2027-01-06
 source_url: https://runware.ai/flux-3-1-video
 verified_date: 2027-01-02
-description: Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, in Quality and Fast modes from 720p to 4K. Requests with references cost a little more ($0.0975 per second instead of $0.13 at 720p Quality). Ends on 6 January at 16:00 UTC. No subscription or minimum spend. Purchases are non-refundable, tax may be added, and users must be 18 or older. The same 25% cut runs on Black Forest Labs' own API and on fal, with their own end dates.
+description: Pay-per-second API for FLUX 3.1 Video by Black Forest Labs, in Quality and Fast modes from 720p to 4K. Requests with references cost a little more ($0.0975 per second instead of $0.13 at 720p Quality). Ends on 6 January at 16:00 UTC. No subscription; you add prepaid funds first, from $20. Purchases are non-refundable, tax may be added, and users must be 18 or older. The same 25% cut runs on Black Forest Labs' own API and on fal, with their own end dates.
