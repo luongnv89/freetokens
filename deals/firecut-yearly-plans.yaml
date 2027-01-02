@@ -1,4 +1,4 @@
-# Verified 2026-12-22 against https://firecut.ai/pricing/all/ ("END OF YEAR OFFER — 50% OFF" / "Yearly (50% off for End of Year)" / Pro "$34 $17 /mo billed yearly" "Get End of Year offer (50% off)"). No end date is given, so the window end is used.
+# Checked 2027-01-01: https://firecut.ai/pricing/all/ no longer shows the End of Year offer. It lists "Yearly (save up to 42%)" with Pro at "$24 /mo billed yearly", Starter at $11 and Max at $39, so the 50% sale ended before the window end used here. It was still on the page at 02:47 UTC and gone by 10:02 UTC. Verified 2026-12-22 against https://firecut.ai/pricing/all/ ("END OF YEAR OFFER — 50% OFF" / "Yearly (50% off for End of Year)" / Pro "$34 $17 /mo billed yearly" "Get End of Year offer (50% off)"). No end date was given.
 title: FireCut yearly plans — End of Year offer
 provider: FireCut
 category: ai_tool_api
@@ -6,8 +6,7 @@ discount: 50% off every yearly plan
 regular_price: $34/month (Pro, yearly)
 deal_price: $17/month billed yearly (Pro)
 occasion: christmas_new_year
-expiry_date: 2027-01-02
-expiry_note: The page names no end date; the Christmas and New Year window end (2 Jan) is used.
+expiry_date: 2027-01-01
 source_url: https://firecut.ai/pricing/all/
-verified_date: 2026-12-22
-description: AI video editor plugin for Premiere Pro and DaVinci Resolve. Premiere Starter drops from $19 to $9.50 and Max from $59 to $29.50 a month on yearly billing.
+verified_date: 2027-01-01
+description: AI video editor plugin for Premiere Pro and DaVinci Resolve. Premiere Starter drops from $19 to $9.50 and Max from $59 to $29.50 a month on yearly billing. The sale ended on 1 January; yearly Pro is now $24 a month.

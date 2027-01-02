@@ -1,13 +1,13 @@
-# Verified 2026-12-31 against https://builditomi.com/one-plan ("Every plan is 90% off , counts twice and brings five friends" / "Ends January 1, 12:00 PM UTC . Then Plus is $20 a month again , Pro $60 and Max $200 ." / Plus "$20 instead of $200 two years , paid once" / "All payments are final."). https://builditomi.com/legal/terms (effective 31 December 2026) dates the "2027 and 2028" price from 26 December 2026 (India time) to 12:00 UTC on 1 January 2027, says nothing bought at this price renews, and explains the second plan and the link for five friends. An archived copy of the pricing page from 11 December sells Plus at $20 a month or $200 a year.
-title: BuildItOmi plans — 2027 and 2028
+# Verified 2027-01-01 against https://builditomi.com/one-plan ("January sale: a whole year for the price of one month Ends January 7, 12:00 PM UTC . Paid once, nothing renews" / "From 7 January a year of Plus costs $200 and a month $20." / Plus "$5 instead of $20 one month , paid once $20 instead of $200 one year , paid once" / "January sale: one month of a seat is 75% off"). https://builditomi.com/legal/terms (effective 1 January 2027): "From 14:00 UTC on 1 January 2027 to 12:00 UTC on 7 January 2027, when 6 January has ended everywhere, a year of any BuildItOmi plan for one person ... costs 90 % less than its regular price. One month of any plan, a team seat for one month and a window cost 75 % less. Everything in the sale is paid once and does not renew ... The sale brings no second plan, no places for friends". https://builditomi.com/sale says "until 6 January", and to people who already have a plan: "open your plan page: it shows what you can move to, at the sale's price." https://builditomi.com/sale (read 2027-01-02): "All payments are final. If we ever close a product, you get your unused months back."
+title: BuildItOmi plans — January sale
 provider: BuildItOmi
 category: ai_subscription
-discount: "90% off every plan, paid once for a month or a year (team seats: one month)"
+discount: 90% off a year of any personal plan, 75% off one month; paid once
 regular_price: $200/year (Plus)
-deal_price: $20 for one year, plus a 2nd (Plus)
+deal_price: $20 for one year (Plus)
 occasion: christmas_new_year
-start_date: 2026-12-26
-expiry_date: 2027-01-01
+start_date: 2027-01-01
+expiry_date: 2027-01-06
 source_url: https://builditomi.com/one-plan
-verified_date: 2026-12-31
-description: Coding agent, work assistant, browser agent and AI teammates in one plan. A plan for one person brings a second of the same length, for you or a friend, and a link for five others to start Plus; start all by 31 Dec 2027. Group years count twice; group months and team seats (from 2) count once. Paying monthly? Buy it as a present, stop your plan's renewal, open it when your month ends. No renewal, no refunds. India adds 18% GST. Ends 1 Jan, 12:00 UTC.
+verified_date: 2027-01-02
+description: Coding agent, work assistant, browser agent and AI teammates in one plan. A year of Pro is $60 and Max $200; one month of Plus is $5. Team seats (from 2) are 75% off for one month only. Unlike the sale that ended on 1 January, it adds no second plan and no places for friends. Already on a plan? Your plan page shows what you can move to at the sale price. No renewal. No refunds, except for unused months if a product closes. India adds 18% GST. Ends 7 January, 12:00 UTC.

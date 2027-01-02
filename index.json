@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:03:46Z",
+  "generated_at": "2027-01-02T07:08:31Z",
   "count": 533,
   "active_count": 417,
   "expired_count": 116,
@@ -8085,18 +8085,20 @@
     },
     {
       "kind": "deal",
-      "slug": "appy-pie-ai-vibe-coding",
-      "title": "Appy Pie AI Vibe Coding App Builder — Christmas Sale",
-      "provider": "Appy Pie",
-      "category": "coding_agent",
-      "discount": "40% off on all plans",
-      "promo_code": "CHRISTMAS40",
+      "slug": "atat-one",
+      "title": "AtAt One — New Year code",
+      "provider": "AtAt",
+      "category": "ai_tool_api",
+      "discount": "12% off AtAt One with code NEW2027",
+      "regular_price": "$169 once (Lifetime)",
+      "deal_price": "$148.72 once (Lifetime)",
+      "promo_code": "NEW2027",
       "occasion": "christmas_new_year",
       "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://www.appypie.com/ai-vibe-coding",
-      "verified_date": "2026-12-20",
-      "description": "AI vibe-coding builder that turns a text prompt into an iOS and Android app. The code applies to all Appy Pie plans."
+      "expiry_note": "The page names no end date for the code; the Christmas and New Year window end (2 Jan) is used.",
+      "source_url": "https://atatapp.com/",
+      "verified_date": "2027-01-01",
+      "description": "Mac app that calls an AI from any text field with @@, with hosted models and a cloud agent. A smaller cut than Black Friday ($89 lifetime). AtAt One is normally $9 a month or $59 a year; the page gives the price with the code only for Lifetime and does not say whether renewals keep it. Lifetime is sold to new buyers until 15 January. Sale prices do not apply when a monthly subscriber switches to yearly. 30-day refund. Prices before tax."
     },
     {
       "kind": "deal",
@@ -8240,22 +8242,6 @@
       "source_url": "https://deepai.org/pricing",
       "verified_date": "2026-12-23",
       "description": "AI chat, image, video, music and voice tools in one subscription. Yearly plans renew at the regular price."
-    },
-    {
-      "kind": "deal",
-      "slug": "firecut-yearly-plans",
-      "title": "FireCut yearly plans — End of Year offer",
-      "provider": "FireCut",
-      "category": "ai_tool_api",
-      "discount": "50% off every yearly plan",
-      "regular_price": "$34/month (Pro, yearly)",
-      "deal_price": "$17/month billed yearly (Pro)",
-      "occasion": "christmas_new_year",
-      "expiry_date": "2027-01-02",
-      "expiry_note": "The page names no end date; the Christmas and New Year window end (2 Jan) is used.",
-      "source_url": "https://firecut.ai/pricing/all/",
-      "verified_date": "2026-12-22",
-      "description": "AI video editor plugin for Premiere Pro and DaVinci Resolve. Premiere Starter drops from $19 to $9.50 and Max from $59 to $29.50 a month on yearly billing."
     },
     {
       "kind": "deal",
@@ -8753,6 +8739,20 @@
       "source_url": "https://www.yomu.ai/pricing",
       "verified_date": "2026-12-15",
       "description": "AI academic writing assistant for papers and essays."
+    },
+    {
+      "kind": "deal",
+      "slug": "appy-pie-ai-vibe-coding",
+      "title": "Appy Pie AI Vibe Coding App Builder — Christmas Sale",
+      "provider": "Appy Pie",
+      "category": "coding_agent",
+      "discount": "40% off on all plans",
+      "promo_code": "CHRISTMAS40",
+      "occasion": "christmas_new_year",
+      "expiry_date": "2027-01-04",
+      "source_url": "https://www.appypie.com/ai-vibe-coding",
+      "verified_date": "2027-01-01",
+      "description": "AI vibe-coding builder that turns a text prompt into a mobile app. Basic ($16 a month in the US before the code) is for Android only; iOS needs Platinum ($60 a month). The code applies to all Appy Pie plans. The page does not say whether renewals keep the discount, so check at checkout. Refunds only within 14 days and only if no credits were used."
     },
     {
       "kind": "deal",
@@ -9263,6 +9263,22 @@
     },
     {
       "kind": "deal",
+      "slug": "builditomi-plans",
+      "title": "BuildItOmi plans — January sale",
+      "provider": "BuildItOmi",
+      "category": "ai_subscription",
+      "discount": "90% off a year of any personal plan, 75% off one month; paid once",
+      "regular_price": "$200/year (Plus)",
+      "deal_price": "$20 for one year (Plus)",
+      "occasion": "christmas_new_year",
+      "start_date": "2027-01-01",
+      "expiry_date": "2027-01-06",
+      "source_url": "https://builditomi.com/one-plan",
+      "verified_date": "2027-01-02",
+      "description": "Coding agent, work assistant, browser agent and AI teammates in one plan. A year of Pro is $60 and Max $200; one month of Plus is $5. Team seats (from 2) are 75% off for one month only. Unlike the sale that ended on 1 January, it adds no second plan and no places for friends. Already on a plan? Your plan page shows what you can move to at the sale price. No renewal. No refunds, except for unused months if a product closes. India adds 18% GST. Ends 7 January, 12:00 UTC."
+    },
+    {
+      "kind": "deal",
       "slug": "lalal-ai-pro-annual",
       "title": "LALAL.AI annual Lite and Pro, and top-ups — Christmas Sale",
       "provider": "LALAL.AI",
@@ -9348,6 +9364,21 @@
       "source_url": "https://www.upstage.ai/pricing",
       "verified_date": "2026-12-19",
       "description": "Upstage's compact agentic LLM (3B active parameters) on its paid API. The 70% launch discount runs through 6 Jan 2027 (UTC); it is a model-launch promo, not a holiday sale."
+    },
+    {
+      "kind": "deal",
+      "slug": "higgsfield-api-magi",
+      "title": "MAGI-2 and MAGI-2.5 video on Higgsfield API",
+      "provider": "Higgsfield",
+      "category": "ai_tool_api",
+      "discount": "50% off MAGI-2 and MAGI-2.5 video generation",
+      "regular_price": "$0.08 per second (1080p)",
+      "deal_price": "$0.04 per second (1080p)",
+      "occasion": "other",
+      "expiry_date": "2027-01-07",
+      "source_url": "https://open.higgsfield.ai/models/sand/magi-2/text-to-video/playground",
+      "verified_date": "2027-01-01",
+      "description": "Video models from Sand AI on a pay-as-you-go API: text, image or video to 1080p video, 4 to 30 seconds. MAGI-2 is open to any developer; MAGI-2.5 goes through the sales team. Separate from the Higgsfield app plans. Prepaid balance expires one year after it is added. Inputs and outputs may train Higgsfield models unless you opt out in Settings. Refunds only within 7 days of a top-up, if none of it was used, less a fee of up to 6%. Sales tax is extra. Ends 8 January, 00:00 UTC."
     },
     {
       "kind": "deal",
@@ -9966,6 +9997,23 @@
       "source_url": "https://loomacord.com/pricing",
       "verified_date": "2026-12-24",
       "description": "One workspace for AI chat, images, video, voice, code and Office files, using many models. No code needed. Joining by 14 January, 11:59 pm Eastern, locks the price for up to 2 years. From 15 January new members pay $35 for Standard and $60 for Pro; the page gives no later price for Ultra and compares it with $199 in July 2026."
+    },
+    {
+      "kind": "deal",
+      "slug": "blip-ai-pro",
+      "title": "Blip AI Pro — Winter Sale",
+      "provider": "Blip AI",
+      "category": "ai_tool_api",
+      "discount": "50% off the first bill of Pro, monthly or yearly",
+      "regular_price": "$144/year (Pro)",
+      "deal_price": "$72 first year (Pro)",
+      "promo_code": "HOLIDAY50",
+      "occasion": "christmas_new_year",
+      "start_date": "2027-01-01",
+      "expiry_date": "2027-01-15",
+      "source_url": "https://www.blipai.app/winter-sale",
+      "verified_date": "2027-01-01",
+      "description": "AI voice dictation in any app plus a meeting notetaker with no bot. Pro monthly drops from $15 to $7.50 for the first month; Pro then renews at $144 a year or $15 a month. Anonymised voice and transcript samples may train its models unless you opt out by email. Starts with a 7-day trial. Refunds within 60 days, minus about 3% fees, but not for a charge made when a $0 promotional period ends; the terms do not say if the trial counts as one. US prices; checkout shows your local price."
     },
     {
       "kind": "deal",
