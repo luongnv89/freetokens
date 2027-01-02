@@ -1,4 +1,4 @@
-# Verified 2027-01-02 against https://artistly.ai/go/ ("New Year Sale: 25% OFF · Code NEWYEAR" / "Get Artistly Unlimited for a One-Time Payment of $147!" / "Use code NEWYEAR at checkout: 25% OFF the $147 regular price."). No page text or script dates the New Year Sale, so the window end is used. The December Sale (SANTA, 30% off) is over.
+# Verified 2027-01-02 against https://artistly.ai/go/ ("New Year Sale: 25% OFF · Code NEWYEAR" / "Get Artistly Unlimited for a One-Time Payment of $147!" / "Use code NEWYEAR at checkout: 25% OFF the $147 regular price."). No visible text dates the New Year Sale; an inactive timer left over from the December Sale still holds its old end date, so the window end is used. The December Sale (SANTA, 30% off) is over.
 title: Artistly Unlimited — New Year Sale
 provider: Artistly
 category: ai_tool_api
@@ -10,4 +10,4 @@ expiry_date: 2027-01-02
 expiry_note: The page names no end date for the New Year Sale; the Christmas and New Year window end (2 Jan) is used.
 source_url: https://artistly.ai/go/
 verified_date: 2027-01-02
-description: AI image, logo and design generator with a commercial licence, for one payment. Fair use limit of 400 images a day. Refunds within 30 days by email. The terms define lifetime as for as long as the vendor keeps selling and running the product. Before the New Year Sale the code SANTA gave 30%.
+description: AI image, logo and design generator with a commercial licence, for one payment. A Commercial plan with fewer features is $49 before the code. Fair use limit of 400 images a day. Refunds within 30 days by email. The terms define lifetime as for as long as the vendor keeps selling and running the product. Before the New Year Sale the code SANTA gave 30%.
