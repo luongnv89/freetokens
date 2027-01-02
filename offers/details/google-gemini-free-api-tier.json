@@ -42,6 +42,12 @@
       "url": "https://aistudio.google.com/docs/pricing.md",
       "title": "Gemini Developer API pricing",
       "text": "Limited access to certain models * Free input & output tokens"
+    },
+    {
+      "type": "link",
+      "url": "https://aistudio.google.com/docs/terms.md",
+      "title": "Gemini API Additional Terms of Service",
+      "text": "You must be 18 years of age or older to use the APIs."
     }
   ]
 }

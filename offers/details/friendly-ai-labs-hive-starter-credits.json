@@ -42,6 +42,12 @@
       "url": "https://hive.codes/docs/account/usage-and-billing.md",
       "title": "Usage and billing - Hive Docs",
       "text": "Each person who signs in with Google or GitHub can get up to $20 of Hive credits, with no card and no API key. You start with $5, and each of your first 15 [missions](#earn-more-with-missions) adds $1."
+    },
+    {
+      "type": "link",
+      "url": "https://hive.codes/docs/reference/limits.md",
+      "title": "Limits and quotas",
+      "text": "$5 to start, then $1 for each of the first 15 missions: up to $20."
     }
   ]
 }
