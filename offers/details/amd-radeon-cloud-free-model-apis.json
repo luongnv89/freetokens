@@ -1,5 +1,5 @@
 {
-  "summary": "AMD Radeon Cloud Token Factory lists public model APIs, separate from its three dedicated models; the model cards badged Free are Clef, d3, d3-flash, MiMo-V2.6-Flash, DeepSeek-V4.1-Flash-1017, DeepSeek-V4-Flash-0731, GLM-5.3-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Hy4-flash, Gemma-4-31B-IT, MiniCPM-V-4.7-35B-A3B, MiniCPM-V-4.7-1B and MiniCPM5-2B. As of the 2026-12-11 check, OmniVoice and MinerU2.5-Pro are no longer among the Free-badged models. Clef and d3 use /v1/systemone. Follow each model’s own documentation rather than assuming every model uses chat completions. Every API key gets a free daily base allowance (optional credit redemption raises it); the allowance and rate may be adjusted, and documentation examples are not guaranteed universal quotas. The beta catalog and availability can change. Public listing and documentation were checked, not authenticated signup or inference; curator verification remains pending.",
+  "summary": "AMD Radeon Cloud Token Factory lists public model APIs, separate from its three dedicated models; the model cards badged Free are Clef, MiMo-V2.6-Flash, DeepSeek-V4.1-Flash-1017, DeepSeek-V4-Flash-0731, GLM-5.3-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Hy4-flash, Gemma-4-31B-IT, MiniCPM-V-4.7-35B-A3B, MiniCPM-V-4.7-1B and MiniCPM5-2B. As of the 2026-12-11 check, OmniVoice and MinerU2.5-Pro are no longer among the Free-badged models. Clef uses /v1/systemone; d3 and d3-flash retired at 2026-12-31 16:00 UTC. Follow each model’s own documentation rather than assuming every model uses chat completions. Every API key gets a free daily base allowance (optional credit redemption raises it); the allowance and rate may be adjusted, and documentation examples are not guaranteed universal quotas. The beta catalog and availability can change. Public listing and documentation were checked, not authenticated signup or inference; curator verification remains pending.",
   "claim_steps": [
     "Open AMD Radeon Cloud Token Factory at developer.amd.com.cn/radeon/tokenfactory and choose a public model rather than a separate dedicated offering.",
     "Sign in with an AMDAI account and obtain an API key; check the selected model's live availability and Free label.",
@@ -43,7 +43,7 @@
       "type": "link",
       "url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
       "title": "Token Factory | Radeon Cloud Docs",
-      "text": "Token Factory is free, but usage is capped: A daily usage cap, counted in points (pts), resets at 00:00 Beijing time (UTC+8). Token Factory is a free trial and development service, not for production."
+      "text": "Token Factory is free, but usage is capped: ... A daily usage cap, counted in points (pts), resets at 00:00 Beijing time (UTC+8)."
     },
     {
       "type": "link",
@@ -54,8 +54,20 @@
     {
       "type": "link",
       "url": "https://amd-aim.github.io/radeon-cloud-docs/api/terms/",
-      "title": "API terms of use | Radeon Cloud Docs",
-      "text": "Token Factory is free. Credits, quotas and rate limits are capacity controls,"
+      "title": "API terms of use | Radeon Cloud Docs",
+      "text": "Token Factory is free. Credits, quotas and rate limits are capacity controls, not currency, and carry no monetary value."
+    },
+    {
+      "type": "link",
+      "url": "https://developer.amd.com.cn/radeon/api/tokenfactory/load",
+      "title": "Token Factory model load feed (JSON, no page title)",
+      "text": "{\"models\":{\"Clef\":{\"state\":\"idle\" ... \"DeepSeek-V4.1-Flash\": ... \"Gemma-4-31B-IT\": ... \"GLM-5.3-Flash\": ... \"Hy4.1-flash\": ... \"MiMo-V2.6-Flash\": ... \"MiniCPM-V-4.7-35B-A3B\": ... \"Qwen4-35B-A3B\":"
+    },
+    {
+      "type": "link",
+      "url": "https://amd-aim.github.io/radeon-cloud-docs/models/overview/",
+      "title": "Model catalog | Radeon Cloud Docs",
+      "text": "d3 and d3-flash retire at 2026-12-31 16:00 UTC (2027-01-01 00:00 Beijing time) ... After that they are no longer served. On the same endpoint (POST /v1/systemone), switch to Clef"
     }
   ]
 }

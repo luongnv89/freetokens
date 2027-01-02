@@ -1,0 +1,27 @@
+{
+  "summary": "Every Rime account gets $50 of usage free each month across all its voice models, with no card required. At the listed pay-as-you-go rates that is about 1,000 minutes of Coda v2 speech ($0.050/min), 1,666 of Mist v3 ($0.030/min) or 625 of Prism speech-to-speech ($0.080/min); Rime STT is $0.002/min. Unused usage does not roll over. To go past $50 you add a card and move to Flex. The Free plan runs on Rime's cloud with docs and community support; custom voices, HIPAA BAA and the SOC 2 report are Enterprise only. Synthesis concurrency depends on the plan.\n\nThe terms (effective October 29, 2026) say the services are for businesses, not for consumers or personal use, and users must be at least 18. They describe the Free Plan as intended for evaluation and development. On a Free Plan you grant Rime a perpetual, irrevocable license to train its models on the data you submit, excluding voice recordings, audio containing a real person's voice, and other people's personal data; data sent after upgrading to a paid plan is not covered. You must not submit caller audio, health information or third parties' personal data on the Free Plan. The older privacy policy (August 22, 2025) says customer data is not used for training unless agreed; the newer terms say the privacy policy is not part of the agreement.\n\nCreating multiple accounts for extra free usage is banned. Rime may change, reduce or discontinue the Free Plan at any time and may close inactive free accounts. It may name customers and show their logo until asked by email to stop. People in Cuba, Iran, North Korea, Syria, Crimea, and the Donetsk and Luhansk regions are excluded, as are sanctioned parties. Output may not be used to train competing speech models.",
+  "claim_steps": [
+    "Sign up at app.rime.ai with a work email, Google or GitHub.",
+    "In the Rime dashboard, open API Tokens to get an API key."
+  ],
+  "social_proof": [
+    {
+      "type": "link",
+      "url": "https://www.rime.ai/pricing",
+      "title": "Rime AI Voice Pricing and Plans for Businesses",
+      "text": "Every account starts with $50 of usage free every month, across every Rime model, with no card required. Past that, the Flex plan is pay as you go by the minute of audio, with no minimum"
+    },
+    {
+      "type": "link",
+      "url": "https://www.rime.ai/terms",
+      "title": "Rime AI Terms of Service and Use Policy",
+      "text": "If you are on a Free Plan, you grant Rime a nonexclusive, worldwide, perpetual, irrevocable, royalty-free license to use, reproduce, and create derivative works of Free Plan Training Data to develop, evaluate, and improve the Services, including to train, fine-tune, and evaluate Rime’s models."
+    },
+    {
+      "type": "link",
+      "url": "https://www.rime.ai/privacy",
+      "title": "Rime Privacy Policy and Data Protection Standards",
+      "text": "We do not use customer data to train AI models unless explicitly requested and agreed upon."
+    }
+  ]
+}

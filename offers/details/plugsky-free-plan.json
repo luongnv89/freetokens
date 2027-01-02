@@ -10,6 +10,12 @@
       "url": "https://plugsky.com/",
       "title": "The Flat-Rate AI API for Every Model | Plugsky",
       "text": "Free to start. No card. 100 req/day new · 500 legacy. 50K / 250K tokens/day. 100 requests and 50K tokens/day for accounts created from 2 November 2026. 500 requests and 250K tokens/day for older accounts until migration."
+    },
+    {
+      "type": "link",
+      "url": "https://plugsky.com/pricing",
+      "title": "Plugsky Pricing: Flat-Rate Plans & Enterprise | Plugsky",
+      "text": "Accounts created from 2 November 2026 receive about 21 requests and 10,400 tokens per rolling 5-hour window (100 / 50,000 per day reference), one concurrent request, and 30 RPM."
     }
   ]
 }
