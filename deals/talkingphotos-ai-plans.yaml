@@ -1,12 +1,13 @@
-# Verified 2027-01-01 against https://talkingphotos.ai/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "ALL-ACCESS $97 One-Time Payment : Save 30% with code SANTA."). The $49 Basic plan quoted here on 20 December is no longer on the page. No visible sentence states the end; the page's own sale banner script says "Sale ends Dec 31, 2026 at midnight EST, then runs one 24-hour extension. After that the bar is hidden.", so 1 January is used.
-title: TalkingPhotos.ai — December Sale
+# Verified 2027-01-02 against https://talkingphotos.ai/ ("New Year Sale: 25% off with code NEWYEAR." / "ALL-ACCESS $97 One-Time Payment : Save 25% with code NEWYEAR."). No visible text dates the New Year Sale; an inactive timer left over from the December Sale still holds its old end date, so the window end is used. The December Sale (SANTA, 30% off) is over.
+title: TalkingPhotos.ai — New Year Sale
 provider: TalkingPhotos.ai
 category: ai_tool_api
-discount: 30% off with code SANTA
+discount: 25% off with code NEWYEAR
 regular_price: $97 one-time (All-Access)
-promo_code: SANTA
+promo_code: NEWYEAR
 occasion: christmas_new_year
-expiry_date: 2027-01-01
+expiry_date: 2027-01-02
+expiry_note: The page names no end date for the New Year Sale; the Christmas and New Year window end (2 Jan) is used.
 source_url: https://talkingphotos.ai/
-verified_date: 2027-01-01
-description: AI tool that turns photos into talking, singing and lip-synced videos, sold for a one-time payment. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time.
+verified_date: 2027-01-02
+description: AI tool that turns photos into talking, singing and lip-synced videos, sold for a one-time payment. A fair use policy limits how many videos you can make. Refunds within 30 days by email, except for accounts closed for breaking the terms. Before the New Year Sale the code SANTA gave 30%.

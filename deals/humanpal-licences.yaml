@@ -1,12 +1,13 @@
-# Verified 2026-12-22 against https://humanpal.io/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Bundle All-Access: $119 Only!"). No sentence states the end; the page's own sale banner script ends at "2026-12-31T23:59:59-05:00", so 31 Dec is used.
-title: HumanPal — December Sale
+# Verified 2027-01-02 against https://humanpal.io/ ("New Year Sale: 25% OFF · Code NEWYEAR" / "Use Coupon "NEWYEAR" For 25% OFF!" / "Bundle All-Access: $119 Only!"). No visible text dates the New Year Sale; an inactive timer left over from the December Sale still holds its old end date, so the window end is used. The December Sale (SANTA, 30% off) is over.
+title: HumanPal — New Year Sale
 provider: HumanPal
 category: ai_tool_api
-discount: 30% off with code SANTA
+discount: 25% off with code NEWYEAR
 regular_price: $119 one-time (Bundle All-Access)
-promo_code: SANTA
+promo_code: NEWYEAR
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-02
+expiry_note: The page names no end date for the New Year Sale; the Christmas and New Year window end (2 Jan) is used.
 source_url: https://humanpal.io/
-verified_date: 2026-12-22
-description: AI avatar and talking presenter video maker, sold for a single payment. The Commercial plan is $49 before the code.
+verified_date: 2027-01-02
+description: AI avatar and talking presenter video maker, sold for a single payment. Videos can be up to 5 minutes long on the Bundle and 1 minute on the $49 Commercial plan. Refunds within 30 days by email. Before the New Year Sale the code SANTA gave 30%.
