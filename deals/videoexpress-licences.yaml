@@ -1,12 +1,13 @@
-# Verified 2027-01-01 against https://videoexpress.ai/ ("December Sale: 30% OFF With Code SANTA, Applied Automatically At Checkout" / "$179 Regular Price: 30% OFF Applied Automatically At Checkout With Code SANTA!"). No visible sentence states the end; the page's countdown script runs to "2026-12-31T23:59:59-05:00", then shows "extended, ends in" until "2027-01-01T23:59:59-05:00", so 1 January is used.
-title: VideoExpress — December Sale
+# Verified 2027-01-02 against https://videoexpress.ai/ ("New Year Sale: 25% OFF · Code NEWYEAR" / "$179 Regular Price: 25% OFF Applied Automatically At Checkout With Code NEWYEAR!"). No page text or script dates the New Year Sale, so the window end is used. The December Sale (SANTA, 30% off) is over.
+title: VideoExpress — New Year Sale
 provider: VideoExpress
 category: ai_tool_api
-discount: 30% off with code SANTA
+discount: 25% off with code NEWYEAR
 regular_price: $179 one-time (All-Access)
-promo_code: SANTA
+promo_code: NEWYEAR
 occasion: christmas_new_year
-expiry_date: 2027-01-01
+expiry_date: 2027-01-02
+expiry_note: The page names no end date for the New Year Sale; the Christmas and New Year window end (2 Jan) is used.
 source_url: https://videoexpress.ai/
-verified_date: 2027-01-01
-description: AI text-to-video and image-to-video maker with a timeline editor, sold for a one-time payment. The Basic plan is $49 before the discount. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time.
+verified_date: 2027-01-02
+description: AI text-to-video and image-to-video maker with a timeline editor, sold for a one-time payment. Basic is $49 before the discount. AI clips have a daily fair use limit. Refunds within 30 days by email. The terms define lifetime as for as long as the vendor keeps selling and supporting the product. Before the New Year Sale the code SANTA gave 30%.

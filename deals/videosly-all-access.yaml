@@ -1,12 +1,13 @@
-# Verified 2027-01-01 against https://videosly.ai/ ("December Sale: Use Coupon "SANTA" For 30% OFF" / "Use Code “SANTA” for 30% OFF Videosly All-Access Just $97 One-Time Payment"). No visible sentence states the end; the page's own sale banner script says "Sale ends Dec 31, 2026 at midnight EST, then runs one 24-hour extension. After that the bar is hidden.", so 1 January is used.
-title: Videosly — December Sale
+# Verified 2027-01-02 against https://videosly.ai/ ("New Year Sale: 25% OFF · Code NEWYEAR" / "Use Code “NEWYEAR” for 25% OFF Videosly All-Access Just $97 One-Time Payment"). No page text or script dates the New Year Sale, so the window end is used. The December Sale (SANTA, 30% off) is over.
+title: Videosly — New Year Sale
 provider: Videosly
 category: ai_tool_api
-discount: 30% off with code SANTA
+discount: 25% off with code NEWYEAR
 regular_price: $97 one-time (All-Access)
-promo_code: SANTA
+promo_code: NEWYEAR
 occasion: christmas_new_year
-expiry_date: 2027-01-01
+expiry_date: 2027-01-02
+expiry_note: The page names no end date for the New Year Sale; the Christmas and New Year window end (2 Jan) is used.
 source_url: https://videosly.ai/
-verified_date: 2027-01-01
-description: AI video maker, editor and scheduler for social media, sold for a one-time payment. The page promises your money back within 30 days. The sale was extended by a day and stops when 1 January ends, US Eastern time.
+verified_date: 2027-01-02
+description: AI video maker, editor and scheduler for social media, sold for a one-time payment. All-Access covers up to 30 video renders a day. Basic is $49 before the code, with up to 15 a day. Refunds within 30 days by email. The terms define lifetime as the commercial life of the product. Before the New Year Sale the code SANTA gave 30%.

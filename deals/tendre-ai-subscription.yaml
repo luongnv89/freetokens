@@ -1,12 +1,12 @@
-# Verified 2026-12-21 against https://tendre.ai/en ("Christmas : your first month half price, until December 31." / "Subscription Monthly €19.90 €9.95 / month Christmas offer First month, then €19.90")
-title: Tendre.AI subscription — Christmas offer
+# Verified 2027-01-02 against https://tendre.ai/en ("Offer : your first month half price, until January 31." / "Subscription Monthly €19.90 €9.95 / month -50% First month, then €19.90" / "Pro subscription For pros €40 €20 / month"). https://tendre.ai/en/terms 23.1: "Until January 31, 2027 at 11:59 pm (Paris time), the first month of a monthly subscription costs half the price, if the account has never had a subscription ... outside the euro zone, $9.95 instead of $19.90 and $22.50 instead of $45." Same cut as the Christmas offer that ended on 31 December. Refund terms from section 11 and 19.
+title: Tendre.AI subscriptions — first month half price
 provider: Tendre.AI
 category: ai_tool_api
-discount: First month half price
+discount: First month half price (Subscription or Pro, monthly)
 regular_price: €19.90/month
 deal_price: €9.95 first month
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-31
 source_url: https://tendre.ai/en
-verified_date: 2026-12-21
-description: AI image and video generator with consistent characters, in the cloud or locally on Windows and Mac. The monthly subscription includes 400 credits a month and renews at €19.90.
+verified_date: 2027-01-02
+description: AI image and video generator with consistent characters, in the cloud or on your own PC or Mac. Pro is €20 for the first month instead of €40. Outside the euro zone it is $9.95 instead of $19.90, or $22.50 instead of $45 for Pro. Only for accounts that have never subscribed; yearly plans are not included. Renews at the full price until cancelled. You can withdraw within 14 days only if no credit has been used. Ends 23:59 Paris time.

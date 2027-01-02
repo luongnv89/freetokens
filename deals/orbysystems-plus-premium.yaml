@@ -1,11 +1,12 @@
-# Verified 2026-12-16 against https://orbysystems.ai/offers ("This season’s offers. 50% off Plus and Premium." / "50% off in December" / "Code Holiday2026 at checkout" / "Holiday2026 ends December 31, 2026, at 11:59 p.m. Pacific.")
-title: OrbySystems Plus and Premium — Holiday offer
+# Verified 2027-01-02 against https://orbysystems.ai/offers ("75% off Premium" $62.49 instead of $249.95 / "50% off Plus" $24.97 instead of $49.95 / "RETIRE2027, 75% off Premium, ends January 31, 2027, at 11:59 p.m. Pacific. NEWYEAR2027, 50% off Plus, ends January 31, 2027, at 11:59 p.m. Pacific." / "An offer applies to your first eligible purchase of the selected plan for that coverage year."). Follows the Holiday2026 offer that ended on 31 December. Account access from https://orbysystems.ai/plans, refunds from https://orbysystems.ai/refunds, hardware from https://orbysystems.ai/operating-system.
+title: OrbySystems Premium and Plus — New Year offers
 provider: OrbySystems
 category: ai_tool_api
-discount: 50% off Plus and Premium
-promo_code: Holiday2026
+discount: 75% off Premium (US only) or 50% off Plus
+regular_price: $249.95 (Premium), $49.95 (Plus)
+deal_price: $62.49 (Premium) or $24.97 (Plus)
 occasion: christmas_new_year
-expiry_date: 2026-12-31
+expiry_date: 2027-01-31
 source_url: https://orbysystems.ai/offers
-verified_date: 2026-12-16
-description: Private finance AI that runs on your own laptop and answers questions about spending, investments and retirement from your statements. Plus and Premium (US only) are one-time licences; prices are shown at checkout, before tax.
+verified_date: 2027-01-02
+description: Private finance AI that runs on your own computer and answers from your statements. One payment covers 2027 and all earlier statement years; nothing renews. Codes RETIRE2027 and NEWYEAR2027 apply themselves at checkout, on a first purchase of that plan. Tax is extra. In private beta, so create your account in the app or by invitation. Buyers must be 18+. Sales are final, with few exceptions. Needs Apple silicon with 8 GB memory, or Windows/Linux with a GPU with 8 GB VRAM.
